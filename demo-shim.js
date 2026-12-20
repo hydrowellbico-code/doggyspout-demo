@@ -60,7 +60,7 @@
       if (method === "post" || /^https?:/.test(action)) {
         e.preventDefault();
         e.stopImmediatePropagation();
-        alert("Démo portfolio : l'envoi de formulaires est désactivé.");
+        alert("Portfolio demo: form submission is disabled.");
       }
     },
     true
