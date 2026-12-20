@@ -6,7 +6,7 @@
  */
 (function () {
   var BASE = "__BASE__";
-  var MSG = "Démo portfolio : paiement désactivé";
+  var MSG = "Portfolio demo: checkout disabled";
   if ("serviceWorker" in navigator) {
     var hadController = !!navigator.serviceWorker.controller;
     navigator.serviceWorker.register(BASE + "/sw.js", { scope: BASE + "/" }).catch(function () {});

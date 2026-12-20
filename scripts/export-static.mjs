@@ -51,7 +51,7 @@ function prefix(text) {
   return t;
 }
 
-const BANNER = `<div id="portfolio-banner" style="position:relative;z-index:2147483000;background:#111;color:#fff;font:13px/1.4 -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;text-align:center;padding:8px 12px;letter-spacing:0;text-transform:none">Reproduction réalisée pour mon portfolio — ce n'est pas le site officiel de la marque. Aucun achat possible. <a href="https://github.com/hydrowellbico-code/doggyspout-demo" style="color:#fff;text-decoration:underline;margin-left:8px">Voir le code</a> <a href="https://hydrowellbico-code.github.io/" style="color:#fff;text-decoration:underline;margin-left:8px">← Portfolio</a></div>`;
+const BANNER = `<div id="portfolio-banner" style="position:relative;z-index:2147483000;background:#111;color:#fff;font:13px/1.4 -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;text-align:center;padding:8px 12px;letter-spacing:0;text-transform:none">Portfolio rebuild: not the official brand website. No purchases possible. <a href="https://github.com/hydrowellbico-code/doggyspout-demo" style="color:#fff;text-decoration:underline;margin-left:8px">View code</a> <a href="https://hydrowellbico-code.github.io/" style="color:#fff;text-decoration:underline;margin-left:8px">← Portfolio</a></div>`;
 const HEAD_INJECT = `<meta name="robots" content="noindex, nofollow"><script src="${BASE}/demo-shim.js"></script>`;
 
 function cleanNext(html) {
