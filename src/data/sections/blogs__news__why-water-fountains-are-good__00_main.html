@@ -1,0 +1,608 @@
+<section id="shopify-section-template--29796995891483__main" class="shopify-section ks-article-section"><style>
+
+  .ks-article{--ks-accent:#dd9933;--ks-ink:#1c1d1d;--ks-muted:#6b6b66;--ks-line:#e8e8e1;--ks-soft:#faf9f6;--ks-max:760px;--ks-side:308px;
+
+    max-width:1140px;margin:0 auto;padding:24px 20px 64px;color:var(--ks-ink);
+
+    font-family:'Poppins',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;}
+
+  .ks-article *{box-sizing:border-box;}
+
+  .ks-a__breadcrumb ol{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0 0 18px;padding:0;font-size:13px;color:var(--ks-muted);}
+
+  .ks-a__breadcrumb li+li::before{content:'›';margin-right:6px;color:var(--ks-line);}
+
+  .ks-a__breadcrumb a{color:var(--ks-muted);text-decoration:none;}
+
+  .ks-a__breadcrumb a:hover{color:var(--ks-accent);}
+
+  .ks-a__breadcrumb [aria-current]{color:var(--ks-ink);}
+
+  .ks-a__header{max-width:var(--ks-max);}
+
+  .ks-a__eyebrow{margin:0 0 10px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ks-accent);}
+
+  .ks-a__title{margin:0 0 22px;font-size:clamp(28px,4.4vw,46px);line-height:1.12;font-weight:700;letter-spacing:-.01em;}
+
+  .ks-a__meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0;padding:14px 0;border-top:1px solid var(--ks-line);border-bottom:1px solid var(--ks-line);font-size:13px;color:var(--ks-muted);}
+
+  .ks-a__meta>span{white-space:nowrap;}
+
+  .ks-a__dot{color:var(--ks-line);margin-right:8px;}
+
+  .ks-a__grid{display:grid;grid-template-columns:minmax(0,1fr) var(--ks-side);gap:56px;margin-top:34px;}
+
+  .ks-a__grid--single{grid-template-columns:minmax(0,1fr);}
+
+  .ks-a__main{min-width:0;max-width:var(--ks-max);}
+
+  .ks-a__hero{margin:0 0 30px;border-radius:16px;overflow:hidden;}
+
+  .ks-a__hero img{width:100%;height:auto;display:block;}
+
+  .ks-a__body{font-size:17px;line-height:1.72;color:#232323;}
+
+  .ks-a__body h2{scroll-margin-top:96px;font-size:26px;line-height:1.2;font-weight:700;margin:2.2em 0 .6em;letter-spacing:-.01em;}
+
+  .ks-a__body h3{scroll-margin-top:96px;font-size:20px;font-weight:600;margin:1.6em 0 .5em;color:var(--ks-accent);}
+
+  .ks-a__body p{margin:0 0 1.15em;}
+
+  .ks-a__body a{color:var(--ks-accent);text-underline-offset:2px;}
+
+  .ks-a__body img{max-width:100%;height:auto;border-radius:12px;margin:1.4em 0;}
+
+  .ks-a__body ul,.ks-a__body ol{margin:0 0 1.2em;padding-left:1.3em;}
+
+  .ks-a__body li{margin:.4em 0;}
+
+  .ks-a__body blockquote{margin:1.6em 0;padding:4px 0 4px 20px;border-left:3px solid var(--ks-accent);font-size:19px;font-style:italic;color:#333;}
+
+  .ks-a__toc-mobile{margin:0 0 26px;border:1px solid var(--ks-line);border-radius:12px;background:var(--ks-soft);}
+
+  .ks-a__toc-mobile summary{cursor:pointer;padding:13px 16px;font-weight:600;font-size:14px;list-style:none;}
+
+  .ks-a__toc-mobile summary::-webkit-details-marker{display:none;}
+
+  .ks-a__toc-mobile summary::after{content:'+';float:right;color:var(--ks-accent);font-weight:700;}
+
+  .ks-a__toc-mobile[open] summary::after{content:'–';}
+
+  .ks-a__toc-mobile ol{margin:0;padding:0 16px 14px 32px;font-size:14px;}
+
+  .ks-a__toc-mobile a{color:var(--ks-muted);text-decoration:none;}
+
+  .ks-a__sidebar-inner{position:sticky;top:96px;display:flex;flex-direction:column;gap:22px;}
+
+  .ks-a__toc{border-left:2px solid var(--ks-line);padding-left:16px;}
+
+  .ks-a__toc-title{margin:0 0 10px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ks-muted);}
+
+  .ks-a__toc ol{list-style:none;margin:0;padding:0;font-size:13.5px;line-height:1.35;}
+
+  .ks-a__toc li{margin:0 0 9px;}
+
+  .ks-a__toc a{color:var(--ks-muted);text-decoration:none;display:block;transition:color .15s;}
+
+  .ks-a__toc a:hover{color:var(--ks-ink);}
+
+  .ks-a__toc a.is-active{color:var(--ks-accent);font-weight:600;}
+
+  .ks-a__cta{border:1px solid var(--ks-line);border-radius:14px;padding:18px 16px;text-align:center;background:var(--ks-soft);}
+
+  .ks-a__cta img{width:104px;height:104px;object-fit:contain;margin:0 auto 8px;display:block;}
+
+  .ks-a__cta-title{margin:0 0 4px;font-weight:700;font-size:15px;}
+
+  .ks-a__cta-text{margin:0 0 12px;font-size:13px;color:var(--ks-muted);line-height:1.4;}
+
+  .ks-a__cta-btn{display:block;background:var(--ks-accent);color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:11px 16px;border-radius:999px;}
+
+  .ks-a__cta-btn:hover{filter:brightness(.95);}
+
+  .ks-a__byline{color:var(--ks-ink);font-weight:600;text-decoration:none;}
+
+  .ks-a__byline:hover{color:var(--ks-accent);}
+
+  .ks-a__authorbox{display:flex;gap:28px;align-items:center;margin:56px 0 0;padding:28px;border:1px solid var(--ks-line);border-radius:18px;background:var(--ks-soft);scroll-margin-top:96px;}
+
+  .ks-a__ab-media{flex:0 0 220px;display:grid;place-items:center;align-self:stretch;padding:24px 20px;background:#fff;border:1px solid var(--ks-line);border-radius:14px;}
+
+  .ks-a__ab-media img{width:100%;max-width:180px;height:auto;display:block;}
+
+  .ks-a__ab-kicker{margin:0 0 6px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ks-accent);}
+
+  .ks-a__ab-name{margin:0 0 10px;font-size:20px;font-weight:700;}
+
+  .ks-a__ab-bio{font-size:14.5px;line-height:1.6;color:#333;}
+
+  .ks-a__ab-bio p{margin:0 0 10px;}
+
+  .ks-a__ab-bio a{color:var(--ks-accent);}
+
+  .ks-a__ab-facts{list-style:none;margin:4px 0 16px;padding:0;display:flex;flex-wrap:wrap;gap:8px;}
+
+  .ks-a__ab-facts li{font-size:12.5px;font-weight:600;color:var(--ks-ink);background:#fff;border:1px solid var(--ks-line);border-radius:999px;padding:5px 12px;}
+
+  .ks-a__ab-facts li::before{content:'';display:inline-block;width:6px;height:6px;margin-right:7px;border-radius:50%;background:var(--ks-accent);vertical-align:middle;}
+
+  .ks-a__ab-link{display:inline-block;margin-top:4px;font-size:13.5px;font-weight:600;color:var(--ks-ink);text-decoration:none;border-bottom:2px solid var(--ks-accent);}
+
+  .ks-a__ab-link:hover{color:var(--ks-accent);}
+
+  @media (max-width:989px){
+
+    .ks-a__grid{grid-template-columns:1fr;gap:0;}
+
+    .ks-a__sidebar{display:none;}
+
+    .ks-a__body{font-size:16px;}
+
+    .ks-a__meta{row-gap:4px;}
+
+    .ks-a__meta>span:first-child{flex-basis:100%;}
+
+    .ks-a__meta>span:nth-child(2) .ks-a__dot{display:none;}
+
+    .ks-a__authorbox{flex-direction:column;align-items:stretch;gap:18px;padding:22px;}
+
+    .ks-a__ab-media{flex:none;}
+
+  }
+
+  @media (min-width:990px){ .ks-a__toc-mobile{display:none;} }
+
+</style>
+
+
+
+<article class="ks-article">
+
+
+
+  <nav class="ks-a__breadcrumb" aria-label="Breadcrumb">
+
+    <ol>
+
+      <li><a href="/">Home</a></li>
+
+      <li><a href="/blogs/news">News</a></li>
+
+      <li aria-current="page">Why Water Fountains Are The Best Way To Hydrate Dogs</li>
+
+    </ol>
+
+  </nav>
+
+
+
+  <header class="ks-a__header"><p class="ks-a__eyebrow">News</p><h1 class="ks-a__title">Why Water Fountains Are The Best Way To Hydrate Dogs</h1>
+
+    <p class="ks-a__meta">
+
+      <span>By <a class="ks-a__byline" href="#ksAuthor">DoggySpout Team</a></span><span><span class="ks-a__dot" aria-hidden="true">·</span>Published <time datetime="2026-10-22">22 Oct 2026</time></span><span><span class="ks-a__dot" aria-hidden="true">·</span>7 min read</span>
+
+    </p>
+
+  </header>
+
+
+
+  <div class="ks-a__grid">
+
+
+
+    <div class="ks-a__main"><figure class="ks-a__hero">
+
+          <img src="/cdn/shop/articles/IMG_9184.jpg"
+
+               srcset="/cdn/shop/articles/IMG_9184.jpg 700w, /cdn/shop/articles/IMG_9184.jpg 1100w, /cdn/shop/articles/IMG_9184.jpg 1400w"
+
+               sizes="(min-width: 990px) 760px, 100vw"
+
+               alt="Why Water Fountains Are The Best Way To Hydrate Dogs"
+
+               width="1400" height="1867" fetchpriority="high">
+
+        </figure><details class="ks-a__toc-mobile">
+
+          <summary>On this page</summary>
+
+          <nav aria-label="On this page (mobile)"><ol><li><a href="#sec-cool-and-clean-water-all-day-is-what-a-fountain-gives-your-dog-1">Cool and Clean Water All Day Is What a Fountain Gives Your Dog</a></li><li><a href="#sec-what-to-look-for-in-a-fountain-made-for-dogs-2">What to Look for in a Fountain Made for Dogs</a></li><li><a href="#sec-a-fountain-built-around-the-way-dogs-drink-3">A Fountain Built Around the Way Dogs Drink</a></li></ol></nav>
+
+        </details><div class="ks-a__body rte" id="ksArticleBody">
+
+        <p><img><meta charset="utf-8"><span>Water fountains keep your dog's water cleaner and cooler than a bowl does, and that is the main reason they're good for dogs. A bowl left on the floor warms up through the day, and bacteria build up in it within a week, even when it's made of steel.</span></p>
+<p dir="ltr"><span>We've run both side by side with our own dogs. By mid-afternoon the fountain filled at breakfast is still getting visits, while the bowl filled at the same time gets walked past.</span></p>
+<p dir="ltr"><span>A fountain won't turn every dog into a big drinker, though. This guide covers what it really changes for your dog and how to measure whether yours drinks more after the switch. It also matters which fountain you buy. Plenty are made for cats and don't suit the way dogs drink.</span></p>
+<h2 id="sec-cool-and-clean-water-all-day-is-what-a-fountain-gives-your-dog-1" dir="ltr">
+<span>Cool and Clean Water All Day Is What a Fountain Gives Your Dog</span><img><meta charset="utf-8">
+</h2>
+<h3 dir="ltr"><span>Dogs Pick Cool Water Over Warm</span></h3>
+<p dir="ltr"><span>Offer a dog the choice between a tepid bowl and fresh cold water, and in our experience the cold one wins nearly every time. Over a summer day that means a lot of trips to the sink. We've caught ourselves refilling the same bowl three or four times before dinner.</span></p>
+<p dir="ltr"><span>A fountain cuts out most of those trips, because the water stays fresh-tasting between refills. For cooler water, shade and an ice cube or two do more than the pump.</span></p>
+<p dir="ltr"><span>Keep the fountain out of direct sun and away from radiators or oven heat. On the hottest afternoons, drop a couple of ice cubes into the bowl. If you're still on a plain bowl in hot weather, tip out what's left and refill it, because a warm half-inch at the bottom isn't fresh water.</span></p>
+<p dir="ltr"><span>You may have heard that cold water causes bloat in a hot dog. It doesn't on its own. The risk comes from a dog gulping a large amount very fast, so after a walk let your dog sip and offer more a minute or two later.</span></p>
+<h3 dir="ltr"><span>A Still Bowl Grows Bacteria Within a Week</span></h3>
+<p dir="ltr"><span>Bacteria build up in a still water bowl quickly, whatever it's made of.</span></p>
+<p dir="ltr"><span>In a study at </span><a href="https://pure.hartpury.ac.uk/en/publications/microbiological-assessment-of-canine-drinking-water-and-the-impac/"><span>Hartpury University</span></a><span>, researchers sampled dogs' water bowls over two weeks and found bacterial counts rose significantly by day seven in plastic, ceramic and stainless steel bowls. That's why we wash even a steel bowl every day or two, long before it looks dirty.</span></p>
+<p dir="ltr"><span>That slippery layer you feel on the inside of an unwashed bowl is a biofilm, and a quick rinse under the tap rarely shifts it. Saliva and food particles feed it every time your dog drinks.</span></p>
+<p dir="ltr"><span>A fountain still needs a weekly wash. Moving, filtered water slows that film between washes, though it doesn't stop it.</span></p>
+<p dir="ltr"><span>Inside a fountain the pump keeps drawing water through a carbon filter that traps hair and debris between washes.</span></p>
+<h3 dir="ltr"><span>Moving Water Wins Over Some Dogs More Than Others</span></h3>
+<p dir="ltr"><span>How strongly a dog responds to moving water depends on the dog. Some treat a garden hose as a game and bite at the stream until they're soaked, and those dogs often take to a fountain the first afternoon. Others keep the same drinking habits they always had, just with fresher water in front of them.</span></p>
+<p dir="ltr"><span>Much of the running-water reputation comes from cats, which are famous for drinking from a dripping faucet, and dogs are more varied. What you can count on from a fountain is the state of the water.</span></p>
+<p dir="ltr"><span>That makes water fountains good for dogs even when they drink no more than before. Plenty of dogs do drink a little more, and the next section shows how to check yours.</span></p>
+<h3 dir="ltr"><span>Measure a Day's Water Before and After the Switch</span></h3>
+<p dir="ltr"><span>Measuring is how you'll know whether a fountain changed how much your dog drinks. Those numbers also tell you when a change in thirst is a question for your vet.</span></p>
+<ol>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Pick three ordinary days for the old bowl, not a heatwave or a long hike, and make it the only water your dog can reach.</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Mark a line, keep it topped up to that line, and note how much you pour back in with a measuring cup.</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Repeat on three ordinary days once the fountain has been in use for a week, then compare the two averages.</span></p>
+</li>
+</ol>
+<p dir="ltr"><span>We put a towel under the bowl while we measure. A dog that splashes can lose a surprising amount over the side, and that water was never drunk.</span></p>
+<p dir="ltr"><span>For a normal day, the </span><a href="https://companionanimalvet.com.au/askthevet/dogs/how-measure-your-dogs-water-intake-key-indicator-health/"><span>Companion Animal Veterinary Hospital</span></a><span> works from your dog's weight in kilograms, raised to 0.75 and multiplied by 140, in milliliters a day. It treats more than 90 ml per kg a day as a reason to see a vet.</span></p>
+<p dir="ltr"><span>For a 20 kg (44 lb) dog, we'd read 1,320 ml (45 oz) as a normal day and 1,800 ml (61 oz) as the line to watch. A modest rise after the switch is what you'd hope to see. A dog that suddenly drinks far more, or far less, needs a check with your veterinarian. Don't assume the fountain explains it. For a big rise in thirst, a vet will want to rule out these common causes:</span></p>
+<ul>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>diabetes</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>kidney disease</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Cushing's disease</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>pyometra, a uterine infection in unspayed females that needs a vet the same day</span></p>
+</li>
+</ul>
+<h2 id="sec-what-to-look-for-in-a-fountain-made-for-dogs-2" dir="ltr"><span>What to Look for in a Fountain Made for Dogs</span></h2>
+<p dir="ltr"><span>Many water fountains are good for cats and awkward for dogs. A cat sips from a thin stream, while a dog shovels water up with its tongue and leaves a fair share of it on the floor. Four details decide whether a fountain copes with that.</span></p>
+<h3 dir="ltr"><span>Stainless Steel Holds Up Better Than Plastic</span></h3>
+<p><img loading="lazy" decoding="async" src="/cdn/shop/files/DoggySpout_fountain_swatch_2-2l.png" alt="DoggySpout PuppySpout 2.2L fountain" width="503" height="503" style="display: block; margin-left: auto; margin-right: auto;"></p>
+<p dir="ltr"><span>Choose stainless steel. It's the most hygienic material for a dog's water because it resists the scratches that plastic picks up from teeth, collar tags and scrubbing.</span></p>
+<p dir="ltr"><span>Those scratches are where slime takes hold. Steel cleans back to bare metal, and dishwasher safe steel parts make the weekly wash quick.</span></p>
+<p dir="ltr"><span>Steel resists biofilm without blocking it entirely, and the weekly wash still matters. Ceramic is a fair second choice until it chips, and plastic is the one we'd skip.</span></p>
+<h3 dir="ltr"><span>A Wide Bowl for the Way Dogs Drink</span></h3>
+<p dir="ltr"><span>Dogs are messy drinkers by design. In a study where </span><a href="https://news.vt.edu/articles/2015/12/121515-engineering-dogresearch.html"><span>Virginia Tech engineers filmed 19 dogs lapping</span></a><span>, a dog plunged its tongue into the water and curled the tip down toward its lower jaw. It then accelerated the tongue upward to pull a column of water into its mouth and bit down to catch it. Some of the water flew out to either side.</span></p>
+<p dir="ltr"><span>That's why a fountain built for a cat often disappoints a dog. A dog needs a wide, open bowl with room for a muzzle and somewhere for the splash to land. A narrow spout over a small dish leaves the floor wet and the dog half satisfied. Look for a bowl set high enough that your dog can drink without craning its neck.</span></p>
+<h3 dir="ltr"><span>A Quiet Pump and a Slow Start for a Nervous Dog</span></h3>
+<p dir="ltr"><span>Pump noise is a common reason a fearful dog stays away from a new fountain. Check the noise rating before you buy, and look for a model with more than one flow setting so you can turn the stream down to suit your dog's drinking habits. Then start slowly, in three steps.</span></p>
+<ol>
+<li dir="ltr" role="presentation"><span>Put the fountain next to the old water bowl with the pump switched off for a day, so the first thing your dog meets is still water.</span></li>
+<li dir="ltr" role="presentation"><span>Switch it on at the lowest flow while you're home to watch.</span></li>
+<li dir="ltr" role="presentation"><span>Raise the flow over the next few days, and leave the old bowl beside it until your dog chooses the fountain.</span></li>
+</ol>
+<p dir="ltr"><span>In our experience most dogs settle within a day or two. Keep a backup bowl filled anyway, in case the pump stops or a cordless model's battery runs flat.</span></p>
+<h3 dir="ltr"><span>Fountain Filters Cost From About $65 a Year</span></h3>
+<p dir="ltr"><span>Most of what a fountain costs after you buy it goes on filters. Taking our own filter packs as the example, at one fresh set every two weeks, this is what a year costs on each pack. Our fountain also ships with two months of filters.</span></p>
+<style>
+  .ks-pricing-wrap {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin: 32px 0;
+    padding: 4px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  .ks-pricing {
+    width: 100%;
+    min-width: 680px;
+    border-collapse: separate;
+    border-spacing: 0;
+    background: #fff;
+    color: #2A2118;
+    font-size: 16px;
+    line-height: 1.55;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px -12px rgba(217, 154, 62, 0.25), 0 4px 12px -6px rgba(0,0,0,0.06);
+  }
+  .ks-pricing thead th {
+    background: linear-gradient(135deg, #E3A648 0%, #D08A2C 100%);
+    color: #fff;
+    font-weight: 700;
+    text-align: left;
+    padding: 18px 20px;
+    font-size: 14px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    vertical-align: middle;
+    border: 0;
+  }
+  .ks-pricing thead th:not(:last-child) {
+    border-right: 1px solid rgba(255,255,255,0.18);
+  }
+  .ks-pricing tbody td {
+    padding: 18px 20px;
+    border-bottom: 1px solid #F2E6D1;
+    vertical-align: middle;
+  }
+  .ks-pricing tbody td:not(:last-child) {
+    border-right: 1px solid #F7EEDC;
+  }
+  .ks-pricing tbody tr:last-child td {
+    border-bottom: 0;
+  }
+  .ks-pricing tbody tr:nth-child(even) td {
+    background: #FDF8EE;
+  }
+  .ks-pricing tbody tr:hover td {
+    background: #FBF0D9;
+    transition: background 0.2s ease;
+  }
+  .ks-pricing tbody tr.ks-pricing__best td {
+    background: linear-gradient(90deg, #FBF0D9 0%, #FDF8EE 100%);
+    position: relative;
+  }
+  .ks-pricing tbody tr.ks-pricing__best:hover td {
+    background: linear-gradient(90deg, #F7E4B8 0%, #FBF0D9 100%);
+  }
+  .ks-pricing__pack {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .ks-pricing__pack-name {
+    font-weight: 700;
+    color: #1A1410;
+    font-size: 17px;
+  }
+  .ks-pricing__pack-detail {
+    font-size: 13px;
+    color: #8A7B64;
+    font-style: italic;
+  }
+  .ks-pricing__badge {
+    display: inline-block;
+    margin-left: 10px;
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    background: #D99A3E;
+    color: #fff;
+    vertical-align: middle;
+  }
+  .ks-pricing__price {
+    font-size: 20px;
+    font-weight: 700;
+    color: #1A1410;
+    letter-spacing: -0.01em;
+  }
+  .ks-pricing__yearly {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 600;
+    background: #FBF0D9;
+    color: #8A5A14;
+  }
+  .ks-pricing__yearly--best {
+    background: #D99A3E;
+    color: #fff;
+  }
+  @media (max-width: 560px) {
+    .ks-pricing { font-size: 15px; }
+    .ks-pricing thead th { padding: 14px 16px; font-size: 12px; }
+    .ks-pricing tbody td { padding: 14px 16px; }
+    .ks-pricing__pack-name { font-size: 15px; }
+    .ks-pricing__price { font-size: 17px; }
+    .ks-pricing__yearly { font-size: 13px; padding: 5px 12px; }
+    .ks-pricing__badge { font-size: 10px; margin-left: 6px; }
+  }
+</style>
+<div class="ks-pricing-wrap">
+<table class="ks-pricing">
+<thead>
+<tr>
+<th>Filter pack</th>
+<th>Price</th>
+<th>Cost per year</th>
+</tr>
+</thead>
+<tbody>
+<tr class="ks-pricing__best">
+<td>
+<div class="ks-pricing__pack">
+<span class="ks-pricing__pack-name">24 sets + 12 free<span class="ks-pricing__badge">Best value</span></span> <span class="ks-pricing__pack-detail">36 sets total</span>
+</div>
+</td>
+<td><span class="ks-pricing__price">$89.99</span></td>
+<td><span class="ks-pricing__yearly ks-pricing__yearly--best">About $65 / year</span></td>
+</tr>
+<tr>
+<td>
+<div class="ks-pricing__pack"><span class="ks-pricing__pack-name">12 sets</span></div>
+</td>
+<td><span class="ks-pricing__price">$59.99</span></td>
+<td><span class="ks-pricing__yearly">About $130 / year</span></td>
+</tr>
+<tr>
+<td>
+<div class="ks-pricing__pack"><span class="ks-pricing__pack-name">8 sets</span></div>
+</td>
+<td><span class="ks-pricing__price">$49.99</span></td>
+<td><span class="ks-pricing__yearly">About $162 / year</span></td>
+</tr>
+<tr>
+<td>
+<div class="ks-pricing__pack"><span class="ks-pricing__pack-name">4 sets</span></div>
+</td>
+<td><span class="ks-pricing__price">$29.99</span></td>
+<td><span class="ks-pricing__yearly">About $195 / year</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p dir="ltr"><span>A fountain does ask more of you than a bowl in other ways too: a pump to keep clear and, on cordless models, a charge every few weeks. The weekly clean takes four steps.</span></p>
+<ol>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Empty the bowl and take the fountain apart.</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Wash the steel bowl and filter housing in hot soapy water or the dishwasher. Keep the pump and any battery unit out of the dishwasher.</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Rinse the pump and pull any hair out of its intake.</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Fit a fresh filter if one is due, refill and switch it back on.</span></p>
+</li>
+</ol>
+<p dir="ltr"><span>That weekly routine is still less than a bowl needs, since a water bowl should be washed every day or two. In an </span><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8986020"><span>NC State survey of 417 dog owners</span></a><span>, only about 12% washed their dog's bowl daily. That research also found hot water or a dishwasher cycle cut bacteria further than a cold rinse.</span></p>
+<h2 id="sec-a-fountain-built-around-the-way-dogs-drink-3" dir="ltr"><span>A Fountain Built Around the Way Dogs Drink</span></h2>
+<p><span><img loading="lazy" decoding="async" src="/cdn/shop/files/2.2l_DoggySpout_3f89f622-c5a5-4496-8bd2-f9f02e71c304.png" alt="" width="533" height="533" style="display: block; margin-left: auto; margin-right: auto;"></span></p>
+<p dir="ltr"><span>A fountain does the most good where your dog rests, and that's rarely next to a wall socket. We built the DoggySpout™ for that. It's the first fountain designed specifically for dogs by the team behind KittySpout, our cat fountain brand. Its rechargeable battery is rated for 30 days per charge, with the exact figure set by the flow mode.</span></p>
+<p dir="ltr"><span>With no cord to route, it can sit right beside your dog's bed, however far that is from the nearest socket. Its 304 stainless steel bowl is wide and open at a comfortable drinking height, so dogs don't strain their necks, and the steel parts go straight in the dishwasher.</span></p>
+<p dir="ltr"><span>Your dog gets fresh water within reach all day, and one less bowl for you to scrub. Shop our </span><a href="/"><span>stainless steel dog fountain</span></a><span> and set it beside the old bowl tonight.</span></p>
+
+      </div>
+
+
+
+    </div><aside class="ks-a__sidebar" aria-label="Article resources">
+
+        <div class="ks-a__sidebar-inner"><nav class="ks-a__toc" id="ksTocDesktop" aria-labelledby="ksTocTitle">
+
+              <p class="ks-a__toc-title" id="ksTocTitle">On this page</p>
+
+              <ol><li><a href="#sec-cool-and-clean-water-all-day-is-what-a-fountain-gives-your-dog-1">Cool and Clean Water All Day Is What a Fountain Gives Your Dog</a></li><li><a href="#sec-what-to-look-for-in-a-fountain-made-for-dogs-2">What to Look for in a Fountain Made for Dogs</a></li><li><a href="#sec-a-fountain-built-around-the-way-dogs-drink-3">A Fountain Built Around the Way Dogs Drink</a></li></ol>
+
+            </nav></div>
+
+      </aside></div>
+
+
+
+  <aside class="ks-a__authorbox" id="ksAuthor" aria-labelledby="ksAuthorName">
+
+    <div class="ks-a__ab-media">
+
+      <img src="/cdn/shop/files/Doggy_Spout_Logo_3_-_SEO.webp" alt="DoggySpout logo" width="240" height="67" loading="lazy" decoding="async">
+
+    </div>
+
+    <div class="ks-a__ab-body">
+
+      <p class="ks-a__ab-kicker">About the author</p>
+
+      <h2 class="ks-a__ab-name" id="ksAuthorName">DoggySpout Team</h2>
+
+      <div class="ks-a__ab-bio"><p>We're a team of dog owners, and we write from first-hand experience of caring for dogs every day. We research every guide using veterinary and scientific sources, and we work with our veterinary partner on the health topics we cover, so our advice is grounded in evidence as well as experience.</p></div><a class="ks-a__ab-link" href="/pages/about">Read our story</a>
+
+    </div>
+
+  </aside>
+
+</article><script type="application/ld+json">
+
+{
+
+  "@context": "https://schema.org",
+
+  "@type": "BlogPosting",
+
+  "headline": "Why Water Fountains Are The Best Way To Hydrate Dogs",
+
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https:\/\/www.doggyspout.com\/blogs\/news\/why-water-fountains-are-good" },
+
+  "inLanguage": "en",
+
+  "description": "A fountain keeps your dog's water cool, filtered and fresh all day. See what to look for, what it costs to run and how to tell your dog drinks enough.",
+
+  "image": [ "\/cdn\/shop\/articles\/IMG_9184.jpg" ],
+
+  "datePublished": "2026-10-22T08:48:00-06:00",
+
+  "dateModified": "2026-10-22T08:48:00-06:00",
+
+  "isPartOf": { "@type": "Blog", "@id": "https:\/\/www.doggyspout.com\/blogs\/news", "name": "News" },
+
+  "author": {
+
+    "@type": "Organization",
+
+    "name": "DoggySpout Team",
+
+    "url": "https:\/\/www.doggyspout.com\/pages\/about",
+
+    "description": "We're a team of dog owners, and we write from first-hand experience of caring for dogs every day. We research every guide using veterinary and scientific sources, and we work with our veterinary partner on the health topics we cover, so our advice is grounded in evidence as well as experience.",
+
+    "logo": "\/cdn\/shop\/files\/Doggy_Spout_Logo_3_-_SEO.webp",
+
+    "knowsAbout": ["Dog hydration","Dog water fountains","Dog care","Dog nutrition","Dog health and wellbeing"],
+
+    "parentOrganization": { "@id": "https:\/\/www.doggyspout.com\/#organization" }
+
+  },
+
+  "publisher": {
+
+  "@type": "Organization",
+
+  "@id": "https:\/\/www.doggyspout.com\/#organization",
+
+  "name": "DoggySpout",
+
+  "url": "https:\/\/www.doggyspout.com",
+
+  "logo": { "@type": "ImageObject", "url": "\/cdn\/shop\/files\/Doggy_Spout_Logo_3_-_SEO.webp" },
+
+  "sameAs": []
+
+}
+
+}
+
+</script><script>
+
+(function(){
+
+  var nav = document.getElementById('ksTocDesktop');
+
+  if(!nav || !('IntersectionObserver' in window)) return;
+
+  var links = nav.querySelectorAll('a'), map = {}, heads = [];
+
+  links.forEach(function(a){
+
+    var id = decodeURIComponent(a.getAttribute('href').slice(1)), h = document.getElementById(id);
+
+    if(h){ map[id] = a; heads.push(h); }
+
+  });
+
+  var io = new IntersectionObserver(function(entries){
+
+    entries.forEach(function(e){
+
+      if(e.isIntersecting && map[e.target.id]){
+
+        links.forEach(function(a){ a.classList.remove('is-active'); });
+
+        map[e.target.id].classList.add('is-active');
+
+      }
+
+    });
+
+  }, {rootMargin:'-88px 0px -70% 0px', threshold:0});
+
+  heads.forEach(function(h){ io.observe(h); });
+
+})();
+
+</script>
+
+</section>

@@ -1,0 +1,507 @@
+<section id="shopify-section-template--29796995891483__main" class="shopify-section ks-article-section"><style>
+
+  .ks-article{--ks-accent:#dd9933;--ks-ink:#1c1d1d;--ks-muted:#6b6b66;--ks-line:#e8e8e1;--ks-soft:#faf9f6;--ks-max:760px;--ks-side:308px;
+
+    max-width:1140px;margin:0 auto;padding:24px 20px 64px;color:var(--ks-ink);
+
+    font-family:'Poppins',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;}
+
+  .ks-article *{box-sizing:border-box;}
+
+  .ks-a__breadcrumb ol{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0 0 18px;padding:0;font-size:13px;color:var(--ks-muted);}
+
+  .ks-a__breadcrumb li+li::before{content:'›';margin-right:6px;color:var(--ks-line);}
+
+  .ks-a__breadcrumb a{color:var(--ks-muted);text-decoration:none;}
+
+  .ks-a__breadcrumb a:hover{color:var(--ks-accent);}
+
+  .ks-a__breadcrumb [aria-current]{color:var(--ks-ink);}
+
+  .ks-a__header{max-width:var(--ks-max);}
+
+  .ks-a__eyebrow{margin:0 0 10px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ks-accent);}
+
+  .ks-a__title{margin:0 0 22px;font-size:clamp(28px,4.4vw,46px);line-height:1.12;font-weight:700;letter-spacing:-.01em;}
+
+  .ks-a__meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0;padding:14px 0;border-top:1px solid var(--ks-line);border-bottom:1px solid var(--ks-line);font-size:13px;color:var(--ks-muted);}
+
+  .ks-a__meta>span{white-space:nowrap;}
+
+  .ks-a__dot{color:var(--ks-line);margin-right:8px;}
+
+  .ks-a__grid{display:grid;grid-template-columns:minmax(0,1fr) var(--ks-side);gap:56px;margin-top:34px;}
+
+  .ks-a__grid--single{grid-template-columns:minmax(0,1fr);}
+
+  .ks-a__main{min-width:0;max-width:var(--ks-max);}
+
+  .ks-a__hero{margin:0 0 30px;border-radius:16px;overflow:hidden;}
+
+  .ks-a__hero img{width:100%;height:auto;display:block;}
+
+  .ks-a__body{font-size:17px;line-height:1.72;color:#232323;}
+
+  .ks-a__body h2{scroll-margin-top:96px;font-size:26px;line-height:1.2;font-weight:700;margin:2.2em 0 .6em;letter-spacing:-.01em;}
+
+  .ks-a__body h3{scroll-margin-top:96px;font-size:20px;font-weight:600;margin:1.6em 0 .5em;color:var(--ks-accent);}
+
+  .ks-a__body p{margin:0 0 1.15em;}
+
+  .ks-a__body a{color:var(--ks-accent);text-underline-offset:2px;}
+
+  .ks-a__body img{max-width:100%;height:auto;border-radius:12px;margin:1.4em 0;}
+
+  .ks-a__body ul,.ks-a__body ol{margin:0 0 1.2em;padding-left:1.3em;}
+
+  .ks-a__body li{margin:.4em 0;}
+
+  .ks-a__body blockquote{margin:1.6em 0;padding:4px 0 4px 20px;border-left:3px solid var(--ks-accent);font-size:19px;font-style:italic;color:#333;}
+
+  .ks-a__toc-mobile{margin:0 0 26px;border:1px solid var(--ks-line);border-radius:12px;background:var(--ks-soft);}
+
+  .ks-a__toc-mobile summary{cursor:pointer;padding:13px 16px;font-weight:600;font-size:14px;list-style:none;}
+
+  .ks-a__toc-mobile summary::-webkit-details-marker{display:none;}
+
+  .ks-a__toc-mobile summary::after{content:'+';float:right;color:var(--ks-accent);font-weight:700;}
+
+  .ks-a__toc-mobile[open] summary::after{content:'–';}
+
+  .ks-a__toc-mobile ol{margin:0;padding:0 16px 14px 32px;font-size:14px;}
+
+  .ks-a__toc-mobile a{color:var(--ks-muted);text-decoration:none;}
+
+  .ks-a__sidebar-inner{position:sticky;top:96px;display:flex;flex-direction:column;gap:22px;}
+
+  .ks-a__toc{border-left:2px solid var(--ks-line);padding-left:16px;}
+
+  .ks-a__toc-title{margin:0 0 10px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ks-muted);}
+
+  .ks-a__toc ol{list-style:none;margin:0;padding:0;font-size:13.5px;line-height:1.35;}
+
+  .ks-a__toc li{margin:0 0 9px;}
+
+  .ks-a__toc a{color:var(--ks-muted);text-decoration:none;display:block;transition:color .15s;}
+
+  .ks-a__toc a:hover{color:var(--ks-ink);}
+
+  .ks-a__toc a.is-active{color:var(--ks-accent);font-weight:600;}
+
+  .ks-a__cta{border:1px solid var(--ks-line);border-radius:14px;padding:18px 16px;text-align:center;background:var(--ks-soft);}
+
+  .ks-a__cta img{width:104px;height:104px;object-fit:contain;margin:0 auto 8px;display:block;}
+
+  .ks-a__cta-title{margin:0 0 4px;font-weight:700;font-size:15px;}
+
+  .ks-a__cta-text{margin:0 0 12px;font-size:13px;color:var(--ks-muted);line-height:1.4;}
+
+  .ks-a__cta-btn{display:block;background:var(--ks-accent);color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:11px 16px;border-radius:999px;}
+
+  .ks-a__cta-btn:hover{filter:brightness(.95);}
+
+  .ks-a__byline{color:var(--ks-ink);font-weight:600;text-decoration:none;}
+
+  .ks-a__byline:hover{color:var(--ks-accent);}
+
+  .ks-a__authorbox{display:flex;gap:28px;align-items:center;margin:56px 0 0;padding:28px;border:1px solid var(--ks-line);border-radius:18px;background:var(--ks-soft);scroll-margin-top:96px;}
+
+  .ks-a__ab-media{flex:0 0 220px;display:grid;place-items:center;align-self:stretch;padding:24px 20px;background:#fff;border:1px solid var(--ks-line);border-radius:14px;}
+
+  .ks-a__ab-media img{width:100%;max-width:180px;height:auto;display:block;}
+
+  .ks-a__ab-kicker{margin:0 0 6px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ks-accent);}
+
+  .ks-a__ab-name{margin:0 0 10px;font-size:20px;font-weight:700;}
+
+  .ks-a__ab-bio{font-size:14.5px;line-height:1.6;color:#333;}
+
+  .ks-a__ab-bio p{margin:0 0 10px;}
+
+  .ks-a__ab-bio a{color:var(--ks-accent);}
+
+  .ks-a__ab-facts{list-style:none;margin:4px 0 16px;padding:0;display:flex;flex-wrap:wrap;gap:8px;}
+
+  .ks-a__ab-facts li{font-size:12.5px;font-weight:600;color:var(--ks-ink);background:#fff;border:1px solid var(--ks-line);border-radius:999px;padding:5px 12px;}
+
+  .ks-a__ab-facts li::before{content:'';display:inline-block;width:6px;height:6px;margin-right:7px;border-radius:50%;background:var(--ks-accent);vertical-align:middle;}
+
+  .ks-a__ab-link{display:inline-block;margin-top:4px;font-size:13.5px;font-weight:600;color:var(--ks-ink);text-decoration:none;border-bottom:2px solid var(--ks-accent);}
+
+  .ks-a__ab-link:hover{color:var(--ks-accent);}
+
+  @media (max-width:989px){
+
+    .ks-a__grid{grid-template-columns:1fr;gap:0;}
+
+    .ks-a__sidebar{display:none;}
+
+    .ks-a__body{font-size:16px;}
+
+    .ks-a__meta{row-gap:4px;}
+
+    .ks-a__meta>span:first-child{flex-basis:100%;}
+
+    .ks-a__meta>span:nth-child(2) .ks-a__dot{display:none;}
+
+    .ks-a__authorbox{flex-direction:column;align-items:stretch;gap:18px;padding:22px;}
+
+    .ks-a__ab-media{flex:none;}
+
+  }
+
+  @media (min-width:990px){ .ks-a__toc-mobile{display:none;} }
+
+</style>
+
+
+
+<article class="ks-article">
+
+
+
+  <nav class="ks-a__breadcrumb" aria-label="Breadcrumb">
+
+    <ol>
+
+      <li><a href="/">Home</a></li>
+
+      <li><a href="/blogs/news">News</a></li>
+
+      <li aria-current="page">Why Your Puppy Digs in the Water Bowl and How to Stop It</li>
+
+    </ol>
+
+  </nav>
+
+
+
+  <header class="ks-a__header"><p class="ks-a__eyebrow">News</p><h1 class="ks-a__title">Why Your Puppy Digs in the Water Bowl and How to Stop It</h1>
+
+    <p class="ks-a__meta">
+
+      <span>By <a class="ks-a__byline" href="#ksAuthor">DoggySpout Team</a></span><span><span class="ks-a__dot" aria-hidden="true">·</span>Published <time datetime="2026-12-08">8 Dec 2026</time></span><span><span class="ks-a__dot" aria-hidden="true">·</span>7 min read</span>
+
+    </p>
+
+  </header>
+
+
+
+  <div class="ks-a__grid">
+
+
+
+    <div class="ks-a__main"><figure class="ks-a__hero">
+
+          <img src="/cdn/shop/articles/Luna_PDP_Image_6.jpg"
+
+               srcset="/cdn/shop/articles/Luna_PDP_Image_6.jpg 700w, /cdn/shop/articles/Luna_PDP_Image_6.jpg 1100w, /cdn/shop/articles/Luna_PDP_Image_6.jpg 1400w"
+
+               sizes="(min-width: 990px) 760px, 100vw"
+
+               alt="Why Your Puppy Digs in the Water Bowl and How to Stop It"
+
+               width="1400" height="1400" fetchpriority="high">
+
+        </figure><details class="ks-a__toc-mobile">
+
+          <summary>On this page</summary>
+
+          <nav aria-label="On this page (mobile)"><ol><li><a href="#sec-why-puppies-dig-in-the-water-bowl-and-the-fix-for-each-reason-1">Why Puppies Dig in the Water Bowl and the Fix for Each Reason</a></li><li><a href="#sec-keep-your-puppy-drinking-while-the-habit-fades-2">Keep Your Puppy Drinking While the Habit Fades</a></li><li><a href="#sec-a-fountain-that-gives-a-puppy-moving-water-at-puppy-height-3">A Fountain That Gives a Puppy Moving Water at Puppy Height</a></li></ol></nav>
+
+        </details><div class="ks-a__body rte" id="ksArticleBody">
+
+        <p><meta charset="utf-8"></p>
+<p dir="ltr"><span>You want a dry kitchen floor and a puppy that can still drink whenever it's thirsty. Both are possible, because a puppy digging in its water bowl is doing it for a reason, and each reason has its own fix.</span></p>
+<p dir="ltr"><span>We work on dog hydration every day, so nothing here asks you to ration the water or lift the bowl away to stop the mess. Below, each reason comes with the clue that gives it away and the fix we'd start with.</span></p>
+<h2 id="sec-why-puppies-dig-in-the-water-bowl-and-the-fix-for-each-reason-1" dir="ltr"><span>Why Puppies Dig in the Water Bowl and the Fix for Each Reason</span></h2>
+<p dir="ltr"><span>A puppy digs in its water bowl because the pawing gets it something it wants, such as moving water, cooler paws or your attention.</span></p>
+<h3 dir="ltr"><span>Puppies Test New Things With Their Paws</span></h3>
+<p dir="ltr"><span>In its first weeks home, a puppy learns about almost everything by pawing and mouthing it. A bowl of water rewards that curiosity better than most things, because it ripples and splashes back. Look for a puppy that sniffs its wet paw and goes straight back for more, with no sign of being hot or thirsty.</span></p>
+<p dir="ltr"><span>So give the paws a better target, such as a rubber toy that rolls when it's batted. Leave it near the bowl and swap in a different one every few days, so it stays more interesting than the water. Once the bowl is old news, this kind of digging usually stops.</span></p>
+<h3 dir="ltr"><span>Stirring Still Water to Get It Moving</span></h3>
+<p dir="ltr"><span>If your puppy laps straight at the ripples it has just made, it's probably stirring the water to get it moving, because many dogs find moving water more tempting to drink.</span></p>
+<p dir="ltr"><span>A stirrer is a clear case of why </span><a href="/blogs/news/why-water-fountains-are-good"><span>water fountains are good for dogs</span></a><span>, because a fountain's stream is already doing what the paw was trying to do.</span></p>
+<p dir="ltr"><span>For a free version of the same trick, pour a splash of fresh water in each time your puppy heads for the bowl. It finds the surface already rippling and has no need to stir it.</span></p>
+<h3 dir="ltr"><span>Cooling Hot Paws After Play</span></h3>
+<p dir="ltr"><span>Digging that starts the minute your puppy comes in from a game or a warm walk is usually about heat.</span></p>
+<p dir="ltr"><span>A hot puppy that stands in the bowl or lies in a puddle it has scooped out is wetting its paws and belly to cool down.</span></p>
+<p dir="ltr"><span>Play is also when puppies are most likely to overheat, so cool the puppy and leave the digging alone. After exercise, let it rest somewhere cool, such as on a tiled floor out of the sun or on a damp towel.</span></p>
+<p dir="ltr"><span>Put fresh, cool water down the moment you're back inside, so a hot puppy can drink instead of paddling.</span></p>
+<p dir="ltr"><span>Panting that won't settle with rest, or wobbly legs, can mean heatstroke. That needs a vet straight away.</span></p>
+<h3 dir="ltr"><span>Pawing at a Reflection or a Floating Speck</span></h3>
+<p dir="ltr"><span>Young dogs often react to their own reflection as if it were another dog, and most learn to ignore it. A still bowl in a patch of sunlight or under a bright kitchen light makes a clear mirror. A puppy that paws mostly at one time of day, or in one spot, may be chasing that image.</span></p>
+<p dir="ltr"><span>Bits floating in the water draw the paw in the same way. A crumb of kibble from the food bowl or a flake of the slimy film that builds up inside a bowl is enough.</span></p>
+<p dir="ltr"><span>For both, move the water bowl out of the sunbeam and away from the food bowl. If flakes keep turning up in the water, the bowl needs a proper clean, and we cover </span><a href="/blogs/news/remove-biofilm-bowl"><span>how to clean biofilm from a dog bowl</span></a><span> step by step.</span></p>
+<h3 dir="ltr"><span>Burning Off Energy When There Is Nothing Else to Do</span></h3>
+<p dir="ltr"><span>Boredom digging usually starts after a long quiet stretch, or while you're busy and the toys have gone stale.</span></p>
+<p dir="ltr"><span>Before you leave your puppy alone, take the edge off with a short walk, or a play session at home if your vet hasn't cleared it for walks yet. After that, a food-dispensing ball rewards the same pawing the bowl does, because kibble drops out each time the puppy bats it around the floor.</span></p>
+<h3 dir="ltr"><span>Splashing for Your Attention</span></h3>
+<p dir="ltr"><span>When the splashing starts as you sit down to eat, or the puppy looks at you mid-splash, it has learned that the bowl brings you over. Any reaction rewards it, even a telling-off.</span></p>
+<p dir="ltr"><span>Walk away calmly without a word, and wipe up once the puppy has moved on. Use positive reinforcement for what you do want, with a quiet "good" and a small treat when it drinks without splashing.</span></p>
+<p dir="ltr"><span>Expect the splashing to get worse for a few days before it stops. A puppy used to getting attention this way tries harder at first, so give it attention on your terms, with short play sessions it didn't have to earn.</span></p>
+<h3 dir="ltr"><span>Long Ears and Water-Loving Breeds</span></h3>
+<p dir="ltr"><span>A long-eared puppy's ears dip into a wide bowl every time it drinks, so water ends up on the ears and the floor as well as in the puppy. A narrow, high-sided bowl made for long-eared dogs keeps the ears outside the rim. It's harder to dig in, too.</span></p>
+<p><img loading="lazy" decoding="async" src="/cdn/shop/files/Diagram_of_narrow_dog_bowls.png" alt=""></p>
+<p><meta charset="utf-8"></p>
+<p dir="ltr"><span>Retriever puppies and many spaniels come from breeds developed to work around water, and that instinct often sends them straight into the nearest bowl. For these puppies we'd expect the habit to take longer to fade, which makes the tray below more useful.</span></p>
+<h3 dir="ltr"><span>Put a Tray Under the Bowl Instead of Lifting It</span></h3>
+<p dir="ltr"><span>Standing the bowl inside something bigger, such as a large plastic basin or a lipped boot tray, catches most spills that go over the rim and leaves the water where it is. It helps whatever the reason for the digging, because it catches the water while the matching fix works on the cause.</span></p>
+<p><img loading="lazy" decoding="async" src="/cdn/shop/files/Diagram_of_splash_mat_for_dog_bowls.png" alt=""></p>
+<p><meta charset="utf-8"></p>
+<p dir="ltr"><span>Empty the tray every time you refill the water bowl, and the floor around it stays dry. Left full, the tray turns into a dirty paddling pool.</span></p>
+<p dir="ltr"><span>Inside the tray, a bowl with a non-slip base is harder for a determined digger to tip over.</span></p>
+<h3 dir="ltr"><span>Digging That Lasts Weeks Past the Right Fix Needs a Vet</span></h3>
+<p dir="ltr"><span>Once the fix matches the reason, the digging usually eases within a few weeks, so note the day you start it.</span></p>
+<p dir="ltr"><span>Among the signs of a compulsive disorder in dogs, </span><a href="https://vcahospitals.com/know-your-pet/compulsive-disorders-in-dogs"><span>VCA Animal Hospitals' behavior specialists</span></a><span> list repeated habits such as light or shadow chasing and licking surfaces. Bowl digging that looks like those and carries on long after its reason is gone is worth raising with your veterinarian.</span></p>
+<p dir="ltr"><span>Don't wait out those weeks if your puppy is also drinking and peeing more than usual. More thirst can be a sign of illness, and it empties a bowl just as digging does, so the vet will want to check for that before calling the digging a habit.</span></p>
+<p dir="ltr"><span>A short phone video of the digging shows the vet exactly what you see at home.</span></p>
+<h2 id="sec-keep-your-puppy-drinking-while-the-habit-fades-2" dir="ltr"><span>Keep Your Puppy Drinking While the Habit Fades</span></h2>
+<p dir="ltr"><span>Every fix above takes days or weeks, and in that time a digging puppy can empty its bowl long before you notice.</span></p>
+<p dir="ltr"><span>Puppies dehydrate more easily than adult dogs because they need more water for their size, so a few hours with a dry bowl costs them more. Restricting water during the day can also teach a puppy to guard its bowl, since it learns the water runs out.</span></p>
+<h3 dir="ltr"><span>A Growing Puppy Needs Up to an Ounce per Pound a Day</span></h3>
+<p dir="ltr"><span>Turned into kitchen cups, the </span><a href="https://www.akc.org/expert-advice/health/puppy-drinking-enough-water/"><span>American Kennel Club's guideline</span></a><span> for weaned puppies looks like this for the smaller sizes.</span></p>
+<!-- KittySpout branded table: Puppy's weight / Water a day / Roughly, in cups -->
+<style>
+  .ks-tbl-scroll {
+    font-family: 'Poppins', 'Helvetica Neue', Arial, sans-serif;
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    border-radius: 14px;
+    border: 1px solid #ece3d2;
+    box-shadow: 0 6px 24px rgba(221, 153, 51, 0.12);
+    margin: 24px 0;
+    background: #ffffff;
+  }
+  .ks-tbl {
+    border-collapse: separate;
+    border-spacing: 0;
+    width: 100%;
+    min-width: 600px;
+  }
+  .ks-tbl thead th {
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 15px;
+    text-align: left;
+    padding: 16px 22px;
+    vertical-align: top;
+    line-height: 1.35;
+  }
+  .ks-tbl thead th.ks-spec-head { background: #c9b89a; color: #4a3a1d; width: 26%; }
+  .ks-tbl thead th.ks-rival-head { background: #9b9387; width: 37%; }
+  .ks-tbl thead th.ks-brand-head { background: #dd9933; width: 37%; }
+  .ks-tbl tbody td {
+    padding: 15px 22px;
+    font-size: 14px;
+    color: #3f3a32;
+    border-bottom: 1px solid #f1ece1;
+    vertical-align: top;
+    line-height: 1.5;
+  }
+  .ks-tbl tbody td.ks-spec { font-weight: 600; color: #6b5733; white-space: nowrap; }
+  .ks-tbl tbody td.ks-brand-cell { font-weight: 500; color: #4a3a1d; }
+  .ks-tbl tbody tr:nth-child(odd) td { background: #ffffff; }
+  .ks-tbl tbody tr:nth-child(even) td { background: #fdf7ec; }
+  .ks-tbl tbody tr:hover td { background: #f7ecd5; transition: background .18s ease; }
+  .ks-tbl tbody tr:last-child td { border-bottom: none; }
+  @media (max-width: 600px) {
+    .ks-tbl thead th, .ks-tbl tbody td { padding: 12px 16px; font-size: 13px; }
+  }
+</style>
+<div class="ks-tbl-scroll">
+<table class="ks-tbl">
+<thead>
+<tr>
+<th class="ks-spec-head">Puppy's weight</th>
+<th class="ks-rival-head">Water a day (half to one oz per lb)</th>
+<th class="ks-brand-head">Roughly, in cups</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="ks-spec">5 lb</td>
+<td>2.5 to 5 oz</td>
+<td class="ks-brand-cell">a third to two-thirds of a cup</td>
+</tr>
+<tr>
+<td class="ks-spec">10 lb</td>
+<td>5 to 10 oz</td>
+<td class="ks-brand-cell">two-thirds to one and a quarter cups</td>
+</tr>
+<tr>
+<td class="ks-spec">15 lb</td>
+<td>7.5 to 15 oz</td>
+<td class="ks-brand-cell">one to two cups</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><meta charset="utf-8"></p>
+<p dir="ltr"><span>Say your 10-pound puppy's bowl holds two cups and is down to the halfway line by lunchtime, with a wet patch around it. The table puts that puppy's whole day at about a cup, so the missing cup could be all in the puppy or mostly on the floor. Refill the bowl as soon as you see it low, because you can't tell which.</span></p>
+<p dir="ltr"><span>Two or three small bowls around the house help as well, so one splashed-out bowl no longer leaves the puppy with nothing to drink.</span></p>
+<h3 dir="ltr"><span>Spotting a Puppy That Is Short on Water</span></h3>
+<p dir="ltr"><span>A bowl found empty after a few hours alone is the moment to check the puppy for the same </span><a href="/blogs/news/dehydration-symptoms"><span>dog dehydration symptoms</span></a><span> you'd look for in an adult dog.</span></p>
+<ul>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Gums: touch them with a clean finger. They should feel wet and slippery, and sticky gums suggest the puppy needs water.</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Skin: pinch up the loose skin between the shoulder blades and let it go. On a puppy with enough water, the skin springs straight back, and a slow return suggests the puppy is short on water.</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Pee: pale yellow is normal. Dark yellow, strong-smelling pee suggests your puppy has been short for a while.</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Energy: a puppy that's dull at playtime or uninterested in food needs a closer look.</span></p>
+</li>
+</ul>
+<p dir="ltr"><span>One mild sign is a reason to offer water and watch closely. Call your vet the same day if signs don't clear within a few hours of drinking, if several show together, or if your puppy won't drink or seems weak.</span></p>
+<h2 id="sec-a-fountain-that-gives-a-puppy-moving-water-at-puppy-height-3" dir="ltr"><span>A Fountain That Gives a Puppy Moving Water at Puppy Height</span></h2>
+<p><span><img loading="lazy" decoding="async" src="/cdn/shop/files/ds-sc-hero-fountain-v3.jpg" alt="" width="541" height="510" style="display: block; margin-left: auto; margin-right: auto;"></span></p>
+<p dir="ltr"><span>For a stirrer, the fountain we'd pick is the PuppySpout™, which has a faucet-style stream to drink from and a raised bowl sized for puppies and small breeds.</span></p>
+<p dir="ltr"><span>Paws carry hair and grit into the water. The PuppySpout's 3-layer filter has a pre-filter sponge that catches that hair and grit ahead of the activated carbon, and the filter needs changing every two weeks.</span></p>
+<p dir="ltr"><span>The stainless steel fountain holds 2.2 liters (74 oz), far more than a small puppy drinks in a day. A few swipes while you're out still leave plenty to drink, so your puppy isn't waiting on your next refill.</span></p>
+<p dir="ltr"><span>Every DoggySpout fountain is backed by a 365-day money-back guarantee, so you can see how your puppy takes to it without risk. If you've been mopping up after a stirrer every morning, pick up the PuppySpout™ from our range of </span><a href="/"><span>faucet-style fountains for small dogs</span></a><span>.</span></p>
+
+      </div>
+
+
+
+    </div><aside class="ks-a__sidebar" aria-label="Article resources">
+
+        <div class="ks-a__sidebar-inner"><nav class="ks-a__toc" id="ksTocDesktop" aria-labelledby="ksTocTitle">
+
+              <p class="ks-a__toc-title" id="ksTocTitle">On this page</p>
+
+              <ol><li><a href="#sec-why-puppies-dig-in-the-water-bowl-and-the-fix-for-each-reason-1">Why Puppies Dig in the Water Bowl and the Fix for Each Reason</a></li><li><a href="#sec-keep-your-puppy-drinking-while-the-habit-fades-2">Keep Your Puppy Drinking While the Habit Fades</a></li><li><a href="#sec-a-fountain-that-gives-a-puppy-moving-water-at-puppy-height-3">A Fountain That Gives a Puppy Moving Water at Puppy Height</a></li></ol>
+
+            </nav></div>
+
+      </aside></div>
+
+
+
+  <aside class="ks-a__authorbox" id="ksAuthor" aria-labelledby="ksAuthorName">
+
+    <div class="ks-a__ab-media">
+
+      <img src="/cdn/shop/files/Doggy_Spout_Logo_3_-_SEO.webp" alt="DoggySpout logo" width="240" height="67" loading="lazy" decoding="async">
+
+    </div>
+
+    <div class="ks-a__ab-body">
+
+      <p class="ks-a__ab-kicker">About the author</p>
+
+      <h2 class="ks-a__ab-name" id="ksAuthorName">DoggySpout Team</h2>
+
+      <div class="ks-a__ab-bio"><p>We're a team of dog owners, and we write from first-hand experience of caring for dogs every day. We research every guide using veterinary and scientific sources, and we work with our veterinary partner on the health topics we cover, so our advice is grounded in evidence as well as experience.</p></div><a class="ks-a__ab-link" href="/pages/about">Read our story</a>
+
+    </div>
+
+  </aside>
+
+</article><script type="application/ld+json">
+
+{
+
+  "@context": "https://schema.org",
+
+  "@type": "BlogPosting",
+
+  "headline": "Why Your Puppy Digs in the Water Bowl and How to Stop It",
+
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https:\/\/www.doggyspout.com\/blogs\/news\/puppy-digging-water-bowl" },
+
+  "inLanguage": "en",
+
+  "description": "Why puppies scoop and splash water out of the bowl, how to tell which reason fits yours, and the fixes that stop the mess without leaving them thirsty.",
+
+  "image": [ "\/cdn\/shop\/articles\/Luna_PDP_Image_6.jpg" ],
+
+  "datePublished": "2026-12-08T10:43:24-06:00",
+
+  "dateModified": "2026-12-08T10:43:24-06:00",
+
+  "isPartOf": { "@type": "Blog", "@id": "https:\/\/www.doggyspout.com\/blogs\/news", "name": "News" },
+
+  "author": {
+
+    "@type": "Organization",
+
+    "name": "DoggySpout Team",
+
+    "url": "https:\/\/www.doggyspout.com\/pages\/about",
+
+    "description": "We're a team of dog owners, and we write from first-hand experience of caring for dogs every day. We research every guide using veterinary and scientific sources, and we work with our veterinary partner on the health topics we cover, so our advice is grounded in evidence as well as experience.",
+
+    "logo": "\/cdn\/shop\/files\/Doggy_Spout_Logo_3_-_SEO.webp",
+
+    "knowsAbout": ["Dog hydration","Dog water fountains","Dog care","Dog nutrition","Dog health and wellbeing"],
+
+    "parentOrganization": { "@id": "https:\/\/www.doggyspout.com\/#organization" }
+
+  },
+
+  "publisher": {
+
+  "@type": "Organization",
+
+  "@id": "https:\/\/www.doggyspout.com\/#organization",
+
+  "name": "DoggySpout",
+
+  "url": "https:\/\/www.doggyspout.com",
+
+  "logo": { "@type": "ImageObject", "url": "\/cdn\/shop\/files\/Doggy_Spout_Logo_3_-_SEO.webp" },
+
+  "sameAs": []
+
+}
+
+}
+
+</script><script>
+
+(function(){
+
+  var nav = document.getElementById('ksTocDesktop');
+
+  if(!nav || !('IntersectionObserver' in window)) return;
+
+  var links = nav.querySelectorAll('a'), map = {}, heads = [];
+
+  links.forEach(function(a){
+
+    var id = decodeURIComponent(a.getAttribute('href').slice(1)), h = document.getElementById(id);
+
+    if(h){ map[id] = a; heads.push(h); }
+
+  });
+
+  var io = new IntersectionObserver(function(entries){
+
+    entries.forEach(function(e){
+
+      if(e.isIntersecting && map[e.target.id]){
+
+        links.forEach(function(a){ a.classList.remove('is-active'); });
+
+        map[e.target.id].classList.add('is-active');
+
+      }
+
+    });
+
+  }, {rootMargin:'-88px 0px -70% 0px', threshold:0});
+
+  heads.forEach(function(h){ io.observe(h); });
+
+})();
+
+</script>
+
+</section>

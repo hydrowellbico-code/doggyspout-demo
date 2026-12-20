@@ -1,0 +1,4826 @@
+{
+ "404-test-page": {
+  "head": "_head__c120e233b0.html",
+  "title": "404 Not Found\n– DoggySpout",
+  "bodyTag": "class=\"template-404\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__9677d51c4d.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--27852614435099__main",
+    "type": "main",
+    "file": "404-test-page__00_main.html",
+    "group": false
+   },
+   {
+    "id": "template--27852614435099__featured-collection",
+    "type": "featured-collection",
+    "file": "404-test-page__01_featured-collection.html",
+    "group": false
+   }
+  ]
+ },
+ "blogs__news": {
+  "head": "_head__d106b12aa0.html",
+  "title": "News\n– DoggySpout",
+  "bodyTag": "class=\"template-blog\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__d1f74d02fb.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--27852614828315__main",
+    "type": "main",
+    "file": "blogs__news__00_main.html",
+    "group": false
+   }
+  ]
+ },
+ "blogs__news__dehydration-symptoms": {
+  "head": "_head__31685eab41.html",
+  "title": "Dog Dehydration Symptoms and What to Do at Each Stage\n– DoggySpout",
+  "bodyTag": "class=\"template-article\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__4664d5e85e.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--29796995891483__main",
+    "type": "main",
+    "file": "blogs__news__dehydration-symptoms__00_main.html",
+    "group": false
+   }
+  ]
+ },
+ "blogs__news__dog-heat-stroke-symptoms": {
+  "head": "_head__3c555c27f5.html",
+  "title": "Dog Heat Stroke Symptoms in the Order They Appear\n– DoggySpout",
+  "bodyTag": "class=\"template-article\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__3d67eec0a4.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--29796995891483__main",
+    "type": "main",
+    "file": "blogs__news__dog-heat-stroke-symptoms__00_main.html",
+    "group": false
+   }
+  ]
+ },
+ "blogs__news__drink-more-water": {
+  "head": "_head__103e148b5a.html",
+  "title": "How To Get Your Dog To Drink More Water\n– DoggySpout",
+  "bodyTag": "class=\"template-article\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__463d0d47c7.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--29796995891483__main",
+    "type": "main",
+    "file": "blogs__news__drink-more-water__00_main.html",
+    "group": false
+   }
+  ]
+ },
+ "blogs__news__drinking-too-much": {
+  "head": "_head__eb665e87a5.html",
+  "title": "Water Levels That Indicate Your Dog Is Drinking Too Much\n– DoggySpout",
+  "bodyTag": "class=\"template-article\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__779ec48f3b.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--29796995891483__main",
+    "type": "main",
+    "file": "blogs__news__drinking-too-much__00_main.html",
+    "group": false
+   }
+  ]
+ },
+ "blogs__news__how-does-a-dog-get-a-uti": {
+  "head": "_head__01e6f21f08.html",
+  "title": "How a Dog Gets a UTI and Why the Bacteria Stay\n– DoggySpout",
+  "bodyTag": "class=\"template-article\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__9b3f14206d.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--29796995891483__main",
+    "type": "main",
+    "file": "blogs__news__how-does-a-dog-get-a-uti__00_main.html",
+    "group": false
+   }
+  ]
+ },
+ "blogs__news__puppy-digging-water-bowl": {
+  "head": "_head__3254e38f6b.html",
+  "title": "Why Your Puppy Digs in the Water Bowl and How to Stop It\n– DoggySpout",
+  "bodyTag": "class=\"template-article\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__82844ae713.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--29796995891483__main",
+    "type": "main",
+    "file": "blogs__news__puppy-digging-water-bowl__00_main.html",
+    "group": false
+   }
+  ]
+ },
+ "blogs__news__remove-biofilm-bowl": {
+  "head": "_head__c3990bb550.html",
+  "title": "How to Get Biofilm Off a Dog Bowl and Keep It Off\n– DoggySpout",
+  "bodyTag": "class=\"template-article\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__dd2a306ff4.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--29796995891483__main",
+    "type": "main",
+    "file": "blogs__news__remove-biofilm-bowl__00_main.html",
+    "group": false
+   }
+  ]
+ },
+ "blogs__news__stainless-steel-vs-ceramic-dog-bowls": {
+  "head": "_head__c4139559cb.html",
+  "title": "Stainless Steel vs Ceramic Dog Bowls for Water and Food\n– DoggySpout",
+  "bodyTag": "class=\"template-article\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__e9a99a835a.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--29796995891483__main",
+    "type": "main",
+    "file": "blogs__news__stainless-steel-vs-ceramic-dog-bowls__00_main.html",
+    "group": false
+   }
+  ]
+ },
+ "blogs__news__why-water-fountains-are-good": {
+  "head": "_head__c36a269bad.html",
+  "title": "Why Water Fountains Are The Best Way To Hydrate Dogs\n– DoggySpout",
+  "bodyTag": "class=\"template-article\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__3e61d76400.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--29796995891483__main",
+    "type": "main",
+    "file": "blogs__news__why-water-fountains-are-good__00_main.html",
+    "group": false
+   }
+  ]
+ },
+ "blogs__news__worms-in-dog-water-bowl": {
+  "head": "_head__901a41b1c3.html",
+  "title": "Worms in Your Dog's Water Bowl: Everything You Need To Know\n– DoggySpout",
+  "bodyTag": "class=\"template-article\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__a404969cfb.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--29796995891483__main",
+    "type": "main",
+    "file": "blogs__news__worms-in-dog-water-bowl__00_main.html",
+    "group": false
+   }
+  ]
+ },
+ "cart": {
+  "head": "_head__5476352427.html",
+  "title": "Your Shopping Cart\n– DoggySpout",
+  "bodyTag": "class=\"template-cart\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__b041f49b39.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--27852614861083__main",
+    "type": "main",
+    "file": "cart__00_main.html",
+    "group": false
+   }
+  ]
+ },
+ "collections": {
+  "head": "_head__7747b7472d.html",
+  "title": "Collections\n– DoggySpout",
+  "bodyTag": "class=\"template-list-collections\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__a1365ce8ac.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--27852626297115__main",
+    "type": "main",
+    "file": "collections__00_main.html",
+    "group": false
+   },
+   {
+    "id": "template--27852626297115__logo-list",
+    "type": "logo-list",
+    "file": "collections__01_logo-list.html",
+    "group": false
+   }
+  ]
+ },
+ "collections__all": {
+  "head": "_head__ba917ef205.html",
+  "title": "Products\n– DoggySpout",
+  "bodyTag": "class=\"template-collection\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__535586b887.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--27852615516443__collection-header",
+    "type": "collection-header",
+    "file": "collections__all__00_collection-header.html",
+    "group": false
+   },
+   {
+    "id": "template--27852615516443__main-collection",
+    "type": "main-collection",
+    "file": "collections__all__01_main-collection.html",
+    "group": false
+   }
+  ]
+ },
+ "collections__best-sellers": {
+  "head": "_head__92572c2c69.html",
+  "title": "Best Sellers\n– DoggySpout",
+  "bodyTag": "class=\"template-collection\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__77f1e0f638.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--27852615516443__collection-header",
+    "type": "collection-header",
+    "file": "collections__best-sellers__00_collection-header.html",
+    "group": false
+   },
+   {
+    "id": "template--27852615516443__main-collection",
+    "type": "main-collection",
+    "file": "collections__best-sellers__01_main-collection.html",
+    "group": false
+   }
+  ]
+ },
+ "collections__bundles": {
+  "head": "_head__6070c100be.html",
+  "title": "Bundles\n– DoggySpout",
+  "bodyTag": "class=\"template-collection\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__4501969f33.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--27852615516443__collection-header",
+    "type": "collection-header",
+    "file": "collections__bundles__00_collection-header.html",
+    "group": false
+   },
+   {
+    "id": "template--27852615516443__main-collection",
+    "type": "main-collection",
+    "file": "collections__bundles__01_main-collection.html",
+    "group": false
+   }
+  ]
+ },
+ "collections__filters-parts": {
+  "head": "_head__823bab382e.html",
+  "title": "Filters & Parts\n– DoggySpout",
+  "bodyTag": "class=\"template-collection\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__2cd58ec6bf.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--27852615516443__collection-header",
+    "type": "collection-header",
+    "file": "collections__filters-parts__00_collection-header.html",
+    "group": false
+   },
+   {
+    "id": "template--27852615516443__main-collection",
+    "type": "main-collection",
+    "file": "collections__filters-parts__01_main-collection.html",
+    "group": false
+   }
+  ]
+ },
+ "collections__frontpage": {
+  "head": "_head__0939a43630.html",
+  "title": "The DoggySpout™",
+  "bodyTag": "class=\"template-collection\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__67ab714079.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--27852615516443__collection-header",
+    "type": "collection-header",
+    "file": "collections__frontpage__00_collection-header.html",
+    "group": false
+   },
+   {
+    "id": "template--27852615516443__main-collection",
+    "type": "main-collection",
+    "file": "collections__frontpage__01_main-collection.html",
+    "group": false
+   }
+  ]
+ },
+ "collections__mobile-menu-collection": {
+  "head": "_head__ab8da2df44.html",
+  "title": "mobile-menu-collection\n– DoggySpout",
+  "bodyTag": "class=\"template-collection\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__bfec9b154e.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--27852615516443__collection-header",
+    "type": "collection-header",
+    "file": "collections__mobile-menu-collection__00_collection-header.html",
+    "group": false
+   },
+   {
+    "id": "template--27852615516443__main-collection",
+    "type": "main-collection",
+    "file": "collections__mobile-menu-collection__01_main-collection.html",
+    "group": false
+   }
+  ]
+ },
+ "index": {
+  "head": "_head__349a4118de.html",
+  "title": "DoggySpout™ Stainless Steel Water Fountains For Dogs",
+  "bodyTag": "class=\"template-index\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__632c929bdb.html",
+  "groups": {
+   "header-group": [
+    "_group__header__0d56a908.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--27852626264347__cw_hp_marquee_XRYmR8",
+    "type": "cw_hp_marquee_XRYmR8",
+    "file": "index__00_cw_hp_marquee_xrymr8.html",
+    "group": false
+   },
+   {
+    "id": "template--27852626264347__cw_hp_hero_sec_DbtEJj",
+    "type": "cw_hp_hero_sec_DbtEJj",
+    "file": "index__01_cw_hp_hero_sec_dbtejj.html",
+    "group": false
+   },
+   {
+    "id": "template--27852626264347__cw_hp_product_collection_Eanwxt",
+    "type": "cw_hp_product_collection_Eanwxt",
+    "file": "index__02_cw_hp_product_collection_eanwxt.html",
+    "group": false
+   },
+   {
+    "id": "template--27852626264347__cw_hp_blog_EDHfkY",
+    "type": "cw_hp_blog_EDHfkY",
+    "file": "index__03_cw_hp_blog_edhfky.html",
+    "group": false
+   },
+   {
+    "id": "template--27852626264347__feature_surround_JY7QFK",
+    "type": "feature_surround_JY7QFK",
+    "file": "index__04_feature_surround_jy7qfk.html",
+    "group": false
+   },
+   {
+    "id": "template--27852626264347__cw_main_review_swiper_jUDb4G",
+    "type": "cw_main_review_swiper_jUDb4G",
+    "file": "index__05_cw_main_review_swiper_judb4g.html",
+    "group": false
+   },
+   {
+    "id": "template--27852626264347__cw_hp_new_faq_Mqtjye",
+    "type": "cw_hp_new_faq_Mqtjye",
+    "file": "index__06_cw_hp_new_faq_mqtjye.html",
+    "group": false
+   },
+   {
+    "id": "template--27852626264347__cw_hp_newsletter_gkVEkp",
+    "type": "cw_hp_newsletter_gkVEkp",
+    "file": "index__07_cw_hp_newsletter_gkvekp.html",
+    "group": false
+   }
+  ]
+ },
+ "pages__3problems-dsv1": {
+  "head": "_head__c5eba8d5ab.html",
+  "title": "I Finally Found a Dog Fountain That Solves the 3 Problems Every Other",
+  "bodyTag": "class=\"template-page\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__d41d8cd98f.html",
+  "between": null,
+  "afterMain": null,
+  "tail": null,
+  "groups": {
+   "header-group": [],
+   "popup-group": [],
+   "footer-group": []
+  },
+  "sections": [
+   {
+    "id": "template--30505268379931__listicle",
+    "type": "listicle",
+    "file": "pages__3problems-dsv1__00_listicle.html",
+    "group": false
+   },
+   {
+    "id": "template--30505268379931__reviews",
+    "type": "reviews",
+    "file": "pages__3problems-dsv1__01_reviews.html",
+    "group": false
+   },
+   {
+    "id": "template--30505268379931__faq",
+    "type": "faq",
+    "file": "pages__3problems-dsv1__02_faq.html",
+    "group": false
+   },
+   {
+    "id": "template--30505268379931__listicle_close",
+    "type": "listicle_close",
+    "file": "pages__3problems-dsv1__03_listicle_close.html",
+    "group": false
+   },
+   {
+    "id": "template--30505268379931__ds_lander_legal_footer",
+    "type": "ds_lander_legal_footer",
+    "file": "pages__3problems-dsv1__04_ds_lander_legal_footer.html",
+    "group": false
+   }
+  ]
+ },
+ "pages__5things": {
+  "head": "_head__f71fbe8472.html",
+  "title": "I wish someone had told me these 5 things before I brought my puppy ho\n– DoggySpout",
+  "bodyTag": "class=\"template-page\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__a1ebaa3e44.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--30524981182747__listicle_head",
+    "type": "listicle_head",
+    "file": "pages__5things__00_listicle_head.html",
+    "group": false
+   },
+   {
+    "id": "template--30524981182747__photos",
+    "type": "photos",
+    "file": "pages__5things__01_photos.html",
+    "group": false
+   },
+   {
+    "id": "template--30524981182747__listicle",
+    "type": "listicle",
+    "file": "pages__5things__02_listicle.html",
+    "group": false
+   },
+   {
+    "id": "template--30524981182747__reviews",
+    "type": "reviews",
+    "file": "pages__5things__03_reviews.html",
+    "group": false
+   },
+   {
+    "id": "template--30524981182747__faq",
+    "type": "faq",
+    "file": "pages__5things__04_faq.html",
+    "group": false
+   },
+   {
+    "id": "template--30524981182747__listicle_close",
+    "type": "listicle_close",
+    "file": "pages__5things__05_listicle_close.html",
+    "group": false
+   },
+   {
+    "id": "template--30524981182747__ds_lander_legal_footer",
+    "type": "ds_lander_legal_footer",
+    "file": "pages__5things__06_ds_lander_legal_footer.html",
+    "group": false
+   }
+  ]
+ },
+ "pages__7-reasons": {
+  "head": "_head__24a71cbec3.html",
+  "title": "7 Reasons Everyone's Switching to DoggySpout in 2026",
+  "bodyTag": "class=\"template-page\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__a5197e43b2.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--29239402594587__listicle",
+    "type": "listicle",
+    "file": "pages__7-reasons__00_listicle.html",
+    "group": false
+   },
+   {
+    "id": "template--29239402594587__ds_lander_legal_footer",
+    "type": "ds_lander_legal_footer",
+    "file": "pages__7-reasons__01_ds_lander_legal_footer.html",
+    "group": false
+   }
+  ]
+ },
+ "pages__about": {
+  "head": "_head__3c79e2accd.html",
+  "title": "About\n– DoggySpout",
+  "bodyTag": "class=\"template-page\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__f8312c1091.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--27852626395419__featured_product_g9URnP",
+    "type": "featured_product_g9URnP",
+    "file": "pages__about__00_featured_product_g9urnp.html",
+    "group": false
+   },
+   {
+    "id": "template--27852626395419__cw_alt_features_czFQPM",
+    "type": "cw_alt_features_czFQPM",
+    "file": "pages__about__01_cw_alt_features_czfqpm.html",
+    "group": false
+   },
+   {
+    "id": "template--27852626395419__cw_scrolling_features_mgEQkm",
+    "type": "cw_scrolling_features_mgEQkm",
+    "file": "pages__about__02_cw_scrolling_features_mgeqkm.html",
+    "group": false
+   }
+  ]
+ },
+ "pages__affiliate-page": {
+  "head": "_head__a83de036ba.html",
+  "title": "Affiliate Page\n– DoggySpout",
+  "bodyTag": "class=\"template-page\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__195fced9de.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--28122102333723__affiliate_page_j49PgU",
+    "type": "affiliate_page_j49PgU",
+    "file": "pages__affiliate-page__00_affiliate_page_j49pgu.html",
+    "group": false
+   }
+  ]
+ },
+ "pages__blackfriday-7-reasons": {
+  "head": "_head__25c4a124ff.html",
+  "title": "7 Reasons Why Every Dog Owner Is Switching To DoggySpout This Black Fr",
+  "bodyTag": "class=\"template-page\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__c759916bd5.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--30069812723995__listicle",
+    "type": "listicle",
+    "file": "pages__blackfriday-7-reasons__00_listicle.html",
+    "group": false
+   },
+   {
+    "id": "template--30069812723995__ds_lander_legal_footer",
+    "type": "ds_lander_legal_footer",
+    "file": "pages__blackfriday-7-reasons__01_ds_lander_legal_footer.html",
+    "group": false
+   }
+  ]
+ },
+ "pages__contact-us": {
+  "head": "_head__fcf2f5cc8d.html",
+  "title": "404 Not Found\n– DoggySpout",
+  "bodyTag": "class=\"template-404\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__9677d51c4d.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--27852614435099__main",
+    "type": "main",
+    "file": "pages__contact-us__00_main.html",
+    "group": false
+   },
+   {
+    "id": "template--27852614435099__featured-collection",
+    "type": "featured-collection",
+    "file": "pages__contact-us__01_featured-collection.html",
+    "group": false
+   }
+  ]
+ },
+ "pages__contact": {
+  "head": "_head__0f2521bf41.html",
+  "title": "Contact\n– DoggySpout",
+  "bodyTag": "class=\"template-page\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__a7fa6f8960.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--27852626559259__rich-text",
+    "type": "rich-text",
+    "file": "pages__contact__00_rich-text.html",
+    "group": false
+   },
+   {
+    "id": "template--27852626559259__form",
+    "type": "form",
+    "file": "pages__contact__01_form.html",
+    "group": false
+   }
+  ]
+ },
+ "pages__data-sharing-opt-out": {
+  "head": "_head__c1dc5e6a42.html",
+  "title": "Your Privacy Choices\n– DoggySpout",
+  "bodyTag": "class=\"template-page\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__202f56b779.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--27852627181851__main",
+    "type": "main",
+    "file": "pages__data-sharing-opt-out__00_main.html",
+    "group": false
+   }
+  ]
+ },
+ "pages__dirtybowl": {
+  "head": "_head__15e80b38b6.html",
+  "title": "Vet Warns: \"Scrubbing Your Dog's Water Bowl Every Day Is Quietly Pushi",
+  "bodyTag": "class=\"template-page\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__6e4ae7a329.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--30102334865691__canine",
+    "type": "canine",
+    "file": "pages__dirtybowl__00_canine.html",
+    "group": false
+   }
+  ]
+ },
+ "pages__dog-deals-black-friday": {
+  "head": "_head__bfccf4a3c1.html",
+  "title": "The 5 Best Black Friday Deals for Dog Owners in 2026",
+  "bodyTag": "class=\"template-page\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__80a01058d7.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--30069810528539__main",
+    "type": "main",
+    "file": "pages__dog-deals-black-friday__00_main.html",
+    "group": false
+   }
+  ]
+ },
+ "pages__doggyspout-affiliate-program": {
+  "head": "_head__7f8110cef9.html",
+  "title": "DoggySpout Affiliate Program",
+  "bodyTag": "class=\"template-page\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__e2fb48c752.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--27852626657563__171153673165b1fee8",
+    "type": "171153673165b1fee8",
+    "file": "pages__doggyspout-affiliate-program__00_171153673165b1fee8.html",
+    "group": false
+   }
+  ]
+ },
+ "pages__doggyspout-lp-test": {
+  "head": "_head__0fd4ebb2e8.html",
+  "title": "DoggySpout LP TEST",
+  "bodyTag": "class=\"template-page\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__f3692999f2.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--28194943107355__hero_dog_fountain_JAYMfM",
+    "type": "hero_dog_fountain_JAYMfM",
+    "file": "pages__doggyspout-lp-test__00_hero_dog_fountain_jaymfm.html",
+    "group": false
+   },
+   {
+    "id": "template--28194943107355__ds_testimonial_slider",
+    "type": "ds_testimonial_slider",
+    "file": "pages__doggyspout-lp-test__01_ds_testimonial_slider.html",
+    "group": false
+   },
+   {
+    "id": "template--28194943107355__as_seen_on_QmLcnb",
+    "type": "as_seen_on_QmLcnb",
+    "file": "pages__doggyspout-lp-test__02_as_seen_on_qmlcnb.html",
+    "group": false
+   },
+   {
+    "id": "template--28194943107355__customer_reviews_slider_npcFnJ",
+    "type": "customer_reviews_slider_npcFnJ",
+    "file": "pages__doggyspout-lp-test__03_customer_reviews_slider_npcfnj.html",
+    "group": false
+   },
+   {
+    "id": "template--28194943107355__hero_dog_fountain_aRjEjb",
+    "type": "hero_dog_fountain_aRjEjb",
+    "file": "pages__doggyspout-lp-test__04_hero_dog_fountain_arjejb.html",
+    "group": false
+   },
+   {
+    "id": "template--28194943107355__hero_dog_fountain_Figj3V",
+    "type": "hero_dog_fountain_Figj3V",
+    "file": "pages__doggyspout-lp-test__05_hero_dog_fountain_figj3v.html",
+    "group": false
+   },
+   {
+    "id": "template--28194943107355__premium_features_fDyR7P",
+    "type": "premium_features_fDyR7P",
+    "file": "pages__doggyspout-lp-test__06_premium_features_fdyr7p.html",
+    "group": false
+   },
+   {
+    "id": "template--28194943107355__testimonial_grid_iCh4bA",
+    "type": "testimonial_grid_iCh4bA",
+    "file": "pages__doggyspout-lp-test__07_testimonial_grid_ich4ba.html",
+    "group": false
+   },
+   {
+    "id": "template--28194943107355__testimonial_section_C4yfJU",
+    "type": "testimonial_section_C4yfJU",
+    "file": "pages__doggyspout-lp-test__08_testimonial_section_c4yfju.html",
+    "group": false
+   },
+   {
+    "id": "template--28194943107355__comparison_table_v2_9W8Fki",
+    "type": "comparison_table_v2_9W8Fki",
+    "file": "pages__doggyspout-lp-test__09_comparison_table_v2_9w8fki.html",
+    "group": false
+   },
+   {
+    "id": "template--28194943107355__trust_badges_grid_akwtPX",
+    "type": "trust_badges_grid_akwtPX",
+    "file": "pages__doggyspout-lp-test__10_trust_badges_grid_akwtpx.html",
+    "group": false
+   },
+   {
+    "id": "template--28194943107355__custom_product_section_yRBmWA",
+    "type": "custom_product_section_yRBmWA",
+    "file": "pages__doggyspout-lp-test__11_custom_product_section_yrbmwa.html",
+    "group": false
+   },
+   {
+    "id": "template--28194943107355__faq_v2_ytELXJ",
+    "type": "faq_v2_ytELXJ",
+    "file": "pages__doggyspout-lp-test__12_faq_v2_ytelxj.html",
+    "group": false
+   },
+   {
+    "id": "template--28194943107355__hero_dog_fountain_J9hhxc",
+    "type": "hero_dog_fountain_J9hhxc",
+    "file": "pages__doggyspout-lp-test__13_hero_dog_fountain_j9hhxc.html",
+    "group": false
+   }
+  ]
+ },
+ "pages__faqs": {
+  "head": "_head__c15a8facb9.html",
+  "title": "FAQs\n– DoggySpout",
+  "bodyTag": "class=\"template-page\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__57b19b840a.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--27852627181851__main",
+    "type": "main",
+    "file": "pages__faqs__00_main.html",
+    "group": false
+   }
+  ]
+ },
+ "pages__frenchie": {
+  "head": "_head__e6c6fd1e13.html",
+  "title": "Vet Warns: \"If You Own A Frenchie, Stop Giving Them Water In A Bowl\"",
+  "bodyTag": "class=\"template-page\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__60d90aece2.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--30180657070363__canine",
+    "type": "canine",
+    "file": "pages__frenchie__00_canine.html",
+    "group": false
+   }
+  ]
+ },
+ "pages__frenchie7reasons": {
+  "head": "_head__3dc9542612.html",
+  "title": "7 Reasons Why Every Frenchie Owner Is Switching To DoggySpout in 2026",
+  "bodyTag": "class=\"template-page\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__33232afecd.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--30181606850843__listicle",
+    "type": "listicle",
+    "file": "pages__frenchie7reasons__00_listicle.html",
+    "group": false
+   },
+   {
+    "id": "template--30181606850843__ds_lander_legal_footer",
+    "type": "ds_lander_legal_footer",
+    "file": "pages__frenchie7reasons__01_ds_lander_legal_footer.html",
+    "group": false
+   }
+  ]
+ },
+ "pages__fresh-water-for-dogs": {
+  "head": "_head__a813c4d648.html",
+  "title": "Ordinary Bowls Get Dogs Drinking. This One Is Proven To Help Them Drin\n– DoggySpout",
+  "bodyTag": "class=\"template-page\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__352250ef51.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--29585853546779__promo",
+    "type": "promo",
+    "file": "pages__fresh-water-for-dogs__00_promo.html",
+    "group": false
+   },
+   {
+    "id": "template--29585853546779__listicle",
+    "type": "listicle",
+    "file": "pages__fresh-water-for-dogs__01_listicle.html",
+    "group": false
+   },
+   {
+    "id": "template--29585853546779__review_wall",
+    "type": "review_wall",
+    "file": "pages__fresh-water-for-dogs__02_review_wall.html",
+    "group": false
+   },
+   {
+    "id": "template--29585853546779__main_product",
+    "type": "main_product",
+    "file": "pages__fresh-water-for-dogs__03_main_product.html",
+    "group": false
+   },
+   {
+    "id": "template--29585853546779__video_slider",
+    "type": "video_slider",
+    "file": "pages__fresh-water-for-dogs__04_video_slider.html",
+    "group": false
+   },
+   {
+    "id": "template--29585853546779__comparison",
+    "type": "comparison",
+    "file": "pages__fresh-water-for-dogs__05_comparison.html",
+    "group": false
+   },
+   {
+    "id": "template--29585853546779__risk",
+    "type": "risk",
+    "file": "pages__fresh-water-for-dogs__06_risk.html",
+    "group": false
+   },
+   {
+    "id": "template--29585853546779__faq",
+    "type": "faq",
+    "file": "pages__fresh-water-for-dogs__07_faq.html",
+    "group": false
+   },
+   {
+    "id": "template--29585853546779__reviews",
+    "type": "reviews",
+    "file": "pages__fresh-water-for-dogs__08_reviews.html",
+    "group": false
+   }
+  ]
+ },
+ "pages__hl-agingdog-v1": {
+  "head": "_head__402bff2824.html",
+  "title": "The Fountain That Gets Your Dog To Drink More Water, and Supports a Lo\n– DoggySpout",
+  "bodyTag": "class=\"template-page\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__4c4b670b96.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--29122393604379__ds_lp_header_2l",
+    "type": "ds_lp_header_2l",
+    "file": "pages__hl-agingdog-v1__00_ds_lp_header_2l.html",
+    "group": false
+   },
+   {
+    "id": "template--29122393604379__hero_2l_main",
+    "type": "hero_2l_main",
+    "file": "pages__hl-agingdog-v1__01_hero_2l_main.html",
+    "group": false
+   },
+   {
+    "id": "template--29122393604379__ds_testimonial_slider_2l",
+    "type": "ds_testimonial_slider_2l",
+    "file": "pages__hl-agingdog-v1__02_ds_testimonial_slider_2l.html",
+    "group": false
+   },
+   {
+    "id": "template--29122393604379__as_seen_on_2l",
+    "type": "as_seen_on_2l",
+    "file": "pages__hl-agingdog-v1__03_as_seen_on_2l.html",
+    "group": false
+   },
+   {
+    "id": "template--29122393604379__customer_reviews_slider_2l",
+    "type": "customer_reviews_slider_2l",
+    "file": "pages__hl-agingdog-v1__04_customer_reviews_slider_2l.html",
+    "group": false
+   },
+   {
+    "id": "template--29122393604379__hero_2l_problem",
+    "type": "hero_2l_problem",
+    "file": "pages__hl-agingdog-v1__05_hero_2l_problem.html",
+    "group": false
+   },
+   {
+    "id": "template--29122393604379__hero_2l_science",
+    "type": "hero_2l_science",
+    "file": "pages__hl-agingdog-v1__06_hero_2l_science.html",
+    "group": false
+   },
+   {
+    "id": "template--29122393604379__premium_features_2l",
+    "type": "premium_features_2l",
+    "file": "pages__hl-agingdog-v1__07_premium_features_2l.html",
+    "group": false
+   },
+   {
+    "id": "template--29122393604379__testimonial_grid_2l",
+    "type": "testimonial_grid_2l",
+    "file": "pages__hl-agingdog-v1__08_testimonial_grid_2l.html",
+    "group": false
+   },
+   {
+    "id": "template--29122393604379__testimonial_section_2l",
+    "type": "testimonial_section_2l",
+    "file": "pages__hl-agingdog-v1__09_testimonial_section_2l.html",
+    "group": false
+   },
+   {
+    "id": "template--29122393604379__comparison_table_v2_2l",
+    "type": "comparison_table_v2_2l",
+    "file": "pages__hl-agingdog-v1__10_comparison_table_v2_2l.html",
+    "group": false
+   },
+   {
+    "id": "template--29122393604379__trust_badges_grid_2l",
+    "type": "trust_badges_grid_2l",
+    "file": "pages__hl-agingdog-v1__11_trust_badges_grid_2l.html",
+    "group": false
+   },
+   {
+    "id": "template--29122393604379__custom_product_section2_2l",
+    "type": "custom_product_section2_2l",
+    "file": "pages__hl-agingdog-v1__12_custom_product_section2_2l.html",
+    "group": false
+   },
+   {
+    "id": "template--29122393604379__faq_v2_2l",
+    "type": "faq_v2_2l",
+    "file": "pages__hl-agingdog-v1__13_faq_v2_2l.html",
+    "group": false
+   },
+   {
+    "id": "template--29122393604379__hero_2l_final_cta",
+    "type": "hero_2l_final_cta",
+    "file": "pages__hl-agingdog-v1__14_hero_2l_final_cta.html",
+    "group": false
+   },
+   {
+    "id": "template--29122393604379__apps_main",
+    "type": "apps_main",
+    "file": "pages__hl-agingdog-v1__15_apps_main.html",
+    "group": false
+   }
+  ]
+ },
+ "pages__hl-dentalissues-v1": {
+  "head": "_head__c7bd6341cf.html",
+  "title": "The Fountain That Gets Your Dog To Drink More Water, and Helps Prevent\n– DoggySpout",
+  "bodyTag": "class=\"template-page\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__aee701e95b.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--29122393669915__ds_lp_header_2l",
+    "type": "ds_lp_header_2l",
+    "file": "pages__hl-dentalissues-v1__00_ds_lp_header_2l.html",
+    "group": false
+   },
+   {
+    "id": "template--29122393669915__hero_2l_main",
+    "type": "hero_2l_main",
+    "file": "pages__hl-dentalissues-v1__01_hero_2l_main.html",
+    "group": false
+   },
+   {
+    "id": "template--29122393669915__ds_testimonial_slider_2l",
+    "type": "ds_testimonial_slider_2l",
+    "file": "pages__hl-dentalissues-v1__02_ds_testimonial_slider_2l.html",
+    "group": false
+   },
+   {
+    "id": "template--29122393669915__as_seen_on_2l",
+    "type": "as_seen_on_2l",
+    "file": "pages__hl-dentalissues-v1__03_as_seen_on_2l.html",
+    "group": false
+   },
+   {
+    "id": "template--29122393669915__customer_reviews_slider_2l",
+    "type": "customer_reviews_slider_2l",
+    "file": "pages__hl-dentalissues-v1__04_customer_reviews_slider_2l.html",
+    "group": false
+   },
+   {
+    "id": "template--29122393669915__hero_2l_problem",
+    "type": "hero_2l_problem",
+    "file": "pages__hl-dentalissues-v1__05_hero_2l_problem.html",
+    "group": false
+   },
+   {
+    "id": "template--29122393669915__hero_2l_science",
+    "type": "hero_2l_science",
+    "file": "pages__hl-dentalissues-v1__06_hero_2l_science.html",
+    "group": false
+   },
+   {
+    "id": "template--29122393669915__premium_features_2l",
+    "type": "premium_features_2l",
+    "file": "pages__hl-dentalissues-v1__07_premium_features_2l.html",
+    "group": false
+   },
+   {
+    "id": "template--29122393669915__testimonial_grid_2l",
+    "type": "testimonial_grid_2l",
+    "file": "pages__hl-dentalissues-v1__08_testimonial_grid_2l.html",
+    "group": false
+   },
+   {
+    "id": "template--29122393669915__testimonial_section_2l",
+    "type": "testimonial_section_2l",
+    "file": "pages__hl-dentalissues-v1__09_testimonial_section_2l.html",
+    "group": false
+   },
+   {
+    "id": "template--29122393669915__comparison_table_v2_2l",
+    "type": "comparison_table_v2_2l",
+    "file": "pages__hl-dentalissues-v1__10_comparison_table_v2_2l.html",
+    "group": false
+   },
+   {
+    "id": "template--29122393669915__trust_badges_grid_2l",
+    "type": "trust_badges_grid_2l",
+    "file": "pages__hl-dentalissues-v1__11_trust_badges_grid_2l.html",
+    "group": false
+   },
+   {
+    "id": "template--29122393669915__custom_product_section2_2l",
+    "type": "custom_product_section2_2l",
+    "file": "pages__hl-dentalissues-v1__12_custom_product_section2_2l.html",
+    "group": false
+   },
+   {
+    "id": "template--29122393669915__faq_v2_2l",
+    "type": "faq_v2_2l",
+    "file": "pages__hl-dentalissues-v1__13_faq_v2_2l.html",
+    "group": false
+   },
+   {
+    "id": "template--29122393669915__hero_2l_final_cta",
+    "type": "hero_2l_final_cta",
+    "file": "pages__hl-dentalissues-v1__14_hero_2l_final_cta.html",
+    "group": false
+   },
+   {
+    "id": "template--29122393669915__apps_main",
+    "type": "apps_main",
+    "file": "pages__hl-dentalissues-v1__15_apps_main.html",
+    "group": false
+   }
+  ]
+ },
+ "pages__hl-falsewatersetup-v1": {
+  "head": "_head__abfc9fa50e.html",
+  "title": "The Fountain That Keeps Water Free From Biofilm, and Supports a Health\n– DoggySpout",
+  "bodyTag": "class=\"template-page\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__3b4c2406a6.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--29122388492571__ds_lp_header_2l",
+    "type": "ds_lp_header_2l",
+    "file": "pages__hl-falsewatersetup-v1__00_ds_lp_header_2l.html",
+    "group": false
+   },
+   {
+    "id": "template--29122388492571__hero_2l_main",
+    "type": "hero_2l_main",
+    "file": "pages__hl-falsewatersetup-v1__01_hero_2l_main.html",
+    "group": false
+   },
+   {
+    "id": "template--29122388492571__ds_testimonial_slider_2l",
+    "type": "ds_testimonial_slider_2l",
+    "file": "pages__hl-falsewatersetup-v1__02_ds_testimonial_slider_2l.html",
+    "group": false
+   },
+   {
+    "id": "template--29122388492571__as_seen_on_2l",
+    "type": "as_seen_on_2l",
+    "file": "pages__hl-falsewatersetup-v1__03_as_seen_on_2l.html",
+    "group": false
+   },
+   {
+    "id": "template--29122388492571__customer_reviews_slider_2l",
+    "type": "customer_reviews_slider_2l",
+    "file": "pages__hl-falsewatersetup-v1__04_customer_reviews_slider_2l.html",
+    "group": false
+   },
+   {
+    "id": "template--29122388492571__hero_2l_science",
+    "type": "hero_2l_science",
+    "file": "pages__hl-falsewatersetup-v1__05_hero_2l_science.html",
+    "group": false
+   },
+   {
+    "id": "template--29122388492571__hero_2l_problem",
+    "type": "hero_2l_problem",
+    "file": "pages__hl-falsewatersetup-v1__06_hero_2l_problem.html",
+    "group": false
+   },
+   {
+    "id": "template--29122388492571__premium_features_2l",
+    "type": "premium_features_2l",
+    "file": "pages__hl-falsewatersetup-v1__07_premium_features_2l.html",
+    "group": false
+   },
+   {
+    "id": "template--29122388492571__testimonial_grid_2l",
+    "type": "testimonial_grid_2l",
+    "file": "pages__hl-falsewatersetup-v1__08_testimonial_grid_2l.html",
+    "group": false
+   },
+   {
+    "id": "template--29122388492571__testimonial_section_2l",
+    "type": "testimonial_section_2l",
+    "file": "pages__hl-falsewatersetup-v1__09_testimonial_section_2l.html",
+    "group": false
+   },
+   {
+    "id": "template--29122388492571__comparison_table_v2_2l",
+    "type": "comparison_table_v2_2l",
+    "file": "pages__hl-falsewatersetup-v1__10_comparison_table_v2_2l.html",
+    "group": false
+   },
+   {
+    "id": "template--29122388492571__trust_badges_grid_2l",
+    "type": "trust_badges_grid_2l",
+    "file": "pages__hl-falsewatersetup-v1__11_trust_badges_grid_2l.html",
+    "group": false
+   },
+   {
+    "id": "template--29122388492571__custom_product_section2_2l",
+    "type": "custom_product_section2_2l",
+    "file": "pages__hl-falsewatersetup-v1__12_custom_product_section2_2l.html",
+    "group": false
+   },
+   {
+    "id": "template--29122388492571__faq_v2_2l",
+    "type": "faq_v2_2l",
+    "file": "pages__hl-falsewatersetup-v1__13_faq_v2_2l.html",
+    "group": false
+   },
+   {
+    "id": "template--29122388492571__hero_2l_final_cta",
+    "type": "hero_2l_final_cta",
+    "file": "pages__hl-falsewatersetup-v1__14_hero_2l_final_cta.html",
+    "group": false
+   },
+   {
+    "id": "template--29122388492571__apps_main",
+    "type": "apps_main",
+    "file": "pages__hl-falsewatersetup-v1__15_apps_main.html",
+    "group": false
+   }
+  ]
+ },
+ "pages__hl-fountainfailure-v1": {
+  "head": "_head__8db79af701.html",
+  "title": "The Fountain That Keeps Water Free From Biofilm, and Supports a Health\n– DoggySpout",
+  "bodyTag": "class=\"template-page\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__3b4c2406a6.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--29122393637147__ds_lp_header_2l",
+    "type": "ds_lp_header_2l",
+    "file": "pages__hl-fountainfailure-v1__00_ds_lp_header_2l.html",
+    "group": false
+   },
+   {
+    "id": "template--29122393637147__hero_2l_main",
+    "type": "hero_2l_main",
+    "file": "pages__hl-fountainfailure-v1__01_hero_2l_main.html",
+    "group": false
+   },
+   {
+    "id": "template--29122393637147__ds_testimonial_slider_2l",
+    "type": "ds_testimonial_slider_2l",
+    "file": "pages__hl-fountainfailure-v1__02_ds_testimonial_slider_2l.html",
+    "group": false
+   },
+   {
+    "id": "template--29122393637147__as_seen_on_2l",
+    "type": "as_seen_on_2l",
+    "file": "pages__hl-fountainfailure-v1__03_as_seen_on_2l.html",
+    "group": false
+   },
+   {
+    "id": "template--29122393637147__customer_reviews_slider_2l",
+    "type": "customer_reviews_slider_2l",
+    "file": "pages__hl-fountainfailure-v1__04_customer_reviews_slider_2l.html",
+    "group": false
+   },
+   {
+    "id": "template--29122393637147__hero_2l_science",
+    "type": "hero_2l_science",
+    "file": "pages__hl-fountainfailure-v1__05_hero_2l_science.html",
+    "group": false
+   },
+   {
+    "id": "template--29122393637147__hero_2l_problem",
+    "type": "hero_2l_problem",
+    "file": "pages__hl-fountainfailure-v1__06_hero_2l_problem.html",
+    "group": false
+   },
+   {
+    "id": "template--29122393637147__premium_features_2l",
+    "type": "premium_features_2l",
+    "file": "pages__hl-fountainfailure-v1__07_premium_features_2l.html",
+    "group": false
+   },
+   {
+    "id": "template--29122393637147__testimonial_grid_2l",
+    "type": "testimonial_grid_2l",
+    "file": "pages__hl-fountainfailure-v1__08_testimonial_grid_2l.html",
+    "group": false
+   },
+   {
+    "id": "template--29122393637147__testimonial_section_2l",
+    "type": "testimonial_section_2l",
+    "file": "pages__hl-fountainfailure-v1__09_testimonial_section_2l.html",
+    "group": false
+   },
+   {
+    "id": "template--29122393637147__comparison_table_v2_2l",
+    "type": "comparison_table_v2_2l",
+    "file": "pages__hl-fountainfailure-v1__10_comparison_table_v2_2l.html",
+    "group": false
+   },
+   {
+    "id": "template--29122393637147__trust_badges_grid_2l",
+    "type": "trust_badges_grid_2l",
+    "file": "pages__hl-fountainfailure-v1__11_trust_badges_grid_2l.html",
+    "group": false
+   },
+   {
+    "id": "template--29122393637147__custom_product_section2_2l",
+    "type": "custom_product_section2_2l",
+    "file": "pages__hl-fountainfailure-v1__12_custom_product_section2_2l.html",
+    "group": false
+   },
+   {
+    "id": "template--29122393637147__faq_v2_2l",
+    "type": "faq_v2_2l",
+    "file": "pages__hl-fountainfailure-v1__13_faq_v2_2l.html",
+    "group": false
+   },
+   {
+    "id": "template--29122393637147__hero_2l_final_cta",
+    "type": "hero_2l_final_cta",
+    "file": "pages__hl-fountainfailure-v1__14_hero_2l_final_cta.html",
+    "group": false
+   },
+   {
+    "id": "template--29122393637147__apps_main",
+    "type": "apps_main",
+    "file": "pages__hl-fountainfailure-v1__15_apps_main.html",
+    "group": false
+   }
+  ]
+ },
+ "pages__li-agingdog-v1": {
+  "head": "_head__665d0cdf66.html",
+  "title": "5 Reasons This Fountain Gets Aging Dogs Drinking More Water\n– DoggySpout",
+  "bodyTag": "class=\"template-page\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__9829627a10.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--29119130927387__landing_chrome",
+    "type": "landing_chrome",
+    "file": "pages__li-agingdog-v1__00_landing_chrome.html",
+    "group": false
+   },
+   {
+    "id": "template--29119130927387__promotion",
+    "type": "promotion",
+    "file": "pages__li-agingdog-v1__01_promotion.html",
+    "group": false
+   },
+   {
+    "id": "template--29119130927387__hero",
+    "type": "hero",
+    "file": "pages__li-agingdog-v1__02_hero.html",
+    "group": false
+   },
+   {
+    "id": "template--29119130927387__trust",
+    "type": "trust",
+    "file": "pages__li-agingdog-v1__03_trust.html",
+    "group": false
+   },
+   {
+    "id": "template--29119130927387__reason_one",
+    "type": "reason_one",
+    "file": "pages__li-agingdog-v1__04_reason_one.html",
+    "group": false
+   },
+   {
+    "id": "template--29119130927387__ks_lander_feature_9QbTky",
+    "type": "ks_lander_feature_9QbTky",
+    "file": "pages__li-agingdog-v1__05_ks_lander_feature_9qbtky.html",
+    "group": false
+   },
+   {
+    "id": "template--29119130927387__reason_two",
+    "type": "reason_two",
+    "file": "pages__li-agingdog-v1__06_reason_two.html",
+    "group": false
+   },
+   {
+    "id": "template--29119130927387__ks_lander_feature_CxVDTF",
+    "type": "ks_lander_feature_CxVDTF",
+    "file": "pages__li-agingdog-v1__07_ks_lander_feature_cxvdtf.html",
+    "group": false
+   },
+   {
+    "id": "template--29119130927387__reason_five",
+    "type": "reason_five",
+    "file": "pages__li-agingdog-v1__08_reason_five.html",
+    "group": false
+   },
+   {
+    "id": "template--29119130927387__offer",
+    "type": "offer",
+    "file": "pages__li-agingdog-v1__09_offer.html",
+    "group": false
+   },
+   {
+    "id": "template--29119130927387__legal_footer",
+    "type": "legal_footer",
+    "file": "pages__li-agingdog-v1__10_legal_footer.html",
+    "group": false
+   },
+   {
+    "id": "template--29119130927387__sticky",
+    "type": "sticky",
+    "file": "pages__li-agingdog-v1__11_sticky.html",
+    "group": false
+   }
+  ]
+ },
+ "pages__li-agingdog2-v1": {
+  "head": "_head__7c8e17bd01.html",
+  "title": "This Fountain Gets Aging Dogs Drinking 3x More Water\n– DoggySpout",
+  "bodyTag": "class=\"template-page\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__a73e7e6f31.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--29121214742811__smooche_listicle",
+    "type": "smooche_listicle",
+    "file": "pages__li-agingdog2-v1__00_smooche_listicle.html",
+    "group": false
+   }
+  ]
+ },
+ "pages__li-dentalissues-v1": {
+  "head": "_head__3798a29357.html",
+  "title": "5 Reasons Why This Fountain Helps Prevent Your Dog's Bad Breath\n– DoggySpout",
+  "bodyTag": "class=\"template-page\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__15c849658c.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--29119143149851__landing_chrome",
+    "type": "landing_chrome",
+    "file": "pages__li-dentalissues-v1__00_landing_chrome.html",
+    "group": false
+   },
+   {
+    "id": "template--29119143149851__promotion",
+    "type": "promotion",
+    "file": "pages__li-dentalissues-v1__01_promotion.html",
+    "group": false
+   },
+   {
+    "id": "template--29119143149851__hero",
+    "type": "hero",
+    "file": "pages__li-dentalissues-v1__02_hero.html",
+    "group": false
+   },
+   {
+    "id": "template--29119143149851__trust",
+    "type": "trust",
+    "file": "pages__li-dentalissues-v1__03_trust.html",
+    "group": false
+   },
+   {
+    "id": "template--29119143149851__reason_one",
+    "type": "reason_one",
+    "file": "pages__li-dentalissues-v1__04_reason_one.html",
+    "group": false
+   },
+   {
+    "id": "template--29119143149851__ks_lander_feature_9QbTky",
+    "type": "ks_lander_feature_9QbTky",
+    "file": "pages__li-dentalissues-v1__05_ks_lander_feature_9qbtky.html",
+    "group": false
+   },
+   {
+    "id": "template--29119143149851__reason_two",
+    "type": "reason_two",
+    "file": "pages__li-dentalissues-v1__06_reason_two.html",
+    "group": false
+   },
+   {
+    "id": "template--29119143149851__ks_lander_feature_CxVDTF",
+    "type": "ks_lander_feature_CxVDTF",
+    "file": "pages__li-dentalissues-v1__07_ks_lander_feature_cxvdtf.html",
+    "group": false
+   },
+   {
+    "id": "template--29119143149851__reason_five",
+    "type": "reason_five",
+    "file": "pages__li-dentalissues-v1__08_reason_five.html",
+    "group": false
+   },
+   {
+    "id": "template--29119143149851__offer",
+    "type": "offer",
+    "file": "pages__li-dentalissues-v1__09_offer.html",
+    "group": false
+   },
+   {
+    "id": "template--29119143149851__legal_footer",
+    "type": "legal_footer",
+    "file": "pages__li-dentalissues-v1__10_legal_footer.html",
+    "group": false
+   },
+   {
+    "id": "template--29119143149851__sticky",
+    "type": "sticky",
+    "file": "pages__li-dentalissues-v1__11_sticky.html",
+    "group": false
+   }
+  ]
+ },
+ "pages__li-dentalissues2-v1": {
+  "head": "_head__b4839b5ae4.html",
+  "title": "This Fountain Helps Prevent Your Dog's Bad Breath\n– DoggySpout",
+  "bodyTag": "class=\"template-page\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__da1210d06b.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--29121241579803__smooche_listicle",
+    "type": "smooche_listicle",
+    "file": "pages__li-dentalissues2-v1__00_smooche_listicle.html",
+    "group": false
+   }
+  ]
+ },
+ "pages__li-falsewatersetup-v1": {
+  "head": "_head__11a0c4efa1.html",
+  "title": "5 Reasons Why Your Dog Needs This Stainless Steel Fountain\n– DoggySpout",
+  "bodyTag": "class=\"template-page\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__757eb9ad7e.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--29119032000795__landing_chrome",
+    "type": "landing_chrome",
+    "file": "pages__li-falsewatersetup-v1__00_landing_chrome.html",
+    "group": false
+   },
+   {
+    "id": "template--29119032000795__promotion",
+    "type": "promotion",
+    "file": "pages__li-falsewatersetup-v1__01_promotion.html",
+    "group": false
+   },
+   {
+    "id": "template--29119032000795__hero",
+    "type": "hero",
+    "file": "pages__li-falsewatersetup-v1__02_hero.html",
+    "group": false
+   },
+   {
+    "id": "template--29119032000795__trust",
+    "type": "trust",
+    "file": "pages__li-falsewatersetup-v1__03_trust.html",
+    "group": false
+   },
+   {
+    "id": "template--29119032000795__ks_lander_feature_fXBgUb",
+    "type": "ks_lander_feature_fXBgUb",
+    "file": "pages__li-falsewatersetup-v1__04_ks_lander_feature_fxbgub.html",
+    "group": false
+   },
+   {
+    "id": "template--29119032000795__reason_one",
+    "type": "reason_one",
+    "file": "pages__li-falsewatersetup-v1__05_reason_one.html",
+    "group": false
+   },
+   {
+    "id": "template--29119032000795__reason_two",
+    "type": "reason_two",
+    "file": "pages__li-falsewatersetup-v1__06_reason_two.html",
+    "group": false
+   },
+   {
+    "id": "template--29119032000795__ks_lander_feature_CxVDTF",
+    "type": "ks_lander_feature_CxVDTF",
+    "file": "pages__li-falsewatersetup-v1__07_ks_lander_feature_cxvdtf.html",
+    "group": false
+   },
+   {
+    "id": "template--29119032000795__reason_five",
+    "type": "reason_five",
+    "file": "pages__li-falsewatersetup-v1__08_reason_five.html",
+    "group": false
+   },
+   {
+    "id": "template--29119032000795__offer",
+    "type": "offer",
+    "file": "pages__li-falsewatersetup-v1__09_offer.html",
+    "group": false
+   },
+   {
+    "id": "template--29119032000795__legal_footer",
+    "type": "legal_footer",
+    "file": "pages__li-falsewatersetup-v1__10_legal_footer.html",
+    "group": false
+   },
+   {
+    "id": "template--29119032000795__sticky",
+    "type": "sticky",
+    "file": "pages__li-falsewatersetup-v1__11_sticky.html",
+    "group": false
+   }
+  ]
+ },
+ "pages__li-falsewatersetup2-v1": {
+  "head": "_head__ee20278e6f.html",
+  "title": "This Fountain Gets Dogs Drinking 3x More Water\n– DoggySpout",
+  "bodyTag": "class=\"template-page\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__39214c1cb5.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--29121208156443__smooche_listicle",
+    "type": "smooche_listicle",
+    "file": "pages__li-falsewatersetup2-v1__00_smooche_listicle.html",
+    "group": false
+   }
+  ]
+ },
+ "pages__li-fountainfailure-v1": {
+  "head": "_head__64a566c851.html",
+  "title": "5 Reasons Why 1,100,000+ Dog Owners Are Switching To DoggySpout",
+  "bodyTag": "class=\"template-page\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__54c5989024.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--29119131451675__landing_chrome",
+    "type": "landing_chrome",
+    "file": "pages__li-fountainfailure-v1__00_landing_chrome.html",
+    "group": false
+   },
+   {
+    "id": "template--29119131451675__promotion",
+    "type": "promotion",
+    "file": "pages__li-fountainfailure-v1__01_promotion.html",
+    "group": false
+   },
+   {
+    "id": "template--29119131451675__hero",
+    "type": "hero",
+    "file": "pages__li-fountainfailure-v1__02_hero.html",
+    "group": false
+   },
+   {
+    "id": "template--29119131451675__trust",
+    "type": "trust",
+    "file": "pages__li-fountainfailure-v1__03_trust.html",
+    "group": false
+   },
+   {
+    "id": "template--29119131451675__reason_one",
+    "type": "reason_one",
+    "file": "pages__li-fountainfailure-v1__04_reason_one.html",
+    "group": false
+   },
+   {
+    "id": "template--29119131451675__ks_lander_feature_hNnW9w",
+    "type": "ks_lander_feature_hNnW9w",
+    "file": "pages__li-fountainfailure-v1__05_ks_lander_feature_hnnw9w.html",
+    "group": false
+   },
+   {
+    "id": "template--29119131451675__reason_two",
+    "type": "reason_two",
+    "file": "pages__li-fountainfailure-v1__06_reason_two.html",
+    "group": false
+   },
+   {
+    "id": "template--29119131451675__ks_lander_feature_CxVDTF",
+    "type": "ks_lander_feature_CxVDTF",
+    "file": "pages__li-fountainfailure-v1__07_ks_lander_feature_cxvdtf.html",
+    "group": false
+   },
+   {
+    "id": "template--29119131451675__reason_five",
+    "type": "reason_five",
+    "file": "pages__li-fountainfailure-v1__08_reason_five.html",
+    "group": false
+   },
+   {
+    "id": "template--29119131451675__offer",
+    "type": "offer",
+    "file": "pages__li-fountainfailure-v1__09_offer.html",
+    "group": false
+   },
+   {
+    "id": "template--29119131451675__legal_footer",
+    "type": "legal_footer",
+    "file": "pages__li-fountainfailure-v1__10_legal_footer.html",
+    "group": false
+   },
+   {
+    "id": "template--29119131451675__sticky",
+    "type": "sticky",
+    "file": "pages__li-fountainfailure-v1__11_sticky.html",
+    "group": false
+   }
+  ]
+ },
+ "pages__li-fountainfailure2-v1": {
+  "head": "_head__2b06de673b.html",
+  "title": "I Tried 7 Different Dog Fountains. Only One Actually Worked.\n– DoggySpout",
+  "bodyTag": "class=\"template-page\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__cf26f19cf0.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--29121218216219__smooche_listicle",
+    "type": "smooche_listicle",
+    "file": "pages__li-fountainfailure2-v1__00_smooche_listicle.html",
+    "group": false
+   }
+  ]
+ },
+ "pages__listicle-5reasons": {
+  "head": "_head__309894de05.html",
+  "title": "5 Reasons Biofilm In Plastic Fountains Is Silently Harming Your Dog\n– DoggySpout",
+  "bodyTag": "class=\"template-page\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__41523912d0.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "main",
+    "type": "main",
+    "file": "pages__listicle-5reasons__main.html",
+    "group": false
+   }
+  ]
+ },
+ "pages__listicle-6reasons": {
+  "head": "_head__3778a1f6e3.html",
+  "title": "6 Reasons Why Dog Owners Are Switching To DoggySpout",
+  "bodyTag": "class=\"template-page\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__497b135550.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "main",
+    "type": "main",
+    "file": "pages__listicle-6reasons__main.html",
+    "group": false
+   }
+  ]
+ },
+ "pages__sale": {
+  "head": "_head__b0671a7519.html",
+  "title": "Sale Page\n– DoggySpout",
+  "bodyTag": "class=\"template-page\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__b274d1ac77.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--29452974915867__cw_sale_banner_mPaeHh",
+    "type": "cw_sale_banner_mPaeHh",
+    "file": "pages__sale__00_cw_sale_banner_mpaehh.html",
+    "group": false
+   },
+   {
+    "id": "template--29452974915867__cw_hp_marquee_yTAB3c",
+    "type": "cw_hp_marquee_yTAB3c",
+    "file": "pages__sale__01_cw_hp_marquee_ytab3c.html",
+    "group": false
+   },
+   {
+    "id": "template--29452974915867__cw_collections_tab_JTGFqE",
+    "type": "cw_collections_tab_JTGFqE",
+    "file": "pages__sale__02_cw_collections_tab_jtgfqe.html",
+    "group": false
+   },
+   {
+    "id": "template--29452974915867__cw_best_sellers_hdDJib",
+    "type": "cw_best_sellers_hdDJib",
+    "file": "pages__sale__03_cw_best_sellers_hddjib.html",
+    "group": false
+   },
+   {
+    "id": "template--29452974915867__cw_main_review_swiper_jUDb4G",
+    "type": "cw_main_review_swiper_jUDb4G",
+    "file": "pages__sale__04_cw_main_review_swiper_judb4g.html",
+    "group": false
+   },
+   {
+    "id": "template--29452974915867__cw_hp_new_faq_Mqtjye",
+    "type": "cw_hp_new_faq_Mqtjye",
+    "file": "pages__sale__05_cw_hp_new_faq_mqtjye.html",
+    "group": false
+   },
+   {
+    "id": "template--29452974915867__cw_countdown_banner_jBtymH",
+    "type": "cw_countdown_banner_jBtymH",
+    "file": "pages__sale__06_cw_countdown_banner_jbtymh.html",
+    "group": false
+   }
+  ]
+ },
+ "pages__subscription-policy": {
+  "head": "_head__56477134dd.html",
+  "title": "Subscription Policy\n– DoggySpout",
+  "bodyTag": "class=\"template-page\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__c90bb45c24.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--27852627181851__main",
+    "type": "main",
+    "file": "pages__subscription-policy__00_main.html",
+    "group": false
+   }
+  ]
+ },
+ "pages__top-3-dog-fountains": {
+  "head": "_head__d0ebfc6902.html",
+  "title": "Top 3 Dog Fountains",
+  "bodyTag": "class=\"template-page\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__d41d8cd98f.html",
+  "between": null,
+  "afterMain": null,
+  "tail": null,
+  "groups": {
+   "header-group": [],
+   "popup-group": [],
+   "footer-group": []
+  },
+  "sections": [
+   {
+    "id": "template--28665270272283__main",
+    "type": "main",
+    "file": "pages__top-3-dog-fountains__00_main.html",
+    "group": false
+   }
+  ]
+ },
+ "pages__top-black-friday-deals": {
+  "head": "_head__7f8f9356b7.html",
+  "title": "The 5 Best Black Friday Deals for Dog Owners in 2026",
+  "bodyTag": "class=\"template-page\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__80a01058d7.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--30069794210075__deals_roundup",
+    "type": "deals_roundup",
+    "file": "pages__top-black-friday-deals__00_deals_roundup.html",
+    "group": false
+   }
+  ]
+ },
+ "pages__vet-board": {
+  "head": "_head__96b899e46d.html",
+  "title": "Meet our Vet Board\n– DoggySpout",
+  "bodyTag": "class=\"template-page\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__73097a2dce.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--30543529574683__main",
+    "type": "main",
+    "file": "pages__vet-board__00_main.html",
+    "group": false
+   }
+  ]
+ },
+ "pages__vet-partner": {
+  "head": "_head__3ef82afe06.html",
+  "title": "Join as a vet partner\n– DoggySpout",
+  "bodyTag": "class=\"template-page\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__9ea520aaec.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--30543529705755__main",
+    "type": "main",
+    "file": "pages__vet-partner__00_main.html",
+    "group": false
+   }
+  ]
+ },
+ "policies__contact-information": {
+  "head": "_head__c120e233b0.html",
+  "title": "404 Not Found\n– DoggySpout",
+  "bodyTag": "class=\"template-404\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__9677d51c4d.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--27852614435099__main",
+    "type": "main",
+    "file": "policies__contact-information__00_main.html",
+    "group": false
+   },
+   {
+    "id": "template--27852614435099__featured-collection",
+    "type": "featured-collection",
+    "file": "policies__contact-information__01_featured-collection.html",
+    "group": false
+   }
+  ]
+ },
+ "policies__privacy-policy": {
+  "head": "_head__1bfcae2ecd.html",
+  "title": "Privacy policy\n– DoggySpout",
+  "bodyTag": "class=\"template-\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__fa4b8afc34.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "main",
+    "type": "main",
+    "file": "policies__privacy-policy__main.html",
+    "group": false
+   }
+  ]
+ },
+ "policies__refund-policy": {
+  "head": "_head__f807791c47.html",
+  "title": "Refund policy\n– DoggySpout",
+  "bodyTag": "class=\"template-\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__7646a27132.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "main",
+    "type": "main",
+    "file": "policies__refund-policy__main.html",
+    "group": false
+   }
+  ]
+ },
+ "policies__shipping-policy": {
+  "head": "_head__2e406ef670.html",
+  "title": "Shipping policy\n– DoggySpout",
+  "bodyTag": "class=\"template-\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__bdbcb5ee63.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "main",
+    "type": "main",
+    "file": "policies__shipping-policy__main.html",
+    "group": false
+   }
+  ]
+ },
+ "policies__terms-of-service": {
+  "head": "_head__1a2eb3510c.html",
+  "title": "Terms of service\n– DoggySpout",
+  "bodyTag": "class=\"template-\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__bc2ea4a428.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "main",
+    "type": "main",
+    "file": "policies__terms-of-service__main.html",
+    "group": false
+   }
+  ]
+ },
+ "products__12-week-filter-pack-copy-2": {
+  "head": "_head__7a5ba11bcf.html",
+  "title": "12-week Filter Pack\n– DoggySpout",
+  "bodyTag": "class=\"template-product\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__6a6de02e36.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--27852630917403__main",
+    "type": "main",
+    "file": "products__12-week-filter-pack-copy-2__00_main.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630917403__16464102154048ee98",
+    "type": "16464102154048ee98",
+    "file": "products__12-week-filter-pack-copy-2__01_16464102154048ee98.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630917403__1646408258b271f37f",
+    "type": "1646408258b271f37f",
+    "file": "products__12-week-filter-pack-copy-2__02_1646408258b271f37f.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630917403__164641185408ec6afb",
+    "type": "164641185408ec6afb",
+    "file": "products__12-week-filter-pack-copy-2__03_164641185408ec6afb.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630917403__1646318411e7b1b00e",
+    "type": "1646318411e7b1b00e",
+    "file": "products__12-week-filter-pack-copy-2__04_1646318411e7b1b00e.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630917403__1646317981d0eaa44d",
+    "type": "1646317981d0eaa44d",
+    "file": "products__12-week-filter-pack-copy-2__05_1646317981d0eaa44d.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630917403__16463181926c4d59dd",
+    "type": "16463181926c4d59dd",
+    "file": "products__12-week-filter-pack-copy-2__06_16463181926c4d59dd.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630917403__164637020888b8e9b7",
+    "type": "164637020888b8e9b7",
+    "file": "products__12-week-filter-pack-copy-2__07_164637020888b8e9b7.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630917403__164637028588b095b9",
+    "type": "164637028588b095b9",
+    "file": "products__12-week-filter-pack-copy-2__08_164637028588b095b9.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630917403__23833646174ebabd40",
+    "type": "23833646174ebabd40",
+    "file": "products__12-week-filter-pack-copy-2__09_23833646174ebabd40.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630917403__1646372724f233ff11",
+    "type": "1646372724f233ff11",
+    "file": "products__12-week-filter-pack-copy-2__10_1646372724f233ff11.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630917403__164637290452309882",
+    "type": "164637290452309882",
+    "file": "products__12-week-filter-pack-copy-2__11_164637290452309882.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630917403__1646375367147e5dd9",
+    "type": "1646375367147e5dd9",
+    "file": "products__12-week-filter-pack-copy-2__12_1646375367147e5dd9.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630917403__loox-product-reviews-app-section",
+    "type": "loox-product-reviews-app-section",
+    "file": "products__12-week-filter-pack-copy-2__13_loox-product-reviews-app-section.html",
+    "group": false
+   }
+  ]
+ },
+ "products__12-week-filter-pack": {
+  "head": "_head__5686dd198d.html",
+  "title": "12-week Filter Pack\n– DoggySpout",
+  "bodyTag": "class=\"template-product\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__6a6de02e36.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--27852630917403__main",
+    "type": "main",
+    "file": "products__12-week-filter-pack__00_main.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630917403__16464102154048ee98",
+    "type": "16464102154048ee98",
+    "file": "products__12-week-filter-pack__01_16464102154048ee98.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630917403__1646408258b271f37f",
+    "type": "1646408258b271f37f",
+    "file": "products__12-week-filter-pack__02_1646408258b271f37f.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630917403__164641185408ec6afb",
+    "type": "164641185408ec6afb",
+    "file": "products__12-week-filter-pack__03_164641185408ec6afb.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630917403__1646318411e7b1b00e",
+    "type": "1646318411e7b1b00e",
+    "file": "products__12-week-filter-pack__04_1646318411e7b1b00e.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630917403__1646317981d0eaa44d",
+    "type": "1646317981d0eaa44d",
+    "file": "products__12-week-filter-pack__05_1646317981d0eaa44d.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630917403__16463181926c4d59dd",
+    "type": "16463181926c4d59dd",
+    "file": "products__12-week-filter-pack__06_16463181926c4d59dd.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630917403__164637020888b8e9b7",
+    "type": "164637020888b8e9b7",
+    "file": "products__12-week-filter-pack__07_164637020888b8e9b7.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630917403__164637028588b095b9",
+    "type": "164637028588b095b9",
+    "file": "products__12-week-filter-pack__08_164637028588b095b9.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630917403__23833646174ebabd40",
+    "type": "23833646174ebabd40",
+    "file": "products__12-week-filter-pack__09_23833646174ebabd40.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630917403__1646372724f233ff11",
+    "type": "1646372724f233ff11",
+    "file": "products__12-week-filter-pack__10_1646372724f233ff11.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630917403__164637290452309882",
+    "type": "164637290452309882",
+    "file": "products__12-week-filter-pack__11_164637290452309882.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630917403__1646375367147e5dd9",
+    "type": "1646375367147e5dd9",
+    "file": "products__12-week-filter-pack__12_1646375367147e5dd9.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630917403__loox-product-reviews-app-section",
+    "type": "loox-product-reviews-app-section",
+    "file": "products__12-week-filter-pack__13_loox-product-reviews-app-section.html",
+    "group": false
+   }
+  ]
+ },
+ "products__24x-filter-sets-12x-free-4": {
+  "head": "_head__d606f2c176.html",
+  "title": "24x Filter Sets + 12x FREE - Filters for DoggySpout™",
+  "bodyTag": "class=\"template-product\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__a659821a27.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--27852628197659__main",
+    "type": "main",
+    "file": "products__24x-filter-sets-12x-free-4__00_main.html",
+    "group": false
+   },
+   {
+    "id": "template--27852628197659__advanced_content_gXNLmF",
+    "type": "advanced_content_gXNLmF",
+    "file": "products__24x-filter-sets-12x-free-4__01_advanced_content_gxnlmf.html",
+    "group": false
+   },
+   {
+    "id": "template--27852628197659__8e67a78d-ed10-48d6-b920-0410533797df",
+    "type": "8e67a78d-ed10-48d6-b920-0410533797df",
+    "file": "products__24x-filter-sets-12x-free-4__02_8e67a78d-ed10-48d6-b920-0410533797df.html",
+    "group": false
+   },
+   {
+    "id": "template--27852628197659__data_highlights_4JFxqA",
+    "type": "data_highlights_4JFxqA",
+    "file": "products__24x-filter-sets-12x-free-4__03_data_highlights_4jfxqa.html",
+    "group": false
+   },
+   {
+    "id": "template--27852628197659__21644bac-395a-4307-b971-571a946c890d",
+    "type": "21644bac-395a-4307-b971-571a946c890d",
+    "file": "products__24x-filter-sets-12x-free-4__04_21644bac-395a-4307-b971-571a946c890d.html",
+    "group": false
+   },
+   {
+    "id": "template--27852628197659__1646408258b271f37f",
+    "type": "1646408258b271f37f",
+    "file": "products__24x-filter-sets-12x-free-4__05_1646408258b271f37f.html",
+    "group": false
+   },
+   {
+    "id": "template--27852628197659__text_and_image_8J9Kfj",
+    "type": "text_and_image_8J9Kfj",
+    "file": "products__24x-filter-sets-12x-free-4__06_text_and_image_8j9kfj.html",
+    "group": false
+   },
+   {
+    "id": "template--27852628197659__rich_text_HN9Kja",
+    "type": "rich_text_HN9Kja",
+    "file": "products__24x-filter-sets-12x-free-4__07_rich_text_hn9kja.html",
+    "group": false
+   },
+   {
+    "id": "template--27852628197659__advanced_content_7FadiQ",
+    "type": "advanced_content_7FadiQ",
+    "file": "products__24x-filter-sets-12x-free-4__08_advanced_content_7fadiq.html",
+    "group": false
+   },
+   {
+    "id": "template--27852628197659__164637290452309882",
+    "type": "164637290452309882",
+    "file": "products__24x-filter-sets-12x-free-4__09_164637290452309882.html",
+    "group": false
+   },
+   {
+    "id": "template--27852628197659__16464102154048ee98",
+    "type": "16464102154048ee98",
+    "file": "products__24x-filter-sets-12x-free-4__10_16464102154048ee98.html",
+    "group": false
+   },
+   {
+    "id": "template--27852628197659__1646375367147e5dd9",
+    "type": "1646375367147e5dd9",
+    "file": "products__24x-filter-sets-12x-free-4__11_1646375367147e5dd9.html",
+    "group": false
+   }
+  ]
+ },
+ "products__7l-filters": {
+  "head": "_head__ae6634a8d7.html",
+  "title": "DoggySpout™ Filters",
+  "bodyTag": "class=\"template-product\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__975ad59a8b.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--27852630917403__main",
+    "type": "main",
+    "file": "products__7l-filters__00_main.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630917403__16464102154048ee98",
+    "type": "16464102154048ee98",
+    "file": "products__7l-filters__01_16464102154048ee98.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630917403__1646408258b271f37f",
+    "type": "1646408258b271f37f",
+    "file": "products__7l-filters__02_1646408258b271f37f.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630917403__164641185408ec6afb",
+    "type": "164641185408ec6afb",
+    "file": "products__7l-filters__03_164641185408ec6afb.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630917403__1646318411e7b1b00e",
+    "type": "1646318411e7b1b00e",
+    "file": "products__7l-filters__04_1646318411e7b1b00e.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630917403__1646317981d0eaa44d",
+    "type": "1646317981d0eaa44d",
+    "file": "products__7l-filters__05_1646317981d0eaa44d.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630917403__16463181926c4d59dd",
+    "type": "16463181926c4d59dd",
+    "file": "products__7l-filters__06_16463181926c4d59dd.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630917403__164637020888b8e9b7",
+    "type": "164637020888b8e9b7",
+    "file": "products__7l-filters__07_164637020888b8e9b7.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630917403__164637028588b095b9",
+    "type": "164637028588b095b9",
+    "file": "products__7l-filters__08_164637028588b095b9.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630917403__23833646174ebabd40",
+    "type": "23833646174ebabd40",
+    "file": "products__7l-filters__09_23833646174ebabd40.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630917403__1646372724f233ff11",
+    "type": "1646372724f233ff11",
+    "file": "products__7l-filters__10_1646372724f233ff11.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630917403__164637290452309882",
+    "type": "164637290452309882",
+    "file": "products__7l-filters__11_164637290452309882.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630917403__1646375367147e5dd9",
+    "type": "1646375367147e5dd9",
+    "file": "products__7l-filters__12_1646375367147e5dd9.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630917403__loox-product-reviews-app-section",
+    "type": "loox-product-reviews-app-section",
+    "file": "products__7l-filters__13_loox-product-reviews-app-section.html",
+    "group": false
+   }
+  ]
+ },
+ "products__ac-adapter-for-the-doggyspout™": {
+  "head": "_head__8a1f614cf3.html",
+  "title": "AC Adapter for The DoggySpout™",
+  "bodyTag": "class=\"template-product\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__821650d7b5.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--29911323803931__cw_main_product_mD3nX4",
+    "type": "cw_main_product_mD3nX4",
+    "file": "products__ac-adapter-for-the-doggyspout%E2%84%A2__00_cw_main_product_md3nx4.html",
+    "group": false
+   },
+   {
+    "id": "template--29911323803931__cw_science_stats_LVBFcc",
+    "type": "cw_science_stats_LVBFcc",
+    "file": "products__ac-adapter-for-the-doggyspout%E2%84%A2__01_cw_science_stats_lvbfcc.html",
+    "group": false
+   },
+   {
+    "id": "template--29911323803931__cw_main_review_swiper_ky8FRi",
+    "type": "cw_main_review_swiper_ky8FRi",
+    "file": "products__ac-adapter-for-the-doggyspout%E2%84%A2__02_cw_main_review_swiper_ky8fri.html",
+    "group": false
+   },
+   {
+    "id": "template--29911323803931__cw_sticky_cta_xddMy9",
+    "type": "cw_sticky_cta_xddMy9",
+    "file": "products__ac-adapter-for-the-doggyspout%E2%84%A2__03_cw_sticky_cta_xddmy9.html",
+    "group": false
+   },
+   {
+    "id": "template--29911323803931__cw_pdp_faq_nHDih3",
+    "type": "cw_pdp_faq_nHDih3",
+    "file": "products__ac-adapter-for-the-doggyspout%E2%84%A2__04_cw_pdp_faq_nhdih3.html",
+    "group": false
+   },
+   {
+    "id": "template--29911323803931__cw_scrolling_features_DU9g4q",
+    "type": "cw_scrolling_features_DU9g4q",
+    "file": "products__ac-adapter-for-the-doggyspout%E2%84%A2__05_cw_scrolling_features_du9g4q.html",
+    "group": false
+   },
+   {
+    "id": "template--29911323803931__cw_product_recommendations_zFUXXG",
+    "type": "cw_product_recommendations_zFUXXG",
+    "file": "products__ac-adapter-for-the-doggyspout%E2%84%A2__06_cw_product_recommendations_zfuxxg.html",
+    "group": false
+   }
+  ]
+ },
+ "products__anti-splash-mat-for-the-doggyspout™-offer": {
+  "head": "_head__1276a3d8f1.html",
+  "title": "Anti-Splash Mat For The DoggySpout™ Offer",
+  "bodyTag": "class=\"template-product\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__989b56904d.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--27852630917403__main",
+    "type": "main",
+    "file": "products__anti-splash-mat-for-the-doggyspout%E2%84%A2-offer__00_main.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630917403__16464102154048ee98",
+    "type": "16464102154048ee98",
+    "file": "products__anti-splash-mat-for-the-doggyspout%E2%84%A2-offer__01_16464102154048ee98.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630917403__1646408258b271f37f",
+    "type": "1646408258b271f37f",
+    "file": "products__anti-splash-mat-for-the-doggyspout%E2%84%A2-offer__02_1646408258b271f37f.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630917403__164641185408ec6afb",
+    "type": "164641185408ec6afb",
+    "file": "products__anti-splash-mat-for-the-doggyspout%E2%84%A2-offer__03_164641185408ec6afb.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630917403__1646318411e7b1b00e",
+    "type": "1646318411e7b1b00e",
+    "file": "products__anti-splash-mat-for-the-doggyspout%E2%84%A2-offer__04_1646318411e7b1b00e.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630917403__1646317981d0eaa44d",
+    "type": "1646317981d0eaa44d",
+    "file": "products__anti-splash-mat-for-the-doggyspout%E2%84%A2-offer__05_1646317981d0eaa44d.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630917403__16463181926c4d59dd",
+    "type": "16463181926c4d59dd",
+    "file": "products__anti-splash-mat-for-the-doggyspout%E2%84%A2-offer__06_16463181926c4d59dd.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630917403__164637020888b8e9b7",
+    "type": "164637020888b8e9b7",
+    "file": "products__anti-splash-mat-for-the-doggyspout%E2%84%A2-offer__07_164637020888b8e9b7.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630917403__164637028588b095b9",
+    "type": "164637028588b095b9",
+    "file": "products__anti-splash-mat-for-the-doggyspout%E2%84%A2-offer__08_164637028588b095b9.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630917403__23833646174ebabd40",
+    "type": "23833646174ebabd40",
+    "file": "products__anti-splash-mat-for-the-doggyspout%E2%84%A2-offer__09_23833646174ebabd40.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630917403__1646372724f233ff11",
+    "type": "1646372724f233ff11",
+    "file": "products__anti-splash-mat-for-the-doggyspout%E2%84%A2-offer__10_1646372724f233ff11.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630917403__164637290452309882",
+    "type": "164637290452309882",
+    "file": "products__anti-splash-mat-for-the-doggyspout%E2%84%A2-offer__11_164637290452309882.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630917403__1646375367147e5dd9",
+    "type": "1646375367147e5dd9",
+    "file": "products__anti-splash-mat-for-the-doggyspout%E2%84%A2-offer__12_1646375367147e5dd9.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630917403__loox-product-reviews-app-section",
+    "type": "loox-product-reviews-app-section",
+    "file": "products__anti-splash-mat-for-the-doggyspout%E2%84%A2-offer__13_loox-product-reviews-app-section.html",
+    "group": false
+   }
+  ]
+ },
+ "products__big-dog-family-bundle": {
+  "head": "_head__f153b00698.html",
+  "title": "Big Dog Family Bundle\n– DoggySpout",
+  "bodyTag": "class=\"template-product\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__0ad81eff18.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--29910236234011__cw_main_product_mD3nX4",
+    "type": "cw_main_product_mD3nX4",
+    "file": "products__big-dog-family-bundle__00_cw_main_product_md3nx4.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236234011__feature_surround_8UkJ3m_bndwff8sb5ds",
+    "type": "feature_surround_8UkJ3m_bndwff8sb5ds",
+    "file": "products__big-dog-family-bundle__01_feature_surround_8ukj3m_bndwff8sb5ds.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236234011__feature_surround_8UkJ3m_bndwff9sb5ds",
+    "type": "feature_surround_8UkJ3m_bndwff9sb5ds",
+    "file": "products__big-dog-family-bundle__02_feature_surround_8ukj3m_bndwff9sb5ds.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236234011__feature_surround_8UkJ3m_bndwff11sb5ds",
+    "type": "feature_surround_8UkJ3m_bndwff11sb5ds",
+    "file": "products__big-dog-family-bundle__03_feature_surround_8ukj3m_bndwff11sb5ds.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236234011__cw_sticky_cta_xddMy9_bndwff8sb5ds",
+    "type": "cw_sticky_cta_xddMy9_bndwff8sb5ds",
+    "file": "products__big-dog-family-bundle__04_cw_sticky_cta_xddmy9_bndwff8sb5ds.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236234011__cw_sticky_cta_xddMy9_bndwff9sb5ds",
+    "type": "cw_sticky_cta_xddMy9_bndwff9sb5ds",
+    "file": "products__big-dog-family-bundle__05_cw_sticky_cta_xddmy9_bndwff9sb5ds.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236234011__cw_sticky_cta_xddMy9_bndwff11sb5ds",
+    "type": "cw_sticky_cta_xddMy9_bndwff11sb5ds",
+    "file": "products__big-dog-family-bundle__06_cw_sticky_cta_xddmy9_bndwff11sb5ds.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236234011__cw_pdp_kitty_chart_6CUemT_bndwff8sb5ds",
+    "type": "cw_pdp_kitty_chart_6CUemT_bndwff8sb5ds",
+    "file": "products__big-dog-family-bundle__07_cw_pdp_kitty_chart_6cuemt_bndwff8sb5ds.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236234011__cw_pdp_kitty_chart_6CUemT_bndwff9sb5ds",
+    "type": "cw_pdp_kitty_chart_6CUemT_bndwff9sb5ds",
+    "file": "products__big-dog-family-bundle__08_cw_pdp_kitty_chart_6cuemt_bndwff9sb5ds.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236234011__cw_pdp_kitty_chart_6CUemT_bndwff11sb5ds",
+    "type": "cw_pdp_kitty_chart_6CUemT_bndwff11sb5ds",
+    "file": "products__big-dog-family-bundle__09_cw_pdp_kitty_chart_6cuemt_bndwff11sb5ds.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236234011__cw_alt_features_dmjbqV",
+    "type": "cw_alt_features_dmjbqV",
+    "file": "products__big-dog-family-bundle__10_cw_alt_features_dmjbqv.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236234011__cw_pdp_faq_nHDih3",
+    "type": "cw_pdp_faq_nHDih3",
+    "file": "products__big-dog-family-bundle__11_cw_pdp_faq_nhdih3.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236234011__cw_scrolling_features_DU9g4q",
+    "type": "cw_scrolling_features_DU9g4q",
+    "file": "products__big-dog-family-bundle__12_cw_scrolling_features_du9g4q.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236234011__cw_bundle_offer_qMVmC3_bndwff8sb5ds",
+    "type": "cw_bundle_offer_qMVmC3_bndwff8sb5ds",
+    "file": "products__big-dog-family-bundle__13_cw_bundle_offer_qmvmc3_bndwff8sb5ds.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236234011__cw_bundle_offer_qMVmC3_bndwff9sb5ds",
+    "type": "cw_bundle_offer_qMVmC3_bndwff9sb5ds",
+    "file": "products__big-dog-family-bundle__14_cw_bundle_offer_qmvmc3_bndwff9sb5ds.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236234011__cw_bundle_offer_qMVmC3_bndwff11sb5ds",
+    "type": "cw_bundle_offer_qMVmC3_bndwff11sb5ds",
+    "file": "products__big-dog-family-bundle__15_cw_bundle_offer_qmvmc3_bndwff11sb5ds.html",
+    "group": false
+   }
+  ]
+ },
+ "products__colored-wireless2": {
+  "head": "_head__c120e233b0.html",
+  "title": "404 Not Found\n– DoggySpout",
+  "bodyTag": "class=\"template-404\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__9677d51c4d.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--27852614435099__main",
+    "type": "main",
+    "file": "products__colored-wireless2__00_main.html",
+    "group": false
+   },
+   {
+    "id": "template--27852614435099__featured-collection",
+    "type": "featured-collection",
+    "file": "products__colored-wireless2__01_featured-collection.html",
+    "group": false
+   }
+  ]
+ },
+ "products__doggymat": {
+  "head": "_head__0fddc80a1a.html",
+  "title": "Anti-Splash Mat For The DoggySpout™",
+  "bodyTag": "class=\"template-product\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__3e55781258.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--27852631114011__main",
+    "type": "main",
+    "file": "products__doggymat__00_main.html",
+    "group": false
+   },
+   {
+    "id": "template--27852631114011__advanced_content_3fC3qe",
+    "type": "advanced_content_3fC3qe",
+    "file": "products__doggymat__01_advanced_content_3fc3qe.html",
+    "group": false
+   },
+   {
+    "id": "template--27852631114011__ba01419e-a508-45c4-be37-172dae1551f1",
+    "type": "ba01419e-a508-45c4-be37-172dae1551f1",
+    "file": "products__doggymat__02_ba01419e-a508-45c4-be37-172dae1551f1.html",
+    "group": false
+   },
+   {
+    "id": "template--27852631114011__data_highlights_VQp4tB",
+    "type": "data_highlights_VQp4tB",
+    "file": "products__doggymat__03_data_highlights_vqp4tb.html",
+    "group": false
+   },
+   {
+    "id": "template--27852631114011__1647544812da7f51bc",
+    "type": "1647544812da7f51bc",
+    "file": "products__doggymat__04_1647544812da7f51bc.html",
+    "group": false
+   },
+   {
+    "id": "template--27852631114011__164851769596f1f261",
+    "type": "164851769596f1f261",
+    "file": "products__doggymat__05_164851769596f1f261.html",
+    "group": false
+   },
+   {
+    "id": "template--27852631114011__16464102154048ee98",
+    "type": "16464102154048ee98",
+    "file": "products__doggymat__06_16464102154048ee98.html",
+    "group": false
+   },
+   {
+    "id": "template--27852631114011__1646375367147e5dd9",
+    "type": "1646375367147e5dd9",
+    "file": "products__doggymat__07_1646375367147e5dd9.html",
+    "group": false
+   }
+  ]
+ },
+ "products__doggyspout™-fountain-filters-1-month": {
+  "head": "_head__5169634a43.html",
+  "title": "DoggySpout™ Fountain Filters 1-month",
+  "bodyTag": "class=\"template-product\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__cce612779f.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--27852630491419__main",
+    "type": "main",
+    "file": "products__doggyspout%E2%84%A2-fountain-filters-1-month__00_main.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630491419__advanced_content_kJ9tKF",
+    "type": "advanced_content_kJ9tKF",
+    "file": "products__doggyspout%E2%84%A2-fountain-filters-1-month__01_advanced_content_kj9tkf.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630491419__data_highlights_AnDDpN",
+    "type": "data_highlights_AnDDpN",
+    "file": "products__doggyspout%E2%84%A2-fountain-filters-1-month__02_data_highlights_anddpn.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630491419__text_and_image_84PfGc",
+    "type": "text_and_image_84PfGc",
+    "file": "products__doggyspout%E2%84%A2-fountain-filters-1-month__03_text_and_image_84pfgc.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630491419__text_and_image_x38PRx",
+    "type": "text_and_image_x38PRx",
+    "file": "products__doggyspout%E2%84%A2-fountain-filters-1-month__04_text_and_image_x38prx.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630491419__text_and_image_Dw9JER",
+    "type": "text_and_image_Dw9JER",
+    "file": "products__doggyspout%E2%84%A2-fountain-filters-1-month__05_text_and_image_dw9jer.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630491419__faq_YXJWYX",
+    "type": "faq_YXJWYX",
+    "file": "products__doggyspout%E2%84%A2-fountain-filters-1-month__06_faq_yxjwyx.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630491419__text_columns_jABCYy",
+    "type": "text_columns_jABCYy",
+    "file": "products__doggyspout%E2%84%A2-fountain-filters-1-month__07_text_columns_jabcyy.html",
+    "group": false
+   }
+  ]
+ },
+ "products__doggyspout-filter-kit": {
+  "head": "_head__be97c4537e.html",
+  "title": "The DoggySpout Filter Kit Bundle",
+  "bodyTag": "class=\"template-product\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__903aca6378.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--30367076909339__cw_main_product_mD3nX4",
+    "type": "cw_main_product_mD3nX4",
+    "file": "products__doggyspout-filter-kit__00_cw_main_product_md3nx4.html",
+    "group": false
+   },
+   {
+    "id": "template--30367076909339__cw_filtration_layers_filters",
+    "type": "cw_filtration_layers_filters",
+    "file": "products__doggyspout-filter-kit__01_cw_filtration_layers_filters.html",
+    "group": false
+   },
+   {
+    "id": "template--30367076909339__cw_install_steps_filters",
+    "type": "cw_install_steps_filters",
+    "file": "products__doggyspout-filter-kit__02_cw_install_steps_filters.html",
+    "group": false
+   },
+   {
+    "id": "template--30367076909339__cw_filtration_layers_mat",
+    "type": "cw_filtration_layers_mat",
+    "file": "products__doggyspout-filter-kit__03_cw_filtration_layers_mat.html",
+    "group": false
+   },
+   {
+    "id": "template--30367076909339__cw_hero_cta_mat",
+    "type": "cw_hero_cta_mat",
+    "file": "products__doggyspout-filter-kit__04_cw_hero_cta_mat.html",
+    "group": false
+   },
+   {
+    "id": "template--30367076909339__cw_sticky_cta_xddMy9_bndwff8sb2ds",
+    "type": "cw_sticky_cta_xddMy9_bndwff8sb2ds",
+    "file": "products__doggyspout-filter-kit__05_cw_sticky_cta_xddmy9_bndwff8sb2ds.html",
+    "group": false
+   },
+   {
+    "id": "template--30367076909339__cw_main_review_swiper_ky8FRi",
+    "type": "cw_main_review_swiper_ky8FRi",
+    "file": "products__doggyspout-filter-kit__06_cw_main_review_swiper_ky8fri.html",
+    "group": false
+   },
+   {
+    "id": "template--30367076909339__cw_pdp_faq_nHDih3",
+    "type": "cw_pdp_faq_nHDih3",
+    "file": "products__doggyspout-filter-kit__07_cw_pdp_faq_nhdih3.html",
+    "group": false
+   },
+   {
+    "id": "template--30367076909339__cw_scrolling_features_DU9g4q",
+    "type": "cw_scrolling_features_DU9g4q",
+    "file": "products__doggyspout-filter-kit__08_cw_scrolling_features_du9g4q.html",
+    "group": false
+   }
+  ]
+ },
+ "products__doggyspout-v1": {
+  "head": "_head__fe86741692.html",
+  "title": "The DoggySpout™ - Wireless Fountain",
+  "bodyTag": "class=\"template-product\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__32c832485f.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--27852632523035__cw_main_product_mD3nX4",
+    "type": "cw_main_product_mD3nX4",
+    "file": "products__doggyspout-v1__00_cw_main_product_md3nx4.html",
+    "group": false
+   },
+   {
+    "id": "template--27852632523035__cw_scrolling_features_yXcija",
+    "type": "cw_scrolling_features_yXcija",
+    "file": "products__doggyspout-v1__01_cw_scrolling_features_yxcija.html",
+    "group": false
+   },
+   {
+    "id": "template--27852632523035__cw_data_feature_X9cq8d",
+    "type": "cw_data_feature_X9cq8d",
+    "file": "products__doggyspout-v1__02_cw_data_feature_x9cq8d.html",
+    "group": false
+   },
+   {
+    "id": "template--27852632523035__feature_surround_949VzA",
+    "type": "feature_surround_949VzA",
+    "file": "products__doggyspout-v1__03_feature_surround_949vza.html",
+    "group": false
+   },
+   {
+    "id": "template--27852632523035__cw_sticky_cta_xddMy9",
+    "type": "cw_sticky_cta_xddMy9",
+    "file": "products__doggyspout-v1__04_cw_sticky_cta_xddmy9.html",
+    "group": false
+   },
+   {
+    "id": "template--27852632523035__cw_pdp_kitty_chart_6CUemT",
+    "type": "cw_pdp_kitty_chart_6CUemT",
+    "file": "products__doggyspout-v1__05_cw_pdp_kitty_chart_6cuemt.html",
+    "group": false
+   },
+   {
+    "id": "template--27852632523035__cw_alt_features_dmjbqV",
+    "type": "cw_alt_features_dmjbqV",
+    "file": "products__doggyspout-v1__06_cw_alt_features_dmjbqv.html",
+    "group": false
+   },
+   {
+    "id": "template--27852632523035__cw_main_review_swiper_ky8FRi",
+    "type": "cw_main_review_swiper_ky8FRi",
+    "file": "products__doggyspout-v1__07_cw_main_review_swiper_ky8fri.html",
+    "group": false
+   },
+   {
+    "id": "template--27852632523035__cw_pdp_faq_nHDih3",
+    "type": "cw_pdp_faq_nHDih3",
+    "file": "products__doggyspout-v1__08_cw_pdp_faq_nhdih3.html",
+    "group": false
+   },
+   {
+    "id": "template--27852632523035__cw_scrolling_features_DU9g4q",
+    "type": "cw_scrolling_features_DU9g4q",
+    "file": "products__doggyspout-v1__09_cw_scrolling_features_du9g4q.html",
+    "group": false
+   },
+   {
+    "id": "template--27852632523035__cw_bundle_offer_qMVmC3",
+    "type": "cw_bundle_offer_qMVmC3",
+    "file": "products__doggyspout-v1__10_cw_bundle_offer_qmvmc3.html",
+    "group": false
+   }
+  ]
+ },
+ "products__doggyspout-value-bundle": {
+  "head": "_head__3ccca1596c.html",
+  "title": "DoggySpout Value Bundle",
+  "bodyTag": "class=\"template-product\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__99877a46a4.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--29910236299547__cw_main_product_mD3nX4",
+    "type": "cw_main_product_mD3nX4",
+    "file": "products__doggyspout-value-bundle__00_cw_main_product_md3nx4.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236299547__feature_surround_8UkJ3m_bndwff8sb1ds",
+    "type": "feature_surround_8UkJ3m_bndwff8sb1ds",
+    "file": "products__doggyspout-value-bundle__01_feature_surround_8ukj3m_bndwff8sb1ds.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236299547__feature_surround_8UkJ3m_bndwff9sb2ds",
+    "type": "feature_surround_8UkJ3m_bndwff9sb2ds",
+    "file": "products__doggyspout-value-bundle__02_feature_surround_8ukj3m_bndwff9sb2ds.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236299547__feature_surround_8UkJ3m_bndwff11sb2ds",
+    "type": "feature_surround_8UkJ3m_bndwff11sb2ds",
+    "file": "products__doggyspout-value-bundle__03_feature_surround_8ukj3m_bndwff11sb2ds.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236299547__cw_sticky_cta_xddMy9_bndwff8sb1ds",
+    "type": "cw_sticky_cta_xddMy9_bndwff8sb1ds",
+    "file": "products__doggyspout-value-bundle__04_cw_sticky_cta_xddmy9_bndwff8sb1ds.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236299547__cw_sticky_cta_xddMy9_bndwff9sb2ds",
+    "type": "cw_sticky_cta_xddMy9_bndwff9sb2ds",
+    "file": "products__doggyspout-value-bundle__05_cw_sticky_cta_xddmy9_bndwff9sb2ds.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236299547__cw_sticky_cta_xddMy9_bndwff11sb2ds",
+    "type": "cw_sticky_cta_xddMy9_bndwff11sb2ds",
+    "file": "products__doggyspout-value-bundle__06_cw_sticky_cta_xddmy9_bndwff11sb2ds.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236299547__cw_pdp_kitty_chart_6CUemT_bndwff8sb1ds",
+    "type": "cw_pdp_kitty_chart_6CUemT_bndwff8sb1ds",
+    "file": "products__doggyspout-value-bundle__07_cw_pdp_kitty_chart_6cuemt_bndwff8sb1ds.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236299547__cw_pdp_kitty_chart_6CUemT_bndwff9sb2ds",
+    "type": "cw_pdp_kitty_chart_6CUemT_bndwff9sb2ds",
+    "file": "products__doggyspout-value-bundle__08_cw_pdp_kitty_chart_6cuemt_bndwff9sb2ds.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236299547__cw_pdp_kitty_chart_6CUemT_bndwff11sb2ds",
+    "type": "cw_pdp_kitty_chart_6CUemT_bndwff11sb2ds",
+    "file": "products__doggyspout-value-bundle__09_cw_pdp_kitty_chart_6cuemt_bndwff11sb2ds.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236299547__cw_alt_features_dmjbqV",
+    "type": "cw_alt_features_dmjbqV",
+    "file": "products__doggyspout-value-bundle__10_cw_alt_features_dmjbqv.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236299547__cw_pdp_faq_nHDih3",
+    "type": "cw_pdp_faq_nHDih3",
+    "file": "products__doggyspout-value-bundle__11_cw_pdp_faq_nhdih3.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236299547__cw_scrolling_features_DU9g4q",
+    "type": "cw_scrolling_features_DU9g4q",
+    "file": "products__doggyspout-value-bundle__12_cw_scrolling_features_du9g4q.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236299547__cw_bundle_offer_qMVmC3_bndwff8sb1ds",
+    "type": "cw_bundle_offer_qMVmC3_bndwff8sb1ds",
+    "file": "products__doggyspout-value-bundle__13_cw_bundle_offer_qmvmc3_bndwff8sb1ds.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236299547__cw_bundle_offer_qMVmC3_bndwff9sb2ds",
+    "type": "cw_bundle_offer_qMVmC3_bndwff9sb2ds",
+    "file": "products__doggyspout-value-bundle__14_cw_bundle_offer_qmvmc3_bndwff9sb2ds.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236299547__cw_bundle_offer_qMVmC3_bndwff11sb2ds",
+    "type": "cw_bundle_offer_qMVmC3_bndwff11sb2ds",
+    "file": "products__doggyspout-value-bundle__15_cw_bundle_offer_qmvmc3_bndwff11sb2ds.html",
+    "group": false
+   }
+  ]
+ },
+ "products__free-pumps-for-life": {
+  "head": "_head__787c1d8132.html",
+  "title": "Free Water Pump Replacements For Life\n– DoggySpout",
+  "bodyTag": "class=\"template-product\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__1084f97dc0.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--27852630556955__main",
+    "type": "main",
+    "file": "products__free-pumps-for-life__00_main.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630556955__advanced_content_YJUWpN",
+    "type": "advanced_content_YJUWpN",
+    "file": "products__free-pumps-for-life__01_advanced_content_yjuwpn.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630556955__16464102154048ee98",
+    "type": "16464102154048ee98",
+    "file": "products__free-pumps-for-life__02_16464102154048ee98.html",
+    "group": false
+   },
+   {
+    "id": "template--27852630556955__1646375367147e5dd9",
+    "type": "1646375367147e5dd9",
+    "file": "products__free-pumps-for-life__03_1646375367147e5dd9.html",
+    "group": false
+   }
+  ]
+ },
+ "products__hydration-playtime-bundle": {
+  "head": "_head__e7e334a5f6.html",
+  "title": "Hydration & Playtime Bundle\n– DoggySpout",
+  "bodyTag": "class=\"template-product\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__0c671610ee.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--29910236332315__cw_main_product_mD3nX4",
+    "type": "cw_main_product_mD3nX4",
+    "file": "products__hydration-playtime-bundle__00_cw_main_product_md3nx4.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236332315__feature_surround_8UkJ3m_bndwff8sb4ds",
+    "type": "feature_surround_8UkJ3m_bndwff8sb4ds",
+    "file": "products__hydration-playtime-bundle__01_feature_surround_8ukj3m_bndwff8sb4ds.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236332315__feature_surround_8UkJ3m_bndwff9sb1ds",
+    "type": "feature_surround_8UkJ3m_bndwff9sb1ds",
+    "file": "products__hydration-playtime-bundle__02_feature_surround_8ukj3m_bndwff9sb1ds.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236332315__feature_surround_8UkJ3m_bndwff11sb1ds",
+    "type": "feature_surround_8UkJ3m_bndwff11sb1ds",
+    "file": "products__hydration-playtime-bundle__03_feature_surround_8ukj3m_bndwff11sb1ds.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236332315__cw_sticky_cta_xddMy9_bndwff8sb4ds",
+    "type": "cw_sticky_cta_xddMy9_bndwff8sb4ds",
+    "file": "products__hydration-playtime-bundle__04_cw_sticky_cta_xddmy9_bndwff8sb4ds.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236332315__cw_sticky_cta_xddMy9_bndwff9sb1ds",
+    "type": "cw_sticky_cta_xddMy9_bndwff9sb1ds",
+    "file": "products__hydration-playtime-bundle__05_cw_sticky_cta_xddmy9_bndwff9sb1ds.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236332315__cw_sticky_cta_xddMy9_bndwff11sb1ds",
+    "type": "cw_sticky_cta_xddMy9_bndwff11sb1ds",
+    "file": "products__hydration-playtime-bundle__06_cw_sticky_cta_xddmy9_bndwff11sb1ds.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236332315__cw_pdp_kitty_chart_6CUemT_bndwff8sb4ds",
+    "type": "cw_pdp_kitty_chart_6CUemT_bndwff8sb4ds",
+    "file": "products__hydration-playtime-bundle__07_cw_pdp_kitty_chart_6cuemt_bndwff8sb4ds.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236332315__cw_pdp_kitty_chart_6CUemT_bndwff9sb1ds",
+    "type": "cw_pdp_kitty_chart_6CUemT_bndwff9sb1ds",
+    "file": "products__hydration-playtime-bundle__08_cw_pdp_kitty_chart_6cuemt_bndwff9sb1ds.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236332315__cw_pdp_kitty_chart_6CUemT_bndwff11sb1ds",
+    "type": "cw_pdp_kitty_chart_6CUemT_bndwff11sb1ds",
+    "file": "products__hydration-playtime-bundle__09_cw_pdp_kitty_chart_6cuemt_bndwff11sb1ds.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236332315__cw_alt_features_dmjbqV",
+    "type": "cw_alt_features_dmjbqV",
+    "file": "products__hydration-playtime-bundle__10_cw_alt_features_dmjbqv.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236332315__cw_pdp_faq_nHDih3",
+    "type": "cw_pdp_faq_nHDih3",
+    "file": "products__hydration-playtime-bundle__11_cw_pdp_faq_nhdih3.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236332315__cw_scrolling_features_DU9g4q",
+    "type": "cw_scrolling_features_DU9g4q",
+    "file": "products__hydration-playtime-bundle__12_cw_scrolling_features_du9g4q.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236332315__cw_bundle_offer_qMVmC3_bndwff8sb4ds",
+    "type": "cw_bundle_offer_qMVmC3_bndwff8sb4ds",
+    "file": "products__hydration-playtime-bundle__13_cw_bundle_offer_qmvmc3_bndwff8sb4ds.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236332315__cw_bundle_offer_qMVmC3_bndwff9sb1ds",
+    "type": "cw_bundle_offer_qMVmC3_bndwff9sb1ds",
+    "file": "products__hydration-playtime-bundle__14_cw_bundle_offer_qmvmc3_bndwff9sb1ds.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236332315__cw_bundle_offer_qMVmC3_bndwff11sb1ds",
+    "type": "cw_bundle_offer_qMVmC3_bndwff11sb1ds",
+    "file": "products__hydration-playtime-bundle__15_cw_bundle_offer_qmvmc3_bndwff11sb1ds.html",
+    "group": false
+   }
+  ]
+ },
+ "products__kittyspout™-water-pump-2": {
+  "head": "_head__cc23345b46.html",
+  "title": "DoggySpout™ - Water Pump",
+  "bodyTag": "class=\"template-product\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__f838fc5d74.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--27852639568155__main",
+    "type": "main",
+    "file": "products__kittyspout%E2%84%A2-water-pump-2__00_main.html",
+    "group": false
+   },
+   {
+    "id": "template--27852639568155__advanced_content_3fC3qe",
+    "type": "advanced_content_3fC3qe",
+    "file": "products__kittyspout%E2%84%A2-water-pump-2__01_advanced_content_3fc3qe.html",
+    "group": false
+   },
+   {
+    "id": "template--27852639568155__ba01419e-a508-45c4-be37-172dae1551f1",
+    "type": "ba01419e-a508-45c4-be37-172dae1551f1",
+    "file": "products__kittyspout%E2%84%A2-water-pump-2__02_ba01419e-a508-45c4-be37-172dae1551f1.html",
+    "group": false
+   },
+   {
+    "id": "template--27852639568155__data_highlights_7zA8cC",
+    "type": "data_highlights_7zA8cC",
+    "file": "products__kittyspout%E2%84%A2-water-pump-2__03_data_highlights_7za8cc.html",
+    "group": false
+   },
+   {
+    "id": "template--27852639568155__16464102154048ee98",
+    "type": "16464102154048ee98",
+    "file": "products__kittyspout%E2%84%A2-water-pump-2__04_16464102154048ee98.html",
+    "group": false
+   },
+   {
+    "id": "template--27852639568155__1646375367147e5dd9",
+    "type": "1646375367147e5dd9",
+    "file": "products__kittyspout%E2%84%A2-water-pump-2__05_1646375367147e5dd9.html",
+    "group": false
+   }
+  ]
+ },
+ "products__metalbundles": {
+  "head": "_head__c120e233b0.html",
+  "title": "404 Not Found\n– DoggySpout",
+  "bodyTag": "class=\"template-404\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__9677d51c4d.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--27852614435099__main",
+    "type": "main",
+    "file": "products__metalbundles__00_main.html",
+    "group": false
+   },
+   {
+    "id": "template--27852614435099__featured-collection",
+    "type": "featured-collection",
+    "file": "products__metalbundles__01_featured-collection.html",
+    "group": false
+   }
+  ]
+ },
+ "products__pawfect-doggyspout-kit": {
+  "head": "_head__1e2b305754.html",
+  "title": "Pawfect DoggySpout Kit",
+  "bodyTag": "class=\"template-product\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__f7136726e9.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--29910236266779__cw_main_product_mD3nX4",
+    "type": "cw_main_product_mD3nX4",
+    "file": "products__pawfect-doggyspout-kit__00_cw_main_product_md3nx4.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236266779__feature_surround_8UkJ3m_bndwff8sb2ds",
+    "type": "feature_surround_8UkJ3m_bndwff8sb2ds",
+    "file": "products__pawfect-doggyspout-kit__01_feature_surround_8ukj3m_bndwff8sb2ds.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236266779__feature_surround_8UkJ3m_bndwff9sb3ds",
+    "type": "feature_surround_8UkJ3m_bndwff9sb3ds",
+    "file": "products__pawfect-doggyspout-kit__02_feature_surround_8ukj3m_bndwff9sb3ds.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236266779__feature_surround_8UkJ3m_bndwff11sb3ds",
+    "type": "feature_surround_8UkJ3m_bndwff11sb3ds",
+    "file": "products__pawfect-doggyspout-kit__03_feature_surround_8ukj3m_bndwff11sb3ds.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236266779__cw_sticky_cta_xddMy9_bndwff8sb2ds",
+    "type": "cw_sticky_cta_xddMy9_bndwff8sb2ds",
+    "file": "products__pawfect-doggyspout-kit__04_cw_sticky_cta_xddmy9_bndwff8sb2ds.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236266779__cw_sticky_cta_xddMy9_bndwff9sb3ds",
+    "type": "cw_sticky_cta_xddMy9_bndwff9sb3ds",
+    "file": "products__pawfect-doggyspout-kit__05_cw_sticky_cta_xddmy9_bndwff9sb3ds.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236266779__cw_sticky_cta_xddMy9_bndwff11sb3ds",
+    "type": "cw_sticky_cta_xddMy9_bndwff11sb3ds",
+    "file": "products__pawfect-doggyspout-kit__06_cw_sticky_cta_xddmy9_bndwff11sb3ds.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236266779__cw_pdp_kitty_chart_6CUemT_bndwff8sb2ds",
+    "type": "cw_pdp_kitty_chart_6CUemT_bndwff8sb2ds",
+    "file": "products__pawfect-doggyspout-kit__07_cw_pdp_kitty_chart_6cuemt_bndwff8sb2ds.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236266779__cw_pdp_kitty_chart_6CUemT_bndwff9sb3ds",
+    "type": "cw_pdp_kitty_chart_6CUemT_bndwff9sb3ds",
+    "file": "products__pawfect-doggyspout-kit__08_cw_pdp_kitty_chart_6cuemt_bndwff9sb3ds.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236266779__cw_pdp_kitty_chart_6CUemT_bndwff11sb3ds",
+    "type": "cw_pdp_kitty_chart_6CUemT_bndwff11sb3ds",
+    "file": "products__pawfect-doggyspout-kit__09_cw_pdp_kitty_chart_6cuemt_bndwff11sb3ds.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236266779__cw_alt_features_dmjbqV",
+    "type": "cw_alt_features_dmjbqV",
+    "file": "products__pawfect-doggyspout-kit__10_cw_alt_features_dmjbqv.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236266779__cw_pdp_faq_nHDih3",
+    "type": "cw_pdp_faq_nHDih3",
+    "file": "products__pawfect-doggyspout-kit__11_cw_pdp_faq_nhdih3.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236266779__cw_scrolling_features_DU9g4q",
+    "type": "cw_scrolling_features_DU9g4q",
+    "file": "products__pawfect-doggyspout-kit__12_cw_scrolling_features_du9g4q.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236266779__cw_bundle_offer_qMVmC3_bndwff8sb2ds",
+    "type": "cw_bundle_offer_qMVmC3_bndwff8sb2ds",
+    "file": "products__pawfect-doggyspout-kit__13_cw_bundle_offer_qmvmc3_bndwff8sb2ds.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236266779__cw_bundle_offer_qMVmC3_bndwff9sb3ds",
+    "type": "cw_bundle_offer_qMVmC3_bndwff9sb3ds",
+    "file": "products__pawfect-doggyspout-kit__14_cw_bundle_offer_qmvmc3_bndwff9sb3ds.html",
+    "group": false
+   },
+   {
+    "id": "template--29910236266779__cw_bundle_offer_qMVmC3_bndwff11sb3ds",
+    "type": "cw_bundle_offer_qMVmC3_bndwff11sb3ds",
+    "file": "products__pawfect-doggyspout-kit__15_cw_bundle_offer_qmvmc3_bndwff11sb3ds.html",
+    "group": false
+   }
+  ]
+ },
+ "products__puppyspout-wireless-fountain": {
+  "head": "_head__5cdc27aeb4.html",
+  "title": "The PuppySpout™ - Wireless Fountain\n– DoggySpout",
+  "bodyTag": "class=\"template-product\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__4dd85e0780.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--30567718519067__cw_main_product_mD3nX4",
+    "type": "cw_main_product_mD3nX4",
+    "file": "products__puppyspout-wireless-fountain__00_cw_main_product_md3nx4.html",
+    "group": false
+   },
+   {
+    "id": "template--30567718519067__cw_scrolling_features_yXcija",
+    "type": "cw_scrolling_features_yXcija",
+    "file": "products__puppyspout-wireless-fountain__01_cw_scrolling_features_yxcija.html",
+    "group": false
+   },
+   {
+    "id": "template--30567718519067__cw_data_feature_X9cq8d",
+    "type": "cw_data_feature_X9cq8d",
+    "file": "products__puppyspout-wireless-fountain__02_cw_data_feature_x9cq8d.html",
+    "group": false
+   },
+   {
+    "id": "template--30567718519067__feature_surround_949VzA",
+    "type": "feature_surround_949VzA",
+    "file": "products__puppyspout-wireless-fountain__03_feature_surround_949vza.html",
+    "group": false
+   },
+   {
+    "id": "template--30567718519067__cw_sticky_cta_xddMy9",
+    "type": "cw_sticky_cta_xddMy9",
+    "file": "products__puppyspout-wireless-fountain__04_cw_sticky_cta_xddmy9.html",
+    "group": false
+   },
+   {
+    "id": "template--30567718519067__cw_pdp_kitty_chart_6CUemT",
+    "type": "cw_pdp_kitty_chart_6CUemT",
+    "file": "products__puppyspout-wireless-fountain__05_cw_pdp_kitty_chart_6cuemt.html",
+    "group": false
+   },
+   {
+    "id": "template--30567718519067__cw_alt_features_dmjbqV",
+    "type": "cw_alt_features_dmjbqV",
+    "file": "products__puppyspout-wireless-fountain__06_cw_alt_features_dmjbqv.html",
+    "group": false
+   },
+   {
+    "id": "template--30567718519067__cw_main_review_swiper_ky8FRi",
+    "type": "cw_main_review_swiper_ky8FRi",
+    "file": "products__puppyspout-wireless-fountain__07_cw_main_review_swiper_ky8fri.html",
+    "group": false
+   },
+   {
+    "id": "template--30567718519067__cw_pdp_faq_nHDih3",
+    "type": "cw_pdp_faq_nHDih3",
+    "file": "products__puppyspout-wireless-fountain__08_cw_pdp_faq_nhdih3.html",
+    "group": false
+   },
+   {
+    "id": "template--30567718519067__cw_scrolling_features_DU9g4q",
+    "type": "cw_scrolling_features_DU9g4q",
+    "file": "products__puppyspout-wireless-fountain__09_cw_scrolling_features_du9g4q.html",
+    "group": false
+   },
+   {
+    "id": "template--30567718519067__cw_bundle_offer_qMVmC3",
+    "type": "cw_bundle_offer_qMVmC3",
+    "file": "products__puppyspout-wireless-fountain__10_cw_bundle_offer_qmvmc3.html",
+    "group": false
+   }
+  ]
+ },
+ "products__stainless-steel-replacement-filters2": {
+  "head": "_head__5d2bff8a8a.html",
+  "title": "DoggySpout™ Fountain Filters",
+  "bodyTag": "class=\"template-product\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__0e6aa9a967.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--28605040328987__cw_main_product_mD3nX4",
+    "type": "cw_main_product_mD3nX4",
+    "file": "products__stainless-steel-replacement-filters2__00_cw_main_product_md3nx4.html",
+    "group": false
+   },
+   {
+    "id": "template--28605040328987__cw_science_stats_LVBFcc",
+    "type": "cw_science_stats_LVBFcc",
+    "file": "products__stainless-steel-replacement-filters2__01_cw_science_stats_lvbfcc.html",
+    "group": false
+   },
+   {
+    "id": "template--28605040328987__cw_filtration_layers_BVN48x",
+    "type": "cw_filtration_layers_BVN48x",
+    "file": "products__stainless-steel-replacement-filters2__02_cw_filtration_layers_bvn48x.html",
+    "group": false
+   },
+   {
+    "id": "template--28605040328987__cw_install_steps_cEwnt9",
+    "type": "cw_install_steps_cEwnt9",
+    "file": "products__stainless-steel-replacement-filters2__03_cw_install_steps_cewnt9.html",
+    "group": false
+   },
+   {
+    "id": "template--28605040328987__cw_features_alternating_gjrYcB",
+    "type": "cw_features_alternating_gjrYcB",
+    "file": "products__stainless-steel-replacement-filters2__04_cw_features_alternating_gjrycb.html",
+    "group": false
+   },
+   {
+    "id": "template--28605040328987__cw_subscription_benefits_tVBeBW",
+    "type": "cw_subscription_benefits_tVBeBW",
+    "file": "products__stainless-steel-replacement-filters2__05_cw_subscription_benefits_tvbebw.html",
+    "group": false
+   },
+   {
+    "id": "template--28605040328987__cw_sticky_cta_xddMy9",
+    "type": "cw_sticky_cta_xddMy9",
+    "file": "products__stainless-steel-replacement-filters2__06_cw_sticky_cta_xddmy9.html",
+    "group": false
+   },
+   {
+    "id": "template--28605040328987__cw_pdp_faq_nHDih3",
+    "type": "cw_pdp_faq_nHDih3",
+    "file": "products__stainless-steel-replacement-filters2__07_cw_pdp_faq_nhdih3.html",
+    "group": false
+   },
+   {
+    "id": "template--28605040328987__cw_hero_cta_CyCDWF",
+    "type": "cw_hero_cta_CyCDWF",
+    "file": "products__stainless-steel-replacement-filters2__08_cw_hero_cta_cycdwf.html",
+    "group": false
+   },
+   {
+    "id": "template--28605040328987__cw_scrolling_features_DU9g4q",
+    "type": "cw_scrolling_features_DU9g4q",
+    "file": "products__stainless-steel-replacement-filters2__09_cw_scrolling_features_du9g4q.html",
+    "group": false
+   },
+   {
+    "id": "template--28605040328987__cw_product_recommendations_zFUXXG",
+    "type": "cw_product_recommendations_zFUXXG",
+    "file": "products__stainless-steel-replacement-filters2__10_cw_product_recommendations_zfuxxg.html",
+    "group": false
+   }
+  ]
+ },
+ "products__the-doggyspout™": {
+  "head": "_head__0f3e101c27.html",
+  "title": "The DoggySpout™",
+  "bodyTag": "class=\"template-product\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__8e1c0f3557.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--28620688458011__ds_lp_header_qFQj9H",
+    "type": "ds_lp_header_qFQj9H",
+    "file": "products__the-doggyspout%E2%84%A2__00_ds_lp_header_qfqj9h.html",
+    "group": false
+   },
+   {
+    "id": "template--28620688458011__hero_dog_fountain_JAYMfM",
+    "type": "hero_dog_fountain_JAYMfM",
+    "file": "products__the-doggyspout%E2%84%A2__01_hero_dog_fountain_jaymfm.html",
+    "group": false
+   },
+   {
+    "id": "template--28620688458011__ds_testimonial_slider",
+    "type": "ds_testimonial_slider",
+    "file": "products__the-doggyspout%E2%84%A2__02_ds_testimonial_slider.html",
+    "group": false
+   },
+   {
+    "id": "template--28620688458011__as_seen_on_QmLcnb",
+    "type": "as_seen_on_QmLcnb",
+    "file": "products__the-doggyspout%E2%84%A2__03_as_seen_on_qmlcnb.html",
+    "group": false
+   },
+   {
+    "id": "template--28620688458011__customer_reviews_slider_npcFnJ",
+    "type": "customer_reviews_slider_npcFnJ",
+    "file": "products__the-doggyspout%E2%84%A2__04_customer_reviews_slider_npcfnj.html",
+    "group": false
+   },
+   {
+    "id": "template--28620688458011__hero_dog_fountain_aRjEjb",
+    "type": "hero_dog_fountain_aRjEjb",
+    "file": "products__the-doggyspout%E2%84%A2__05_hero_dog_fountain_arjejb.html",
+    "group": false
+   },
+   {
+    "id": "template--28620688458011__hero_dog_fountain_Figj3V",
+    "type": "hero_dog_fountain_Figj3V",
+    "file": "products__the-doggyspout%E2%84%A2__06_hero_dog_fountain_figj3v.html",
+    "group": false
+   },
+   {
+    "id": "template--28620688458011__premium_features_fDyR7P",
+    "type": "premium_features_fDyR7P",
+    "file": "products__the-doggyspout%E2%84%A2__07_premium_features_fdyr7p.html",
+    "group": false
+   },
+   {
+    "id": "template--28620688458011__testimonial_grid_iCh4bA",
+    "type": "testimonial_grid_iCh4bA",
+    "file": "products__the-doggyspout%E2%84%A2__08_testimonial_grid_ich4ba.html",
+    "group": false
+   },
+   {
+    "id": "template--28620688458011__testimonial_section_C4yfJU",
+    "type": "testimonial_section_C4yfJU",
+    "file": "products__the-doggyspout%E2%84%A2__09_testimonial_section_c4yfju.html",
+    "group": false
+   },
+   {
+    "id": "template--28620688458011__comparison_table_v2_9W8Fki",
+    "type": "comparison_table_v2_9W8Fki",
+    "file": "products__the-doggyspout%E2%84%A2__10_comparison_table_v2_9w8fki.html",
+    "group": false
+   },
+   {
+    "id": "template--28620688458011__trust_badges_grid_akwtPX",
+    "type": "trust_badges_grid_akwtPX",
+    "file": "products__the-doggyspout%E2%84%A2__11_trust_badges_grid_akwtpx.html",
+    "group": false
+   },
+   {
+    "id": "template--28620688458011__custom_product_section2_rPqhib",
+    "type": "custom_product_section2_rPqhib",
+    "file": "products__the-doggyspout%E2%84%A2__12_custom_product_section2_rpqhib.html",
+    "group": false
+   },
+   {
+    "id": "template--28620688458011__faq_v2_ytELXJ",
+    "type": "faq_v2_ytELXJ",
+    "file": "products__the-doggyspout%E2%84%A2__13_faq_v2_ytelxj.html",
+    "group": false
+   },
+   {
+    "id": "template--28620688458011__hero_dog_fountain_J9hhxc",
+    "type": "hero_dog_fountain_J9hhxc",
+    "file": "products__the-doggyspout%E2%84%A2__14_hero_dog_fountain_j9hhxc.html",
+    "group": false
+   },
+   {
+    "id": "template--28620688458011__178525537798442043",
+    "type": "178525537798442043",
+    "file": "products__the-doggyspout%E2%84%A2__15_178525537798442043.html",
+    "group": false
+   }
+  ]
+ },
+ "products__the-puppyspout": {
+  "head": "_head__44bedb1ce0.html",
+  "title": "The PuppySpout\n– DoggySpout",
+  "bodyTag": "class=\"template-product\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__50a00a103a.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--29248949387547__cw_main_product_mD3nX4",
+    "type": "cw_main_product_mD3nX4",
+    "file": "products__the-puppyspout__00_cw_main_product_md3nx4.html",
+    "group": false
+   },
+   {
+    "id": "template--29248949387547__cw_scrolling_features_yXcija",
+    "type": "cw_scrolling_features_yXcija",
+    "file": "products__the-puppyspout__01_cw_scrolling_features_yxcija.html",
+    "group": false
+   },
+   {
+    "id": "template--29248949387547__cw_data_feature_X9cq8d",
+    "type": "cw_data_feature_X9cq8d",
+    "file": "products__the-puppyspout__02_cw_data_feature_x9cq8d.html",
+    "group": false
+   },
+   {
+    "id": "template--29248949387547__feature_surround_949VzA",
+    "type": "feature_surround_949VzA",
+    "file": "products__the-puppyspout__03_feature_surround_949vza.html",
+    "group": false
+   },
+   {
+    "id": "template--29248949387547__cw_sticky_cta_xddMy9",
+    "type": "cw_sticky_cta_xddMy9",
+    "file": "products__the-puppyspout__04_cw_sticky_cta_xddmy9.html",
+    "group": false
+   },
+   {
+    "id": "template--29248949387547__cw_pdp_kitty_chart_6CUemT",
+    "type": "cw_pdp_kitty_chart_6CUemT",
+    "file": "products__the-puppyspout__05_cw_pdp_kitty_chart_6cuemt.html",
+    "group": false
+   },
+   {
+    "id": "template--29248949387547__cw_alt_features_dmjbqV",
+    "type": "cw_alt_features_dmjbqV",
+    "file": "products__the-puppyspout__06_cw_alt_features_dmjbqv.html",
+    "group": false
+   },
+   {
+    "id": "template--29248949387547__cw_main_review_swiper_ky8FRi",
+    "type": "cw_main_review_swiper_ky8FRi",
+    "file": "products__the-puppyspout__07_cw_main_review_swiper_ky8fri.html",
+    "group": false
+   },
+   {
+    "id": "template--29248949387547__cw_pdp_faq_nHDih3",
+    "type": "cw_pdp_faq_nHDih3",
+    "file": "products__the-puppyspout__08_cw_pdp_faq_nhdih3.html",
+    "group": false
+   },
+   {
+    "id": "template--29248949387547__cw_scrolling_features_DU9g4q",
+    "type": "cw_scrolling_features_DU9g4q",
+    "file": "products__the-puppyspout__09_cw_scrolling_features_du9g4q.html",
+    "group": false
+   },
+   {
+    "id": "template--29248949387547__cw_bundle_offer_qMVmC3",
+    "type": "cw_bundle_offer_qMVmC3",
+    "file": "products__the-puppyspout__10_cw_bundle_offer_qmvmc3.html",
+    "group": false
+   }
+  ]
+ },
+ "products__vip-bundle": {
+  "head": "_head__e4431c67c5.html",
+  "title": "VIP Bundle\n– DoggySpout",
+  "bodyTag": "class=\"template-product\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__de2b3186eb.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--29987530506523__cw_main_product_mD3nX4",
+    "type": "cw_main_product_mD3nX4",
+    "file": "products__vip-bundle__00_cw_main_product_md3nx4.html",
+    "group": false
+   },
+   {
+    "id": "template--29987530506523__feature_surround_8UkJ3m_bndwff8sb6ds",
+    "type": "feature_surround_8UkJ3m_bndwff8sb6ds",
+    "file": "products__vip-bundle__01_feature_surround_8ukj3m_bndwff8sb6ds.html",
+    "group": false
+   },
+   {
+    "id": "template--29987530506523__feature_surround_8UkJ3m_bndwff9sb6ds",
+    "type": "feature_surround_8UkJ3m_bndwff9sb6ds",
+    "file": "products__vip-bundle__02_feature_surround_8ukj3m_bndwff9sb6ds.html",
+    "group": false
+   },
+   {
+    "id": "template--29987530506523__feature_surround_8UkJ3m_bndwff11sb6ds",
+    "type": "feature_surround_8UkJ3m_bndwff11sb6ds",
+    "file": "products__vip-bundle__03_feature_surround_8ukj3m_bndwff11sb6ds.html",
+    "group": false
+   },
+   {
+    "id": "template--29987530506523__cw_sticky_cta_xddMy9_bndwff8sb6ds",
+    "type": "cw_sticky_cta_xddMy9_bndwff8sb6ds",
+    "file": "products__vip-bundle__04_cw_sticky_cta_xddmy9_bndwff8sb6ds.html",
+    "group": false
+   },
+   {
+    "id": "template--29987530506523__cw_sticky_cta_xddMy9_bndwff9sb6ds",
+    "type": "cw_sticky_cta_xddMy9_bndwff9sb6ds",
+    "file": "products__vip-bundle__05_cw_sticky_cta_xddmy9_bndwff9sb6ds.html",
+    "group": false
+   },
+   {
+    "id": "template--29987530506523__cw_sticky_cta_xddMy9_bndwff11sb6ds",
+    "type": "cw_sticky_cta_xddMy9_bndwff11sb6ds",
+    "file": "products__vip-bundle__06_cw_sticky_cta_xddmy9_bndwff11sb6ds.html",
+    "group": false
+   },
+   {
+    "id": "template--29987530506523__cw_pdp_kitty_chart_6CUemT_bndwff8sb6ds",
+    "type": "cw_pdp_kitty_chart_6CUemT_bndwff8sb6ds",
+    "file": "products__vip-bundle__07_cw_pdp_kitty_chart_6cuemt_bndwff8sb6ds.html",
+    "group": false
+   },
+   {
+    "id": "template--29987530506523__cw_pdp_kitty_chart_6CUemT_bndwff9sb6ds",
+    "type": "cw_pdp_kitty_chart_6CUemT_bndwff9sb6ds",
+    "file": "products__vip-bundle__08_cw_pdp_kitty_chart_6cuemt_bndwff9sb6ds.html",
+    "group": false
+   },
+   {
+    "id": "template--29987530506523__cw_pdp_kitty_chart_6CUemT_bndwff11sb6ds",
+    "type": "cw_pdp_kitty_chart_6CUemT_bndwff11sb6ds",
+    "file": "products__vip-bundle__09_cw_pdp_kitty_chart_6cuemt_bndwff11sb6ds.html",
+    "group": false
+   },
+   {
+    "id": "template--29987530506523__cw_alt_features_dmjbqV",
+    "type": "cw_alt_features_dmjbqV",
+    "file": "products__vip-bundle__10_cw_alt_features_dmjbqv.html",
+    "group": false
+   },
+   {
+    "id": "template--29987530506523__cw_pdp_faq_nHDih3",
+    "type": "cw_pdp_faq_nHDih3",
+    "file": "products__vip-bundle__11_cw_pdp_faq_nhdih3.html",
+    "group": false
+   },
+   {
+    "id": "template--29987530506523__cw_scrolling_features_DU9g4q",
+    "type": "cw_scrolling_features_DU9g4q",
+    "file": "products__vip-bundle__12_cw_scrolling_features_du9g4q.html",
+    "group": false
+   },
+   {
+    "id": "template--29987530506523__cw_bundle_offer_qMVmC3_bndwff8sb6ds",
+    "type": "cw_bundle_offer_qMVmC3_bndwff8sb6ds",
+    "file": "products__vip-bundle__13_cw_bundle_offer_qmvmc3_bndwff8sb6ds.html",
+    "group": false
+   },
+   {
+    "id": "template--29987530506523__cw_bundle_offer_qMVmC3_bndwff9sb6ds",
+    "type": "cw_bundle_offer_qMVmC3_bndwff9sb6ds",
+    "file": "products__vip-bundle__14_cw_bundle_offer_qmvmc3_bndwff9sb6ds.html",
+    "group": false
+   },
+   {
+    "id": "template--29987530506523__cw_bundle_offer_qMVmC3_bndwff11sb6ds",
+    "type": "cw_bundle_offer_qMVmC3_bndwff11sb6ds",
+    "file": "products__vip-bundle__15_cw_bundle_offer_qmvmc3_bndwff11sb6ds.html",
+    "group": false
+   }
+  ]
+ },
+ "search": {
+  "head": "_head__0e6a67f672.html",
+  "title": "Search\n– DoggySpout",
+  "bodyTag": "class=\"template-search\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__fb82981a5f.html",
+  "groups": {
+   "header-group": [
+    "_group__header__04e14365.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--27852650152219__main",
+    "type": "main",
+    "file": "search__00_main.html",
+    "group": false
+   }
+  ]
+ },
+ "search__q_q-fountain": {
+  "head": "_head__49f7e5dc28.html",
+  "title": "Search: 19 results found for \"fountain\"\n– DoggySpout",
+  "bodyTag": "class=\"template-search\" data-center-text=\"false\" data-button_style=\"round\" data-type_header_capitalize=\"false\" data-type_headers_align_text=\"true\" data-type_product_capitalize=\"true\" data-swatch_style=\"round\"",
+  "mainAttrs": "class=\"main-content\" id=\"MainContent\"",
+  "prelude": "_prelude__89e71adfe5.html",
+  "between": "_between__356e5ead15.html",
+  "afterMain": "_aftermain__68b329da98.html",
+  "tail": "_tail__45209269bf.html",
+  "groups": {
+   "header-group": [
+    "_group__header__8175719c.html",
+    "_group__wonderment_custom_html_nuxlhp__39e8039f.html"
+   ],
+   "popup-group": [],
+   "footer-group": [
+    "_group__footer__0c223dd3.html"
+   ]
+  },
+  "sections": [
+   {
+    "id": "template--27852650152219__main",
+    "type": "main",
+    "file": "search__q_q-fountain__00_main.html",
+    "group": false
+   }
+  ]
+ }
+}

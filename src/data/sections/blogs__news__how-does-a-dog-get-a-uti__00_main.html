@@ -1,0 +1,443 @@
+<section id="shopify-section-template--29796995891483__main" class="shopify-section ks-article-section"><style>
+
+  .ks-article{--ks-accent:#dd9933;--ks-ink:#1c1d1d;--ks-muted:#6b6b66;--ks-line:#e8e8e1;--ks-soft:#faf9f6;--ks-max:760px;--ks-side:308px;
+
+    max-width:1140px;margin:0 auto;padding:24px 20px 64px;color:var(--ks-ink);
+
+    font-family:'Poppins',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;}
+
+  .ks-article *{box-sizing:border-box;}
+
+  .ks-a__breadcrumb ol{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0 0 18px;padding:0;font-size:13px;color:var(--ks-muted);}
+
+  .ks-a__breadcrumb li+li::before{content:'›';margin-right:6px;color:var(--ks-line);}
+
+  .ks-a__breadcrumb a{color:var(--ks-muted);text-decoration:none;}
+
+  .ks-a__breadcrumb a:hover{color:var(--ks-accent);}
+
+  .ks-a__breadcrumb [aria-current]{color:var(--ks-ink);}
+
+  .ks-a__header{max-width:var(--ks-max);}
+
+  .ks-a__eyebrow{margin:0 0 10px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ks-accent);}
+
+  .ks-a__title{margin:0 0 22px;font-size:clamp(28px,4.4vw,46px);line-height:1.12;font-weight:700;letter-spacing:-.01em;}
+
+  .ks-a__meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0;padding:14px 0;border-top:1px solid var(--ks-line);border-bottom:1px solid var(--ks-line);font-size:13px;color:var(--ks-muted);}
+
+  .ks-a__meta>span{white-space:nowrap;}
+
+  .ks-a__dot{color:var(--ks-line);margin-right:8px;}
+
+  .ks-a__grid{display:grid;grid-template-columns:minmax(0,1fr) var(--ks-side);gap:56px;margin-top:34px;}
+
+  .ks-a__grid--single{grid-template-columns:minmax(0,1fr);}
+
+  .ks-a__main{min-width:0;max-width:var(--ks-max);}
+
+  .ks-a__hero{margin:0 0 30px;border-radius:16px;overflow:hidden;}
+
+  .ks-a__hero img{width:100%;height:auto;display:block;}
+
+  .ks-a__body{font-size:17px;line-height:1.72;color:#232323;}
+
+  .ks-a__body h2{scroll-margin-top:96px;font-size:26px;line-height:1.2;font-weight:700;margin:2.2em 0 .6em;letter-spacing:-.01em;}
+
+  .ks-a__body h3{scroll-margin-top:96px;font-size:20px;font-weight:600;margin:1.6em 0 .5em;color:var(--ks-accent);}
+
+  .ks-a__body p{margin:0 0 1.15em;}
+
+  .ks-a__body a{color:var(--ks-accent);text-underline-offset:2px;}
+
+  .ks-a__body img{max-width:100%;height:auto;border-radius:12px;margin:1.4em 0;}
+
+  .ks-a__body ul,.ks-a__body ol{margin:0 0 1.2em;padding-left:1.3em;}
+
+  .ks-a__body li{margin:.4em 0;}
+
+  .ks-a__body blockquote{margin:1.6em 0;padding:4px 0 4px 20px;border-left:3px solid var(--ks-accent);font-size:19px;font-style:italic;color:#333;}
+
+  .ks-a__toc-mobile{margin:0 0 26px;border:1px solid var(--ks-line);border-radius:12px;background:var(--ks-soft);}
+
+  .ks-a__toc-mobile summary{cursor:pointer;padding:13px 16px;font-weight:600;font-size:14px;list-style:none;}
+
+  .ks-a__toc-mobile summary::-webkit-details-marker{display:none;}
+
+  .ks-a__toc-mobile summary::after{content:'+';float:right;color:var(--ks-accent);font-weight:700;}
+
+  .ks-a__toc-mobile[open] summary::after{content:'–';}
+
+  .ks-a__toc-mobile ol{margin:0;padding:0 16px 14px 32px;font-size:14px;}
+
+  .ks-a__toc-mobile a{color:var(--ks-muted);text-decoration:none;}
+
+  .ks-a__sidebar-inner{position:sticky;top:96px;display:flex;flex-direction:column;gap:22px;}
+
+  .ks-a__toc{border-left:2px solid var(--ks-line);padding-left:16px;}
+
+  .ks-a__toc-title{margin:0 0 10px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ks-muted);}
+
+  .ks-a__toc ol{list-style:none;margin:0;padding:0;font-size:13.5px;line-height:1.35;}
+
+  .ks-a__toc li{margin:0 0 9px;}
+
+  .ks-a__toc a{color:var(--ks-muted);text-decoration:none;display:block;transition:color .15s;}
+
+  .ks-a__toc a:hover{color:var(--ks-ink);}
+
+  .ks-a__toc a.is-active{color:var(--ks-accent);font-weight:600;}
+
+  .ks-a__cta{border:1px solid var(--ks-line);border-radius:14px;padding:18px 16px;text-align:center;background:var(--ks-soft);}
+
+  .ks-a__cta img{width:104px;height:104px;object-fit:contain;margin:0 auto 8px;display:block;}
+
+  .ks-a__cta-title{margin:0 0 4px;font-weight:700;font-size:15px;}
+
+  .ks-a__cta-text{margin:0 0 12px;font-size:13px;color:var(--ks-muted);line-height:1.4;}
+
+  .ks-a__cta-btn{display:block;background:var(--ks-accent);color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:11px 16px;border-radius:999px;}
+
+  .ks-a__cta-btn:hover{filter:brightness(.95);}
+
+  .ks-a__byline{color:var(--ks-ink);font-weight:600;text-decoration:none;}
+
+  .ks-a__byline:hover{color:var(--ks-accent);}
+
+  .ks-a__authorbox{display:flex;gap:28px;align-items:center;margin:56px 0 0;padding:28px;border:1px solid var(--ks-line);border-radius:18px;background:var(--ks-soft);scroll-margin-top:96px;}
+
+  .ks-a__ab-media{flex:0 0 220px;display:grid;place-items:center;align-self:stretch;padding:24px 20px;background:#fff;border:1px solid var(--ks-line);border-radius:14px;}
+
+  .ks-a__ab-media img{width:100%;max-width:180px;height:auto;display:block;}
+
+  .ks-a__ab-kicker{margin:0 0 6px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ks-accent);}
+
+  .ks-a__ab-name{margin:0 0 10px;font-size:20px;font-weight:700;}
+
+  .ks-a__ab-bio{font-size:14.5px;line-height:1.6;color:#333;}
+
+  .ks-a__ab-bio p{margin:0 0 10px;}
+
+  .ks-a__ab-bio a{color:var(--ks-accent);}
+
+  .ks-a__ab-facts{list-style:none;margin:4px 0 16px;padding:0;display:flex;flex-wrap:wrap;gap:8px;}
+
+  .ks-a__ab-facts li{font-size:12.5px;font-weight:600;color:var(--ks-ink);background:#fff;border:1px solid var(--ks-line);border-radius:999px;padding:5px 12px;}
+
+  .ks-a__ab-facts li::before{content:'';display:inline-block;width:6px;height:6px;margin-right:7px;border-radius:50%;background:var(--ks-accent);vertical-align:middle;}
+
+  .ks-a__ab-link{display:inline-block;margin-top:4px;font-size:13.5px;font-weight:600;color:var(--ks-ink);text-decoration:none;border-bottom:2px solid var(--ks-accent);}
+
+  .ks-a__ab-link:hover{color:var(--ks-accent);}
+
+  @media (max-width:989px){
+
+    .ks-a__grid{grid-template-columns:1fr;gap:0;}
+
+    .ks-a__sidebar{display:none;}
+
+    .ks-a__body{font-size:16px;}
+
+    .ks-a__meta{row-gap:4px;}
+
+    .ks-a__meta>span:first-child{flex-basis:100%;}
+
+    .ks-a__meta>span:nth-child(2) .ks-a__dot{display:none;}
+
+    .ks-a__authorbox{flex-direction:column;align-items:stretch;gap:18px;padding:22px;}
+
+    .ks-a__ab-media{flex:none;}
+
+  }
+
+  @media (min-width:990px){ .ks-a__toc-mobile{display:none;} }
+
+</style>
+
+
+
+<article class="ks-article">
+
+
+
+  <nav class="ks-a__breadcrumb" aria-label="Breadcrumb">
+
+    <ol>
+
+      <li><a href="/">Home</a></li>
+
+      <li><a href="/blogs/news">News</a></li>
+
+      <li aria-current="page">How a Dog Gets a UTI and Why the Bacteria Stay</li>
+
+    </ol>
+
+  </nav>
+
+
+
+  <header class="ks-a__header"><p class="ks-a__eyebrow">News</p><h1 class="ks-a__title">How a Dog Gets a UTI and Why the Bacteria Stay</h1>
+
+    <p class="ks-a__meta">
+
+      <span>By <a class="ks-a__byline" href="#ksAuthor">DoggySpout Team</a></span><span><span class="ks-a__dot" aria-hidden="true">·</span>Published <time datetime="2026-12-08">8 Dec 2026</time></span><span><span class="ks-a__dot" aria-hidden="true">·</span>9 min read</span>
+
+    </p>
+
+  </header>
+
+
+
+  <div class="ks-a__grid">
+
+
+
+    <div class="ks-a__main"><figure class="ks-a__hero">
+
+          <img src="/cdn/shop/articles/vet-board-v2-hero-ds.jpg"
+
+               srcset="/cdn/shop/articles/vet-board-v2-hero-ds.jpg 700w, /cdn/shop/articles/vet-board-v2-hero-ds.jpg 1100w, /cdn/shop/articles/vet-board-v2-hero-ds.jpg 1400w"
+
+               sizes="(min-width: 990px) 760px, 100vw"
+
+               alt="How a Dog Gets a UTI and Why the Bacteria Stay"
+
+               width="1400" height="771" fetchpriority="high">
+
+        </figure><details class="ks-a__toc-mobile">
+
+          <summary>On this page</summary>
+
+          <nav aria-label="On this page (mobile)"><ol><li><a href="#sec-how-bacteria-get-into-a-dogs-bladder-1">How Bacteria Get Into a Dog's Bladder</a></li><li><a href="#sec-why-a-healthy-bladder-usually-flushes-bacteria-out-2">Why a Healthy Bladder Usually Flushes Bacteria Out</a></li><li><a href="#sec-the-signs-of-a-uti-and-how-a-vet-confirms-one-3">The Signs of a UTI and How a Vet Confirms One</a></li><li><a href="#sec-why-female-dogs-get-more-utis-than-males-4">Why Female Dogs Get More UTIs Than Males</a></li></ol></nav>
+
+        </details><div class="ks-a__body rte" id="ksArticleBody">
+
+        <p><meta charset="utf-8"></p>
+<p dir="ltr"><span>A urinary infection usually starts with bacteria your dog already carries, so a skipped walk or one long day at work is rarely the whole story. Whether a dog gets a UTI depends on what lets those bacteria stay in the bladder.</span></p>
+<p dir="ltr"><span>We work closely with DoggySpout's vet consultants on urinary health worries like this one. Below, you'll see the route the bacteria take and the defenses that usually stop them. You'll also learn which causes you can change at home and when a repeat infection means your vet should look further.</span></p>
+<h2 id="sec-how-bacteria-get-into-a-dogs-bladder-1" dir="ltr"><span>How Bacteria Get Into a Dog's Bladder</span></h2>
+<p dir="ltr"><span>E. coli lives in your dog's gut by the billion and leaves with every poop, and a few always hang on in the fur under the tail. That's why a bath doesn't prevent a UTI. From there they can creep up the urethra, the tube that carries urine out. Once they settle in the bladder and inflame its lining, your dog has a urinary tract infection, which vets also call bacterial cystitis.</span></p>
+<h3 dir="ltr"><span>How E. coli Grips the Bladder Lining Against the Flow of Urine</span></h3>
+<p dir="ltr"><span>Many of the E. coli strains that cause UTIs carry tiny hair-like hooks that latch onto the bladder lining and hold on while urine flows past.</span></p>
+<p dir="ltr"><span>A repeat UTI is often that same gripping strain surviving the last course, so your vet may want to grow the bacteria from a urine sample before choosing the next antibiotic.</span></p>
+<h3 dir="ltr"><span>Raw Feeding Puts More Resistant E. coli in a Dog's Gut</span></h3>
+<p dir="ltr"><span>Raw meat often carries E. coli that common antibiotics no longer kill, and raw-fed dogs pick these strains up in their gut. If a resistant one gets into the bladder, the antibiotic a vet usually tries first may not work, so tell your vet at the appointment if your dog eats raw.</span></p>
+<h2 id="sec-why-a-healthy-bladder-usually-flushes-bacteria-out-2" dir="ltr"><span>Why a Healthy Bladder Usually Flushes Bacteria Out</span></h2>
+<p dir="ltr"><span>Small numbers of stray bacteria are no match for a bladder that empties fully and often. Each pee carries most of them away, and the lining and immune system mop up the rest.</span></p>
+<h3 dir="ltr"><span>Bacteria in the Urine Are Not the Same as an Infection</span></h3>
+<p dir="ltr"><span>Some dogs carry bacteria in their bladder for long stretches with no harm, much as some people do. Vets call it subclinical bacteriuria, and it shows up most in older dogs and dogs living with diabetes or Cushing's disease.</span></p>
+<p dir="ltr"><span>If a routine urine test at a senior health check finds bacteria, tell your vet how your dog has been peeing. A dog with subclinical bacteriuria keeps to its usual schedule without straining or accidents, and it often needs no treatment at all.</span></p>
+<h3 dir="ltr"><span>Holding Urine Through a Long Day Raises the Risk</span></h3>
+<p dir="ltr"><span>Left alone from 9am until 5pm, a dog holds on for eight hours, a good stretch past its usual gap between pees. Every extra hour of held urine gives bacteria more time to multiply on the bladder lining.</span></p>
+<p dir="ltr"><span>On those days, we'd plan a midday break as well as one before you leave and when you get home. Either a dog walker or a quick trip home at lunch does the job.</span></p>
+<p dir="ltr"><span>There will still be days when nobody can get your dog outside, such as when you're ill or working late. For those, we like a </span><a href="https://freshpatch.com/products/fresh-patch-standard"><span>real-grass indoor potty</span></a><span>, a tray of living grass you set down like a pad.</span></p>
+<h3 dir="ltr"><span>Drinking Too Little Means Fewer Pees to Flush Bacteria Out</span></h3>
+<p dir="ltr"><span>A dog that drinks well pees more often, and each pee is a bigger, more dilute flush that carries more bacteria out.</span></p>
+<h4 dir="ltr"><span>A Fountain That Keeps Water Available Between Refills</span></h4>
+<p dir="ltr"><span>We'd use the DoggySpout™ Wireless Fountain here: its dish refills from a tank as your dog laps, so the water stays deep rather than sinking to a warm puddle by late afternoon.</span></p>
+<p dir="ltr"><span>Wash the fountain and change its filter every two weeks so the water stays clean.</span></p>
+<p dir="ltr"><span>Shop our </span><a href="/"><span>big-capacity fountains built for dogs</span></a><span> and pick the 4L DoggySpout™ Wireless Fountain for most dogs, or the 7L for a large breed or a two-pet home.</span></p>
+<p dir="ltr"><span><img loading="lazy" decoding="async" src="/cdn/shop/files/Luna_PDP_image_4.png" alt="Dogs at the PuppySpout wireless fountain" width="601" height="601" style="display: block; margin-left: auto; margin-right: auto;"></span></p>
+<h3 dir="ltr"><span>Dogs Recovering From Spinal Surgery Often Get Silent UTIs</span></h3>
+<p dir="ltr"><span>A slipped disc bad enough to need back surgery can leave a dog's bladder unable to empty fully for weeks while the spinal cord recovers. Urine left behind after each pee sits where the flushing never reaches, and bacteria in it have time to multiply.</span></p>
+<p dir="ltr"><span>UTIs are common in the first weeks after the operation, and many of them are silent. A dog that can't feel a full bladder may not strain or ask to go out. We'd suggest asking your vet whether the urine should be checked during recovery, even if your dog seems fine.</span></p>
+<h3 dir="ltr"><span>Long-Term Steroids Can Lower the Bladder's Guard</span></h3>
+<p dir="ltr"><span>Months of steroid tablets, whether for itchy skin or another long-running problem, make a UTI more likely. That's probably because the drug turns down the immune defenses that clear bacteria from the bladder.</span></p>
+<p dir="ltr"><span>It also calms inflammation, so an infected bladder may not sting. That's why a urine check on a dog taking long-term steroids for skin disease can find a UTI even though the dog seemed perfectly well.</span></p>
+<p dir="ltr"><span>Ask your vet how often a dog on long-term steroids should have its urine checked.</span></p>
+<p dir="ltr"><span>Never stop the tablets suddenly, because that can make a dog seriously ill, and any change to the dose goes through your vet.</span></p>
+<h3 dir="ltr"><span>Dogs and People Can Share the Bacteria but Rarely the Infection</span></h3>
+<p dir="ltr"><span>Dogs and the people they live with can pick up some of the same kinds of E. coli.</span></p>
+<p dir="ltr"><span>A UTI also doesn't spread the way a cough does. Another dog or a person would need those bacteria to get past their own bladder defenses, and a healthy bladder usually stops them. There's no need to keep a dog with a UTI away from your family or your other dogs. Washing your hands after you clean up an accident is plenty.</span></p>
+<h2 id="sec-the-signs-of-a-uti-and-how-a-vet-confirms-one-3" dir="ltr"><span>The Signs of a UTI and How a Vet Confirms One</span></h2>
+<p dir="ltr"><span>What usually sends a dog to the vet is needing to urinate far more often than normal while passing only a little each time. You may also notice:</span></p>
+<ul>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Straining or taking a long time to finish.</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Accidents indoors from a dog that's been house-trained for years.</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Licking around the genitals.</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Urine that looks bloody (pink or red on snow or a pale floor) or smells stronger than usual.</span></p>
+</li>
+</ul>
+<p><img loading="lazy" decoding="async" src="/cdn/shop/files/Dog_UTI_signs.png" alt="" width="558" height="409" style="display: block; margin-left: auto; margin-right: auto;"></p>
+<p><meta charset="utf-8"></p>
+<p dir="ltr"><span>Straining with only drops coming out can't wait, so get to a vet straight away. In male dogs especially, a stone can lodge in the urethra and stop urine leaving altogether.</span></p>
+<p dir="ltr"><span>Urinary signs plus vomiting, a skipped meal or unusual tiredness call for a same-day vet visit, because the infection may have spread up to the kidneys.</span></p>
+<p dir="ltr"><span>Whatever the signs, a vet confirms a UTI by growing the bacteria from a urine sample in a lab. The best sample comes straight from the bladder through a fine needle, so no bacteria from the skin get in and spoil the result. The lab also tests which antibiotics kill what grows.</span></p>
+<h3 dir="ltr"><span>Diabetes and Cushing's Disease Can Hide a UTI</span></h3>
+<p dir="ltr"><span>In a dog that already drinks and pees a lot because of diabetes or Cushing's disease, an infection on top changes so little at home that you could easily miss it.</span></p>
+<p dir="ltr"><span>A urinalysis can look normal in these dogs too, because their urine is often dilute. If your dog's thirst, accidents or urine change at all, tell your vet so they can decide whether a culture is worth doing.</span></p>
+<h3 dir="ltr"><span>Home Dipsticks Cannot Confirm a UTI in Dogs</span></h3>
+<p dir="ltr"><span>We'd skip the urine strips sold for pets. Their pads for white blood cells and nitrites were made for human urine. They misread a dog's, so a clean result can miss an infection and a positive one can be wrong.</span></p>
+<p dir="ltr"><span>Your vet's test is more reliable: a urinalysis looks at the urine under a microscope, which shows blood cells, crystals and bacteria.</span></p>
+<p dir="ltr"><span>If your vet asks you to bring urine in, ask how they want it caught. A clean pot slid under your dog mid-stream is far more useful than a puddle scooped off the floor.</span></p>
+<h3 dir="ltr"><span>A Simple First UTI Is Usually Treated With a 3 to 5 Day Course</span></h3>
+<p dir="ltr"><span>A simple UTI, in vet terms, is a first or one-off infection in a dog that's otherwise healthy. For those, three to five days of tablets is the usual course. Short courses have been compared with longer ones in only a few dogs, so vets watch how each dog responds. Tell yours if signs linger after the last tablet.</span></p>
+<p dir="ltr"><span>Because first-choice drugs still kill most of the E. coli behind dog UTIs, your vet will often start them before the culture result is back. Whichever drug your vet picks, give every dose to the end, even once your dog seems better.</span></p>
+<h3 dir="ltr"><span>Hidden Stones and Hormonal Disease Bring Infections Back</span></h3>
+<p dir="ltr"><span>Recurrent UTIs often trace back to bladder stones, which give bacteria a hiding place the drugs can't reach. Diabetes and Cushing's disease are two more usual suspects, as both leave the body slower to fight off infection.</span></p>
+<p dir="ltr"><span>In a </span><a href="https://europepmc.org/article/MED/14529127"><span>review of 100 dogs</span></a><span> with repeat UTIs at a US veterinary teaching hospital, three in four of those given antibiotics alone, with the underlying problem left in place, were infection-free for less than eight weeks. That makes a second UTI the time to look for the cause before another round of tablets.</span></p>
+<p dir="ltr"><span>An X-ray or ultrasound shows stones, and blood tests check for diabetes or Cushing's disease.</span></p>
+<h3 dir="ltr"><span>Repeat UTIs in a Puppy Can Mean a Urinary Birth Defect</span></h3>
+<p dir="ltr"><span>Some puppies are born with a urinary tract that formed differently. One of the most common is an ectopic ureter, where the tube from a kidney ends past the bladder and urine often dribbles out. That keeps the skin wet and lets bacteria in.</span></p>
+<p dir="ltr"><span>The leaking is easy to mistake for slow house-training. If your puppy has had more than one UTI or never stays dry, ask your vet about a scan before more tablets.</span></p>
+<h2 id="sec-why-female-dogs-get-more-utis-than-males-4" dir="ltr"><span>Why Female Dogs Get More UTIs Than Males</span></h2>
+<p><span><img loading="lazy" decoding="async" src="/cdn/shop/files/ds-7l-big-dog-drinking.png" alt="Golden retriever drinking from the DoggySpout 7L fountain" width="499" height="499" style="display: block; margin-left: auto; margin-right: auto;"></span></p>
+<p dir="ltr"><span>Bacteria at the tip of a male's urethra have a long climb, through his penis and past the prostate. In a female the opening sits just below her tail at the start of a short, wide tube, so her bladder is a much easier target.</span></p>
+<p dir="ltr"><span>Some female dogs also have a fold of skin over the vulva that stays damp. Keeping the fur there trimmed and clean helps it dry, and if UTIs keep returning, ask your vet to check the shape of the vulva.</span></p>
+<h3 dir="ltr"><span>Spayed Females Are the Most Likely to Have Bacteria in Their Urine</span></h3>
+<p dir="ltr"><span>If your female is spayed, we'd treat any new dribbling, licking or extra squatting as a reason to ask your vet for a urine culture that week.</span></p>
+<p dir="ltr"><span>Spaying can weaken the muscle that keeps the urethra closed, and a female that leaks a little urine gives bacteria an easier path in.</span></p>
+<p dir="ltr"><span>On urine cultures, </span><a href="https://researchonline.jcu.edu.au/57442/1/57442_Thornton_et_al-2018.pdf"><span>vets at Massey University</span></a><span> report that spayed females are about two and a half times as likely as neutered males to grow bacteria, and older spayed females the most likely of all. So the older your spayed female, the lower the bar for that culture.</span></p>
+<p dir="ltr"><span>Even so, spaying protects a female from a serious womb infection called pyometra, so this is no reason to put it off.</span></p>
+<h3 dir="ltr"><span>The Prostate Gives Male Dogs a Hiding Place for Bacteria</span></h3>
+<p dir="ltr"><span>In an intact male, an infection can outlast the tablets. The prostate wraps around the tube just below the bladder. Bacteria that slip into it sit where many antibiotics struggle to reach.</span></p>
+<p dir="ltr"><span>When the prostate is involved, treatment can run for weeks, with a recheck at the end to make sure it has gone.</span></p>
+<p dir="ltr"><span>If an intact male keeps getting UTIs, your vet may talk to you about neutering, which can make a prostate infection easier to cure and less likely to return.</span></p>
+<p> </p>
+
+      </div>
+
+
+
+    </div><aside class="ks-a__sidebar" aria-label="Article resources">
+
+        <div class="ks-a__sidebar-inner"><nav class="ks-a__toc" id="ksTocDesktop" aria-labelledby="ksTocTitle">
+
+              <p class="ks-a__toc-title" id="ksTocTitle">On this page</p>
+
+              <ol><li><a href="#sec-how-bacteria-get-into-a-dogs-bladder-1">How Bacteria Get Into a Dog's Bladder</a></li><li><a href="#sec-why-a-healthy-bladder-usually-flushes-bacteria-out-2">Why a Healthy Bladder Usually Flushes Bacteria Out</a></li><li><a href="#sec-the-signs-of-a-uti-and-how-a-vet-confirms-one-3">The Signs of a UTI and How a Vet Confirms One</a></li><li><a href="#sec-why-female-dogs-get-more-utis-than-males-4">Why Female Dogs Get More UTIs Than Males</a></li></ol>
+
+            </nav></div>
+
+      </aside></div>
+
+
+
+  <aside class="ks-a__authorbox" id="ksAuthor" aria-labelledby="ksAuthorName">
+
+    <div class="ks-a__ab-media">
+
+      <img src="/cdn/shop/files/Doggy_Spout_Logo_3_-_SEO.webp" alt="DoggySpout logo" width="240" height="67" loading="lazy" decoding="async">
+
+    </div>
+
+    <div class="ks-a__ab-body">
+
+      <p class="ks-a__ab-kicker">About the author</p>
+
+      <h2 class="ks-a__ab-name" id="ksAuthorName">DoggySpout Team</h2>
+
+      <div class="ks-a__ab-bio"><p>We're a team of dog owners, and we write from first-hand experience of caring for dogs every day. We research every guide using veterinary and scientific sources, and we work with our veterinary partner on the health topics we cover, so our advice is grounded in evidence as well as experience.</p></div><a class="ks-a__ab-link" href="/pages/about">Read our story</a>
+
+    </div>
+
+  </aside>
+
+</article><script type="application/ld+json">
+
+{
+
+  "@context": "https://schema.org",
+
+  "@type": "BlogPosting",
+
+  "headline": "How a Dog Gets a UTI and Why the Bacteria Stay",
+
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https:\/\/www.doggyspout.com\/blogs\/news\/how-does-a-dog-get-a-uti" },
+
+  "inLanguage": "en",
+
+  "description": "How bacteria reach a dog's bladder, why a healthy bladder usually flushes them out, and what lets a UTI take hold or keep coming back.",
+
+  "image": [ "\/cdn\/shop\/articles\/vet-board-v2-hero-ds.jpg" ],
+
+  "datePublished": "2026-12-08T09:51:08-06:00",
+
+  "dateModified": "2026-12-08T09:51:09-06:00",
+
+  "isPartOf": { "@type": "Blog", "@id": "https:\/\/www.doggyspout.com\/blogs\/news", "name": "News" },
+
+  "author": {
+
+    "@type": "Organization",
+
+    "name": "DoggySpout Team",
+
+    "url": "https:\/\/www.doggyspout.com\/pages\/about",
+
+    "description": "We're a team of dog owners, and we write from first-hand experience of caring for dogs every day. We research every guide using veterinary and scientific sources, and we work with our veterinary partner on the health topics we cover, so our advice is grounded in evidence as well as experience.",
+
+    "logo": "\/cdn\/shop\/files\/Doggy_Spout_Logo_3_-_SEO.webp",
+
+    "knowsAbout": ["Dog hydration","Dog water fountains","Dog care","Dog nutrition","Dog health and wellbeing"],
+
+    "parentOrganization": { "@id": "https:\/\/www.doggyspout.com\/#organization" }
+
+  },
+
+  "publisher": {
+
+  "@type": "Organization",
+
+  "@id": "https:\/\/www.doggyspout.com\/#organization",
+
+  "name": "DoggySpout",
+
+  "url": "https:\/\/www.doggyspout.com",
+
+  "logo": { "@type": "ImageObject", "url": "\/cdn\/shop\/files\/Doggy_Spout_Logo_3_-_SEO.webp" },
+
+  "sameAs": []
+
+}
+
+}
+
+</script><script>
+
+(function(){
+
+  var nav = document.getElementById('ksTocDesktop');
+
+  if(!nav || !('IntersectionObserver' in window)) return;
+
+  var links = nav.querySelectorAll('a'), map = {}, heads = [];
+
+  links.forEach(function(a){
+
+    var id = decodeURIComponent(a.getAttribute('href').slice(1)), h = document.getElementById(id);
+
+    if(h){ map[id] = a; heads.push(h); }
+
+  });
+
+  var io = new IntersectionObserver(function(entries){
+
+    entries.forEach(function(e){
+
+      if(e.isIntersecting && map[e.target.id]){
+
+        links.forEach(function(a){ a.classList.remove('is-active'); });
+
+        map[e.target.id].classList.add('is-active');
+
+      }
+
+    });
+
+  }, {rootMargin:'-88px 0px -70% 0px', threshold:0});
+
+  heads.forEach(function(h){ io.observe(h); });
+
+})();
+
+</script>
+
+</section>

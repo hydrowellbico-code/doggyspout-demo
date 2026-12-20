@@ -1,0 +1,498 @@
+<section id="shopify-section-template--29796995891483__main" class="shopify-section ks-article-section"><style>
+
+  .ks-article{--ks-accent:#dd9933;--ks-ink:#1c1d1d;--ks-muted:#6b6b66;--ks-line:#e8e8e1;--ks-soft:#faf9f6;--ks-max:760px;--ks-side:308px;
+
+    max-width:1140px;margin:0 auto;padding:24px 20px 64px;color:var(--ks-ink);
+
+    font-family:'Poppins',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;}
+
+  .ks-article *{box-sizing:border-box;}
+
+  .ks-a__breadcrumb ol{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0 0 18px;padding:0;font-size:13px;color:var(--ks-muted);}
+
+  .ks-a__breadcrumb li+li::before{content:'›';margin-right:6px;color:var(--ks-line);}
+
+  .ks-a__breadcrumb a{color:var(--ks-muted);text-decoration:none;}
+
+  .ks-a__breadcrumb a:hover{color:var(--ks-accent);}
+
+  .ks-a__breadcrumb [aria-current]{color:var(--ks-ink);}
+
+  .ks-a__header{max-width:var(--ks-max);}
+
+  .ks-a__eyebrow{margin:0 0 10px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ks-accent);}
+
+  .ks-a__title{margin:0 0 22px;font-size:clamp(28px,4.4vw,46px);line-height:1.12;font-weight:700;letter-spacing:-.01em;}
+
+  .ks-a__meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0;padding:14px 0;border-top:1px solid var(--ks-line);border-bottom:1px solid var(--ks-line);font-size:13px;color:var(--ks-muted);}
+
+  .ks-a__meta>span{white-space:nowrap;}
+
+  .ks-a__dot{color:var(--ks-line);margin-right:8px;}
+
+  .ks-a__grid{display:grid;grid-template-columns:minmax(0,1fr) var(--ks-side);gap:56px;margin-top:34px;}
+
+  .ks-a__grid--single{grid-template-columns:minmax(0,1fr);}
+
+  .ks-a__main{min-width:0;max-width:var(--ks-max);}
+
+  .ks-a__hero{margin:0 0 30px;border-radius:16px;overflow:hidden;}
+
+  .ks-a__hero img{width:100%;height:auto;display:block;}
+
+  .ks-a__body{font-size:17px;line-height:1.72;color:#232323;}
+
+  .ks-a__body h2{scroll-margin-top:96px;font-size:26px;line-height:1.2;font-weight:700;margin:2.2em 0 .6em;letter-spacing:-.01em;}
+
+  .ks-a__body h3{scroll-margin-top:96px;font-size:20px;font-weight:600;margin:1.6em 0 .5em;color:var(--ks-accent);}
+
+  .ks-a__body p{margin:0 0 1.15em;}
+
+  .ks-a__body a{color:var(--ks-accent);text-underline-offset:2px;}
+
+  .ks-a__body img{max-width:100%;height:auto;border-radius:12px;margin:1.4em 0;}
+
+  .ks-a__body ul,.ks-a__body ol{margin:0 0 1.2em;padding-left:1.3em;}
+
+  .ks-a__body li{margin:.4em 0;}
+
+  .ks-a__body blockquote{margin:1.6em 0;padding:4px 0 4px 20px;border-left:3px solid var(--ks-accent);font-size:19px;font-style:italic;color:#333;}
+
+  .ks-a__toc-mobile{margin:0 0 26px;border:1px solid var(--ks-line);border-radius:12px;background:var(--ks-soft);}
+
+  .ks-a__toc-mobile summary{cursor:pointer;padding:13px 16px;font-weight:600;font-size:14px;list-style:none;}
+
+  .ks-a__toc-mobile summary::-webkit-details-marker{display:none;}
+
+  .ks-a__toc-mobile summary::after{content:'+';float:right;color:var(--ks-accent);font-weight:700;}
+
+  .ks-a__toc-mobile[open] summary::after{content:'–';}
+
+  .ks-a__toc-mobile ol{margin:0;padding:0 16px 14px 32px;font-size:14px;}
+
+  .ks-a__toc-mobile a{color:var(--ks-muted);text-decoration:none;}
+
+  .ks-a__sidebar-inner{position:sticky;top:96px;display:flex;flex-direction:column;gap:22px;}
+
+  .ks-a__toc{border-left:2px solid var(--ks-line);padding-left:16px;}
+
+  .ks-a__toc-title{margin:0 0 10px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ks-muted);}
+
+  .ks-a__toc ol{list-style:none;margin:0;padding:0;font-size:13.5px;line-height:1.35;}
+
+  .ks-a__toc li{margin:0 0 9px;}
+
+  .ks-a__toc a{color:var(--ks-muted);text-decoration:none;display:block;transition:color .15s;}
+
+  .ks-a__toc a:hover{color:var(--ks-ink);}
+
+  .ks-a__toc a.is-active{color:var(--ks-accent);font-weight:600;}
+
+  .ks-a__cta{border:1px solid var(--ks-line);border-radius:14px;padding:18px 16px;text-align:center;background:var(--ks-soft);}
+
+  .ks-a__cta img{width:104px;height:104px;object-fit:contain;margin:0 auto 8px;display:block;}
+
+  .ks-a__cta-title{margin:0 0 4px;font-weight:700;font-size:15px;}
+
+  .ks-a__cta-text{margin:0 0 12px;font-size:13px;color:var(--ks-muted);line-height:1.4;}
+
+  .ks-a__cta-btn{display:block;background:var(--ks-accent);color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:11px 16px;border-radius:999px;}
+
+  .ks-a__cta-btn:hover{filter:brightness(.95);}
+
+  .ks-a__byline{color:var(--ks-ink);font-weight:600;text-decoration:none;}
+
+  .ks-a__byline:hover{color:var(--ks-accent);}
+
+  .ks-a__authorbox{display:flex;gap:28px;align-items:center;margin:56px 0 0;padding:28px;border:1px solid var(--ks-line);border-radius:18px;background:var(--ks-soft);scroll-margin-top:96px;}
+
+  .ks-a__ab-media{flex:0 0 220px;display:grid;place-items:center;align-self:stretch;padding:24px 20px;background:#fff;border:1px solid var(--ks-line);border-radius:14px;}
+
+  .ks-a__ab-media img{width:100%;max-width:180px;height:auto;display:block;}
+
+  .ks-a__ab-kicker{margin:0 0 6px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ks-accent);}
+
+  .ks-a__ab-name{margin:0 0 10px;font-size:20px;font-weight:700;}
+
+  .ks-a__ab-bio{font-size:14.5px;line-height:1.6;color:#333;}
+
+  .ks-a__ab-bio p{margin:0 0 10px;}
+
+  .ks-a__ab-bio a{color:var(--ks-accent);}
+
+  .ks-a__ab-facts{list-style:none;margin:4px 0 16px;padding:0;display:flex;flex-wrap:wrap;gap:8px;}
+
+  .ks-a__ab-facts li{font-size:12.5px;font-weight:600;color:var(--ks-ink);background:#fff;border:1px solid var(--ks-line);border-radius:999px;padding:5px 12px;}
+
+  .ks-a__ab-facts li::before{content:'';display:inline-block;width:6px;height:6px;margin-right:7px;border-radius:50%;background:var(--ks-accent);vertical-align:middle;}
+
+  .ks-a__ab-link{display:inline-block;margin-top:4px;font-size:13.5px;font-weight:600;color:var(--ks-ink);text-decoration:none;border-bottom:2px solid var(--ks-accent);}
+
+  .ks-a__ab-link:hover{color:var(--ks-accent);}
+
+  @media (max-width:989px){
+
+    .ks-a__grid{grid-template-columns:1fr;gap:0;}
+
+    .ks-a__sidebar{display:none;}
+
+    .ks-a__body{font-size:16px;}
+
+    .ks-a__meta{row-gap:4px;}
+
+    .ks-a__meta>span:first-child{flex-basis:100%;}
+
+    .ks-a__meta>span:nth-child(2) .ks-a__dot{display:none;}
+
+    .ks-a__authorbox{flex-direction:column;align-items:stretch;gap:18px;padding:22px;}
+
+    .ks-a__ab-media{flex:none;}
+
+  }
+
+  @media (min-width:990px){ .ks-a__toc-mobile{display:none;} }
+
+</style>
+
+
+
+<article class="ks-article">
+
+
+
+  <nav class="ks-a__breadcrumb" aria-label="Breadcrumb">
+
+    <ol>
+
+      <li><a href="/">Home</a></li>
+
+      <li><a href="/blogs/news">News</a></li>
+
+      <li aria-current="page">Stainless Steel vs Ceramic Dog Bowls for Water and Food</li>
+
+    </ol>
+
+  </nav>
+
+
+
+  <header class="ks-a__header"><p class="ks-a__eyebrow">News</p><h1 class="ks-a__title">Stainless Steel vs Ceramic Dog Bowls for Water and Food</h1>
+
+    <p class="ks-a__meta">
+
+      <span>By <a class="ks-a__byline" href="#ksAuthor">DoggySpout Team</a></span><span><span class="ks-a__dot" aria-hidden="true">·</span>Published <time datetime="2026-12-08">8 Dec 2026</time></span><span><span class="ks-a__dot" aria-hidden="true">·</span>6 min read</span>
+
+    </p>
+
+  </header>
+
+
+
+  <div class="ks-a__grid">
+
+
+
+    <div class="ks-a__main"><figure class="ks-a__hero">
+
+          <img src="/cdn/shop/articles/ds-check2-plastic-vs-steel.jpg"
+
+               srcset="/cdn/shop/articles/ds-check2-plastic-vs-steel.jpg 700w, /cdn/shop/articles/ds-check2-plastic-vs-steel.jpg 1100w, /cdn/shop/articles/ds-check2-plastic-vs-steel.jpg 1400w"
+
+               sizes="(min-width: 990px) 760px, 100vw"
+
+               alt="Stainless Steel vs Ceramic Dog Bowls for Water and Food"
+
+               width="1400" height="1415" fetchpriority="high">
+
+        </figure><details class="ks-a__toc-mobile">
+
+          <summary>On this page</summary>
+
+          <nav aria-label="On this page (mobile)"><ol><li><a href="#sec-steel-is-the-better-water-bowl-and-either-works-for-food-1">Steel Is the Better Water Bowl and Either Works for Food</a></li><li><a href="#sec-the-water-bowl-we-recommend-is-a-steel-fountain-2">The Water Bowl We Recommend Is a Steel Fountain</a></li><li><a href="#sec-stainless-steel-survives-drops-but-can-slide-and-clang-3">Stainless Steel Survives Drops but Can Slide and Clang</a></li><li><a href="#sec-ceramic-stays-put-but-a-single-chip-means-a-new-bowl-4">Ceramic Stays Put but a Single Chip Means a New Bowl</a></li><li><a href="#sec-how-you-wash-a-bowl-matters-more-than-what-it-is-made-of-5">How You Wash a Bowl Matters More Than What It Is Made Of</a></li><li><a href="#sec-check-the-label-for-304-steel-or-a-lab-tested-glaze-6">Check the Label for 304 Steel or a Lab Tested Glaze</a></li></ol></nav>
+
+        </details><div class="ks-a__body rte" id="ksArticleBody">
+
+        <p><meta charset="utf-8"></p>
+<p dir="ltr"><span>You're after a water bowl and a food bowl you can trust for your dog. Stainless steel and ceramic dog bowls each bring their own worry: lead in a pretty ceramic glaze, or slime building up on steel.</span></p>
+<p dir="ltr"><span>Slime scrubs off smooth steel, but a ceramic glaze can chip or craze with age, leaving damage a sponge can't reach. A food bowl sits empty and dry most of the day, while a water bowl stays wet around the clock, so that's the one we'd make steel.</span></p>
+<p dir="ltr"><span>We made <a href="https://www.kittyspout.com/">fountains for cats as KittySpout</a> before building our first one for dogs, and its bowl is steel because steel doesn't chip and it’s dishwasher safe. By the end you'll have a pick for each bowl and know what a safe listing must state.</span></p>
+<h2 id="sec-steel-is-the-better-water-bowl-and-either-works-for-food-1" dir="ltr"><span>Steel Is the Better Water Bowl and Either Works for Food</span></h2>
+<p dir="ltr"><span>Put your dog's water in a stainless steel bowl, and serve food in either steel or a heavy ceramic bowl whose glaze is plain and undamaged.</span></p>
+<!-- KittySpout branded table: Stainless steel vs Ceramic -->
+<style>
+  .ks-tbl-scroll {
+    font-family: 'Poppins', 'Helvetica Neue', Arial, sans-serif;
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    border-radius: 14px;
+    border: 1px solid #ece3d2;
+    box-shadow: 0 6px 24px rgba(221, 153, 51, 0.12);
+    margin: 24px 0;
+    background: #ffffff;
+  }
+  .ks-tbl {
+    border-collapse: separate;
+    border-spacing: 0;
+    width: 100%;
+    min-width: 640px;
+  }
+  .ks-tbl thead th {
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 15px;
+    text-align: left;
+    padding: 16px 22px;
+    vertical-align: top;
+    line-height: 1.35;
+  }
+  .ks-tbl thead th.ks-spec-head { background: #c9b89a; color: #4a3a1d; width: 26%; }
+  .ks-tbl thead th.ks-brand-head { background: #dd9933; width: 37%; }
+  .ks-tbl thead th.ks-rival-head { background: #9b9387; width: 37%; }
+  .ks-tbl tbody td {
+    padding: 15px 22px;
+    font-size: 14px;
+    color: #3f3a32;
+    border-bottom: 1px solid #f1ece1;
+    vertical-align: top;
+    line-height: 1.5;
+  }
+  .ks-tbl tbody td.ks-spec { font-weight: 600; color: #6b5733; }
+  .ks-tbl tbody td.ks-brand-cell { font-weight: 500; color: #4a3a1d; }
+  .ks-tbl tbody tr:nth-child(odd) td { background: #ffffff; }
+  .ks-tbl tbody tr:nth-child(even) td { background: #fdf7ec; }
+  .ks-tbl tbody tr:hover td { background: #f7ecd5; transition: background .18s ease; }
+  .ks-tbl tbody tr:last-child td { border-bottom: none; }
+  @media (max-width: 600px) {
+    .ks-tbl thead th, .ks-tbl tbody td { padding: 12px 16px; font-size: 13px; }
+  }
+</style>
+<div class="ks-tbl-scroll">
+<table class="ks-tbl">
+<thead>
+<tr>
+<th class="ks-spec-head"></th>
+<th class="ks-brand-head">Stainless steel</th>
+<th class="ks-rival-head">Ceramic</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="ks-spec">When it's dropped</td>
+<td class="ks-brand-cell">Dents at worst</td>
+<td>Chips or breaks on a hard floor</td>
+</tr>
+<tr>
+<td class="ks-spec">Weight</td>
+<td class="ks-brand-cell">Light, so it can slide unless it has a rubber base</td>
+<td>Heavy and hard to push around</td>
+</tr>
+<tr>
+<td class="ks-spec">Noise</td>
+<td class="ks-brand-cell">Kibble and collar tags can ring on thin steel</td>
+<td>Quiet</td>
+</tr>
+<tr>
+<td class="ks-spec">Washing</td>
+<td class="ks-brand-cell">Dishwasher-safe and fine with a firm non-scratch scrubber</td>
+<td>Usually dishwasher-safe, but no wash can fix a damaged glaze</td>
+</tr>
+<tr>
+<td class="ks-spec">What to check before buying</td>
+<td class="ks-brand-cell">304 or 18/8 printed on the listing</td>
+<td>A named lab test for lead and cadmium</td>
+</tr>
+<tr>
+<td class="ks-spec">Best job</td>
+<td class="ks-brand-cell">Water, and food too</td>
+<td>Food for flippers and warmed meals</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><meta charset="utf-8"></p>
+<h3 dir="ltr"><span>A Water Bowl Stays Down All Day So It Should Not Chip</span></h3>
+<p dir="ltr"><span>A water bowl needs a scrub every day, because a surface that's never dry grows slime fastest. If yours is ceramic, use that scrub to feel around the inside with a fingertip, since grime settles in a chip first. If you find one, swap the bowl for steel.</span></p>
+<h3 dir="ltr"><span>Heavy Ceramic Suits Bowl Flippers and Warmed Meals</span></h3>
+<p dir="ltr"><span>If your dog noses the bowl across the kitchen or flips it with a paw, a heavy ceramic bowl stays where you put it. That weight is the main reason we'd choose ceramic for food, as long as its listing names a lab test for lead.</span></p>
+<p dir="ltr"><span>Ceramic also suits a dog whose meals you warm through. A ceramic bowl labeled microwave-safe can go in to take the chill off, which steel never can, and its thick sides hold the warmth a little longer for a slow eater. Stir the food and test it with a fingertip before it goes down, because microwaves leave hot spots.</span></p>
+<h3 dir="ltr"><span>Scratched Plastic Holds Bacteria and Ranks Third</span></h3>
+<p dir="ltr"><span>Chewing and scrubbing leave fine scratches in plastic, where bacteria settle in and build the slimy film you can feel on an old bowl. Run a fingernail around the inside, and if it catches on scratches, the bowl is harder to get clean.</span></p>
+<p dir="ltr"><span>Advice published by </span><a href="https://todaysveterinarynurse.com/nutrition/counseling-clients-on-food-bowl-selection-whats-the-dish/"><span>Today's Veterinary Nurse</span></a><span> also warns that a gnawed plastic bowl can end up with sharp edges or loose pieces a dog might swallow.</span></p>
+<p dir="ltr"><span>Plastic is fine for a supervised day trip, but at home we'd swap it for steel or ceramic because a chewer can break it.</span></p>
+<h2 id="sec-the-water-bowl-we-recommend-is-a-steel-fountain-2" dir="ltr"><span>The Water Bowl We Recommend Is a Steel Fountain</span></h2>
+<p><span><img loading="lazy" decoding="async" src="/cdn/shop/files/7_9ca0c0b2-c09c-4727-a55f-315b481f0552.jpg" alt="The DoggySpout Filter Kit - fountain in use 3" width="502" height="502" style="display: block; margin-left: auto; margin-right: auto;"></span></p>
+<p dir="ltr"><span>For a water bowl that won't chip, our pick is the DoggySpout™ Wireless Fountain, because its 304 stainless steel bowl shrugs off knocks and goes in the dishwasher.</span></p>
+<p dir="ltr"><span>You recharge the battery now and then, which is what lets it sit wherever your dog likes to drink with no cord. You also swap the filter every two weeks, and a filter subscription can ship those to you so nobody has to remember.</span></p>
+<p dir="ltr"><span>If your dog is slow to warm to running water, the 365-day money-back guarantee gives you a full year to see how it goes. Shop our </span><a href="/"><span>steel fountains that keep a dog's water moving</span></a><span>, in 4L for most dogs or 7L for bigger breeds or a home with more than one.</span></p>
+<h2 id="sec-stainless-steel-survives-drops-but-can-slide-and-clang-3" dir="ltr"><span>Stainless Steel Survives Drops but Can Slide and Clang</span></h2>
+<p dir="ltr"><span>If you go with steel, avoid the cheap thin bowls. A thin bowl weighs so little that an eager eater can shove it across a hard floor or tip it once it's nearly empty. Kibble and collar tags also ring off thin steel, loud enough to put a nervous dog off its food.</span></p>
+<p dir="ltr"><span>A heavier steel bowl has thicker walls that ring less, and a non-slip rubber or silicone base grips the floor. A base that flares out wider than the rim is also harder to tip than a tall, narrow one. Check the listing says the rubber base comes off, because food can get trapped under one that stays on.</span><b></b></p>
+<h2 id="sec-ceramic-stays-put-but-a-single-chip-means-a-new-bowl-4" dir="ltr"><span>Ceramic Stays Put but a Single Chip Means a New Bowl</span></h2>
+<p dir="ltr"><span>Replace a ceramic bowl as soon as its glaze chips, whatever it holds, because no wash can seal the bare clay underneath again.</span></p>
+<h3 dir="ltr"><span>A Decorated Rim Can Release More Lead Than Plain Glaze</span></h3>
+<p dir="ltr"><span>Lead in ceramic glaze is a real risk for dogs as well as people. Among the sources of lead poisoning in animals, the </span><a href="https://www.msdvetmanual.com/toxicology/lead-poisoning/lead-poisoning-in-animals"><span>MSD Veterinary Manual</span></a><span> lists glazed pottery used as pet food and water bowls. Dogs are one of the species it names as most often affected.</span></p>
+<p dir="ltr"><span>Colored designs painted around the outer rim usually sit on top of the glaze, and they can release more lead and cadmium than the plain glaze inside. That rim is exactly where your dog's mouth goes.</span></p>
+<p dir="ltr"><span>For food, choose a bowl with a plain glaze and no painted band. Washing can't make a leaded glaze safe, so if you have doubts about a bowl, replace it.</span></p>
+<p dir="ltr"><span>If your dog has been eating from an old painted bowl and is vomiting or off food, call your vet and mention the bowl.</span></p>
+<h3 dir="ltr"><span>Fine Crack Lines in the Glaze Mean the Bowl Should Go</span></h3>
+<p dir="ltr"><span>Crazing is the web of hairline cracks that spreads through a glaze as a bowl ages, and it's the earliest sign that a ceramic bowl needs replacing. It often shows up before a bowl ever chips, and it means the glaze is no longer one sealed surface. Bacteria can settle into those lines where a brush can't reach, and a broken glaze can expose your dog to whatever is in it.</span></p>
+<p dir="ltr"><span>To check, tilt the empty, dry bowl under a bright light and look across the inside. Crazing shows as fine spider-web lines, and food stains make them easier to spot.</span></p>
+<h2 id="sec-how-you-wash-a-bowl-matters-more-than-what-it-is-made-of-5" dir="ltr"><span>How You Wash a Bowl Matters More Than What It Is Made Of</span></h2>
+<p dir="ltr"><span>A steel bowl rinsed under cold running water can end up dirtier than a ceramic one that goes through a hot dishwasher cycle every evening.</span></p>
+<p dir="ltr"><span>Both materials come clean the same way: soap and hot water after every meal, as the </span><a href="https://www.fda.gov/animal-veterinary/animal-health-literacy/tips-safe-handling-pet-food-and-treats"><span>FDA's advice</span></a><span> on pet food handling puts it. Steel and an intact glaze are both smooth, so once heat loosens the greasy film, it wipes away.</span></p>
+<p dir="ltr"><span>Steel goes in the dishwasher without a second thought, and a hot cycle beats a sink wash because it runs hotter than your hands can stand. Check that a ceramic bowl's listing says dishwasher-safe, since some painted or handmade glazes aren't.</span></p>
+<p dir="ltr"><span>Use a non-scratch scrubber on steel and a soft sponge on ceramic, because steel wool or an abrasive pad scratches both. A scratched surface holds grime the way old plastic does.</span></p>
+<p><img loading="lazy" decoding="async" src="/cdn/shop/files/Dog_bowl_cleaning_diagram.png" alt=""></p>
+<p><meta charset="utf-8"></p>
+<h2 id="sec-check-the-label-for-304-steel-or-a-lab-tested-glaze-6" dir="ltr"><span>Check the Label for 304 Steel or a Lab Tested Glaze</span></h2>
+<h3 dir="ltr"><span>A Magnet Cannot Tell You a Steel Bowl's Grade</span></h3>
+<p dir="ltr"><span>Grade 304 and a cheaper manganese-based steel that looks identical are both non-magnetic. A 304 bowl that's been pressed into shape can even pull on a magnet a little.</span></p>
+<p dir="ltr"><span>Grade matters because </span><a href="https://www.assda.asn.au/blog/262-200-series-stainless-steels-high-manganese-crmn"><span>the cheaper manganese steel resists corrosion less well</span></a><span>, so it can pit and rust where the better grade holds up.</span></p>
+<p dir="ltr"><span>Read the listing for the grade. A good one names it as 304 or 18/8, which are the same food grade steel. A printed grade is still the seller's word, so pick a seller who states it plainly over one who only says stainless steel.</span></p>
+<p dir="ltr"><span><img loading="lazy" decoding="async" src="/cdn/shop/files/F10-2-5L-jc-11.jpg" alt="The PuppySpout wireless fountain, 2.5L" width="501" height="501" style="display: block; margin-left: auto; margin-right: auto;"></span></p>
+<h3 dir="ltr"><span>Look for a Named Lab Test for Lead on a Ceramic Bowl</span></h3>
+<p dir="ltr"><span>On a ceramic bowl, look for a listing that names the independent lab that tested it for extractable lead and cadmium and says the bowl met US federal limits. If it doesn't say how often batches are tested, ask the seller, because one passing test says nothing certain about the batch your bowl came from.</span></p>
+<p dir="ltr"><span>A lead-free sticker on its own isn't proof, and a home lead swab isn't much better. Swab kits often miss lead, especially when a leaded glaze sits under a clear top coat.</span></p>
+<p dir="ltr"><span>A piece sold as decorative should carry a permanent Not for Food Use mark on its base, and that bowl stays on the shelf.</span></p>
+<p dir="ltr"><span>Antique and handmade pottery carry the most risk, because their glazes may never have been tested for lead. We'd keep those bowls for display.</span></p>
+
+      </div>
+
+
+
+    </div><aside class="ks-a__sidebar" aria-label="Article resources">
+
+        <div class="ks-a__sidebar-inner"><nav class="ks-a__toc" id="ksTocDesktop" aria-labelledby="ksTocTitle">
+
+              <p class="ks-a__toc-title" id="ksTocTitle">On this page</p>
+
+              <ol><li><a href="#sec-steel-is-the-better-water-bowl-and-either-works-for-food-1">Steel Is the Better Water Bowl and Either Works for Food</a></li><li><a href="#sec-the-water-bowl-we-recommend-is-a-steel-fountain-2">The Water Bowl We Recommend Is a Steel Fountain</a></li><li><a href="#sec-stainless-steel-survives-drops-but-can-slide-and-clang-3">Stainless Steel Survives Drops but Can Slide and Clang</a></li><li><a href="#sec-ceramic-stays-put-but-a-single-chip-means-a-new-bowl-4">Ceramic Stays Put but a Single Chip Means a New Bowl</a></li><li><a href="#sec-how-you-wash-a-bowl-matters-more-than-what-it-is-made-of-5">How You Wash a Bowl Matters More Than What It Is Made Of</a></li><li><a href="#sec-check-the-label-for-304-steel-or-a-lab-tested-glaze-6">Check the Label for 304 Steel or a Lab Tested Glaze</a></li></ol>
+
+            </nav></div>
+
+      </aside></div>
+
+
+
+  <aside class="ks-a__authorbox" id="ksAuthor" aria-labelledby="ksAuthorName">
+
+    <div class="ks-a__ab-media">
+
+      <img src="/cdn/shop/files/Doggy_Spout_Logo_3_-_SEO.webp" alt="DoggySpout logo" width="240" height="67" loading="lazy" decoding="async">
+
+    </div>
+
+    <div class="ks-a__ab-body">
+
+      <p class="ks-a__ab-kicker">About the author</p>
+
+      <h2 class="ks-a__ab-name" id="ksAuthorName">DoggySpout Team</h2>
+
+      <div class="ks-a__ab-bio"><p>We're a team of dog owners, and we write from first-hand experience of caring for dogs every day. We research every guide using veterinary and scientific sources, and we work with our veterinary partner on the health topics we cover, so our advice is grounded in evidence as well as experience.</p></div><a class="ks-a__ab-link" href="/pages/about">Read our story</a>
+
+    </div>
+
+  </aside>
+
+</article><script type="application/ld+json">
+
+{
+
+  "@context": "https://schema.org",
+
+  "@type": "BlogPosting",
+
+  "headline": "Stainless Steel vs Ceramic Dog Bowls for Water and Food",
+
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https:\/\/www.doggyspout.com\/blogs\/news\/stainless-steel-vs-ceramic-dog-bowls" },
+
+  "inLanguage": "en",
+
+  "description": "Stainless steel makes the better dog water bowl, and either works for food. See which suits your dog, what to check on the label and how to keep it clean.",
+
+  "image": [ "\/cdn\/shop\/articles\/ds-check2-plastic-vs-steel.jpg" ],
+
+  "datePublished": "2026-12-08T10:56:55-06:00",
+
+  "dateModified": "2026-12-08T10:56:55-06:00",
+
+  "isPartOf": { "@type": "Blog", "@id": "https:\/\/www.doggyspout.com\/blogs\/news", "name": "News" },
+
+  "author": {
+
+    "@type": "Organization",
+
+    "name": "DoggySpout Team",
+
+    "url": "https:\/\/www.doggyspout.com\/pages\/about",
+
+    "description": "We're a team of dog owners, and we write from first-hand experience of caring for dogs every day. We research every guide using veterinary and scientific sources, and we work with our veterinary partner on the health topics we cover, so our advice is grounded in evidence as well as experience.",
+
+    "logo": "\/cdn\/shop\/files\/Doggy_Spout_Logo_3_-_SEO.webp",
+
+    "knowsAbout": ["Dog hydration","Dog water fountains","Dog care","Dog nutrition","Dog health and wellbeing"],
+
+    "parentOrganization": { "@id": "https:\/\/www.doggyspout.com\/#organization" }
+
+  },
+
+  "publisher": {
+
+  "@type": "Organization",
+
+  "@id": "https:\/\/www.doggyspout.com\/#organization",
+
+  "name": "DoggySpout",
+
+  "url": "https:\/\/www.doggyspout.com",
+
+  "logo": { "@type": "ImageObject", "url": "\/cdn\/shop\/files\/Doggy_Spout_Logo_3_-_SEO.webp" },
+
+  "sameAs": []
+
+}
+
+}
+
+</script><script>
+
+(function(){
+
+  var nav = document.getElementById('ksTocDesktop');
+
+  if(!nav || !('IntersectionObserver' in window)) return;
+
+  var links = nav.querySelectorAll('a'), map = {}, heads = [];
+
+  links.forEach(function(a){
+
+    var id = decodeURIComponent(a.getAttribute('href').slice(1)), h = document.getElementById(id);
+
+    if(h){ map[id] = a; heads.push(h); }
+
+  });
+
+  var io = new IntersectionObserver(function(entries){
+
+    entries.forEach(function(e){
+
+      if(e.isIntersecting && map[e.target.id]){
+
+        links.forEach(function(a){ a.classList.remove('is-active'); });
+
+        map[e.target.id].classList.add('is-active');
+
+      }
+
+    });
+
+  }, {rootMargin:'-88px 0px -70% 0px', threshold:0});
+
+  heads.forEach(function(h){ io.observe(h); });
+
+})();
+
+</script>
+
+</section>

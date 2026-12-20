@@ -1,0 +1,1122 @@
+<div id="shopify-section-template--29248949387547__cw_data_feature_X9cq8d" class="shopify-section"><style>
+
+  #shopify-section-template--29248949387547__cw_data_feature_X9cq8d .data-feature {
+
+    --df-bg-color: #fdf8f0;
+
+    --df-text-color: #1a1a1a;
+
+    --df-highlight-color: #d98e26;
+
+    --df-circle-empty-color: #B3B0AB;
+
+
+
+    background-color: var(--df-bg-color);
+
+    font-family: var(--font-body-family, sans-serif);
+
+    overflow: hidden;
+
+  }
+
+
+
+  #shopify-section-template--29248949387547__cw_data_feature_X9cq8d
+
+  .data-feature__container {
+
+    display: flex;
+
+    flex-direction: column;
+
+    margin: 0 auto;
+
+    min-height: 600px;
+
+    position: relative;
+
+    padding-bottom: 40px;
+
+    /* Espaço extra no fundo */
+
+  }
+
+
+
+  @media (min-width: 990px) {
+
+    #shopify-section-template--29248949387547__cw_data_feature_X9cq8d .data-feature__container {
+
+      /* Lógica Nova: Background Image no Desktop */
+
+      background: linear-gradient(270deg, #FFF 39%, rgba(255, 255, 255, 0.00) 50%)
+
+      , url('/cdn/shop/files/puppyspout-2-2l-data-feature-wide.png') lightgray -370.842px -376.579px/124.863% 136.944% no-repeat;
+
+      background-size: cover;
+
+      background-position: center;
+
+      background-repeat: no-repeat;
+
+
+
+      /* ALTERAÇÃO: Flex-wrap permite que o título ocupe 100% da linha superior */
+
+      display: flex;
+
+      flex-direction: row;
+
+      flex-wrap: wrap;
+
+      justify-content: flex-end;
+
+      /* Mantém o conteúdo à direita */
+
+      align-content: center;
+
+      /* Centraliza o bloco verticalmente */
+
+      padding-bottom: 0;
+
+    }
+
+  }
+
+
+
+  /* --- COLUMN: Image (Agora visível apenas no Mobile) --- */
+
+  #shopify-section-template--29248949387547__cw_data_feature_X9cq8d .data-feature__image-wrapper {
+
+    position: relative;
+
+    width: 100%;
+
+    height: auto;
+
+    line-height: 0;
+
+    order: 3;
+
+    /* Garante que fique no final no mobile */
+
+  }
+
+
+
+  @media (min-width: 990px) {
+
+    #shopify-section-template--29248949387547__cw_data_feature_X9cq8d .data-feature__image-wrapper {
+
+      display: none;
+
+    }
+
+  }
+
+
+
+  #shopify-section-template--29248949387547__cw_data_feature_X9cq8d
+
+  .data-feature__image {
+
+    width: 100%;
+
+    height: auto;
+
+    object-fit: cover;
+
+    display: block;
+
+  }
+
+
+
+  /* --- COLUMN: Content --- */
+
+  #shopify-section-template--29248949387547__cw_data_feature_X9cq8d .data-feature__content {
+
+    padding: 22px 20px;
+
+    /* Reduzi padding top pois o título saiu */
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    max-width: 600px;
+
+    margin: 0 auto;
+
+    order: 2;
+
+    /* Conteúdo no meio no mobile */
+
+  }
+
+
+
+  @media (min-width: 990px) {
+
+    #shopify-section-template--29248949387547__cw_data_feature_X9cq8d .data-feature__content {
+
+      padding: 48px 80px 60px;
+
+      margin: 0;
+
+      max-width: none;
+
+      align-items: flex-start;
+
+      width: 50%;
+
+      /* Ocupa metade da direita */
+
+    }
+
+  }
+
+
+
+  /* Headings - AGORA FORA DO CONTENT WRAPPER */
+
+  #shopify-section-template--29248949387547__cw_data_feature_X9cq8d .data-feature__heading {
+
+    color: #000;
+
+    text-align: center;
+
+    font-family: Poppins;
+
+    font-size: 42px;
+
+    font-style: normal;
+
+    font-weight: 700;
+
+    line-height: 54px;
+
+    text-transform: capitalize;
+
+    width: 100%;
+
+    margin-bottom: 12px;
+
+
+
+    /* Adicionado padding/margin para compensar a saída do wrapper */
+
+    padding: 0 20px;
+
+    margin-top: 60px;
+
+    order: 1;
+
+    /* Primeiro no mobile */
+
+    position: relative;
+
+    z-index: 2;
+
+  }
+
+
+
+  #shopify-section-template--29248949387547__cw_data_feature_X9cq8d
+
+  .data-feature__subheading {
+
+    color: #000;
+
+    text-align: center;
+
+    font-family: Poppins;
+
+    font-size: 16px;
+
+    font-style: normal;
+
+    font-weight: 400;
+
+    line-height: 26px;
+
+    width: 100%;
+
+
+
+    /* Adicionado padding */
+
+    padding: 0 20px;
+
+    margin: 0;
+
+    order: 1;
+
+    position: relative;
+
+    z-index: 2;
+
+  }
+
+
+
+  /* Stats List Container */
+
+  #shopify-section-template--29248949387547__cw_data_feature_X9cq8d .data-feature__stats-list {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 60px;
+
+    width: 100%;
+
+    margin-bottom: 46px;
+
+  }
+
+
+
+  /* --- BLOCK: Percentage Circle Chart --- */
+
+  .data-feature__circle-block {
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 24px;
+
+    text-align: left;
+
+  }
+
+
+
+  /* The CSS Donut Chart */
+
+  .data-feature__chart {
+
+    position: relative;
+
+    width: 150px;
+
+    height: 150px;
+
+    border-radius: 50%;
+
+    background: conic-gradient(var(--df-highlight-color) calc(var(--percent) * 1%), var(--df-circle-empty-color) 0);
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    flex-shrink: 0;
+
+  }
+
+
+
+  /* Inner circle to create donut hole */
+
+  .data-feature__chart::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 120px;
+
+    height: 120px;
+
+    background-color: #fff;
+
+    border-radius: 50%;
+
+  }
+
+
+
+  /* The number inside the circle */
+
+  .data-feature__chart-value {
+
+    position: relative;
+
+    z-index: 1;
+
+    color: #000;
+
+    text-align: center;
+
+    font-family: Poppins;
+
+    font-size: 39.083px;
+
+    font-style: normal;
+
+    font-weight: 700;
+
+    line-height: 46.599px;
+
+    /* 119.231% */
+
+    text-transform: capitalize;
+
+  }
+
+
+
+  /* Details next to circle */
+
+  .data-feature__circle-details {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 12px;
+
+  }
+
+
+
+  .data-feature__circle-title {
+
+    color: #D19C48;
+
+    font-family: Poppins;
+
+    font-size: 48px;
+
+    line-height: 48px;
+
+    font-style: normal;
+
+    font-weight: 700;
+
+    letter-spacing: 0.291px;
+
+  }
+
+
+
+  .data-feature__description {
+
+    font-family: Poppins;
+
+    font-size: 20px;
+
+    line-height: 32px;
+
+    font-style: normal;
+
+    font-weight: 400;
+
+    color: var(--df-text-color);
+
+    max-width: 325px;
+
+  }
+
+
+
+  /* --- BLOCK TYPE 2: Text Only Stat (Centered) --- */
+
+  .data-feature__text-block {
+
+    text-align: center;
+
+    margin-top: 20px;
+
+  }
+
+
+
+  .data-feature__text-highlight {
+
+    font-size: 2rem;
+
+    font-weight: 800;
+
+    color: var(--df-highlight-color);
+
+    margin-bottom: 8px;
+
+    line-height: 1;
+
+  }
+
+
+
+  /* --- Common Elements --- */
+
+  .data-feature__badge {
+
+    display: inline-block;
+
+    padding: 6px 16px;
+
+    border-radius: 17px;
+
+    background: #DCDCDC;
+
+    color: #000;
+
+    text-align: center;
+
+    font-family: Poppins;
+
+    font-size: 10px;
+
+    font-style: normal;
+
+    font-weight: 400;
+
+    line-height: 16px;
+
+    letter-spacing: 0.4px;
+
+
+
+  }
+
+
+
+  .data-feature__cta-wrapper {
+
+    width: 100%;
+
+    display: flex;
+
+  }
+
+
+
+
+
+  @media screen and (max-width: 786px) {
+
+
+
+    #shopify-section-template--29248949387547__cw_data_feature_X9cq8d .data-feature__container {
+
+      background: #EEEDEE;
+
+      padding-bottom: 0;
+
+    }
+
+
+
+    #shopify-section-template--29248949387547__cw_data_feature_X9cq8d
+
+    .data-feature__content {
+
+      background-color: #EEEDEE;
+
+      padding-top: 28px;
+
+    }
+
+
+
+
+
+    #shopify-section-template--29248949387547__cw_data_feature_X9cq8d
+
+    .data-feature__heading {
+
+      font-size: 32px;
+
+      line-height: 32px;
+
+      margin-top: 32px;
+
+      margin-bottom: 24px;
+
+    }
+
+
+
+    #shopify-section-template--29248949387547__cw_data_feature_X9cq8d
+
+    .data-feature__subheading {
+
+      font-size: 14px;
+
+      line-height: 22px;
+
+      mar
+
+    }
+
+
+
+    #shopify-section-template--29248949387547__cw_data_feature_X9cq8d
+
+    .data-feature__chart {
+
+      width: 113px;
+
+      height: 113px;
+
+    }
+
+
+
+    #shopify-section-template--29248949387547__cw_data_feature_X9cq8d
+
+    .data-feature__chart::before {
+
+      width: 90px;
+
+      height: 90px;
+
+      background-color: #EEEDEE;
+
+    }
+
+
+
+
+
+    #shopify-section-template--29248949387547__cw_data_feature_X9cq8d
+
+    .data-feature__circle-title {
+
+      font-size: 32px;
+
+      line-height: 32px;
+
+      letter-spacing: normal;
+
+    }
+
+
+
+    #shopify-section-template--29248949387547__cw_data_feature_X9cq8d
+
+    .data-feature__description {
+
+      font-size: 16px;
+
+      line-height: 26px;
+
+    }
+
+
+
+    #shopify-section-template--29248949387547__cw_data_feature_X9cq8d
+
+    .data-feature__chart-value {
+
+      font-size: 29.56px;
+
+      line-height: 35.245px;
+
+      /* 119.231% */
+
+    }
+
+  }
+
+</style>
+
+
+
+<div class="data-feature">
+
+  <div class="data-feature__container">
+
+
+
+    
+
+    
+
+      <h2 class="data-feature__heading">Science Doesn’t Lie</h2>
+
+    
+
+
+
+    
+
+      <p class="data-feature__subheading">Hydration has a huge impact on your dog's health.</p>
+
+    
+
+
+
+    <div class="data-feature__content">
+
+      <div class="data-feature__stats-list">
+
+        
+
+          
+
+              <div class="data-feature__circle-block" >
+
+                <div class="data-feature__chart" style="--percent: 96;">
+
+                  <span class="data-feature__chart-value">96%</span>
+
+                </div>
+
+                <div class="data-feature__circle-details">
+
+                  
+
+                    <div class="data-feature__circle-title">of Dogs</div>
+
+                  
+
+                  <div class="data-feature__description">
+
+                    Drink more water using the DoggySpout Fountain
+
+                  </div>
+
+                  
+
+                    <div>
+
+                      <span class="data-feature__badge">*based on customer feedback</span>
+
+                    </div>
+
+                  
+
+                </div>
+
+              </div>
+
+
+
+            
+
+        
+
+          
+
+              <div class="data-feature__circle-block" >
+
+                <div class="data-feature__chart" style="--percent: 60;">
+
+                  <span class="data-feature__chart-value">60%</span>
+
+                </div>
+
+                <div class="data-feature__circle-details">
+
+                  
+
+                    <div class="data-feature__circle-title">of Dogs</div>
+
+                  
+
+                  <div class="data-feature__description">
+
+                    Face higher urinary health risks when daily water intake stays low
+
+                  </div>
+
+                  
+
+                </div>
+
+              </div>
+
+
+
+            
+
+        
+
+          
+
+              <div class="data-feature__circle-block" >
+
+                <div class="data-feature__chart" style="--percent: 33;">
+
+                  <span class="data-feature__chart-value">33%</span>
+
+                </div>
+
+                <div class="data-feature__circle-details">
+
+                  
+
+                    <div class="data-feature__circle-title">1 in 3 Dogs</div>
+
+                  
+
+                  <div class="data-feature__description">
+
+                    Suffer from kidney diseases that are caused by poor hydration
+
+                  </div>
+
+                  
+
+                </div>
+
+              </div>
+
+
+
+            
+
+        
+
+      </div>
+
+
+
+      <div class="data-feature__cta-wrapper">
+
+        
+
+
+
+<style>
+
+  .cta-review-wrapper {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 20px;
+
+    width: 100%;
+
+    margin-left: 30px;
+
+    max-width: 460px;
+
+  }
+
+
+
+  .cta-review-wrapper__btn {
+
+    display: inline-flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    background-color: #D98E26;
+
+    /* Gold color */
+
+    color: #000;
+
+    text-align: center;
+
+
+
+    /* Estilos copiados do Main Product */
+
+    font-family: Poppins
+
+    , sans-serif;
+
+    font-size: 18px;
+
+    font-weight: 700;
+
+    line-height: normal;
+
+    letter-spacing: 1.5px;
+
+    text-transform: uppercase;
+
+    text-decoration: none;
+
+
+
+    border-radius: 50px;
+
+    border: 1px solid transparent;
+
+
+
+    padding: 14px 40px;
+
+    width: 100%;
+
+    max-width: 460px;
+
+    cursor: pointer;
+
+  }
+
+
+
+  .cta-review-wrapper__btn:disabled {
+
+    opacity: 0.7;
+
+    cursor: not-allowed;
+
+  }
+
+
+
+  .cta-review-wrapper__review img {
+
+    transform: scale(1.2);
+
+    mix-blend-mode: multiply;
+
+    display: block;
+
+    margin: -15px 0 0 60px;
+
+  }
+
+
+
+  @media screen and (max-width: 768px) {
+
+    .cta-review-wrapper {
+
+      margin-left: 0;
+
+      align-items: center;
+
+    }
+
+    .cta-review-wrapper__review img {
+
+      margin: -15px 0 0 30px;
+
+    }
+
+  }
+
+  .cta-review-wrapper__btn {
+
+    font-size: 16px;
+
+    padding: 14px 0;
+
+    letter-spacing: normal;
+
+  }
+
+}
+
+</style>
+
+
+
+<div class="cta-review-wrapper"><button
+
+      type="button"
+
+      class="cta-review-wrapper__btn js-external-submit"
+
+      data-original-text="Try DoggySpout™ Risk-Free Today">
+
+      Try DoggySpout™ Risk-Free Today
+
+    </button><div class="cta-review-wrapper__review">
+
+    <div class="tp-reviews-bar tpb-dynamic-left-24-20-0-4" data-tp-style="dynamic"><div
+        class="trustpilot-widget"
+        data-locale="en-US"
+        data-template-id="5419b6ffb0d04a076446a9af"
+        data-businessunit-id="612696f3a34a67001d2748e7"
+        data-style-height="24px"
+        data-style-width="420px"
+        data-theme="light"
+        data-text-color="#191919"
+      >
+        <a href="https://www.trustpilot.com/review/kittyspout.com?utm_medium=trustbox&utm_source=MicroCombo" target="_blank" rel="noopener noreferrer">Trustpilot</a>
+      </div>
+      <script>
+        /* Load the TrustBox bootstrap once per page, then init any widgets rendered after load */
+        (function () {
+          function initAll() {
+            if (!window.Trustpilot) return;
+            document.querySelectorAll('.tp-reviews-bar .trustpilot-widget').forEach(function (el) {
+              if (!el.dataset.tpLoaded) {
+                el.dataset.tpLoaded = '1';
+                window.Trustpilot.loadFromElement(el, true);
+              }
+            });
+          }
+          if (window.__tpBootstrapRequested) { initAll(); return; }
+          window.__tpBootstrapRequested = true;
+          var s = document.createElement('script');
+          s.src = '/tp/bootstrap.js';
+          s.async = true;
+          s.onload = initAll;
+          document.head.appendChild(s );
+        })();
+      </script></div>
+
+<style>
+  .tp-reviews-bar.tpb-dynamic-left-24-20-0-4 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: flex-start !important;
+    text-align: left !important; margin-left: 0 !important; margin-right: auto !important; width: 100%;
+    margin-top: 0px;
+    margin-bottom: 4px;
+    /* Crop-proofing: never let a parent clip or shrink the widget */
+    overflow: visible !important;
+    flex-shrink: 0;
+  }
+  
+  /* Sections often center everything on mobile (text-align:center or
+     justify-content:center on .review-row / column wrappers ). Force the
+     bar's direct parent back to left so mobile matches desktop. */
+  .review-row:has(.tp-reviews-bar.tpb-dynamic-left-24-20-0-4),
+  div:has(> .tp-reviews-bar.tpb-dynamic-left-24-20-0-4) {
+    text-align: left !important;
+    justify-content: flex-start !important;
+    align-items: flex-start !important;
+    overflow: visible !important;
+  }
+  
+  /* Snug mode: sections wrap this snippet in their own spacer divs
+     (e.g. the hero's .review-row has margin-bottom:15px). Collapse those
+     so the "Space below" slider is the ONLY gap between the bar and the
+     headline — same tight look in every section. */
+  .review-row:has(> .tp-reviews-bar.tpb-dynamic-left-24-20-0-4),
+  .review-row:has(.tp-reviews-bar.tpb-dynamic-left-24-20-0-4) {
+    margin-bottom: 0 !important;
+    margin-top: 0 !important;
+  }
+  .tp-reviews-bar.tpb-dynamic-left-24-20-0-4 .trustpilot-widget {
+    width: 420px;
+    max-width: 100%;
+    height: 24px;
+    flex-shrink: 0;
+  }
+  .tp-reviews-bar.tpb-dynamic-left-24-20-0-4 .trustpilot-widget iframe {
+    /* The TrustBox sets its own inline size; guard against theme CSS
+       that squeezes iframes (e.g. iframe { max-width:100% } on a
+       narrower parent would crop/center the widget content) */
+    min-width: 100%;
+  }
+  .tp-reviews-bar.tpb-dynamic-left-24-20-0-4 .tp-static-link {
+    display: inline-flex;
+    align-items: center;
+  }
+  .tp-reviews-bar.tpb-dynamic-left-24-20-0-4 .tp-static-img {
+    display: block;
+    height: 24px;
+    width: auto;
+    max-width: none;
+    mix-blend-mode: multiply;
+  }
+  .tp-reviews-bar.tpb-dynamic-left-24-20-0-4 .tp-gold-stars { display: flex; }
+  .tp-reviews-bar.tpb-dynamic-left-24-20-0-4 .tp-gold-stars svg {
+    width: 16px;
+    height: 16px;
+    fill: #f5a623;
+  }
+  .tp-reviews-bar.tpb-dynamic-left-24-20-0-4 .tp-gold-text p {
+    margin: 0;
+    font-size: 16px;
+    line-height: normal;
+    font-family: inherit;
+  }
+  @media screen and (max-width: 768px) {
+    .tp-reviews-bar.tpb-dynamic-left-24-20-0-4 .tp-static-img {
+      height: 20px;
+    }
+    /* MOBILE FIX — keep the full desktop widget (stars + "4,562 reviews
+       on Trustpilot") and scale it down proportionally, anchored LEFT.
+       Shrinking the iframe width instead (old behavior) makes the widget
+       drop the review count and center itself. */
+    .tp-reviews-bar.tpb-dynamic-left-24-20-0-4 .trustpilot-widget {
+      width: 420px;
+      max-width: none;
+      height: 24px;
+      transform: scale(calc(20 / 24));
+      transform-origin: left center;
+      /* remove the layout gap left behind by the scale-down */
+      margin-right: calc(-420px * (1 - (20 / 24)));
+      margin-top: calc(-24px * (1 - (20 / 24)) / 2);
+      margin-bottom: calc(-24px * (1 - (20 / 24)) / 2);
+    }
+    
+  }
+</style>
+
+
+  </div>
+
+</div>
+
+
+
+<script>
+
+  (function() {
+
+    if (window.ctaScriptLoaded) return;
+
+    window.ctaScriptLoaded = true;
+
+
+
+    document.body.addEventListener('click', function(e) {
+
+      if (!e.target.classList.contains('js-external-submit')) return;
+
+      e.preventDefault();
+
+      window.location.href = '/products/doggyspout-v1';
+
+    });
+
+  })();
+
+</script>
+
+      </div>
+
+    </div>
+
+
+
+    
+
+    <div class="data-feature__image-wrapper">
+
+      
+
+        <img src="/cdn/shop/files/puppyspout-2-2l-data-feature-mobile.png" alt="PuppySpout 2.2L" srcset="/cdn/shop/files/puppyspout-2-2l-data-feature-mobile.png 352w, /cdn/shop/files/puppyspout-2-2l-data-feature-mobile.png 832w, /cdn/shop/files/puppyspout-2-2l-data-feature-mobile.png 1000w" width="1000" height="1000" loading="lazy" class="data-feature__image">
+
+      
+
+    </div>
+
+
+
+  </div>
+
+</div>
+
+
+
+</div>

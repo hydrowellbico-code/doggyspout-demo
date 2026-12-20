@@ -1,0 +1,863 @@
+<div id="shopify-section-template--29119131451675__offer" class="shopify-section"><link href="/cdn/shop/t/17/assets/doggyspout-listicle.css" rel="stylesheet" type="text/css" media="all" />
+<section class="ds-landing ds-offer ds-offer--reference">
+
+  <style>
+
+    /* ---------- outer + panel ---------- */
+
+    #shopify-section-template--29119131451675__offer .ds-offer--reference{
+
+      padding: 70px 0;
+
+      background: #fff7ef;
+
+    }
+
+    #shopify-section-template--29119131451675__offer .ds-wrap{
+
+      width: min(1040px, calc(100% - 36px));
+
+    }
+
+    #shopify-section-template--29119131451675__offer .ds-offer-panel{
+
+      position: relative;
+
+      display: grid;
+
+      grid-template-columns: 1fr;
+
+      row-gap: 0px;
+
+      padding: 38px 20px 24px;
+
+      border-radius: 0px;
+
+      background: #ffffff;
+
+      color: #1d262a;
+
+    }
+
+
+
+    /* ---------- sale ribbon ---------- */
+
+    #shopify-section-template--29119131451675__offer .ds-offer-ribbon{
+
+      position: absolute;
+
+      top: -21px;
+
+      left: 50%;
+
+      z-index: 2;
+
+      min-width: 0;
+
+      width: calc(100% - 38px);
+
+      padding: 9px 12px;
+
+      border-radius: 2px;
+
+      background: #e7a329;
+
+      color: #ffffff;
+
+      font-size: 12px;
+
+      font-weight: 800;
+
+      line-height: 1.25;
+
+      text-align: center;
+
+      text-transform: uppercase;
+
+      transform: translateX(-50%);
+
+      box-shadow: 0 5px 8px rgba(0,0,0,.18);
+
+    }
+
+
+
+    /* ---------- product image ---------- */
+
+    #shopify-section-template--29119131451675__offer .ds-offer-product{
+
+      position: relative;
+
+      display: block;
+
+      align-items: center;
+
+      justify-content: center;
+
+      
+
+      /* Pedestal off: no box, no padding, no background. The image itself
+
+         defines the block, so it fills the full column width and the badge
+
+         sits on the image rather than floating in empty panel space. */
+
+      min-height: 0;
+
+      padding: 0;
+
+      background: transparent;
+
+      
+
+      border-radius: 10px;
+
+      overflow: hidden;
+
+    }
+
+    #shopify-section-template--29119131451675__offer .ds-offer-product > img{
+
+      display: block;
+
+      width: 100%;
+
+      
+
+      height: auto;
+
+      max-height: none;
+
+      object-fit: contain;
+
+      
+
+      border-radius: 10px;
+
+    }
+
+
+
+    /* ---------- "LIMITED TIME" badge ---------- */
+
+    #shopify-section-template--29119131451675__offer .ds-offer-product__badge{
+
+      position: absolute;
+
+      top: 15px;
+
+      left: 15px;
+
+      z-index: 1;
+
+      padding: 8px 11px;
+
+      border-radius: 0px;
+
+      background: #ffffff;
+
+      color: #dd9933;
+
+      font-size: 11px;
+
+      font-weight: 800;
+
+      line-height: 1;
+
+      letter-spacing: .02em;
+
+      text-transform: uppercase;
+
+    }
+
+
+
+    /* ---------- rating row ---------- */
+
+    #shopify-section-template--29119131451675__offer .ds-offer-content{
+
+      max-width: none;
+
+    }
+
+    
+
+    
+
+    /* Wrapped in .ds-offer-tp because the shared snippet ships
+
+       `div:has(> .tp-reviews-bar){text-align:left !important}` — un-wrapped that
+
+       would land on .ds-offer-content and force the whole column left. */
+
+    #shopify-section-template--29119131451675__offer .ds-offer-tp{
+
+      margin-top: 13px;
+
+      margin-bottom: 0px;
+
+      overflow: visible;
+
+    }
+
+    #shopify-section-template--29119131451675__offer .ds-offer-tp .tp-reviews-bar{
+
+      /* the snippet sets this !important, so beat it on ID specificity */
+
+      justify-content: flex-start !important;
+
+      margin: 0 !important;
+
+    }
+
+    #shopify-section-template--29119131451675__offer .ds-offer-tp .trustpilot-widget{
+
+      transform: scale(calc(14 / 24));
+
+      transform-origin: left center;
+
+      /* collapse the gap the scale leaves behind, or reserve room when scaling up */
+
+      margin-right: calc(-420px * (1 - (14 / 24)));
+
+      margin-top: calc(-24px * (1 - (14 / 24)) / 2);
+
+      margin-bottom: calc(-24px * (1 - (14 / 24)) / 2);
+
+    }
+
+    
+
+
+
+    /* ---------- title + price ---------- */
+
+    #shopify-section-template--29119131451675__offer .ds-offer-content h2{
+
+      margin: 13px 0 0;
+
+      color: #1d262a;
+
+      font-size: 26px;
+
+      font-weight: 700;
+
+      line-height: 1.17;
+
+      letter-spacing: -.035em;
+
+    }
+
+    #shopify-section-template--29119131451675__offer .ds-offer-price{
+
+      display: flex;
+
+      align-items: baseline;
+
+      gap: 13px;
+
+      margin-top: 20px;
+
+    }
+
+    #shopify-section-template--29119131451675__offer .ds-offer-price s{
+
+      color: #6e6e6e;
+
+      font-size: 15px;
+
+    }
+
+    #shopify-section-template--29119131451675__offer .ds-offer-price strong{
+
+      color: #e7a329;
+
+      font-size: 25px;
+
+      line-height: 1;
+
+    }
+
+
+
+    /* ---------- feature list ---------- */
+
+    #shopify-section-template--29119131451675__offer .ds-offer-features{
+
+      display: grid;
+
+      gap: 13px;
+
+      margin: 21px 0 0;
+
+      padding: 0;
+
+      list-style: none;
+
+    }
+
+    #shopify-section-template--29119131451675__offer .ds-offer-features li{
+
+      display: flex;
+
+      align-items: flex-start;
+
+      gap: 12px;
+
+      color: #1d262a;
+
+      font-size: 14px;
+
+      line-height: 1.35;
+
+    }
+
+    #shopify-section-template--29119131451675__offer .ds-offer-features li span{
+
+      display: grid;
+
+      flex: 0 0 auto;
+
+      place-items: center;
+
+      width: 22px;
+
+      height: 22px;
+
+      border-radius: 20px;
+
+      background: #e7a329;
+
+      color: #ffffff;
+
+      font-size: 13px;
+
+      font-weight: 800;
+
+    }
+
+
+
+    /* ---------- button ---------- */
+
+    #shopify-section-template--29119131451675__offer .ds-offer-button{
+
+      display: flex;
+
+      align-items: center;
+
+      justify-content: center;
+
+      width: 100%;
+
+      min-height: 49px;
+
+      margin-top: 27px;
+
+      padding: 12px 22px;
+
+      border: 2px solid #e7a329;
+
+      border-radius: 40px;
+
+      background: #e7a329;
+
+      color: #ffffff;
+
+      font-family: Poppins, Arial, sans-serif;
+
+      font-size: 13px;
+
+      font-weight: 800;
+
+      line-height: 1.2;
+
+      letter-spacing: 0.0em;
+
+      text-align: center;
+
+      text-decoration: none;
+
+      text-transform: uppercase;
+
+      cursor: pointer;
+
+    }
+
+    #shopify-section-template--29119131451675__offer .ds-offer-button:hover{
+
+      filter: brightness(.97);
+
+      transform: none;
+
+    }
+
+
+
+    /* ---------- guarantees under the button ---------- */
+
+    #shopify-section-template--29119131451675__offer .ds-offer-guarantees{
+
+      display: grid;
+
+      grid-template-columns: repeat(1, minmax(0, 1fr));
+
+      gap: 9px;
+
+      margin: 20px 0 0;
+
+      padding-top: 17px;
+
+      list-style: none;
+
+      border-top: 1px solid #d9d9d9;
+
+    }
+
+    #shopify-section-template--29119131451675__offer .ds-offer-guarantees li{
+
+      display: flex;
+
+      align-items: flex-start;
+
+      gap: 12px;
+
+      color: #1d262a;
+
+      font-size: 12px;
+
+      line-height: 1.35;
+
+    }
+
+    #shopify-section-template--29119131451675__offer .ds-offer-guarantees li span{
+
+      width: auto;
+
+      height: auto;
+
+      flex: 0 0 auto;
+
+      background: transparent;
+
+      color: #e7a329;
+
+      font-size: 19px;
+
+      font-weight: 800;
+
+    }
+
+
+
+    /* ================= DESKTOP ================= */
+
+    @media screen and (min-width: 750px){
+
+      #shopify-section-template--29119131451675__offer .ds-offer--reference{
+
+        padding: 98px 0;
+
+      }
+
+      #shopify-section-template--29119131451675__offer .ds-wrap{
+
+        width: min(1040px, calc(100% - 48px));
+
+      }
+
+      #shopify-section-template--29119131451675__offer .ds-offer-panel{
+
+        display: grid;
+
+        /* minmax(0, Npx) lets the media column shrink on tablets instead of
+
+           needing a third breakpoint */
+
+        grid-template-columns: minmax(0, 388px) minmax(0, 1fr);
+
+        gap: 56px;
+
+        align-items: center;
+
+        padding: 58px;
+
+      }
+
+      #shopify-section-template--29119131451675__offer .ds-offer-ribbon{
+
+        top: -25px;
+
+        width: auto;
+
+        min-width: 380px;
+
+        padding: 11px 22px;
+
+        font-size: 16px;
+
+      }
+
+      
+
+      
+
+      #shopify-section-template--29119131451675__offer .ds-offer-tp .trustpilot-widget{
+
+        transform: scale(calc(18 / 24));
+
+        margin-right: calc(-420px * (1 - (18 / 24)));
+
+        margin-top: calc(-24px * (1 - (18 / 24)) / 2);
+
+        margin-bottom: calc(-24px * (1 - (18 / 24)) / 2);
+
+      }
+
+      
+
+      
+
+      #shopify-section-template--29119131451675__offer .ds-offer-content h2{
+
+        font-size: 31px;
+
+      }
+
+      #shopify-section-template--29119131451675__offer .ds-offer-price strong{
+
+        font-size: 25px;
+
+      }
+
+      #shopify-section-template--29119131451675__offer .ds-offer-features{
+
+        margin-top: 26px;
+
+      }
+
+      #shopify-section-template--29119131451675__offer .ds-offer-features li{
+
+        font-size: 15px;
+
+      }
+
+      #shopify-section-template--29119131451675__offer .ds-offer-button{
+
+        font-size: 14px;
+
+      }
+
+      #shopify-section-template--29119131451675__offer .ds-offer-guarantees{
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        gap: 13px 24px;
+
+      }
+
+      #shopify-section-template--29119131451675__offer .ds-offer-guarantees li{
+
+        font-size: 13px;
+
+      }
+
+    }
+
+  </style>
+
+
+
+  <div class="ds-wrap">
+
+    <div class="ds-offer-panel">
+
+      
+
+        <div class="ds-offer-ribbon">🎄HAPPY HOWLIDAYS SALE — 50% OFF + 5 FREE GIFTS</div>
+
+      
+
+
+
+      <div class="ds-offer-product">
+
+        
+
+        
+
+          <img src="/cdn/shop/files/listicle_images_22.png" alt="Get 50% OFF + 4 FREE Gifts Today!" srcset="/cdn/shop/files/listicle_images_22.png 320w, /cdn/shop/files/listicle_images_22.png 500w, /cdn/shop/files/listicle_images_22.png 700w, /cdn/shop/files/listicle_images_22.png 900w, /cdn/shop/files/listicle_images_22.png 1200w" width="1200" height="1200" loading="lazy">
+
+        
+
+      </div>
+
+
+
+      <div class="ds-offer-content">
+
+        
+
+            <div class="ds-offer-tp">
+
+              <div class="tp-reviews-bar tpb-dynamic-left-24-24-0-0" data-tp-style="dynamic"><div
+        class="trustpilot-widget"
+        data-locale="en-US"
+        data-template-id="5419b6ffb0d04a076446a9af"
+        data-businessunit-id="612696f3a34a67001d2748e7"
+        data-style-height="24px"
+        data-style-width="420px"
+        data-theme="light"
+        data-text-color="#191919"
+      >
+        <a href="https://www.trustpilot.com/review/kittyspout.com?utm_medium=trustbox&utm_source=MicroCombo" target="_blank" rel="noopener noreferrer">Trustpilot</a>
+      </div>
+      <script>
+        /* Load the TrustBox bootstrap once per page, then init any widgets rendered after load */
+        (function () {
+          function initAll() {
+            if (!window.Trustpilot) return;
+            document.querySelectorAll('.tp-reviews-bar .trustpilot-widget').forEach(function (el) {
+              if (!el.dataset.tpLoaded) {
+                el.dataset.tpLoaded = '1';
+                window.Trustpilot.loadFromElement(el, true);
+              }
+            });
+          }
+          if (window.__tpBootstrapRequested) { initAll(); return; }
+          window.__tpBootstrapRequested = true;
+          var s = document.createElement('script');
+          s.src = '/tp/bootstrap.js';
+          s.async = true;
+          s.onload = initAll;
+          document.head.appendChild(s );
+        })();
+      </script></div>
+
+<style>
+  .tp-reviews-bar.tpb-dynamic-left-24-24-0-0 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: flex-start !important;
+    text-align: left !important; margin-left: 0 !important; margin-right: auto !important; width: 100%;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    /* Crop-proofing: never let a parent clip or shrink the widget */
+    overflow: visible !important;
+    flex-shrink: 0;
+  }
+  
+  /* Sections often center everything on mobile (text-align:center or
+     justify-content:center on .review-row / column wrappers ). Force the
+     bar's direct parent back to left so mobile matches desktop. */
+  .review-row:has(.tp-reviews-bar.tpb-dynamic-left-24-24-0-0),
+  div:has(> .tp-reviews-bar.tpb-dynamic-left-24-24-0-0) {
+    text-align: left !important;
+    justify-content: flex-start !important;
+    align-items: flex-start !important;
+    overflow: visible !important;
+  }
+  
+  /* Snug mode: sections wrap this snippet in their own spacer divs
+     (e.g. the hero's .review-row has margin-bottom:15px). Collapse those
+     so the "Space below" slider is the ONLY gap between the bar and the
+     headline — same tight look in every section. */
+  .review-row:has(> .tp-reviews-bar.tpb-dynamic-left-24-24-0-0),
+  .review-row:has(.tp-reviews-bar.tpb-dynamic-left-24-24-0-0) {
+    margin-bottom: 0 !important;
+    margin-top: 0 !important;
+  }
+  .tp-reviews-bar.tpb-dynamic-left-24-24-0-0 .trustpilot-widget {
+    width: 420px;
+    max-width: 100%;
+    height: 24px;
+    flex-shrink: 0;
+  }
+  .tp-reviews-bar.tpb-dynamic-left-24-24-0-0 .trustpilot-widget iframe {
+    /* The TrustBox sets its own inline size; guard against theme CSS
+       that squeezes iframes (e.g. iframe { max-width:100% } on a
+       narrower parent would crop/center the widget content) */
+    min-width: 100%;
+  }
+  .tp-reviews-bar.tpb-dynamic-left-24-24-0-0 .tp-static-link {
+    display: inline-flex;
+    align-items: center;
+  }
+  .tp-reviews-bar.tpb-dynamic-left-24-24-0-0 .tp-static-img {
+    display: block;
+    height: 24px;
+    width: auto;
+    max-width: none;
+    mix-blend-mode: multiply;
+  }
+  .tp-reviews-bar.tpb-dynamic-left-24-24-0-0 .tp-gold-stars { display: flex; }
+  .tp-reviews-bar.tpb-dynamic-left-24-24-0-0 .tp-gold-stars svg {
+    width: 16px;
+    height: 16px;
+    fill: #f5a623;
+  }
+  .tp-reviews-bar.tpb-dynamic-left-24-24-0-0 .tp-gold-text p {
+    margin: 0;
+    font-size: 16px;
+    line-height: normal;
+    font-family: inherit;
+  }
+  @media screen and (max-width: 768px) {
+    .tp-reviews-bar.tpb-dynamic-left-24-24-0-0 .tp-static-img {
+      height: 24px;
+    }
+    /* MOBILE FIX — keep the full desktop widget (stars + "4,562 reviews
+       on Trustpilot") and scale it down proportionally, anchored LEFT.
+       Shrinking the iframe width instead (old behavior) makes the widget
+       drop the review count and center itself. */
+    .tp-reviews-bar.tpb-dynamic-left-24-24-0-0 .trustpilot-widget {
+      width: 420px;
+      max-width: none;
+      height: 24px;
+      transform: scale(calc(24 / 24));
+      transform-origin: left center;
+      /* remove the layout gap left behind by the scale-down */
+      margin-right: calc(-420px * (1 - (24 / 24)));
+      margin-top: calc(-24px * (1 - (24 / 24)) / 2);
+      margin-bottom: calc(-24px * (1 - (24 / 24)) / 2);
+    }
+    
+  }
+</style>
+
+
+            </div>
+
+          
+
+
+
+        <h2>Get 50% OFF + 4 FREE Gifts Today!</h2>
+
+
+
+        
+
+
+
+        
+
+
+
+        
+
+          <ul class="ds-offer-features" role="list">
+
+            
+
+              
+
+                <li ><span>✓</span>50% OFF the DoggySpout</li>
+
+              
+
+            
+
+              
+
+                <li ><span>✓</span>2 FREE Toys for your dog</li>
+
+              
+
+            
+
+              
+
+                <li ><span>✓</span>FREE Cleaning kit</li>
+
+              
+
+            
+
+              
+
+                <li ><span>✓</span>FREE Shipping</li>
+
+              
+
+            
+
+              
+
+            
+
+              
+
+            
+
+          </ul>
+
+        
+
+
+
+        <a class="ds-offer-button" href="/products/doggyspout-v1">TRY DOGGYSPOUT™ RISK-FREE TODAY</a>
+
+
+
+        
+
+          <ul class="ds-offer-guarantees" role="list">
+
+            
+
+              
+
+            
+
+              
+
+            
+
+              
+
+            
+
+              
+
+            
+
+              
+
+                <li ><span>✓</span>365-Day Satisfaction Guarantee</li>
+
+              
+
+            
+
+              
+
+                <li ><span>✓</span>Lifetime Warranty</li>
+
+              
+
+            
+
+          </ul>
+
+        
+
+
+
+        
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+
+
+
+</div>

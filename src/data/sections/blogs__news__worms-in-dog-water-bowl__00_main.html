@@ -1,0 +1,424 @@
+<section id="shopify-section-template--29796995891483__main" class="shopify-section ks-article-section"><style>
+
+  .ks-article{--ks-accent:#dd9933;--ks-ink:#1c1d1d;--ks-muted:#6b6b66;--ks-line:#e8e8e1;--ks-soft:#faf9f6;--ks-max:760px;--ks-side:308px;
+
+    max-width:1140px;margin:0 auto;padding:24px 20px 64px;color:var(--ks-ink);
+
+    font-family:'Poppins',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;}
+
+  .ks-article *{box-sizing:border-box;}
+
+  .ks-a__breadcrumb ol{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0 0 18px;padding:0;font-size:13px;color:var(--ks-muted);}
+
+  .ks-a__breadcrumb li+li::before{content:'›';margin-right:6px;color:var(--ks-line);}
+
+  .ks-a__breadcrumb a{color:var(--ks-muted);text-decoration:none;}
+
+  .ks-a__breadcrumb a:hover{color:var(--ks-accent);}
+
+  .ks-a__breadcrumb [aria-current]{color:var(--ks-ink);}
+
+  .ks-a__header{max-width:var(--ks-max);}
+
+  .ks-a__eyebrow{margin:0 0 10px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ks-accent);}
+
+  .ks-a__title{margin:0 0 22px;font-size:clamp(28px,4.4vw,46px);line-height:1.12;font-weight:700;letter-spacing:-.01em;}
+
+  .ks-a__meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0;padding:14px 0;border-top:1px solid var(--ks-line);border-bottom:1px solid var(--ks-line);font-size:13px;color:var(--ks-muted);}
+
+  .ks-a__meta>span{white-space:nowrap;}
+
+  .ks-a__dot{color:var(--ks-line);margin-right:8px;}
+
+  .ks-a__grid{display:grid;grid-template-columns:minmax(0,1fr) var(--ks-side);gap:56px;margin-top:34px;}
+
+  .ks-a__grid--single{grid-template-columns:minmax(0,1fr);}
+
+  .ks-a__main{min-width:0;max-width:var(--ks-max);}
+
+  .ks-a__hero{margin:0 0 30px;border-radius:16px;overflow:hidden;}
+
+  .ks-a__hero img{width:100%;height:auto;display:block;}
+
+  .ks-a__body{font-size:17px;line-height:1.72;color:#232323;}
+
+  .ks-a__body h2{scroll-margin-top:96px;font-size:26px;line-height:1.2;font-weight:700;margin:2.2em 0 .6em;letter-spacing:-.01em;}
+
+  .ks-a__body h3{scroll-margin-top:96px;font-size:20px;font-weight:600;margin:1.6em 0 .5em;color:var(--ks-accent);}
+
+  .ks-a__body p{margin:0 0 1.15em;}
+
+  .ks-a__body a{color:var(--ks-accent);text-underline-offset:2px;}
+
+  .ks-a__body img{max-width:100%;height:auto;border-radius:12px;margin:1.4em 0;}
+
+  .ks-a__body ul,.ks-a__body ol{margin:0 0 1.2em;padding-left:1.3em;}
+
+  .ks-a__body li{margin:.4em 0;}
+
+  .ks-a__body blockquote{margin:1.6em 0;padding:4px 0 4px 20px;border-left:3px solid var(--ks-accent);font-size:19px;font-style:italic;color:#333;}
+
+  .ks-a__toc-mobile{margin:0 0 26px;border:1px solid var(--ks-line);border-radius:12px;background:var(--ks-soft);}
+
+  .ks-a__toc-mobile summary{cursor:pointer;padding:13px 16px;font-weight:600;font-size:14px;list-style:none;}
+
+  .ks-a__toc-mobile summary::-webkit-details-marker{display:none;}
+
+  .ks-a__toc-mobile summary::after{content:'+';float:right;color:var(--ks-accent);font-weight:700;}
+
+  .ks-a__toc-mobile[open] summary::after{content:'–';}
+
+  .ks-a__toc-mobile ol{margin:0;padding:0 16px 14px 32px;font-size:14px;}
+
+  .ks-a__toc-mobile a{color:var(--ks-muted);text-decoration:none;}
+
+  .ks-a__sidebar-inner{position:sticky;top:96px;display:flex;flex-direction:column;gap:22px;}
+
+  .ks-a__toc{border-left:2px solid var(--ks-line);padding-left:16px;}
+
+  .ks-a__toc-title{margin:0 0 10px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ks-muted);}
+
+  .ks-a__toc ol{list-style:none;margin:0;padding:0;font-size:13.5px;line-height:1.35;}
+
+  .ks-a__toc li{margin:0 0 9px;}
+
+  .ks-a__toc a{color:var(--ks-muted);text-decoration:none;display:block;transition:color .15s;}
+
+  .ks-a__toc a:hover{color:var(--ks-ink);}
+
+  .ks-a__toc a.is-active{color:var(--ks-accent);font-weight:600;}
+
+  .ks-a__cta{border:1px solid var(--ks-line);border-radius:14px;padding:18px 16px;text-align:center;background:var(--ks-soft);}
+
+  .ks-a__cta img{width:104px;height:104px;object-fit:contain;margin:0 auto 8px;display:block;}
+
+  .ks-a__cta-title{margin:0 0 4px;font-weight:700;font-size:15px;}
+
+  .ks-a__cta-text{margin:0 0 12px;font-size:13px;color:var(--ks-muted);line-height:1.4;}
+
+  .ks-a__cta-btn{display:block;background:var(--ks-accent);color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:11px 16px;border-radius:999px;}
+
+  .ks-a__cta-btn:hover{filter:brightness(.95);}
+
+  .ks-a__byline{color:var(--ks-ink);font-weight:600;text-decoration:none;}
+
+  .ks-a__byline:hover{color:var(--ks-accent);}
+
+  .ks-a__authorbox{display:flex;gap:28px;align-items:center;margin:56px 0 0;padding:28px;border:1px solid var(--ks-line);border-radius:18px;background:var(--ks-soft);scroll-margin-top:96px;}
+
+  .ks-a__ab-media{flex:0 0 220px;display:grid;place-items:center;align-self:stretch;padding:24px 20px;background:#fff;border:1px solid var(--ks-line);border-radius:14px;}
+
+  .ks-a__ab-media img{width:100%;max-width:180px;height:auto;display:block;}
+
+  .ks-a__ab-kicker{margin:0 0 6px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ks-accent);}
+
+  .ks-a__ab-name{margin:0 0 10px;font-size:20px;font-weight:700;}
+
+  .ks-a__ab-bio{font-size:14.5px;line-height:1.6;color:#333;}
+
+  .ks-a__ab-bio p{margin:0 0 10px;}
+
+  .ks-a__ab-bio a{color:var(--ks-accent);}
+
+  .ks-a__ab-facts{list-style:none;margin:4px 0 16px;padding:0;display:flex;flex-wrap:wrap;gap:8px;}
+
+  .ks-a__ab-facts li{font-size:12.5px;font-weight:600;color:var(--ks-ink);background:#fff;border:1px solid var(--ks-line);border-radius:999px;padding:5px 12px;}
+
+  .ks-a__ab-facts li::before{content:'';display:inline-block;width:6px;height:6px;margin-right:7px;border-radius:50%;background:var(--ks-accent);vertical-align:middle;}
+
+  .ks-a__ab-link{display:inline-block;margin-top:4px;font-size:13.5px;font-weight:600;color:var(--ks-ink);text-decoration:none;border-bottom:2px solid var(--ks-accent);}
+
+  .ks-a__ab-link:hover{color:var(--ks-accent);}
+
+  @media (max-width:989px){
+
+    .ks-a__grid{grid-template-columns:1fr;gap:0;}
+
+    .ks-a__sidebar{display:none;}
+
+    .ks-a__body{font-size:16px;}
+
+    .ks-a__meta{row-gap:4px;}
+
+    .ks-a__meta>span:first-child{flex-basis:100%;}
+
+    .ks-a__meta>span:nth-child(2) .ks-a__dot{display:none;}
+
+    .ks-a__authorbox{flex-direction:column;align-items:stretch;gap:18px;padding:22px;}
+
+    .ks-a__ab-media{flex:none;}
+
+  }
+
+  @media (min-width:990px){ .ks-a__toc-mobile{display:none;} }
+
+</style>
+
+
+
+<article class="ks-article">
+
+
+
+  <nav class="ks-a__breadcrumb" aria-label="Breadcrumb">
+
+    <ol>
+
+      <li><a href="/">Home</a></li>
+
+      <li><a href="/blogs/news">News</a></li>
+
+      <li aria-current="page">Worms in Your Dog's Water Bowl: Everything You Need To Know</li>
+
+    </ol>
+
+  </nav>
+
+
+
+  <header class="ks-a__header"><p class="ks-a__eyebrow">News</p><h1 class="ks-a__title">Worms in Your Dog's Water Bowl: Everything You Need To Know</h1>
+
+    <p class="ks-a__meta">
+
+      <span>By <a class="ks-a__byline" href="#ksAuthor">DoggySpout Team</a></span><span><span class="ks-a__dot" aria-hidden="true">·</span>Published <time datetime="2026-12-08">8 Dec 2026</time></span><span><span class="ks-a__dot" aria-hidden="true">·</span>5 min read</span>
+
+    </p>
+
+  </header>
+
+
+
+  <div class="ks-a__grid">
+
+
+
+    <div class="ks-a__main"><figure class="ks-a__hero">
+
+          <img src="/cdn/shop/articles/chjfr-hero-face-dunk.jpg"
+
+               srcset="/cdn/shop/articles/chjfr-hero-face-dunk.jpg 700w, /cdn/shop/articles/chjfr-hero-face-dunk.jpg 1100w, /cdn/shop/articles/chjfr-hero-face-dunk.jpg 1400w"
+
+               sizes="(min-width: 990px) 760px, 100vw"
+
+               alt="Worms in Your Dog&#39;s Water Bowl: Everything You Need To Know"
+
+               width="1400" height="939" fetchpriority="high">
+
+        </figure><details class="ks-a__toc-mobile">
+
+          <summary>On this page</summary>
+
+          <nav aria-label="On this page (mobile)"><ol><li><a href="#sec-what-the-worms-in-your-dogs-water-bowl-usually-are-1">What the Worms in Your Dog's Water Bowl Usually Are</a></li><li><a href="#sec-can-the-worms-in-the-bowl-harm-your-dog-2">Can the Worms in the Bowl Harm Your Dog?</a></li><li><a href="#sec-how-to-clean-the-bowl-and-keep-the-worms-away-3">How to Clean the Bowl and Keep the Worms Away</a></li></ol></nav>
+
+        </details><div class="ks-a__body rte" id="ksArticleBody">
+
+        <p><meta charset="utf-8"></p>
+<p dir="ltr"><span>You’re here because you’ve found worms in your dog’s water bowl and want to know what that means, then what to do next. You’re in the right place. </span></p>
+<p dir="ltr"><span>By the end of this article you'll know whether what's in the bowl means a vet visit, and the daily routine that empties larvae out before they turn into flies.</span></p>
+<h2 id="sec-what-the-worms-in-your-dogs-water-bowl-usually-are-1" dir="ltr"><span>What the Worms in Your Dog's Water Bowl Usually Are</span></h2>
+<p><img loading="lazy" decoding="async" src="/cdn/shop/files/diagram_of_worms_in_the_water_bowl.png" alt="" width="509" height="370" style="display: block; margin-left: auto; margin-right: auto;"></p>
+<p><meta charset="utf-8"></p>
+<h3 dir="ltr"><span>Mosquito Larvae Wriggle Near the Surface</span></h3>
+<p dir="ltr"><span>Mosquito larvae hang head-down just under the surface, breathing through a little tube at their tail end. Tap the bowl and they wriggle down toward the bottom, then come back up to the surface to breathe. Seeing them tells you the bowl has been topped up or left standing for days without a scrub, long enough for mosquito eggs on its walls to hatch.</span></p>
+<p dir="ltr"><span>Among them you may spot fatter, comma-shaped wrigglers that tumble when you disturb them. Those are pupae, the last stage before the adults fly off. Tip that water out straight away.</span></p>
+<h3 dir="ltr"><span>Horsehair Worms Come From Thirsty Crickets</span></h3>
+<p dir="ltr"><span>A single long, thread-thin strand that ties itself in knots is a horsehair worm, also known as a Gordian worm. Adults grow </span><a href="https://yardandgarden.extension.iastate.edu/encyclopedia/horsehair-worm"><span>4 to 14 inches long</span></a><span>. The worm came from a cricket or a similar insect, never from your dog. Inside the insect, the worm grows and leaves its host thirsty enough to seek water, and it swims out once the insect lands in the bowl.</span></p>
+<h3 dir="ltr"><span>Drain Fly Larvae Have a Dark Head and a Breathing Tube</span></h3>
+<p dir="ltr"><span>Drain fly larvae cling to the bowl walls and stay put. Picture a short thread, about a centimeter long and as thin as pencil lead, with a dark head at one end and a dark breathing tube at the other.</span></p>
+<p dir="ltr"><span>They live in biofilm, the slimy film that builds up on wet surfaces. Drain flies breed in sink and floor drains too, which makes a bowl kept near one more likely to pick them up. Scrubbing the film off is the fix.</span></p>
+<h3 dir="ltr"><span>Red Bloodworms Are Midge Larvae</span></h3>
+<p dir="ltr"><span>Midge larvae, better known as bloodworms, are the bright red ones that keep to the bottom while mosquito larvae hang from the top. Midges are non-biting flies, and neither the larvae nor the adults pose any danger to your dog.</span></p>
+<h3 dir="ltr"><span>Spaghetti-Like Roundworms Come From Your Dog</span></h3>
+<p dir="ltr"><span>A thick, pale worm that looks like a strand of cooked spaghetti is a roundworm, a parasite that lives in a dog's gut. It can end up in the bowl when a dog brings one up into the water. If you also see a spaghetti-like worm in your dog's stool, sometimes still moving, your dog has roundworms.</span></p>
+<p dir="ltr"><span>A roundworm is the one bowl worm we'd always take to a vet, who can pick the right dewormer for your dog.</span></p>
+<h2 id="sec-can-the-worms-in-the-bowl-harm-your-dog-2" dir="ltr"><span>Can the Worms in the Bowl Harm Your Dog?</span></h2>
+<p dir="ltr"><span>None of the insect larvae or horsehair worms in your dog's water bowl can live inside a dog, so drinking them won't infect yours. A roundworm or germs from a dirty outdoor bowl can still make a dog ill, so call your vet if a dog that drinks from the bowl:</span></p>
+<ul>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>vomits more than once</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>has diarrhea for more than a day</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>turns lethargic or stops eating</span></p>
+</li>
+</ul>
+<h3 dir="ltr"><span>Bring Your Vet a Sample in a Jar</span></h3>
+<p dir="ltr"><span>If you can't tell which worm you've got, take a clear photo before you tip the water out, then scoop the worm into a lidded jar with some of the bowl water. Keep the jar somewhere cool and out of the sun so the worm reaches your vet intact. Your vet can tell a roundworm from a horsehair worm at a glance, and a clinic can send an unusual one off to a lab.</span></p>
+<h3 dir="ltr"><span>Drinking Larvae Cannot Give a Dog Heartworm</span></h3>
+<p dir="ltr"><span>Heartworm needs two bites to travel: an adult mosquito picks it up from an infected dog, then passes it to the next dog it bites. Larvae wriggling in your dog's bowl have never had a meal of blood, which means they carry no heartworm.</span></p>
+<p dir="ltr"><span>Tipping out water with larvae in it still means fewer adult mosquitoes around your dog later. A heartworm preventive from your vet, given all year round, protects your dog from the heartworm those unavoidable bites can carry.</span></p>
+<h3 dir="ltr"><span>Outdoor Bowls Can Carry Leptospirosis</span></h3>
+<p dir="ltr"><span>Standing water is the exposure behind most leptospirosis cases in dogs, and rats carry the infection in their urine, which gets into water and soil. That's why we'd worry most about a bowl left outside overnight, where a passing rat can contaminate it.</span></p>
+<p dir="ltr"><span>If your dog does pick it up, signs usually show </span><a href="https://www.nyc.gov/assets/doh/downloads/pdf/zoo/25vet-10-canine-leptospirosis.pdf"><span>4 to 12 days later</span></a><span>. If your dog falls ill in that window, tell your vet it drinks from an outdoor bowl so they know to check for leptospirosis.</span></p>
+<p dir="ltr"><span>We'd keep a dog that drinks outdoors up to date on its leptospirosis vaccine, so ask your vet whether yours is current.</span></p>
+<h2 id="sec-how-to-clean-the-bowl-and-keep-the-worms-away-3" dir="ltr"><span>How to Clean the Bowl and Keep the Worms Away</span></h2>
+<ul>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Pour the water out where your dog can't reach it. Insect larvae can go on a flower bed. Flush water that held a roundworm, though, because roundworm eggs that get into soil can be picked up by dogs and people alike.</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Scrub the inside wall above the waterline with a brush, because mosquito eggs stick there and a rinse leaves them behind.</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Wash it in hot soapy water, then rinse off every trace of soap before you refill it.</span></p>
+</li>
+</ul>
+<h3 dir="ltr"><span>Never Add Soap or Oil to Your Dog's Drinking Water</span></h3>
+<p dir="ltr"><span>A drop of dish soap or a film of oil can kill mosquito larvae by stopping them from breathing at the surface. Neither belongs in your dog's water, because your dog swallows whatever is floating on top and either one can upset its stomach.</span></p>
+<h3 dir="ltr"><span>Wash It Apart From the Family's Dishes</span></h3>
+<p dir="ltr"><span>If you wash the bowl by hand, we'd give it a brush of its own, since the slime the larvae fed on carries bacteria you don't want on the family's plates.</span></p>
+<p dir="ltr"><span>Wash your hands once you're done, the same as after handling raw meat.</span></p>
+<h3 dir="ltr"><span>Change the Water Daily to Beat the Seven-Day Cycle</span></h3>
+<p dir="ltr"><span>A mosquito takes </span><a href="https://www.cdc.gov/mosquitoes/about/life-cycle-of-aedes-mosquitoes.html"><span>7 to 10 days</span></a><span> to go from egg to adult, so a bowl you empty every morning never holds larvae long enough for them to fly. Topping the bowl up instead lets the same batch keep growing until they do.</span></p>
+<p><img loading="lazy" decoding="async" src="/cdn/shop/files/mosquito_cycle_in_bowl.png" alt="" width="618" height="390" style="display: block; margin-left: auto; margin-right: auto;"></p>
+<p><meta charset="utf-8"></p>
+<h3 dir="ltr"><span>Bring an Outdoor Bowl in Overnight</span></h3>
+<p dir="ltr"><span>A bowl left outside overnight gives mosquitoes still water to lay their eggs in and gives crickets carrying horsehair worms somewhere to drink after dark. Bring it in at bedtime and set it out freshly filled in the morning.</span></p>
+<p dir="ltr"><span>If your dog sleeps outside and needs its water overnight, tip the bowl out and scrub it first thing every morning.</span></p>
+<h3 dir="ltr"><span>A Steel Fountain You Can Clean in Under Five Minutes</span></h3>
+<p dir="ltr"><span>The DoggySpout™ Wireless Fountain's stainless steel pieces come apart and go in the dishwasher, and with no hard-to-reach crevices a full clean takes under five minutes.</span></p>
+<p dir="ltr"><span>You'll still change the water every day and the filter every two weeks.</span></p>
+<p dir="ltr"><span>To shorten your own routine, pick one up from our range of </span><a href="/"><span>steel water fountains built for dogs</span></a><span>.</span></p>
+<p><img loading="lazy" decoding="async" src="/cdn/shop/files/6_775624c7-ee0e-4a20-a323-c68466dcd678.jpg" alt="The DoggySpout Filter Kit - fountain in use 2" width="556" height="556" style="display: block; margin-left: auto; margin-right: auto;"></p>
+
+      </div>
+
+
+
+    </div><aside class="ks-a__sidebar" aria-label="Article resources">
+
+        <div class="ks-a__sidebar-inner"><nav class="ks-a__toc" id="ksTocDesktop" aria-labelledby="ksTocTitle">
+
+              <p class="ks-a__toc-title" id="ksTocTitle">On this page</p>
+
+              <ol><li><a href="#sec-what-the-worms-in-your-dogs-water-bowl-usually-are-1">What the Worms in Your Dog's Water Bowl Usually Are</a></li><li><a href="#sec-can-the-worms-in-the-bowl-harm-your-dog-2">Can the Worms in the Bowl Harm Your Dog?</a></li><li><a href="#sec-how-to-clean-the-bowl-and-keep-the-worms-away-3">How to Clean the Bowl and Keep the Worms Away</a></li></ol>
+
+            </nav></div>
+
+      </aside></div>
+
+
+
+  <aside class="ks-a__authorbox" id="ksAuthor" aria-labelledby="ksAuthorName">
+
+    <div class="ks-a__ab-media">
+
+      <img src="/cdn/shop/files/Doggy_Spout_Logo_3_-_SEO.webp" alt="DoggySpout logo" width="240" height="67" loading="lazy" decoding="async">
+
+    </div>
+
+    <div class="ks-a__ab-body">
+
+      <p class="ks-a__ab-kicker">About the author</p>
+
+      <h2 class="ks-a__ab-name" id="ksAuthorName">DoggySpout Team</h2>
+
+      <div class="ks-a__ab-bio"><p>We're a team of dog owners, and we write from first-hand experience of caring for dogs every day. We research every guide using veterinary and scientific sources, and we work with our veterinary partner on the health topics we cover, so our advice is grounded in evidence as well as experience.</p></div><a class="ks-a__ab-link" href="/pages/about">Read our story</a>
+
+    </div>
+
+  </aside>
+
+</article><script type="application/ld+json">
+
+{
+
+  "@context": "https://schema.org",
+
+  "@type": "BlogPosting",
+
+  "headline": "Worms in Your Dog's Water Bowl: Everything You Need To Know",
+
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https:\/\/www.doggyspout.com\/blogs\/news\/worms-in-dog-water-bowl" },
+
+  "inLanguage": "en",
+
+  "description": "Name the worms in your dog's water bowl by where they sit and how they look, see which can harm your dog, and keep larvae out with a daily routine.",
+
+  "image": [ "\/cdn\/shop\/articles\/chjfr-hero-face-dunk.jpg" ],
+
+  "datePublished": "2026-12-08T10:35:24-06:00",
+
+  "dateModified": "2026-12-08T10:35:24-06:00",
+
+  "isPartOf": { "@type": "Blog", "@id": "https:\/\/www.doggyspout.com\/blogs\/news", "name": "News" },
+
+  "author": {
+
+    "@type": "Organization",
+
+    "name": "DoggySpout Team",
+
+    "url": "https:\/\/www.doggyspout.com\/pages\/about",
+
+    "description": "We're a team of dog owners, and we write from first-hand experience of caring for dogs every day. We research every guide using veterinary and scientific sources, and we work with our veterinary partner on the health topics we cover, so our advice is grounded in evidence as well as experience.",
+
+    "logo": "\/cdn\/shop\/files\/Doggy_Spout_Logo_3_-_SEO.webp",
+
+    "knowsAbout": ["Dog hydration","Dog water fountains","Dog care","Dog nutrition","Dog health and wellbeing"],
+
+    "parentOrganization": { "@id": "https:\/\/www.doggyspout.com\/#organization" }
+
+  },
+
+  "publisher": {
+
+  "@type": "Organization",
+
+  "@id": "https:\/\/www.doggyspout.com\/#organization",
+
+  "name": "DoggySpout",
+
+  "url": "https:\/\/www.doggyspout.com",
+
+  "logo": { "@type": "ImageObject", "url": "\/cdn\/shop\/files\/Doggy_Spout_Logo_3_-_SEO.webp" },
+
+  "sameAs": []
+
+}
+
+}
+
+</script><script>
+
+(function(){
+
+  var nav = document.getElementById('ksTocDesktop');
+
+  if(!nav || !('IntersectionObserver' in window)) return;
+
+  var links = nav.querySelectorAll('a'), map = {}, heads = [];
+
+  links.forEach(function(a){
+
+    var id = decodeURIComponent(a.getAttribute('href').slice(1)), h = document.getElementById(id);
+
+    if(h){ map[id] = a; heads.push(h); }
+
+  });
+
+  var io = new IntersectionObserver(function(entries){
+
+    entries.forEach(function(e){
+
+      if(e.isIntersecting && map[e.target.id]){
+
+        links.forEach(function(a){ a.classList.remove('is-active'); });
+
+        map[e.target.id].classList.add('is-active');
+
+      }
+
+    });
+
+  }, {rootMargin:'-88px 0px -70% 0px', threshold:0});
+
+  heads.forEach(function(h){ io.observe(h); });
+
+})();
+
+</script>
+
+</section>

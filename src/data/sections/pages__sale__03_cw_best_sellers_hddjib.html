@@ -1,0 +1,316 @@
+<section id="shopify-section-template--29452974915867__cw_best_sellers_hdDJib" class="shopify-section section-best-sellers-grid">
+
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
+  .best-sellers-grid {
+    padding: 60px 40px 80px;
+    font-family: 'Poppins', sans-serif;
+    background-color: #fdf8f0;
+  }
+
+  .best-sellers-grid__header {
+    text-align: center;
+    margin-bottom: 48px;
+  }
+
+  .best-sellers-grid__title {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 42px;
+    line-height: 54px;
+    letter-spacing: 0;
+    text-align: center;
+    text-transform: capitalize;
+    color: #1a1a1a;
+    margin: 0 0 12px;
+  }
+
+  .best-sellers-grid__subtitle {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    text-align: center;
+    color: #1a1a1a;
+    margin: 0;
+  }
+
+  .best-sellers-grid__cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .bsg-card {
+    position: relative;
+    border-radius: 16px;
+    overflow: hidden;
+    min-height: 380px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+  }
+
+  .bsg-card__image-wrap {
+    position: absolute;
+    inset: 0;
+  }
+
+  .bsg-card__image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .bsg-card__overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      to top,
+      rgba(0,0,0,0.72) 0%,
+      rgba(0,0,0,0.28) 55%,
+      rgba(0,0,0,0.00) 100%
+    );
+    pointer-events: none;
+  }
+
+  .bsg-card__badge {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    z-index: 2;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 11px;
+    line-height: 1;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #fff;
+    background: #e8443a;
+    border-radius: 6px;
+    padding: 6px 10px;
+  }
+
+  .bsg-card__content {
+    position: relative;
+    z-index: 2;
+    padding: 20px 24px 28px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 8px;
+  }
+
+  .bsg-card__name {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 30px;
+    line-height: 40px;
+    text-transform: capitalize;
+    color: #fff;
+    margin: 0;
+  }
+
+  .bsg-card__pricing {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 6px;
+    color: #fff;
+  }
+
+  .bsg-card__label {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 30px;
+  }
+
+  .bsg-card__compare-price {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 30px;
+    text-decoration: line-through;
+    opacity: 0.75;
+  }
+
+  .bsg-card__sale-price {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 32px;
+  }
+
+  .bsg-card__save-badge {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+    line-height: 26px;
+    letter-spacing: -0.04em;
+    color: #fff;
+    background: #DD9933;
+    border-radius: 20px;
+    padding: 2px 10px;
+    white-space: nowrap;
+  }
+
+  .bsg-card__gifts {
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    line-height: 26px;
+    color: #fff;
+    margin: 0;
+  }
+
+  .bsg-card__gifts strong {
+    font-weight: 700;
+  }
+
+  .bsg-card__btn {
+    display: inline-block;
+    margin-top: 4px;
+    padding: 14px 48px;
+    border-radius: 50px;
+    background: #DD9933;
+    color: #fff;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 100%;
+    text-align: center;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: background 0.2s ease, transform 0.15s ease;
+    white-space: nowrap;
+  }
+
+  .bsg-card__btn:hover {
+    background: #c4851e;
+    transform: translateY(-2px);
+  }
+
+  .bsg-card__btn:active {
+    transform: translateY(0);
+  }
+
+  @media screen and (max-width: 989px) {
+    .best-sellers-grid { padding: 40px 20px 60px; }
+    .best-sellers-grid__title { font-size: 32px; line-height: 42px; }
+    .bsg-card__name { font-size: 32px; line-height: 48px; }
+  }
+
+  @media screen and (max-width: 749px) {
+    .best-sellers-grid { padding: 32px 16px 48px; }
+    .best-sellers-grid__header { text-align: left; margin-bottom: 28px; }
+    .best-sellers-grid__title { font-size: 32px; line-height: 42px; text-align: left; }
+    .best-sellers-grid__subtitle { font-size: 14px; line-height: 22px; text-align: left; }
+    .best-sellers-grid__cards { grid-template-columns: 1fr; gap: 16px; }
+    .bsg-card { min-height: 320px; }
+    .bsg-card__name { font-size: 28px; line-height: 40px; }
+    .bsg-card__label,
+    .bsg-card__compare-price,
+    .bsg-card__sale-price { font-size: 16px; line-height: 26px; }
+    .bsg-card__save-badge { font-size: 13px; }
+    .bsg-card__btn { font-size: 16px; padding: 12px 36px; }
+  }
+</style>
+
+<section class="best-sellers-grid">
+  <div class="best-sellers-grid__header">
+    <h2 class="best-sellers-grid__title">Our Best-Sellers Are Almost Sold Out</h2>
+    
+      <p class="best-sellers-grid__subtitle">Lock in your 50% off + free gifts deal before our best-sellers run out</p>
+    
+  </div>
+
+  <div class="best-sellers-grid__cards">
+    
+<div class="bsg-card" >
+
+        
+          <div class="bsg-card__image-wrap">
+            <img src="/cdn/shop/files/6_800x_-_SEO.webp" srcset="/cdn/shop/files/6_800x_-_SEO.webp 400w, /cdn/shop/files/6_800x_-_SEO.webp 600w, /cdn/shop/files/6_800x_-_SEO.webp 800w" width="800" height="800" loading="lazy" class="bsg-card__image" sizes="(max-width: 749px) 100vw, 50vw">
+          </div>
+        
+
+        
+          <span class="bsg-card__badge">LOW STOCK</span>
+        
+
+        <div class="bsg-card__overlay"></div>
+
+        <div class="bsg-card__content">
+          <h3 class="bsg-card__name">The DoggySpout™ - Wireless Fountain</h3>
+
+          <div class="bsg-card__pricing">
+            <span class="bsg-card__label">TOTAL:</span>
+                <s class="bsg-card__compare-price igComparePrice" data-product-id="10166629007643" data-variant-id="51876170268955">$149.95 USD</s>
+            
+
+            <span class="bsg-card__sale-price igPrice" data-product-id="10166629007643" data-variant-id="51876170268955">$74.95 USD</span>
+
+            
+              <span class="bsg-card__save-badge">SAVE 50%</span>
+            
+          </div>
+
+          
+            <p class="bsg-card__gifts">
+              <strong>5 Free Gifts</strong>
+              Included
+            </p>
+          
+<a
+            href="/products/doggyspout-v1"
+            class="bsg-card__btn"
+            
+          >SHOP NOW</a>
+        </div>
+
+      </div>
+    
+<div class="bsg-card" >
+
+        
+          <div class="bsg-card__image-wrap">
+            <img src="/cdn/shop/files/7_9ca0c0b2-c09c-4727-a55f-315b481f0552.png" srcset="/cdn/shop/files/7_9ca0c0b2-c09c-4727-a55f-315b481f0552.png 400w, /cdn/shop/files/7_9ca0c0b2-c09c-4727-a55f-315b481f0552.png 600w, /cdn/shop/files/7_9ca0c0b2-c09c-4727-a55f-315b481f0552.png 800w" width="800" height="800" loading="lazy" class="bsg-card__image" sizes="(max-width: 749px) 100vw, 50vw">
+          </div>
+        
+
+        
+
+        <div class="bsg-card__overlay"></div>
+
+        <div class="bsg-card__content">
+          <h3 class="bsg-card__name">DoggySpout™ Fountain Filters</h3>
+
+          <div class="bsg-card__pricing">
+            <span class="bsg-card__label">TOTAL:</span>
+
+            <span class="bsg-card__sale-price igPrice" data-product-id="10178325512475" data-variant-id="51926347710747">$29.99 USD</span>
+
+            
+          </div>
+
+          
+<a
+            href="/products/stainless-steel-replacement-filters2"
+            class="bsg-card__btn"
+            
+          >SHOP NOW</a>
+        </div>
+
+      </div>
+    
+  </div>
+</section>
+
+
+</section>

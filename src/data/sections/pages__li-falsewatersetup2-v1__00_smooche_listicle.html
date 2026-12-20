@@ -1,0 +1,668 @@
+<section id="shopify-section-template--29121208156443__smooche_listicle" class="shopify-section"><section class="ds-sml" id="ds-sml-template--29121208156443__smooche_listicle">
+  <style>
+    
+      #shopify-section-announcement-bar, .announcement-bar, .announcement-bar-section,
+      #shopify-section-announcement, .header-promo, .announcement_bar,
+      .shopify-section-group-header-group .announcement-bar { display: none !important; }
+    
+    
+      header.site-header, .site-header, .header-wrapper, .section-header,
+      .shopify-section-group-header-group .section-header,
+      .shopify-section-group-header-group sticky-header,
+      .shopify-section-group-header-group .header-wrapper,
+      [id*="shopify-section"][id*="__header"] { display: none !important; }
+      .main-content { padding-top: 0 !important; margin-top: 0 !important; }
+    
+    
+      footer.site-footer, .site-footer, .footer-wrapper,
+      body > .shopify-section-group-footer-group,
+      .shopify-section-group-footer-group { display: none !important; }
+    
+
+    #ds-sml-template--29121208156443__smooche_listicle {
+      --sml-accent: #e7a329;
+      --sml-accent-2: #dd9933;
+      --sml-text: #171717;
+      --sml-muted: #505050;
+      --sml-page: #ffffff;
+      --sml-rule: #cac9c9;
+      --sml-outer: 1312px;
+      --sml-col: 850px;
+      --sml-radius: 20px;
+      background: var(--sml-page);
+      color: var(--sml-text);
+      font-family: 'Poppins', system-ui, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    #ds-sml-template--29121208156443__smooche_listicle *, #ds-sml-template--29121208156443__smooche_listicle *::before, #ds-sml-template--29121208156443__smooche_listicle *::after { box-sizing: border-box; }
+    #ds-sml-template--29121208156443__smooche_listicle p { margin: 0; }
+    #ds-sml-template--29121208156443__smooche_listicle img, #ds-sml-template--29121208156443__smooche_listicle video { display: block; max-width: 100%; }
+    #ds-sml-template--29121208156443__smooche_listicle a { text-decoration: none; }
+
+    /* ---------- shared shells ---------- */
+    #ds-sml-template--29121208156443__smooche_listicle .sml-wrap {
+      width: 100%;
+      max-width: var(--sml-outer);
+      margin: 0 auto;
+      padding: 0 40px;
+    }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-col {
+      width: 100%;
+      max-width: var(--sml-col);
+      margin: 0 auto;
+    }
+
+    /* ---------- promo bar ----------
+       One compact row: copy on the left, timer on the right. The timer sits in
+       its own tinted pill with a small unit label under each number, so the bar
+       holds one line on a 360px phone instead of stacking into a tall block. */
+    #ds-sml-template--29121208156443__smooche_listicle .sml-promo {
+      display: flex; align-items: center; justify-content: center;
+      gap: 24px; padding: 10px 40px;
+    }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-promo__copy {
+      display: flex; flex-direction: column; align-items: center; min-width: 0;
+    }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-promo__text { font-size: 20px; line-height: 24px; font-weight: 700; }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-promo__sub { font-size: 14px; line-height: 18px; font-weight: 500; opacity: .92; }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-promo__timer {
+      display: flex; align-items: center; gap: 8px; flex: 0 0 auto;
+      padding: 5px 12px; border-radius: 10px;
+    }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-promo__unit {
+      display: flex; flex-direction: column; align-items: center; min-width: 30px;
+    }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-promo__num { font-size: 20px; line-height: 22px; font-weight: 700; }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-promo__lbl {
+      font-size: 8px; line-height: 12px; letter-spacing: .08em; opacity: .85; text-transform: uppercase;
+    }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-promo__sep { font-size: 16px; line-height: 22px; opacity: .6; }
+
+    /* ---------- masthead ---------- */
+    #ds-sml-template--29121208156443__smooche_listicle .sml-masthead {
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: 14px 20px 12px;
+    }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-masthead__logo { width: 230px; height: auto; object-fit: contain; }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-masthead__wordmark { font-size: 34px; line-height: 40px; font-weight: 700; letter-spacing: 0.5px; }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-masthead__nav {
+      display: flex; align-items: center; justify-content: center; gap: 20px; margin-top: 2px;
+    }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-masthead__nav span { font-size: 10px; line-height: 24px; letter-spacing: 0.5px; }
+
+    /* ---------- article intro ---------- */
+    #ds-sml-template--29121208156443__smooche_listicle .sml-article { padding: 64px 40px 0; }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-article__inner { display: flex; flex-direction: column; gap: 24px; }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-meta { display: flex; align-items: center; gap: 16px; }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-meta__pill {
+      display: inline-flex; padding: 4px 8px; border-radius: 6px;
+      background: var(--sml-accent-2); color: #ffffff;
+      font-size: 16px; line-height: 20px;
+    }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-meta__dot { width: 4px; height: 4px; border-radius: 50%; background: var(--sml-text); opacity: .6; }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-meta__read { font-size: 16px; line-height: 24px; }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-article h1 {
+      margin: 0; font-size: 48px; line-height: 50px; font-weight: 700;
+    }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-article h1 .sml-accent { color: var(--sml-accent); }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-article__body { font-size: 22px; line-height: 28px; }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-article__body p + p { margin-top: 18px; }
+
+    /* ---------- expert card ---------- */
+    #ds-sml-template--29121208156443__smooche_listicle .sml-expert-shell { padding: 32px 40px 0; }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-expert {
+      display: inline-flex; align-items: center; gap: 0;
+      border: 1px solid var(--sml-rule); border-radius: 10px;
+      padding: 10px 14px 10px 10px; background: #ffffff;
+    }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-expert__avatar {
+      width: 48px; height: 48px; border-radius: 50%; object-fit: cover; margin-right: 20px; flex: 0 0 auto;
+    }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-expert__name { font-size: 16px; line-height: 24px; font-weight: 600; }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-expert__role { font-size: 16px; line-height: 24px; font-weight: 400; }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-expert__badge {
+      display: inline-flex; align-items: center; margin-left: 15px;
+      padding: 5px 10px; border-radius: 6px; background: #f1f2ff;
+    }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-expert__badge svg { width: 16px; height: 16px; flex: 0 0 auto; color: #186ede; }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-expert__badge span {
+      padding-left: 7px; font-size: 13px; line-height: 20px; font-weight: 500;
+      letter-spacing: .5px; color: #186ede;
+    }
+
+    /* ---------- proof point rows ---------- */
+    #ds-sml-template--29121208156443__smooche_listicle .sml-proof { padding: 60px 40px 30px; }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-proof__grid {
+      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+      align-items: start; max-width: var(--sml-col); margin: 0 auto;
+    }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-proof__media { padding-right: 20px; }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-proof--reverse .sml-proof__media { order: 2; padding-right: 0; padding-left: 20px; }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-proof--reverse .sml-proof__copy { order: 1; }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-proof__frame {
+      overflow: hidden; border-radius: var(--sml-radius);
+      aspect-ratio: 1 / 1;
+    }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-proof__frame img,
+    #ds-sml-template--29121208156443__smooche_listicle .sml-proof__frame video {
+      width: 100%; height: 100%; object-fit: cover; object-position: center;
+    }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-proof__copy { display: flex; flex-direction: column; }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-proof__copy h2 {
+      margin: 0 0 10px; padding-left: 20px; font-size: 30px; line-height: 35px; font-weight: 700;
+    }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-proof--reverse .sml-proof__copy h2,
+    #ds-sml-template--29121208156443__smooche_listicle .sml-proof--reverse .sml-proof__copy .sml-proof__body { padding-left: 0; padding-right: 20px; }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-proof__body { padding-left: 20px; font-size: 22px; line-height: 28px; }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-proof__body p + p { margin-top: 16px; }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-proof__heading-mobile { display: none; }
+
+    /* ---------- offer panel ----------
+       Ratio matches the reference: the media column is a fixed percentage of the
+       panel and the copy column takes the rest, rather than the old 1:2 flex-grow
+       which left the image at a third. Padding-left offsets are gone in favour of
+       a real gap, so the copy column centres on itself instead of sitting shoved
+       right. */
+    #ds-sml-template--29121208156443__smooche_listicle .sml-offer-shell { padding: 30px 40px; }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-offer {
+      display: flex; align-items: center; gap: 24px;
+      max-width: var(--sml-col); margin: 0 auto;
+      padding: 20px; border: 1px dashed #9b9b9b; border-radius: 14px;
+      background: #ffffff;
+    }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-offer__media { flex: 0 0 44%; min-width: 0; }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-offer__media img,
+    #ds-sml-template--29121208156443__smooche_listicle .sml-offer__media video {
+      width: 100%; height: auto; border-radius: 10px;
+    }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-offer__copy { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-offer__headline {
+      margin: 0 0 10px; text-align: center;
+      font-size: 44px; line-height: 1.05; font-weight: 700;
+    }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-offer__headline .sml-accent { color: var(--sml-accent); }
+    
+      /* the reference breaks cleanly after the discount, so the gifts half never
+         wraps mid-phrase the way "+ 4 / FREE GIFTS" was doing */
+      #ds-sml-template--29121208156443__smooche_listicle .sml-offer__headline .sml-accent { display: block; }
+      #ds-sml-template--29121208156443__smooche_listicle .sml-offer__headline-mobile .sml-accent { display: block; }
+    
+    #ds-sml-template--29121208156443__smooche_listicle .sml-offer__sub { text-align: center; font-size: 20px; line-height: 27px; }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-offer__cta {
+      display: flex; align-items: center; justify-content: center;
+      margin: 15px 0 0; padding: 20px 32px; border-radius: 10px;
+      background: var(--sml-accent-2); color: #ffffff;
+      font-size: 26px; line-height: 28px; font-weight: 700; letter-spacing: 2px; text-align: center;
+      transition: all 300ms cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-offer__guarantee {
+      margin-top: 11px; text-align: center;
+      color: var(--sml-muted); font-size: 17px; line-height: 27px;
+    }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-offer__headline-mobile { display: none; }
+
+    /* ---------- legal footer ---------- */
+    #ds-sml-template--29121208156443__smooche_listicle .sml-legal { padding: 30px 40px 40px; }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-legal__inner {
+      max-width: var(--sml-col); margin: 0 auto;
+      color: var(--sml-muted); font-size: 13px; line-height: 22px; text-align: center;
+    }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-legal__inner p + p { margin-top: 8px; }
+
+    /* ---------- sticky CTA ---------- */
+    #ds-sml-template--29121208156443__smooche_listicle .sml-sticky {
+      position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding-bottom: 12px; background: #f7f7f7;
+      border-top: 1px solid #cecece;
+      border-top-left-radius: 20px; border-top-right-radius: 20px;
+    }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-sticky__button {
+      display: flex; align-items: center; justify-content: center;
+      width: 100%; max-width: var(--sml-col);
+      margin: 15px 20px 0; padding: 20px 32px; border-radius: 10px;
+      background: var(--sml-accent); color: #ffffff;
+      font-size: 26px; line-height: 28px; font-weight: 700; letter-spacing: 2px; text-align: center;
+      transition: all 300ms cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-sticky__proof {
+      display: flex; align-items: center; justify-content: center;
+      margin-top: 8px; width: 100%; padding: 0 20px;
+    }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-sticky__proof-text { font-size: 16px; line-height: 24px; }
+
+    /* Trustpilot: scale the 420px widget off its canonical 24px baseline.
+       The reserved height keeps the bar from collapsing while it scales. */
+    #ds-sml-template--29121208156443__smooche_listicle .sml-sticky__tp { display: flex; justify-content: center; width: 100%; }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-sticky__tp .tp-reviews-bar { display: flex; justify-content: center; }
+    #ds-sml-template--29121208156443__smooche_listicle .sml-sticky__tp .trustpilot-widget {
+      transform: scale(calc(20 / 24));
+      transform-origin: center center;
+      margin-left: calc(-420px * (1 - (20 / 24)) / 2);
+      margin-right: calc(-420px * (1 - (20 / 24)) / 2);
+      margin-top: calc(-24px * (1 - (20 / 24)) / 2);
+      margin-bottom: calc(-24px * (1 - (20 / 24)) / 2);
+    }
+
+    /* body clearance so the legal footer can scroll clear of the pinned bar */
+    #ds-sml-template--29121208156443__smooche_listicle .sml-sticky-spacer { height: 130px; }
+
+    /* ============ desktop ============ */
+    @media (min-width: 768px) {
+      #ds-sml-template--29121208156443__smooche_listicle .sml-sticky-spacer { height: 140px; }
+      #ds-sml-template--29121208156443__smooche_listicle .sml-sticky__tp .trustpilot-widget {
+        transform: scale(calc(24 / 24));
+        margin-left: calc(-420px * (1 - (24 / 24)) / 2);
+        margin-right: calc(-420px * (1 - (24 / 24)) / 2);
+        margin-top: calc(-24px * (1 - (24 / 24)) / 2);
+        margin-bottom: calc(-24px * (1 - (24 / 24)) / 2);
+      }
+      #ds-sml-template--29121208156443__smooche_listicle .sml-sticky__button { width: var(--sml-col); }
+    }
+
+    /* ============ mobile ============ */
+    @media (max-width: 767px) {
+      #ds-sml-template--29121208156443__smooche_listicle .sml-wrap { padding: 0 24px; }
+      #ds-sml-template--29121208156443__smooche_listicle .sml-promo { gap: 10px; padding: 7px 12px; }
+      #ds-sml-template--29121208156443__smooche_listicle .sml-promo--stacked { flex-direction: column; }
+      #ds-sml-template--29121208156443__smooche_listicle .sml-promo__text { font-size: 13px; line-height: 16px; text-align: center; }
+      #ds-sml-template--29121208156443__smooche_listicle .sml-promo__sub { font-size: 10px; line-height: 13px; text-align: center; }
+      #ds-sml-template--29121208156443__smooche_listicle .sml-promo__timer { gap: 5px; padding: 3px 8px; border-radius: 8px; }
+      #ds-sml-template--29121208156443__smooche_listicle .sml-promo__unit { min-width: 22px; }
+      #ds-sml-template--29121208156443__smooche_listicle .sml-promo__num { font-size: 13px; line-height: 15px; }
+      #ds-sml-template--29121208156443__smooche_listicle .sml-promo__lbl { font-size: 7px; line-height: 9px; }
+      #ds-sml-template--29121208156443__smooche_listicle .sml-promo__sep { font-size: 11px; line-height: 15px; }
+      #ds-sml-template--29121208156443__smooche_listicle .sml-masthead__logo { width: 180px; }
+      #ds-sml-template--29121208156443__smooche_listicle .sml-masthead__wordmark { font-size: 26px; line-height: 32px; }
+
+      #ds-sml-template--29121208156443__smooche_listicle .sml-article { padding: 24px; }
+      #ds-sml-template--29121208156443__smooche_listicle .sml-article h1 { font-size: 36px; line-height: 38px; }
+      #ds-sml-template--29121208156443__smooche_listicle .sml-article__body { font-size: 18px; line-height: 28px; }
+      #ds-sml-template--29121208156443__smooche_listicle .sml-article__inner { gap: 20px; }
+      #ds-sml-template--29121208156443__smooche_listicle .sml-expert-shell { padding: 0px 24px 0; }
+      #ds-sml-template--29121208156443__smooche_listicle .sml-expert { width: 100%; }
+
+      #ds-sml-template--29121208156443__smooche_listicle .sml-proof { padding: 24px; }
+      #ds-sml-template--29121208156443__smooche_listicle .sml-proof__grid { grid-template-columns: repeat(1, minmax(0, 1fr)); }
+      #ds-sml-template--29121208156443__smooche_listicle .sml-proof__media,
+      #ds-sml-template--29121208156443__smooche_listicle .sml-proof--reverse .sml-proof__media { order: 2; padding: 0; }
+      #ds-sml-template--29121208156443__smooche_listicle .sml-proof__copy,
+      #ds-sml-template--29121208156443__smooche_listicle .sml-proof--reverse .sml-proof__copy { order: 3; }
+      #ds-sml-template--29121208156443__smooche_listicle .sml-proof__heading-mobile {
+        display: block; order: 1; margin: 0 0 10px;
+        font-size: 29px; line-height: 32px; font-weight: 700;
+      }
+      #ds-sml-template--29121208156443__smooche_listicle .sml-proof__copy h2 { display: none; }
+      #ds-sml-template--29121208156443__smooche_listicle .sml-proof__body,
+      #ds-sml-template--29121208156443__smooche_listicle .sml-proof--reverse .sml-proof__copy .sml-proof__body {
+        margin-top: 14px; padding: 0; font-size: 18px; line-height: 28px;
+      }
+
+      #ds-sml-template--29121208156443__smooche_listicle .sml-offer-shell { padding: 24px; }
+      #ds-sml-template--29121208156443__smooche_listicle .sml-offer { flex-direction: column; gap: 0; }
+      #ds-sml-template--29121208156443__smooche_listicle .sml-offer__media, #ds-sml-template--29121208156443__smooche_listicle .sml-offer__copy { width: 100%; flex: 0 0 auto; }
+      #ds-sml-template--29121208156443__smooche_listicle .sml-offer__media { order: 2; }
+      #ds-sml-template--29121208156443__smooche_listicle .sml-offer__copy { order: 3; }
+      #ds-sml-template--29121208156443__smooche_listicle .sml-offer__headline { display: none; }
+      #ds-sml-template--29121208156443__smooche_listicle .sml-offer__headline-mobile {
+        display: block; order: 1; margin: 10px 0; text-align: center;
+        font-size: 29px; line-height: 32px; font-weight: 700;
+      }
+      #ds-sml-template--29121208156443__smooche_listicle .sml-offer__sub { margin-top: 4px; padding-left: 0; font-size: 18px; line-height: 28px; }
+      #ds-sml-template--29121208156443__smooche_listicle .sml-offer__cta { margin-left: 0; font-size: 20px; line-height: 26px; padding: 16px 24px; }
+      #ds-sml-template--29121208156443__smooche_listicle .sml-offer__guarantee { margin-top: 4px; padding-left: 0; font-size: 16px; line-height: 26px; }
+
+      #ds-sml-template--29121208156443__smooche_listicle .sml-legal { padding: 24px; }
+      #ds-sml-template--29121208156443__smooche_listicle .sml-sticky__button {
+        margin: 15px 25px 0; padding: 10px 32px; font-size: 20px; line-height: 26px;
+      }
+      #ds-sml-template--29121208156443__smooche_listicle .sml-sticky__proof-text { font-size: 13px; }
+    }
+  </style><div
+          class="sml-promo sml-promo--row"
+          style="background: #dd9933; color: #ffffff;"
+          
+        >
+          <div class="sml-promo__copy">
+            <div class="sml-promo__text"><p>🎄 HAPPY HOWLIDAYS SALE</p></div><div class="sml-promo__sub"><p>50% OFF + 5 FREE GIFTS!</p></div></div><div
+              class="sml-promo__timer"
+              style="background: rgba(255, 255, 255, 0.2);"
+              data-sml-countdown
+              data-end="daily"
+              aria-label="Time left in this offer"
+            ><div class="sml-promo__unit">
+                <span class="sml-promo__num" data-unit="hours">02</span><span class="sml-promo__lbl">HRS</span></div>
+              <span class="sml-promo__sep">·</span>
+              <div class="sml-promo__unit">
+                <span class="sml-promo__num" data-unit="minutes">14</span><span class="sml-promo__lbl">MIN</span></div>
+              <span class="sml-promo__sep">·</span>
+              <div class="sml-promo__unit">
+                <span class="sml-promo__num" data-unit="seconds">02</span><span class="sml-promo__lbl">SEC</span></div>
+            </div></div><div
+          class="sml-masthead"
+          style="background: #fff7ef; color: #dd9933;"
+          
+        ><div class="sml-masthead__wordmark">PET-INSIDER</div><div class="sml-masthead__nav"><span>DOGS</span><span>HEALTH</span><span>HYDRATION</span></div>
+        </div><div class="sml-article" >
+          <div class="sml-col sml-article__inner"><div class="sml-meta"><span class="sml-meta__pill">Most read 2026</span><span class="sml-meta__dot"></span><span class="sml-meta__read">4 min read</span></div><h1>
+              This Fountain Gets Dogs
+<br><span class="sml-accent">Drinking 3x More Water</span></h1>
+            <div class="sml-article__body"><p>I'm a vet, and let me tell you something that might cost me clients: most big pet chains don't care about your dog's health. They make cheap plastic or ceramic dog fountains with profit as the main goal. </p><p>Until a colleague showed me this fountain that puts dog health first. We started recommending it to clients last week, and I'm already getting videos sent to me of dogs going crazy for it.</p><p><strong>Here are 7 reasons why this stainless steel fountain is the only one I recommend now</strong></p></div>
+          </div>
+        </div><div class="sml-expert-shell" >
+          <div class="sml-col">
+            <div class="sml-expert"><img src="/cdn/shop/files/DoggySpout_funnel_images_1.png" alt="Dr Alex Crow, Veterinarian" srcset="/cdn/shop/files/DoggySpout_funnel_images_1.png 200w" width="200" height="200" loading="lazy" class="sml-expert__avatar">
+<div>
+                <div class="sml-expert__name">Dr Alex Crow, Veterinarian</div>
+                <div class="sml-expert__role">Vet partner to DoggySpout</div>
+              </div><div class="sml-expert__badge">
+                  <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false">
+                    <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z"/>
+                  </svg>
+                  <span>Verified</span>
+                </div></div>
+          </div>
+        </div><div class="sml-proof" >
+          <div class="sml-proof__grid ">
+            <div class="sml-proof__heading-mobile">1. It's made from stainless steel, not plastic</div>
+            <div class="sml-proof__media">
+              <div class="sml-proof__frame"><video playsinline="true" autoplay="autoplay" loop="loop" muted="muted" alt="1. It&#39;s made from stainless steel, not plastic" preload="metadata" poster="/cdn/shop/files/preview_images/f06029b781db49e3a2a6dcbdc70c7a3b.thumbnail.0000000000_1200x.jpg"><source src="/cdn/shop/videos/c/vp/f06029b781db49e3a2a6dcbdc70c7a3b/f06029b781db49e3a2a6dcbdc70c7a3b.HD-720p-4.5Mbps-93594138.mp4" type="video/mp4"><img src="/cdn/shop/files/preview_images/f06029b781db49e3a2a6dcbdc70c7a3b.thumbnail.0000000000_1200x.jpg"></video>
+</div>
+            </div>
+            <div class="sml-proof__copy">
+              <h2>1. It's made from stainless steel, not plastic</h2>
+              <div class="sml-proof__body"><p>304 medical-grade stainless steel is non-porous, doesn't scratch, and lasts for years. Nothing for bacteria to grip. Nothing to hide in. No risk of harmful biofilm.</p></div>
+            </div>
+          </div>
+        </div><div class="sml-proof" >
+          <div class="sml-proof__grid sml-proof--reverse">
+            <div class="sml-proof__heading-mobile">2. It keeps water fresh & clean 24/7</div>
+            <div class="sml-proof__media">
+              <div class="sml-proof__frame"><video playsinline="true" autoplay="autoplay" loop="loop" muted="muted" alt="DoggySpout fountain circulating water" preload="metadata" poster="/cdn/shop/files/preview_images/1fcc4ce45e1945f1b63d9dfbb1a50487.thumbnail.0000000000_1200x.jpg"><source src="/cdn/shop/videos/c/vp/1fcc4ce45e1945f1b63d9dfbb1a50487/1fcc4ce45e1945f1b63d9dfbb1a50487.HD-720p-3.0Mbps-93593474.mp4" type="video/mp4"><img src="/cdn/shop/files/preview_images/1fcc4ce45e1945f1b63d9dfbb1a50487.thumbnail.0000000000_1200x.jpg"></video>
+</div>
+            </div>
+            <div class="sml-proof__copy">
+              <h2>2. It keeps water fresh & clean 24/7</h2>
+              <div class="sml-proof__body"><p>Most fountains just constantly recycle your dog's saliva, dust, germs, and debris. But this uses constant circulation combined with an advanced 3-layer filtration system that <strong>filters out 99% of impurities</strong>, including chlorine and harmful forever chemicals in tap water. </p></div>
+            </div>
+          </div>
+        </div><div class="sml-proof" >
+          <div class="sml-proof__grid ">
+            <div class="sml-proof__heading-mobile">3. Only three parts. Dishwasher safe.</div>
+            <div class="sml-proof__media">
+              <div class="sml-proof__frame"><img src="/cdn/shop/files/PDP_request_Seb_3.svg" alt="The three main DoggySpout parts taken apart" srcset="/cdn/shop/files/PDP_request_Seb_3.svg 352w, /cdn/shop/files/PDP_request_Seb_3.svg 832w, /cdn/shop/files/PDP_request_Seb_3.svg 1200w, /cdn/shop/files/PDP_request_Seb_3.svg 1400w" width="1400" height="1082" loading="lazy">
+</div>
+            </div>
+            <div class="sml-proof__copy">
+              <h2>3. Only three parts. Dishwasher safe.</h2>
+              <div class="sml-proof__body"><p>Most fountains come with a pile of little parts full of tiny crevices that are impossible to clean. </p><p>This one is made of <strong>just 3 main parts.</strong> It comes apart in seconds and goes <strong>straight in the dishwasher</strong>, or takes less than 5 minutes to clean by hand. </p></div>
+            </div>
+          </div>
+        </div><div class="sml-proof" >
+          <div class="sml-proof__grid sml-proof--reverse">
+            <div class="sml-proof__heading-mobile">4. You can't hear it running</div>
+            <div class="sml-proof__media">
+              <div class="sml-proof__frame"><img src="/cdn/shop/files/Imagery_web_assets_for_pdps_sebmannyjc_1_cb0a3866-1cf9-4f3f-a402-e3087578dff8_1.svg" alt="Dog drinking from the DoggySpout fountain" srcset="/cdn/shop/files/Imagery_web_assets_for_pdps_sebmannyjc_1_cb0a3866-1cf9-4f3f-a402-e3087578dff8_1.svg 352w, /cdn/shop/files/Imagery_web_assets_for_pdps_sebmannyjc_1_cb0a3866-1cf9-4f3f-a402-e3087578dff8_1.svg 832w, /cdn/shop/files/Imagery_web_assets_for_pdps_sebmannyjc_1_cb0a3866-1cf9-4f3f-a402-e3087578dff8_1.svg 1200w, /cdn/shop/files/Imagery_web_assets_for_pdps_sebmannyjc_1_cb0a3866-1cf9-4f3f-a402-e3087578dff8_1.svg 1400w" width="1400" height="1400" loading="lazy">
+</div>
+            </div>
+            <div class="sml-proof__copy">
+              <h2>4. You can't hear it running</h2>
+              <div class="sml-proof__body"><p>Most fountains have a loud pump that hums all day. But when I placed this one in my kitchen, I couldn't hear it running at all. They designed their pump to be under 25 decibals, so <strong>no annoying hum</strong> and my dog is super comfortable around it and it. </p></div>
+            </div>
+          </div>
+        </div><div class="sml-proof" >
+          <div class="sml-proof__grid ">
+            <div class="sml-proof__heading-mobile">5. It's designed to last for years</div>
+            <div class="sml-proof__media">
+              <div class="sml-proof__frame"><img src="/cdn/shop/files/listicle_images_16.png" alt="DoggySpout stainless steel fountain on a kitchen floor" srcset="/cdn/shop/files/listicle_images_16.png 352w, /cdn/shop/files/listicle_images_16.png 832w, /cdn/shop/files/listicle_images_16.png 1200w, /cdn/shop/files/listicle_images_16.png 1400w" width="1400" height="1400" loading="lazy">
+</div>
+            </div>
+            <div class="sml-proof__copy">
+              <h2>5. It's designed to last for years</h2>
+              <div class="sml-proof__body"><p>The biggest issue with plastic and ceramic fountains is how often you have to replace them. DoggySpout is built to last for years so you'll <strong>never have to buy another fountain again</strong>. </p></div>
+            </div>
+          </div>
+        </div><div class="sml-offer-shell" >
+          <div class="sml-offer">
+            <div class="sml-offer__headline-mobile">
+              GET 50% OFF
+<span class="sml-accent"> + 5 FREE GIFTS</span></div>
+            <div class="sml-offer__media"><img src="/cdn/shop/files/listicle_images_22.png" alt="The DoggySpout fountain with its free gifts" srcset="/cdn/shop/files/listicle_images_22.png 352w, /cdn/shop/files/listicle_images_22.png 832w, /cdn/shop/files/listicle_images_22.png 1200w, /cdn/shop/files/listicle_images_22.png 1400w" width="1400" height="1400" loading="lazy">
+</div>
+            <div class="sml-offer__copy">
+              <div class="sml-offer__headline">
+                GET 50% OFF
+<span class="sml-accent"> + 5 FREE GIFTS</span></div>
+              <div class="sml-offer__sub"><p>With free shipping and a 365-day guarantee, there's nothing to lose.</p></div><a href="/products/doggyspout-v1" class="sml-offer__cta">CLAIM OFFER →</a><div class="sml-offer__guarantee">Try it today with a 365-Day Satisfaction Guarantee.</div></div>
+          </div>
+        </div><div class="sml-proof" >
+          <div class="sml-proof__grid sml-proof--reverse">
+            <div class="sml-proof__heading-mobile">6. It's the #1 rated fountain on Trustpilot</div>
+            <div class="sml-proof__media">
+              <div class="sml-proof__frame"><img src="/cdn/shop/files/listicle_images_3.svg" alt="Detail shot of the 304 stainless steel finish" srcset="/cdn/shop/files/listicle_images_3.svg 352w, /cdn/shop/files/listicle_images_3.svg 832w, /cdn/shop/files/listicle_images_3.svg 1200w, /cdn/shop/files/listicle_images_3.svg 1400w" width="1400" height="1400" loading="lazy">
+</div>
+            </div>
+            <div class="sml-proof__copy">
+              <h2>6. It's the #1 rated fountain on Trustpilot</h2>
+              <div class="sml-proof__body"><p>Don't just take my word for it. DoggySpout is the most reviewed and highest rated fountain on Trustpilot, with <strong>thousands of verified reviews from real dog owners </strong>who trust them with their dog's health and hydration every day.</p></div>
+            </div>
+          </div>
+        </div><div class="sml-proof" >
+          <div class="sml-proof__grid ">
+            <div class="sml-proof__heading-mobile">7. Other vets like me are switching to it</div>
+            <div class="sml-proof__media">
+              <div class="sml-proof__frame"><img src="/cdn/shop/files/listicle_images_18.png" alt="DoggySpout fountain in a customer&#39;s home" srcset="/cdn/shop/files/listicle_images_18.png 352w, /cdn/shop/files/listicle_images_18.png 832w, /cdn/shop/files/listicle_images_18.png 1200w, /cdn/shop/files/listicle_images_18.png 1400w" width="1400" height="1400" loading="lazy">
+</div>
+            </div>
+            <div class="sml-proof__copy">
+              <h2>7. Other vets like me are switching to it</h2>
+              <div class="sml-proof__body"><p>After trying it with my own dogs, I wasn't surprised to see how many<strong> </strong>other<strong> veterinarians are switching to recommending this</strong> in their own practice to help dogs drink more water every day.</p></div>
+            </div>
+          </div>
+        </div><div class="sml-proof" >
+          <div class="sml-proof__grid sml-proof--reverse">
+            <div class="sml-proof__heading-mobile">8. Try it risk-free</div>
+            <div class="sml-proof__media">
+              <div class="sml-proof__frame"><video playsinline="true" autoplay="autoplay" loop="loop" muted="muted" alt="The DoggySpout fountain with its free gifts" preload="metadata" poster="/cdn/shop/files/preview_images/315515aa49a249b2801020d8d7b4f963.thumbnail.0000000000_1200x.jpg"><source src="/cdn/shop/videos/c/vp/315515aa49a249b2801020d8d7b4f963/315515aa49a249b2801020d8d7b4f963.HD-720p-4.5Mbps-93593067.mp4" type="video/mp4"><img src="/cdn/shop/files/preview_images/315515aa49a249b2801020d8d7b4f963.thumbnail.0000000000_1200x.jpg"></video>
+</div>
+            </div>
+            <div class="sml-proof__copy">
+              <h2>8. Try it risk-free</h2>
+              <div class="sml-proof__body"><p>With <strong>50% off</strong>, <strong>free shipping</strong> and a <strong>365-day satisfaction guarantee</strong>, there's no pressure. If your dog doesn't take to it, you send it back and we’ll fix it, swap it, or refund it within 45 days.</p><p>That's how confident they are you'll see the difference.</p></div>
+            </div>
+          </div>
+        </div><div class="sml-offer-shell" >
+          <div class="sml-offer">
+            <div class="sml-offer__headline-mobile">
+              GET 50% OFF
+<span class="sml-accent"> + 5 FREE GIFTS</span></div>
+            <div class="sml-offer__media"><img src="/cdn/shop/files/listicle_images_22.png" alt="The DoggySpout fountain with its free gifts" srcset="/cdn/shop/files/listicle_images_22.png 352w, /cdn/shop/files/listicle_images_22.png 832w, /cdn/shop/files/listicle_images_22.png 1200w, /cdn/shop/files/listicle_images_22.png 1400w" width="1400" height="1400" loading="lazy">
+</div>
+            <div class="sml-offer__copy">
+              <div class="sml-offer__headline">
+                GET 50% OFF
+<span class="sml-accent"> + 5 FREE GIFTS</span></div>
+              <div class="sml-offer__sub"><p>With free shipping and a 365-day guarantee, there's nothing to lose.</p></div><a href="/products/doggyspout-v1" class="sml-offer__cta">CLAIM OFFER →</a><div class="sml-offer__guarantee">Try it today with a 365-Day Satisfaction Guarantee.</div></div>
+          </div>
+        </div><div class="sml-sticky-spacer" aria-hidden="true"></div>
+      <div class="sml-sticky" ><a href="/products/doggyspout-v1" class="sml-sticky__button">CLAIM 50% OFF + FREE GIFTS</a><div class="sml-sticky__proof"><div class="sml-sticky__tp"><div class="tp-reviews-bar tpb-dynamic-center-24-20-0-0" data-tp-style="dynamic"><div
+        class="trustpilot-widget"
+        data-locale="en-US"
+        data-template-id="5419b6ffb0d04a076446a9af"
+        data-businessunit-id="612696f3a34a67001d2748e7"
+        data-style-height="24px"
+        data-style-width="420px"
+        data-theme="light"
+        data-text-color="#191919"
+      >
+        <a href="https://www.trustpilot.com/review/kittyspout.com?utm_medium=trustbox&utm_source=MicroCombo" target="_blank" rel="noopener noreferrer">Trustpilot</a>
+      </div>
+      <script>
+        /* Load the TrustBox bootstrap once per page, then init any widgets rendered after load */
+        (function () {
+          function initAll() {
+            if (!window.Trustpilot) return;
+            document.querySelectorAll('.tp-reviews-bar .trustpilot-widget').forEach(function (el) {
+              if (!el.dataset.tpLoaded) {
+                el.dataset.tpLoaded = '1';
+                window.Trustpilot.loadFromElement(el, true);
+              }
+            });
+          }
+          if (window.__tpBootstrapRequested) { initAll(); return; }
+          window.__tpBootstrapRequested = true;
+          var s = document.createElement('script');
+          s.src = '/tp/bootstrap.js';
+          s.async = true;
+          s.onload = initAll;
+          document.head.appendChild(s );
+        })();
+      </script></div>
+
+<style>
+  .tp-reviews-bar.tpb-dynamic-center-24-20-0-0 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: center;
+    
+    margin-top: 0px;
+    margin-bottom: 0px;
+    /* Crop-proofing: never let a parent clip or shrink the widget */
+    overflow: visible !important;
+    flex-shrink: 0;
+  }
+  
+  /* Snug mode: sections wrap this snippet in their own spacer divs
+     (e.g. the hero's .review-row has margin-bottom:15px). Collapse those
+     so the "Space below" slider is the ONLY gap between the bar and the
+     headline — same tight look in every section. */
+  .review-row:has(> .tp-reviews-bar.tpb-dynamic-center-24-20-0-0),
+  .review-row:has(.tp-reviews-bar.tpb-dynamic-center-24-20-0-0) {
+    margin-bottom: 0 !important;
+    margin-top: 0 !important;
+  }
+  .tp-reviews-bar.tpb-dynamic-center-24-20-0-0 .trustpilot-widget {
+    width: 420px;
+    max-width: 100%;
+    height: 24px;
+    flex-shrink: 0;
+  }
+  .tp-reviews-bar.tpb-dynamic-center-24-20-0-0 .trustpilot-widget iframe {
+    /* The TrustBox sets its own inline size; guard against theme CSS
+       that squeezes iframes (e.g. iframe { max-width:100% } on a
+       narrower parent would crop/center the widget content) */
+    min-width: 100%;
+  }
+  .tp-reviews-bar.tpb-dynamic-center-24-20-0-0 .tp-static-link {
+    display: inline-flex;
+    align-items: center;
+  }
+  .tp-reviews-bar.tpb-dynamic-center-24-20-0-0 .tp-static-img {
+    display: block;
+    height: 24px;
+    width: auto;
+    max-width: none;
+    mix-blend-mode: multiply;
+  }
+  .tp-reviews-bar.tpb-dynamic-center-24-20-0-0 .tp-gold-stars { display: flex; }
+  .tp-reviews-bar.tpb-dynamic-center-24-20-0-0 .tp-gold-stars svg {
+    width: 16px;
+    height: 16px;
+    fill: #f5a623;
+  }
+  .tp-reviews-bar.tpb-dynamic-center-24-20-0-0 .tp-gold-text p {
+    margin: 0;
+    font-size: 16px;
+    line-height: normal;
+    font-family: inherit;
+  }
+  @media screen and (max-width: 768px) {
+    .tp-reviews-bar.tpb-dynamic-center-24-20-0-0 .tp-static-img {
+      height: 20px;
+    }
+    /* MOBILE FIX — keep the full desktop widget (stars + "4,562 reviews
+       on Trustpilot") and scale it down proportionally, anchored LEFT.
+       Shrinking the iframe width instead (old behavior) makes the widget
+       drop the review count and center itself. */
+    .tp-reviews-bar.tpb-dynamic-center-24-20-0-0 .trustpilot-widget {
+      width: 420px;
+      max-width: none;
+      height: 24px;
+      transform: scale(calc(20 / 24));
+      transform-origin: left center;
+      /* remove the layout gap left behind by the scale-down */
+      margin-right: calc(-420px * (1 - (20 / 24)));
+      margin-top: calc(-24px * (1 - (20 / 24)) / 2);
+      margin-bottom: calc(-24px * (1 - (20 / 24)) / 2);
+    }
+    
+    .tp-reviews-bar.tpb-dynamic-center-24-20-0-0 .trustpilot-widget { transform-origin: center center; margin-right: 0; }
+    
+  }
+</style>
+</div></div>
+      </div></section>
+
+<script>
+  (function () {
+    var root = document.getElementById('ds-sml-template--29121208156443__smooche_listicle');
+    if (!root) return;
+    var timers = root.querySelectorAll('[data-sml-countdown]');
+    if (!timers.length) return;
+
+    function pad(n) { return (n < 10 ? '0' : '') + n; }
+
+    // "daily" is deliberately identical to the bundle-box ribbon timer on the product
+    // page: midnight at the end of today in the visitor's OWN timezone, recomputed
+    // every tick so it rolls over on its own. Copied from that timer's logic on
+    // purpose — a shopper who sees both must never see two different numbers.
+    function nextMidnight() {
+      var now = new Date();
+      return new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1, 0, 0, 0, 0).getTime();
+    }
+
+    timers.forEach(function (timer) {
+      var endRaw = (timer.getAttribute('data-end') || '').trim();
+      var isDaily = /^daily$/i.test(endRaw);
+      var end = isDaily ? nextMidnight() : new Date(endRaw).getTime();
+      if (isNaN(end)) return; // no valid date configured — leave the fallback digits alone
+
+      var units = {
+        days: timer.querySelector('[data-unit="days"]'),
+        hours: timer.querySelector('[data-unit="hours"]'),
+        minutes: timer.querySelector('[data-unit="minutes"]'),
+        seconds: timer.querySelector('[data-unit="seconds"]')
+      };
+      var hasDays = !!units.days;
+
+      function tick() {
+        if (isDaily) end = nextMidnight(); // recompute each tick, exactly as the PDP does
+        var left = end - Date.now();
+        if (left <= 0) {
+          left = 0;
+          clearInterval(handle); // fixed end dates stop; "daily" never reaches here
+        }
+        var total = Math.floor(left / 1000);
+        var d = Math.floor(total / 86400);
+        var h = Math.floor((total % 86400) / 3600);
+        var m = Math.floor((total % 3600) / 60);
+        var sec = total % 60;
+        if (hasDays) {
+          units.days.textContent = pad(d);
+        } else {
+          h = h + d * 24;
+        }
+        if (units.hours) units.hours.textContent = pad(h);
+        if (units.minutes) units.minutes.textContent = pad(m);
+        if (units.seconds) units.seconds.textContent = pad(sec);
+      }
+
+      tick();
+      var handle = setInterval(tick, 1000);
+    });
+  })();
+</script>
+
+
+</section>

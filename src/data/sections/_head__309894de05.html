@@ -1,0 +1,1229 @@
+<style id="replo-head-styles">
+  header, #shopify-section-header, #shopify-section-header-classic, .main_nav, .main-nav, .navbar, #mobile-header-sticky-wrapper, .nav, .header-wrapper, [data-site-header], #shopify-section-static-header, #header:not(#replo-fullpage-element #header), .main-header, #site-header, .shopify-section-group-header-group { display: none !important }
+  .main-content { padding-top: 0 !important; margin-top: 0 !important }
+
+  footer:not(cart-drawer footer), #shopify-section-footer, #shopify-section-banner-image, .footer-section, #shopify-section-new-footer, #shopify-section-layout-footer, [id^="shopify-section-footer"], #footer:not(#replo-fullpage-element #footer), .main-footer, .shopify-section-group-footer-group { display: none !important; }
+  .main-content { padding-bottom: 0 !important; margin-bottom: 0 !important; }
+</style>
+<script>
+
+    localStorage.setItem('nb__region_code', "US");
+
+    localStorage.setItem('nb__currency_code', "USD");
+
+  </script>
+<script>
+
+    function setSiloCookie(name, value, daysToExpire) {
+
+      if (document.cookie.split(';').some((item) => item.trim().startsWith(name + '='))) {
+
+        console.log('Cookie "' + name + '" already exists. No new cookie set.');
+
+        return;
+
+      }
+
+    
+
+      var date = new Date();
+
+      date.setTime(date.getTime() + (daysToExpire * 24 * 60 * 60 * 1000)); // Convert days to milliseconds
+
+      var expires = "expires=" + date.toUTCString();
+
+      document.cookie = name + "=" + value + ";" + expires + ";path=/";
+
+      console.log('Cookie "' + name + '" set successfully.');
+
+    }
+
+    var siloSpot = Math.floor(Math.random() * 100)+1
+
+    setSiloCookie('cvsilo', siloSpot, 14);
+
+  </script>
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "https:\/\/www.doggyspout.com\/#organization",
+    "name": "DoggySpout",
+    "url": "https:\/\/www.doggyspout.com",
+    "logo": "\/cdn\/shop\/files\/Doggy_Spout_Logo_3_-_SEO.webp",
+    "description": "DoggySpout makes wireless, whisper-quiet stainless steel water fountains for dogs, with 3-layer carbon filtration. From KittySpout, trusted by 1,100,000+ pet parents."
+  }
+</script>
+<script type="importmap">
+{
+  "imports": {
+    "element.base-media": "/cdn/shop/t/17/assets/element.base-media.js",
+    "element.image.parallax": "/cdn/shop/t/17/assets/element.image.parallax.js",
+    "element.model": "/cdn/shop/t/17/assets/element.model.js",
+    "element.quantity-selector": "/cdn/shop/t/17/assets/element.quantity-selector.js",
+    "element.text.rte": "/cdn/shop/t/17/assets/element.text.rte.js",
+    "element.video": "/cdn/shop/t/17/assets/element.video.js",
+    "is-land": "/cdn/shop/t/17/assets/is-land.min.js",
+    "util.misc": "/cdn/shop/t/17/assets/util.misc.js",
+    "util.product-loader": "/cdn/shop/t/17/assets/util.product-loader.js",
+    "util.resource-loader": "/cdn/shop/t/17/assets/util.resource-loader.js",
+    "vendor.in-view": "/cdn/shop/t/17/assets/vendor.in-view.js"
+  }
+}
+</script>
+<script type="module" src="/cdn/shop/t/17/assets/is-land.min.js"></script>
+<style data-shopify>@font-face {
+  font-family: Poppins;
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  src: url("/cdn/fonts/poppins/poppins_n6.aa29d4918bc243723d56b59572e18228ed0786f6.woff2") format("woff2"),
+       url("/cdn/fonts/poppins/poppins_n6.5f815d845fe073750885d5b7e619ee00e8111208.woff") format("woff");
+}
+
+  @font-face {
+  font-family: Poppins;
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("/cdn/fonts/poppins/poppins_n4.0ba78fa5af9b0e1a374041b3ceaadf0a43b41362.woff2") format("woff2"),
+       url("/cdn/fonts/poppins/poppins_n4.214741a72ff2596839fc9760ee7a770386cf16ca.woff") format("woff");
+}
+
+
+  @font-face {
+  font-family: Poppins;
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  src: url("/cdn/fonts/poppins/poppins_n6.aa29d4918bc243723d56b59572e18228ed0786f6.woff2") format("woff2"),
+       url("/cdn/fonts/poppins/poppins_n6.5f815d845fe073750885d5b7e619ee00e8111208.woff") format("woff");
+}
+
+  @font-face {
+  font-family: Poppins;
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+  src: url("/cdn/fonts/poppins/poppins_i4.846ad1e22474f856bd6b81ba4585a60799a9f5d2.woff2") format("woff2"),
+       url("/cdn/fonts/poppins/poppins_i4.56b43284e8b52fc64c1fd271f289a39e8477e9ec.woff") format("woff");
+}
+
+  @font-face {
+  font-family: Poppins;
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+  src: url("/cdn/fonts/poppins/poppins_i6.bb8044d6203f492888d626dafda3c2999253e8e9.woff2") format("woff2"),
+       url("/cdn/fonts/poppins/poppins_i6.e233dec1a61b1e7dead9f920159eda42280a02c3.woff") format("woff");
+}
+
+</style>
+<link href="/cdn/shop/t/17/assets/jquery.dd-style.css" rel="stylesheet" type="text/css" media="all" />
+<link href="/cdn/shop/t/17/assets/theme.css" rel="stylesheet" type="text/css" media="all" />
+<style data-shopify>:root {
+    --typeHeaderPrimary: Poppins;
+    --typeHeaderFallback: sans-serif;
+    --typeHeaderSize: 36px;
+    --typeHeaderWeight: 600;
+    --typeHeaderLineHeight: 1;
+    --typeHeaderSpacing: 0.025em;
+
+    --typeBasePrimary:Poppins;
+    --typeBaseFallback:sans-serif;
+    --typeBaseSize: 16px;
+    --typeBaseWeight: 400;
+    --typeBaseSpacing: 0.025em;
+    --typeBaseLineHeight: 1.6;
+    --typeBaselineHeightMinus01: 1.5;
+
+    --typeCollectionTitle: 24px;
+
+    --iconWeight: 4px;
+    --iconLinecaps: round;
+
+    
+        --buttonRadius: 50px;
+    
+
+    --colorGridOverlayOpacity: 0.2;
+    --colorAnnouncement: #dd9933;
+    --colorAnnouncementText: #ffffff;
+
+    --colorBody: #ffffff;
+    --colorBodyAlpha05: rgba(255, 255, 255, 0.05);
+    --colorBodyDim: #f2f2f2;
+    --colorBodyLightDim: #fafafa;
+    --colorBodyMediumDim: #f5f5f5;
+
+
+    --colorBorder: #e8e8e1;
+
+    --colorBtnPrimary: #dd9933;
+    --colorBtnPrimaryLight: #e4af5f;
+    --colorBtnPrimaryDim: #d38d23;
+    --colorBtnPrimaryText: #ffffff;
+
+    --colorCartDot: #ff0000;
+
+    --colorDrawers: #ffffff;
+    --colorDrawersDim: #f2f2f2;
+    --colorDrawerBorder: #e8e8e1;
+    --colorDrawerText: #000000;
+    --colorDrawerTextDark: #000000;
+    --colorDrawerButton: #dd9933;
+    --colorDrawerButtonText: #ffffff;
+
+    --colorFooter: #dd9933;
+    --colorFooterText: #000000;
+    --colorFooterTextAlpha01: #000000;
+
+    --colorGridOverlay: #000000;
+    --colorGridOverlayOpacity: 0.2;
+
+    --colorHeaderTextAlpha01: rgba(0, 0, 0, 0.1);
+
+    --colorHeroText: #ffffff;
+
+    --colorSmallImageBg: #e5e5e5;
+    --colorLargeImageBg: #0f0f0f;
+
+    --colorImageOverlay: #000000;
+    --colorImageOverlayOpacity: 0.0;
+    --colorImageOverlayTextShadow: 0.24;
+
+    --colorLink: #000000;
+
+    --colorModalBg: rgba(230, 230, 230, 0.6);
+
+    --colorNav: #ffffff;
+    --colorNavText: #000000;
+
+    --colorPrice: #1c1d1d;
+
+    --colorSaleTag: #0f9a03;
+    --colorSaleTagText: #ffffff;
+
+    --colorTextBody: #000000;
+    --colorTextBodyAlpha015: rgba(0, 0, 0, 0.15);
+    --colorTextBodyAlpha005: rgba(0, 0, 0, 0.05);
+    --colorTextBodyAlpha008: rgba(0, 0, 0, 0.08);
+    --colorTextSavings: #ff0000;
+
+    --urlIcoSelect: url(/cdn/shop/t/17/assets/ico-select.svg);
+    --urlIcoSelectFooter: url(/cdn/shop/t/17/assets/ico-select-footer.svg);
+    --urlIcoSelectWhite: url(/cdn/shop/t/17/assets/ico-select-white.svg);
+
+    --grid-gutter: 17px;
+    --drawer-gutter: 20px;
+
+    --sizeChartMargin: 25px 0;
+    --sizeChartIconMargin: 5px;
+
+    --newsletterReminderPadding: 40px;
+
+    /*Shop Pay Installments*/
+    --color-body-text: #000000;
+    --color-body: #ffffff;
+    --color-bg: #ffffff;
+    }
+
+    .placeholder-content {
+    background-image: linear-gradient(100deg, #e5e5e5 40%, #dddddd 63%, #e5e5e5 79%);
+    }</style>
+<script>
+
+    document.documentElement.className = document.documentElement.className.replace('no-js', 'js');
+
+
+
+    window.theme = window.theme || {};
+
+    theme.routes = {
+
+      home: "/",
+
+      cart: "/cart.js",
+
+      cartPage: "/cart",
+
+      cartAdd: "/cart/add.js",
+
+      cartChange: "/cart/change.js",
+
+      search: "/search",
+
+      predictiveSearch: "/search/suggest"
+
+    };
+
+    theme.strings = {
+
+      soldOut: "Sold Out",
+
+      unavailable: "Unavailable",
+
+      inStockLabel: "In stock, ready to ship",
+
+      oneStockLabel: "Low stock - [count] item left",
+
+      otherStockLabel: "Low stock - [count] items left",
+
+      willNotShipUntil: "Ready to ship [date]",
+
+      willBeInStockAfter: "Back in stock [date]",
+
+      waitingForStock: "Backordered, shipping soon",
+
+      savePrice: "Save [saved_amount]",
+
+      cartEmpty: "Your cart is currently empty.",
+
+      cartTermsConfirmation: "You must agree with the terms and conditions of sales to check out",
+
+      searchCollections: "Collections",
+
+      searchPages: "Pages",
+
+      searchArticles: "Articles",
+
+      productFrom: "from ",
+
+      maxQuantity: "You can only have [quantity] of [title] in your cart."
+
+    };
+
+    theme.settings = {
+
+      cartType: "page",
+
+      isCustomerTemplate: false,
+
+      moneyFormat: "${{amount}} USD",
+
+      saveType: "dollar",
+
+      productImageSize: "square",
+
+      productImageCover: false,
+
+      predictiveSearch: true,
+
+      predictiveSearchType: null,
+
+      predictiveSearchVendor: false,
+
+      predictiveSearchPrice: false,
+
+      quickView: false,
+
+      themeName: 'Impulse',
+
+      themeVersion: "8.2.1"
+
+    };
+
+  </script>
+<script>window.performance && window.performance.mark && window.performance.mark('shopify.content_for_header.start');</script>
+<script id="apple-pay-shop-capabilities" type="application/json">{"shopId":100963746075,"countryCode":"CA","currencyCode":"USD","merchantCapabilities":["supports3DS"],"merchantId":"gid:\/\/shopify\/Shop\/100963746075","merchantName":"DoggySpout","requiredBillingContactFields":["postalAddress","email"],"requiredShippingContactFields":["postalAddress","email"],"shippingType":"shipping","supportedNetworks":["visa","masterCard","amex","discover","jcb"],"total":{"type":"pending","label":"DoggySpout","amount":"1.00"},"shopifyPaymentsEnabled":true,"supportsSubscriptions":true}</script>
+<script type="module">!function(o){(o.Shopify=o.Shopify||{}).modules=!0}(window);</script>
+<script id="shop-js-analytics" type="application/json">{"pageType":"page"}</script>
+<script id="shopify-cfh-end">window.performance && window.performance.mark && window.performance.mark('shopify.content_for_header.end');</script>
+<style data-shopify>
+
+    :root {
+
+      /* Root Variables */
+
+      /* ========================= */
+
+      --root-color-primary: #000000;
+
+      --color-primary: #000000;
+
+      --root-color-secondary: #ffffff;
+
+      --color-secondary: #ffffff;
+
+      --color-sale-tag: #0f9a03;
+
+      --color-sale-tag-text: #ffffff;
+
+      --layout-section-padding-block: 3rem;
+
+      --layout-section-padding-inline--md: 40px;
+
+      --layout-section-max-inline-size: 1420px; 
+
+
+
+
+
+      /* Text */
+
+      /* ========================= */
+
+      
+
+      /* Body Font Styles */
+
+      --element-text-font-family--body: Poppins;
+
+      --element-text-font-family-fallback--body: sans-serif;
+
+      --element-text-font-weight--body: 400;
+
+      --element-text-letter-spacing--body: 0.025em;
+
+      --element-text-text-transform--body: none;
+
+
+
+      /* Body Font Sizes */
+
+      --element-text-font-size--body: initial;
+
+      --element-text-font-size--body-xs: 12px;
+
+      --element-text-font-size--body-sm: 14px;
+
+      --element-text-font-size--body-md: 16px;
+
+      --element-text-font-size--body-lg: 18px;
+
+      
+
+      /* Body Line Heights */
+
+      --element-text-line-height--body: 1.6;
+
+
+
+      /* Heading Font Styles */
+
+      --element-text-font-family--heading: Poppins;
+
+      --element-text-font-family-fallback--heading: sans-serif;
+
+      --element-text-font-weight--heading: 600;
+
+      --element-text-letter-spacing--heading: 0.025em;
+
+      
+
+       
+
+      
+
+      
+
+      /* Heading Font Sizes */
+
+      --element-text-font-size--heading-2xl: 52px;
+
+      --element-text-font-size--heading-xl: 36px;
+
+      --element-text-font-size--heading-lg: 30px;
+
+      --element-text-font-size--heading-md: 28px;
+
+      --element-text-font-size--heading-sm: 22px;
+
+      --element-text-font-size--heading-xs: 20px;
+
+      
+
+      /* Heading Line Heights */
+
+      --element-text-line-height--heading: 1;
+
+
+
+      /* Buttons */
+
+      /* ========================= */
+
+      
+
+          --element-button-radius: 50px;
+
+      
+
+
+
+      --element-button-padding-block: 12px;
+
+      --element-button-text-transform: uppercase;
+
+      --element-button-font-weight: 800;
+
+      --element-button-font-size: max(calc(var(--typeBaseSize) - 4px), 13px);
+
+      --element-button-letter-spacing: .3em;
+
+
+
+      /* Base Color Variables */
+
+      --element-button-color-primary: #dd9933;
+
+      --element-button-color-secondary: #ffffff;
+
+      --element-button-shade-border: 100%;
+
+
+
+      /* Hover State Variables */
+
+      --element-button-shade-background--hover: 0%;
+
+      --element-button-shade-border--hover: 100%;
+
+
+
+      /* Focus State Variables */
+
+      --element-button-color-focus: var(--color-focus);
+
+
+
+      /* Inputs */
+
+      /* ========================= */
+
+      
+
+          --element-icon-radius: 50px;
+
+      
+
+
+
+      --element-input-font-size: var(--element-text-font-size--body-sm);
+
+      --element-input-box-shadow-shade: 100%;
+
+
+
+      /* Hover State Variables */
+
+      --element-input-background-shade--hover: 0%;
+
+      --element-input-box-shadow-spread-radius--hover: 1px;
+
+    }
+
+
+
+    @media only screen and (max-width: 768px) {
+
+      :root {
+
+        --element-button-font-size: max(calc(var(--typeBaseSize) - 5px), 11px);
+
+      }
+
+    }
+
+
+
+    .element-radio {
+
+        &:has(input[type='radio']:checked) {
+
+          --element-button-color: var(--element-button-color-secondary);
+
+        }
+
+    }
+
+
+
+    /* ATC Button Overrides */
+
+    /* ========================= */
+
+
+
+    .element-button[type="submit"],
+
+    .element-button[type="submit"] .element-text,
+
+    .element-button--shopify-payment-wrapper button {
+
+      --element-button-padding-block: 13px;
+
+      --element-button-padding-inline: 20px;
+
+      --element-button-line-height: 1.42;
+
+      --_font-size--body-md: var(--element-button-font-size);
+
+
+
+      line-height: 1.42 !important;
+
+    }
+
+
+
+    /* When dynamic checkout is enabled */
+
+    product-form:has(.element-button--shopify-payment-wrapper) {
+
+      --element-button-color: #000000;
+
+
+
+      .element-button[type="submit"],
+
+      .element-button--shopify-payment-wrapper button {
+
+        min-height: 50px !important;
+
+      }
+
+
+
+      .shopify-payment-button {
+
+        margin: 0;
+
+      }
+
+    }
+
+
+
+    /* Hover animation for non-angled buttons */
+
+    body:not([data-button_style='angled']) .element-button[type="submit"] {
+
+      position: relative;
+
+      overflow: hidden;
+
+
+
+      &:after {
+
+        content: '';
+
+        position: absolute;
+
+        top: 0;
+
+        left: 150%;
+
+        width: 200%;
+
+        height: 100%;
+
+        transform: skewX(-20deg);
+
+        background-image: linear-gradient(to right,transparent, rgba(255,255,255,.25),transparent);
+
+      }
+
+
+
+      &:hover:after {
+
+        animation: shine 0.75s cubic-bezier(0.01, 0.56, 1, 1);
+
+      }
+
+    }
+
+
+
+    /* ANGLED STYLE - ATC Button Overrides */
+
+    /* ========================= */
+
+    
+
+    [data-button_style='angled'] {
+
+      --element-button-shade-background--active: var(--element-button-shade-background);
+
+      --element-button-shade-border--active: var(--element-button-shade-border);
+
+
+
+      .element-button[type="submit"] {
+
+        --_box-shadow: none;
+
+
+
+        position: relative;
+
+        max-width: 94%;
+
+        border-top: 1px solid #dd9933;
+
+        border-bottom: 1px solid #dd9933;
+
+        
+
+        &:before,
+
+        &:after {
+
+          content: '';
+
+          position: absolute;
+
+          display: block;
+
+          top: -1px;
+
+          bottom: -1px;
+
+          width: 20px;
+
+          transform: skewX(-12deg);
+
+          background-color: #dd9933;
+
+        }
+
+        
+
+        &:before {
+
+          left: -6px;
+
+        }
+
+        
+
+        &:after {
+
+          right: -6px;
+
+        }
+
+      }
+
+
+
+      /* When dynamic checkout is enabled */
+
+      product-form:has(.element-button--shopify-payment-wrapper) {
+
+        .element-button[type="submit"]:before,
+
+        .element-button[type="submit"]:after {
+
+          background-color: color-mix(in srgb,var(--_color-text) var(--_shade-background),var(--_color-background));
+
+          border-top: 1px solid #dd9933;
+
+          border-bottom: 1px solid #dd9933;
+
+        }
+
+
+
+        .element-button[type="submit"]:before {
+
+          border-left: 1px solid #dd9933;
+
+        }
+
+        
+
+        .element-button[type="submit"]:after {
+
+          border-right: 1px solid #dd9933;
+
+        }
+
+      }
+
+
+
+      .element-button--shopify-payment-wrapper {
+
+        --_color-background: #dd9933;
+
+
+
+        button:hover,
+
+        button:before,
+
+        button:after {
+
+          background-color: color-mix(in srgb,var(--_color-text) var(--_shade-background),var(--_color-background)) !important;
+
+        }
+
+
+
+        button:not(button:focus-visible) {
+
+          box-shadow: none !important;
+
+        }
+
+      }
+
+    }
+
+  </style>
+<script src="/cdn/shop/t/17/assets/vendor-scripts-v11.js" defer="defer"></script>
+<link rel="stylesheet" data-href="/cdn/shop/t/17/assets/country-flags.css">
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js" defer="defer"></script>
+<script src="/cdn/shop/t/17/assets/jquery.dd.js"  defer="defer"></script>
+<script src="/cdn/shop/t/17/assets/theme.js" defer="defer"></script>
+<script>
+    
+    
+    
+    
+    var gsf_conversion_data = {page_type : '', event : '', data : {shop_currency : "USD"}};
+    
+</script>
+<script type="application/javascript">
+  window["friendbuyAPI"] = friendbuyAPI = window["friendbuyAPI"] || [];
+  friendbuyAPI.merchantId = "17320eae-c53b-4367-9e97-cdf985a0ad9c";
+  friendbuyAPI.shopify = {
+    page: "5 Reasons Biofilm In Plastic Fountains Is Silently Harming Your Dog",
+    
+  }
+  </script>
+<style>
+
+  .page-content--product .scm-reviews-rate {
+
+    text-align: left;
+
+  }
+
+
+
+
+
+
+
+  @media screen and (min-width: 769px) {
+
+.product-single__meta .scm-reviews-rate.click_star  {
+
+    margin-bottom: 0px;
+
+        margin-top: -15px;
+
+  }
+
+  }
+
+
+
+  #shopify-block-lai_product_reviews_star_rating_product_a86z7Q + div{
+
+    margin-top: 20px;
+
+  }
+
+  .shopify-app-block + .product-block--sales-point{
+
+        margin-top: -15px;
+
+  } 
+
+</style>
+<script>
+
+    window.Shopify = window.Shopify || {theme: {id: 190923505947, role: 'main' } };
+
+    window._template = {
+
+        directory: "",
+
+        name: "page",
+
+        suffix: "replo.624b650f-b0d5-4768-b32b-a93fe836c743"
+
+    };
+
+  </script>
+<script type="text/javascript">
+
+ var _conv_page_type = "page";
+
+ var _conv_category_id = "";
+
+ var _conv_category_name = "";
+
+ var _conv_product_sku = "";
+
+ var _conv_product_name = null;
+
+ var _conv_product_price = "";
+
+ var _conv_customer_id = "";
+
+ var _conv_custom_v1 = "";
+
+ var _conv_custom_v2 = "";
+
+ var _conv_custom_v3 = "0";
+
+ var _conv_custom_v4 = "0.00";
+
+</script>
+<style>
+
+  html, body {
+
+    overflow-x: hidden !important;
+
+    max-width: 100vw;
+
+  }
+
+  .page-container, .transition-body {
+
+    overflow-x: hidden;
+
+  }
+
+  @media (max-width: 768px) {
+
+    .site-header .page-width,
+
+    .header-layout {
+
+      max-width: 100vw !important;
+
+      width: 100% !important;
+
+      box-sizing: border-box;
+
+    }
+
+    .header-item--icons {
+
+      position: relative !important;
+
+      right: auto !important;
+
+      flex-shrink: 0 !important;
+
+    }
+
+    .toolbar {
+
+      display: none !important;
+
+    }
+
+  }
+
+</style>
+<script>
+
+    window.ksToast = function (msg) {
+
+      try {
+
+        var el = document.getElementById('ks-toast');
+
+        if (!el) {
+
+          el = document.createElement('div');
+
+          el.id = 'ks-toast';
+
+          el.setAttribute('role', 'alert');
+
+          el.setAttribute('aria-live', 'assertive');
+
+          el.style.cssText = 'position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:2147483646;max-width:calc(100% - 32px);width:max-content;padding:12px 18px;border-radius:8px;background:#1f1f1f;color:#fff;font:500 14px/1.4 Poppins,Arial,sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.25);cursor:pointer;text-align:center;';
+
+          el.addEventListener('click', function () { el.style.display = 'none'; });
+
+          document.body.appendChild(el);
+
+        }
+
+        el.textContent = String(msg || 'Something went wrong. Please try again.');
+
+        el.style.display = 'block';
+
+        clearTimeout(window.__ksToastTimer);
+
+        window.__ksToastTimer = setTimeout(function () { el.style.display = 'none'; }, 6000);
+
+      } catch (e) { window.alert(msg); }
+
+    };
+
+  </script>
+<script>
+
+    document.addEventListener('DOMContentLoaded', function () {
+
+      function syncBadge() {
+
+        var src = document.querySelector('.bundle-box .bundle-box__save-badge');
+
+        var m = src && src.textContent.match(/(\d+)\s*%/);
+
+        if (!m) return;
+
+        document.querySelectorAll('.main-product__price-badge').forEach(function (el) {
+
+          var next = el.textContent.replace(/\d+(\s*%)/, function (_, pct) { return m[1] + pct; });
+
+          if (next !== el.textContent) el.textContent = next;
+
+        });
+
+      }
+
+      syncBadge();
+
+      setTimeout(syncBadge, 1500);
+
+      document.addEventListener('cw:variant:changed', function () { setTimeout(syncBadge, 100); });
+
+    });
+
+  </script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap">
+<script>
+  window._template = {
+    directory: "",
+    name: "page",
+    suffix: "replo.624b650f-b0d5-4768-b32b-a93fe836c743"
+  };
+  window.__productIdFromTemplate = null;
+  window.__plpCollectionIdFromTemplate = null;
+  window.igProductData = (function() {
+    const data = {};return data;
+  })();
+</script>
+<script data-cfasync='false' class='jdgm-settings-script'>window.jdgmSettings={"pagination":5,"disable_web_reviews":false,"coupon_receiving_condition":"any_review","coupon_value_type":"percentage","coupon_value_percentage":10,"coupon_value_fixed_amount":0,"coupon_discount_type":"single","coupon_tier_text_enabled":false,"coupon_tier_text_percentage":10,"coupon_tier_text_fixed_amount":0,"coupon_tier_photo_enabled":false,"coupon_tier_photo_percentage":10,"coupon_tier_photo_fixed_amount":0,"coupon_tier_video_enabled":false,"coupon_tier_video_percentage":10,"coupon_tier_video_fixed_amount":0,"enable_coupons":false,"badge_no_review_text":"No reviews","badge_n_reviews_text":"{{ n }} review/reviews","hide_badge_preview_if_no_reviews":true,"badge_hide_text":false,"enforce_center_preview_badge":false,"widget_title":"Customer Reviews","widget_open_form_text":"Write a review","widget_close_form_text":"Cancel review","widget_refresh_page_text":"Refresh page","widget_summary_text":"Based on {{ number_of_reviews }} review/reviews","widget_no_review_text":"Be the first to write a review","widget_name_field_text":"Display name","widget_verified_name_field_text":"Verified Name (public)","widget_name_placeholder_text":"Display name","widget_required_field_error_text":"This field is required.","widget_email_field_text":"Email address","widget_verified_email_field_text":"Verified Email (private, can not be edited)","widget_email_placeholder_text":"Your email address","widget_email_field_error_text":"Please enter a valid email address.","widget_rating_field_text":"Rating","widget_review_title_field_text":"Review Title","widget_review_title_placeholder_text":"Give your review a title","widget_review_body_field_text":"Review content","widget_review_body_placeholder_text":"Start writing here...","widget_pictures_field_text":"Picture/Video (optional)","widget_submit_review_text":"Submit Review","widget_submit_verified_review_text":"Submit Verified Review","widget_submit_success_msg_with_auto_publish":"Thank you! Please refresh the page in a few moments to see your review. You can remove or edit your review by logging into \u003ca href='https://judge.me/login' target='_blank' rel='nofollow noopener'\u003eJudge.me\u003c/a\u003e","widget_submit_success_msg_no_auto_publish":"Thank you! Your review will be published as soon as it is approved by the shop admin. You can remove or edit your review by logging into \u003ca href='https://judge.me/login' target='_blank' rel='nofollow noopener'\u003eJudge.me\u003c/a\u003e","widget_show_default_reviews_out_of_total_text":"Showing {{ n_reviews_shown }} out of {{ n_reviews }} reviews.","widget_show_all_link_text":"Show all","widget_show_less_link_text":"Show less","widget_author_said_text":"{{ reviewer_name }} said:","widget_days_text":"{{ n }} days ago","widget_weeks_text":"{{ n }} week/weeks ago","widget_months_text":"{{ n }} month/months ago","widget_years_text":"{{ n }} year/years ago","widget_yesterday_text":"Yesterday","widget_today_text":"Today","widget_replied_text":"\u003e\u003e {{ shop_name }} replied:","widget_read_more_text":"Read more","widget_reviewer_name_as_initial":"","widget_rating_filter_color":"#fbcd0a","widget_rating_filter_see_all_text":"See all reviews","widget_sorting_most_recent_text":"Most Recent","widget_sorting_highest_rating_text":"Highest Rating","widget_sorting_lowest_rating_text":"Lowest Rating","widget_sorting_with_pictures_text":"Only Pictures","widget_sorting_most_helpful_text":"Most Helpful","widget_open_question_form_text":"Ask a question","widget_reviews_subtab_text":"Reviews","widget_questions_subtab_text":"Questions","widget_question_label_text":"Question","widget_answer_label_text":"Answer","widget_question_placeholder_text":"Write your question here","widget_submit_question_text":"Submit Question","widget_question_submit_success_text":"Thank you for your question! We will notify you once it gets answered.","verified_badge_text":"Verified","verified_badge_bg_color":"","verified_badge_text_color":"","verified_badge_placement":"left-of-reviewer-name","widget_review_max_height":"","widget_hide_border":false,"widget_social_share":false,"widget_thumb":false,"widget_review_location_show":false,"widget_location_format":"","all_reviews_include_out_of_store_products":true,"all_reviews_out_of_store_text":"(out of store)","all_reviews_pagination":100,"all_reviews_product_name_prefix_text":"about","enable_review_pictures":true,"enable_question_anwser":false,"widget_theme":"default","review_date_format":"mm/dd/yyyy","default_sort_method":"pictures-first","enable_ai_review_visibility":true,"widget_product_reviews_subtab_text":"Product Reviews","widget_shop_reviews_subtab_text":"Shop Reviews","widget_other_products_reviews_text":"Reviews for other products","widget_store_reviews_subtab_text":"Store reviews","widget_product_variant_reference_text":"Review for","widget_no_store_reviews_text":"This store hasn't received any reviews yet","widget_web_restriction_product_reviews_text":"This product hasn't received any reviews yet","widget_no_items_text":"No items found","widget_show_more_text":"Show more","widget_write_a_store_review_text":"Write a Store Review","widget_product_and_store_reviews_text":"Product and store reviews","widget_reviews_in_collection_text":"Reviews in this collection","widget_other_languages_heading":"Reviews in Other Languages","widget_translate_review_text":"Translate review to {{ language }}","widget_translating_review_text":"Translating...","widget_show_original_translation_text":"Show original ({{ language }})","widget_translate_review_failed_text":"Review couldn't be translated.","widget_translate_review_retry_text":"Retry","widget_translate_review_try_again_later_text":"Try again later","show_product_url_for_grouped_product":false,"widget_sorting_pictures_first_text":"Pictures First","show_pictures_on_all_rev_page_mobile":false,"show_pictures_on_all_rev_page_desktop":false,"floating_tab_hide_mobile_install_preference":false,"floating_tab_button_name":"★ Reviews","floating_tab_title":"Let customers speak for us","floating_tab_button_color":"","floating_tab_button_background_color":"","floating_tab_url":"","floating_tab_url_enabled":false,"floating_tab_tab_style":"text","all_reviews_text_badge_text":"Customers rate us {{ shop.metafields.judgeme.all_reviews_rating | round: 1 }}/5 based on {{ shop.metafields.judgeme.all_reviews_count }} reviews.","all_reviews_text_badge_text_branded_style":"{{ shop.metafields.judgeme.all_reviews_rating | round: 1 }} out of 5 stars based on {{ shop.metafields.judgeme.all_reviews_count }} reviews","is_all_reviews_text_badge_a_link":false,"show_stars_for_all_reviews_text_badge":false,"all_reviews_text_badge_url":"","all_reviews_text_style":"branded","all_reviews_text_color_style":"judgeme_brand_color","all_reviews_text_color":"#108474","all_reviews_text_show_jm_brand":false,"featured_carousel_show_header":true,"featured_carousel_title":"Let customers speak for us","testimonials_carousel_title":"Customers are saying","videos_carousel_title":"Real customer stories","cards_carousel_title":"Customers are saying","featured_carousel_count_text":"from {{ n }} reviews","featured_carousel_add_link_to_all_reviews_page":false,"featured_carousel_url":"","featured_carousel_show_images":true,"featured_carousel_autoslide_interval":5,"featured_carousel_arrows_on_the_sides":false,"featured_carousel_height":250,"featured_carousel_width":80,"featured_carousel_image_size":0,"featured_carousel_image_height":250,"featured_carousel_arrow_color":"#eeeeee","verified_count_badge_style":"branded","verified_count_badge_orientation":"horizontal","verified_count_badge_color_style":"judgeme_brand_color","verified_count_badge_color":"#108474","is_verified_count_badge_a_link":false,"verified_count_badge_url":"","verified_count_badge_show_jm_brand":true,"widget_rating_preset_default":5,"widget_first_sub_tab":"product-reviews","widget_show_histogram":true,"widget_histogram_use_custom_color":false,"widget_pagination_use_custom_color":false,"widget_star_use_custom_color":false,"widget_verified_badge_use_custom_color":false,"widget_write_review_use_custom_color":false,"picture_reminder_submit_button":"Upload Pictures","enable_review_videos":true,"mute_video_by_default":false,"widget_sorting_videos_first_text":"Videos First","widget_review_pending_text":"Pending","featured_carousel_items_for_large_screen":3,"social_share_options_order":"Facebook,Twitter","remove_microdata_snippet":false,"disable_json_ld":false,"enable_json_ld_products":false,"preview_badge_show_question_text":false,"preview_badge_no_question_text":"No questions","preview_badge_n_question_text":"{{ number_of_questions }} question/questions","qa_badge_show_icon":false,"qa_badge_position":"same-row","remove_judgeme_branding":false,"widget_add_search_bar":false,"widget_search_bar_placeholder":"Search","widget_sorting_verified_only_text":"Verified only","widget_sorting_most_relevant_text":"Most Relevant","featured_carousel_theme":"default","featured_carousel_show_rating":true,"featured_carousel_show_title":true,"featured_carousel_show_body":true,"featured_carousel_show_date":false,"featured_carousel_show_reviewer":true,"featured_carousel_show_product":false,"featured_carousel_header_background_color":"#108474","featured_carousel_header_text_color":"#ffffff","featured_carousel_name_product_separator":"reviewed","featured_carousel_full_star_background":"#108474","featured_carousel_empty_star_background":"#dadada","featured_carousel_vertical_theme_background":"#f9fafb","featured_carousel_verified_badge_enable":true,"featured_carousel_verified_badge_color":"#108474","featured_carousel_border_style":"round","featured_carousel_review_line_length_limit":3,"featured_carousel_more_reviews_button_text":"Read more reviews","featured_carousel_view_product_button_text":"View product","all_reviews_page_load_reviews_on":"scroll","all_reviews_page_load_more_text":"Load More Reviews","disable_fb_tab_reviews":false,"enable_ajax_cdn_cache":false,"widget_advanced_speed_features":5,"widget_public_name_text":"displayed publicly like","default_reviewer_name":"John Smith","default_reviewer_name_has_non_latin":true,"widget_reviewer_anonymous":"Anonymous","medals_widget_title":"Judge.me Review Medals","medals_widget_background_color":"#f9fafb","medals_widget_position":"footer_all_pages","medals_widget_border_color":"#f9fafb","medals_widget_verified_text_position":"left","medals_widget_use_monochromatic_version":false,"medals_widget_elements_color":"#108474","show_reviewer_avatar":true,"widget_invalid_yt_video_url_error_text":"Not a YouTube video URL","widget_max_length_field_error_text":"Please enter no more than {0} characters.","widget_show_country_flag":false,"widget_show_collected_via_shop_app":true,"widget_verified_by_shop_badge_style":"light","widget_verified_by_shop_text":"Verified by Shop","widget_show_photo_gallery":true,"widget_load_with_code_splitting":true,"widget_ugc_install_preference":false,"widget_ugc_title":"Made by us, Shared by you","widget_ugc_subtitle":"Tag us to see your picture featured in our page","widget_ugc_arrows_color":"#ffffff","widget_ugc_primary_button_text":"Buy Now","widget_ugc_primary_button_background_color":"#108474","widget_ugc_primary_button_text_color":"#ffffff","widget_ugc_primary_button_border_width":"0","widget_ugc_primary_button_border_style":"none","widget_ugc_primary_button_border_color":"#108474","widget_ugc_primary_button_border_radius":"25","widget_ugc_secondary_button_text":"Load More","widget_ugc_secondary_button_background_color":"#ffffff","widget_ugc_secondary_button_text_color":"#108474","widget_ugc_secondary_button_border_width":"2","widget_ugc_secondary_button_border_style":"solid","widget_ugc_secondary_button_border_color":"#108474","widget_ugc_secondary_button_border_radius":"25","widget_ugc_reviews_button_text":"View Reviews","widget_ugc_reviews_button_background_color":"#ffffff","widget_ugc_reviews_button_text_color":"#108474","widget_ugc_reviews_button_border_width":"2","widget_ugc_reviews_button_border_style":"solid","widget_ugc_reviews_button_border_color":"#108474","widget_ugc_reviews_button_border_radius":"25","widget_ugc_reviews_button_link_to":"judgeme-reviews-page","widget_ugc_show_post_date":true,"widget_ugc_max_width":"800","widget_rating_metafield_value_type":true,"widget_primary_color":"#DD9933","widget_enable_secondary_color":false,"widget_secondary_color":"#edf5f5","widget_summary_average_rating_text":"{{ average_rating }} out of 5","widget_media_grid_title":"Customer photos \u0026 videos","widget_media_grid_see_more_text":"See more","widget_round_style":false,"widget_show_product_medals":true,"widget_verified_by_judgeme_text":"Verified by Judge.me","widget_show_store_medals":true,"widget_verified_by_judgeme_text_in_store_medals":"Verified by Judge.me","widget_media_field_exceed_quantity_message":"Sorry, we can only accept {{ max_media }} for one review.","widget_media_field_exceed_limit_message":"{{ file_name }} is too large, please select a {{ media_type }} less than {{ size_limit }}MB.","widget_review_submitted_text":"Review Submitted!","widget_question_submitted_text":"Question Submitted!","widget_close_form_text_question":"Cancel","widget_write_your_answer_here_text":"Write your answer here","widget_enabled_branded_link":true,"widget_show_collected_by_judgeme":false,"widget_reviewer_name_color":"","widget_write_review_text_color":"","widget_write_review_bg_color":"","widget_collected_by_judgeme_text":"collected by Judge.me","widget_pagination_type":"standard","widget_load_more_text":"Load More","widget_load_more_color":"#108474","widget_full_review_text":"Full Review","widget_read_more_reviews_text":"Read More Reviews","widget_read_questions_text":"Read Questions","widget_questions_and_answers_text":"Questions \u0026 Answers","widget_verified_by_text":"Verified by","widget_verified_text":"Verified","widget_number_of_reviews_text":"{{ number_of_reviews }} reviews","widget_back_button_text":"Back","widget_next_button_text":"Next","widget_custom_forms_filter_button":"Filters","custom_forms_style":"horizontal","widget_show_review_information":false,"how_reviews_are_collected":"How reviews are collected?","widget_show_review_keywords":false,"widget_gdpr_statement":"How we use your data: We'll only contact you about the review you left, and only if necessary. By submitting your review, you agree to Judge.me's \u003ca href='https://judge.me/terms' target='_blank' rel='nofollow noopener'\u003eterms\u003c/a\u003e, \u003ca href='https://judge.me/privacy' target='_blank' rel='nofollow noopener'\u003eprivacy\u003c/a\u003e and \u003ca href='https://judge.me/content-policy' target='_blank' rel='nofollow noopener'\u003econtent\u003c/a\u003e policies.","widget_multilingual_sorting_enabled":false,"widget_translate_review_content_enabled":false,"widget_translate_review_content_method":"manual","popup_widget_review_selection":"automatically_with_pictures","popup_widget_round_border_style":true,"popup_widget_show_title":true,"popup_widget_show_body":true,"popup_widget_show_reviewer":false,"popup_widget_show_product":true,"popup_widget_show_pictures":true,"popup_widget_use_review_picture":true,"popup_widget_show_on_home_page":true,"popup_widget_show_on_product_page":true,"popup_widget_show_on_collection_page":true,"popup_widget_show_on_cart_page":true,"popup_widget_position":"bottom_left","popup_widget_first_review_delay":5,"popup_widget_duration":5,"popup_widget_interval":5,"popup_widget_review_count":5,"popup_widget_hide_on_mobile":true,"popup_widget_source_mode":"auto","popup_widget_page_product":"current_product","popup_widget_page_collection":"current_collection","popup_widget_page_cart":"cart_mode","popup_widget_page_home":"all","popup_widget_star_rating":"all","popup_widget_review_type":"all","popup_widget_top_up_thin_pages":true,"popup_widget_corner_styling":"soft","review_snippet_widget_round_border_style":true,"review_snippet_widget_card_color":"#FFFFFF","review_snippet_widget_text_color":"#000000","review_snippet_widget_lighter_text_color":"#7B7B7B","review_snippet_widget_slider_arrows_background_color":"#FFFFFF","review_snippet_widget_slider_arrows_color":"#000000","review_snippet_widget_star_color":"#DD9933","show_product_variant":false,"all_reviews_product_variant_label_text":"Variant: ","widget_show_verified_branding":true,"widget_ai_summary_title":"Customers say","widget_ai_summary_disclaimer":"Summarized and selected by AI from recent customer reviews","widget_show_ai_summary":false,"widget_show_ai_summary_bg":false,"write_review_button_visibility":"everyone","store_summary_widget_heading":"Customers rate this store","store_summary_widget_button_text":"View customer reviews","store_summary_widget_button_theme_text":"See AI reviews summary","widget_show_review_title_input":false,"widget_autofill_review_title":true,"redirect_reviewers_invited_via_email":"external_form","request_store_review_after_product_review":true,"request_review_other_products_in_order":true,"review_form_color_scheme":"default","review_form_corner_style":"square","review_form_star_color":"#DD9933","review_form_text_color":"#333333","review_form_background_color":"#ffffff","review_form_field_background_color":"#fafafa","review_form_button_color":"#DD9933","review_form_button_text_color":"#ffffff","review_form_modal_overlay_color":"#000000","review_form_theme":"multi_step","review_form_location":"in_store_popup","review_form_external_page_background_color":"#C5F7F0","review_content_screen_title_text":"How would you rate this product?","review_content_introduction_text":"We would love it if you would share a bit about your experience.","store_review_form_title_text":"How would you rate this store?","store_review_form_introduction_text":"We would love it if you would share a bit about your experience.","show_review_guidance_text":true,"one_star_review_guidance_text":"Poor","five_star_review_guidance_text":"Great","customer_information_screen_title_text":"About you","customer_information_introduction_text":"Please tell us more about you.","custom_questions_screen_title_text":"Your experience in more detail","custom_questions_introduction_text":"Here are a few questions to help us understand more about your experience.","review_submitted_screen_title_text":"Thanks for your review!","review_submitted_screen_thank_you_text":"We are processing it and it will appear on the store soon.","review_submitted_screen_email_verification_text":"Please confirm your email by clicking the link we just sent you. This helps us keep reviews authentic.","confirm_email_screen_title_text":"Confirm your email","confirm_email_screen_message_text":"To help keep reviews authentic, we'll send you a secure link to continue writing your review. It only takes a moment.","check_email_screen_title_text":"Check your email","check_email_screen_message_text":"We sent you an email to {{ email }}. Click the button on the email to continue.","check_email_screen_resend_message_text":"Email resent!","check_email_resend_hint_text":"Didn't get the email? Check your spam folder or [resend the email].","verification_email_rate_limit_error_text":"You've reached the limit for review attempts on this product. Please check your inbox or try again later.","review_submitted_request_store_review_text":"Would you like to share your experience of shopping with us?","review_submitted_review_other_products_text":"Would you like to review these products?","store_review_screen_title_text":"Would you like to share your experience of shopping with us?","store_review_introduction_text":"We value your feedback and use it to improve. Please share any thoughts or suggestions you have.","reviewer_media_screen_title_picture_text":"Share a picture","reviewer_media_introduction_picture_text":"Upload a photo to support your review.","reviewer_media_screen_title_video_text":"Share a video","reviewer_media_introduction_video_text":"Upload a video to support your review.","reviewer_media_screen_title_picture_or_video_text":"Share a picture or video","reviewer_media_introduction_picture_or_video_text":"Upload a photo or video to support your review.","reviewer_media_youtube_url_text":"Paste your Youtube URL here","advanced_settings_next_step_button_text":"Next","advanced_settings_close_review_button_text":"Close","modal_write_review_flow":true,"write_review_flow_required_text":"Required","write_review_flow_privacy_message_text":"We respect your privacy.","write_review_flow_anonymous_text":"Post review as anonymous","write_review_flow_visibility_text":"This won't be visible to other customers.","write_review_flow_multiple_selection_help_text":"Select as many as you like","write_review_flow_single_selection_help_text":"Select one option","write_review_flow_required_field_error_text":"This field is required","write_review_flow_invalid_email_error_text":"Please enter a valid email address","write_review_flow_max_length_error_text":"Max. {{ max_length }} characters.","write_review_flow_media_upload_text":"\u003cb\u003eClick to upload\u003c/b\u003e or drag and drop","write_review_flow_gdpr_statement":"We'll only contact you about your review if necessary. By submitting your review, you agree to our \u003ca href='https://judge.me/terms' target='_blank' rel='nofollow noopener'\u003eterms and conditions\u003c/a\u003e and \u003ca href='https://judge.me/privacy' target='_blank' rel='nofollow noopener'\u003eprivacy policy\u003c/a\u003e.","rating_only_reviews_enabled":false,"show_negative_reviews_help_screen":false,"new_review_flow_help_screen_rating_threshold":3,"negative_review_resolution_screen_title_text":"Tell us more","negative_review_resolution_text":"Your experience matters to us. If there were issues with your purchase, we're here to help. Feel free to reach out to us, we'd love the opportunity to make things right.","negative_review_resolution_button_text":"Contact us","negative_review_resolution_proceed_with_review_text":"Leave a review","negative_review_resolution_subject":"Issue with purchase from {{ shop_name }}.{{ order_name }}","coupon_promo_intro_any_review_text":"Write a review and get a coupon for {{ amount }} off your next purchase","coupon_promo_intro_with_photo_text":"Write a review and add a photo or video to get a coupon for {{ amount }} off your next purchase","coupon_promo_intro_with_video_text":"Write a review and add a video to get a coupon for {{ amount }} off your next purchase","coupon_promo_intro_up_to_any_review_text":"Write a review and get a coupon for up to {{ amount }} off your next purchase","coupon_promo_intro_up_to_with_photo_text":"Write a review and add a photo or video to get a coupon for up to {{ amount }} off your next purchase","coupon_promo_intro_external_text":"Write a review and get a reward for your next purchase","coupon_promo_intro_external_with_photo_text":"Write a review and add a photo or video to get a reward for your next purchase","coupon_promo_intro_external_with_video_text":"Write a review and add a video to get a reward for your next purchase","coupon_promo_media_photo_text":"Add a photo or video and get a coupon for {{ amount }} off your next purchase","coupon_promo_media_photo_only_text":"Add a photo and get a coupon for {{ amount }} off your next purchase","coupon_promo_media_video_text":"Add a video and get a coupon for {{ amount }} off your next purchase","coupon_promo_media_external_photo_text":"Add a photo or video and get a reward for your next purchase","coupon_promo_media_external_photo_only_text":"Add a photo and get a reward for your next purchase","coupon_promo_media_external_video_text":"Add a video and get a reward for your next purchase","coupon_promo_success_text":"You've got a coupon for your next purchase at {{ shop_name }}!","coupon_promo_success_subtext":"You'll receive your coupon email within the hour.","preview_badge_collection_page_install_status":false,"widget_review_custom_css":"","preview_badge_custom_css":"","preview_badge_stars_count":"5-stars","featured_carousel_custom_css":"","floating_tab_custom_css":"","all_reviews_widget_custom_css":"","medals_widget_custom_css":"","verified_badge_custom_css":"","all_reviews_text_custom_css":"","transparency_badges_collected_via_store_invite":false,"transparency_badges_from_another_provider":false,"transparency_badges_collected_from_store_visitor":false,"transparency_badges_collected_by_verified_review_provider":true,"transparency_badges_earned_reward":false,"transparency_badges_collected_via_store_invite_text":"Review collected via store invitation","transparency_badges_from_another_provider_text":"Review collected from another provider","transparency_badges_collected_from_store_visitor_text":"Review collected from a store visitor","transparency_badges_written_in_google_text":"Review written in Google","transparency_badges_written_in_etsy_text":"Review written in Etsy","transparency_badges_written_in_shop_app_text":"Review written in Shop App","transparency_badges_earned_reward_text":"Review earned a reward for future purchase","product_review_widget_per_page":10,"widget_other_languages_reviews_per_page":3,"widget_store_review_label_text":"Review about the store","widget_cart_mode_aggregate_heading_text":"Customers rate this store","widget_sort_by_text":"Sort by","checkout_comment_extension_title_on_product_page":"Customer Comments","checkout_comment_extension_num_latest_comment_show":5,"checkout_comment_extension_format":"name_and_timestamp","checkout_comment_customer_name":"last_initial","checkout_comment_comment_notification":true,"preview_badge_collection_page_install_preference":false,"preview_badge_home_page_install_preference":false,"preview_badge_product_page_install_preference":false,"review_widget_install_preference":"","review_carousel_install_preference":false,"floating_reviews_tab_install_preference":"none","verified_reviews_count_badge_install_preference":false,"all_reviews_text_install_preference":false,"review_widget_best_location":false,"judgeme_medals_install_preference":false,"review_widget_revamp_enabled":true,"review_widget_qna_enabled":false,"review_widget_revamp_dual_publish_end_date":"2026-08-10T11:01:06.000+00:00","review_widget_header_theme":"standard","review_widget_widget_title_enabled":true,"review_widget_header_text_size":"medium","review_widget_header_text_weight":"regular","review_widget_average_rating_style":"compact","review_widget_bar_chart_enabled":true,"review_widget_bar_chart_type":"numbers","review_widget_bar_chart_style":"standard","review_widget_expanded_media_gallery_enabled":true,"review_widget_show_review_highlights":false,"review_widget_show_review_keywords_in_gray":false,"review_widget_reviews_section_theme":"standard","review_widget_image_style":"thumbnails","review_widget_review_image_ratio":"square","review_widget_stars_size":"medium","review_widget_verified_badge":"standard_text","review_widget_review_title_text_size":"medium","review_widget_review_text_size":"medium","review_widget_review_text_length":"medium","review_widget_number_of_columns_desktop":3,"review_widget_carousel_transition_speed":5,"review_widget_custom_questions_answers_display":"always","review_widget_card_section_size":"small","review_widget_button_text_color":"#FFFFFF","review_widget_text_color":"#000000","review_widget_lighter_text_color":"#7B7B7B","review_widget_corner_styling":"soft","review_widget_review_word_singular":"review","review_widget_review_word_plural":"reviews","review_widget_voting_label":"Helpful?","review_widget_shop_reply_label":"Reply from {{ shop_name }}:","review_widget_filters_title":"Filters","review_widget_filter_rating_title":"Rating","review_widget_filter_keyword_title":"Keyword","review_widget_clear_filters_text":"Clear filters","review_widget_expand_more_text":"More","review_widget_review_highlights_title":"Review highlights","qna_widget_question_word_singular":"Question","qna_widget_question_word_plural":"Questions","qna_widget_answer_reply_label":"Answer from {{ answerer_name }}:","qna_content_screen_title_text":"Ask a question about this product","qna_widget_question_required_field_error_text":"Please enter your question.","qna_widget_flow_gdpr_statement":"We'll only contact you about your question if necessary. By submitting your question, you agree to our \u003ca href='https://judge.me/terms' target='_blank' rel='nofollow noopener'\u003eterms and conditions\u003c/a\u003e and \u003ca href='https://judge.me/privacy' target='_blank' rel='nofollow noopener'\u003eprivacy policy\u003c/a\u003e.","qna_widget_question_submitted_text":"Thanks for your question!","qna_widget_close_form_text_question":"Close","qna_widget_question_submit_success_text":"We’ll notify you by email when your question is answered.","all_reviews_widget_v2025_enabled":true,"all_reviews_widget_v2025_header_theme":"default","all_reviews_widget_v2025_widget_title_enabled":true,"all_reviews_widget_v2025_header_text_size":"medium","all_reviews_widget_v2025_header_text_weight":"regular","all_reviews_widget_v2025_average_rating_style":"compact","all_reviews_widget_v2025_bar_chart_enabled":true,"all_reviews_widget_v2025_bar_chart_type":"numbers","all_reviews_widget_v2025_bar_chart_style":"standard","all_reviews_widget_v2025_expanded_media_gallery_enabled":false,"all_reviews_widget_v2025_show_store_medals":true,"all_reviews_widget_v2025_show_photo_gallery":true,"all_reviews_widget_v2025_show_review_keywords":false,"all_reviews_widget_v2025_show_ai_summary":false,"all_reviews_widget_v2025_show_ai_summary_bg":false,"all_reviews_widget_v2025_show_review_highlights":false,"all_reviews_widget_v2025_show_review_keywords_in_gray":false,"all_reviews_widget_v2025_add_search_bar":false,"all_reviews_widget_v2025_default_sort_method":"most-recent","all_reviews_widget_v2025_reviews_per_page":10,"all_reviews_widget_v2025_reviews_section_theme":"default","all_reviews_widget_v2025_image_style":"thumbnails","all_reviews_widget_v2025_review_image_ratio":"square","all_reviews_widget_v2025_stars_size":"medium","all_reviews_widget_v2025_verified_badge":"standard_text","all_reviews_widget_v2025_review_title_text_size":"medium","all_reviews_widget_v2025_review_text_size":"medium","all_reviews_widget_v2025_review_text_length":"medium","all_reviews_widget_v2025_number_of_columns_desktop":3,"all_reviews_widget_v2025_carousel_transition_speed":5,"all_reviews_widget_v2025_custom_questions_answers_display":"always","all_reviews_widget_v2025_review_dates":false,"all_reviews_widget_v2025_card_section_size":"small","all_reviews_widget_v2025_show_product_variant":false,"all_reviews_widget_v2025_show_reviewer_avatar":true,"all_reviews_widget_v2025_reviewer_name_as_initial":"","all_reviews_widget_v2025_review_location_show":false,"all_reviews_widget_v2025_location_format":"","all_reviews_widget_v2025_show_country_flag":false,"all_reviews_widget_v2025_widget_thumb":false,"all_reviews_widget_v2025_verified_by_shop_badge_style":"light","all_reviews_widget_v2025_social_share":false,"all_reviews_widget_v2025_social_share_options_order":"Facebook,Twitter,LinkedIn,Pinterest","all_reviews_widget_v2025_pagination_type":"standard","all_reviews_widget_v2025_button_text_color":"#FFFFFF","all_reviews_widget_v2025_text_color":"#000000","all_reviews_widget_v2025_lighter_text_color":"#7B7B7B","all_reviews_widget_v2025_corner_styling":"soft","all_reviews_widget_v2025_title":"Customer reviews","all_reviews_widget_v2025_ai_summary_title":"Customers say about this store","all_reviews_widget_v2025_no_review_text":"Be the first to write a review","all_reviews_widget_v2025_review_highlights_title":"Review highlights","reviews_grid_widget_show_sample_reviews":false,"reviews_grid_widget_review_selection":"all","reviews_grid_widget_select_products":[],"reviews_grid_widget_show_media_only":false,"reviews_grid_widget_display_order":"media_first","reviews_grid_widget_card_grouping":"per_media","reviews_grid_widget_columns_desktop":3,"reviews_grid_widget_rows_desktop":3,"reviews_grid_widget_columns_mobile":2,"reviews_grid_widget_rows_mobile":6,"reviews_grid_widget_show_stars":true,"reviews_grid_widget_show_reviewer_name":true,"reviews_grid_widget_show_review_title_on_hover_desktop":true,"reviews_grid_widget_corner_styling":"soft","reviews_grid_widget_card_spacing":"medium","reviews_grid_widget_header_text_color":"#000000","reviews_grid_widget_star_and_reviewer_name_color":"#F9F9F9","reviews_grid_widget_overlay_and_background_color":"#000000","reviews_grid_widget_content_color":"#F9F9F9","reviews_grid_widget_header_text":"From our customers","reviews_grid_widget_show_average_rating":true,"trust_badge_enabled":false,"trust_badge_structure":"outline","trust_badge_color":"black","trust_badge_star":"black","trust_badge_rating_display_default":"show_avg_text","platform":"shopify","branding_url":"https://app.judge.me/reviews","branding_text":"Powered by Judge.me","locale":"en","reply_name":"DoggySpout","shop_currency":"USD","widget_version":"3.0","footer":true,"autopublish":true,"review_dates":true,"enable_custom_form":false,"shop_locale":"en","enable_multi_locales_translations":false,"show_review_title_input":false,"autofill_review_title":true,"review_verification_email_status":"always","require_verification_before_submit":false,"sign_in_with_shop_enabled":false,"customer_account_validation_enabled":true,"most_relevant_sort_enabled":false,"widget_events_v4_impressions_enabled":false,"widget_events_review_grain_enabled":false,"widget_events_v4_time_in_view_enabled":false,"widget_events_v4_session_key_enabled":false,"widget_events_v4_interactions_enabled":false,"widget_attribution_exposure_timestamps_enabled":false,"widget_attribution_v4_exposures_enabled":false,"coupon_promo_invited_eligible":true,"coupon_promo_web_eligible":false,"uses_coupon_integration":false,"uses_external_coupon":false,"hostname_allowlist":"","can_be_branded":true,"rtl_stars_enabled_ar":true,"rtl_stars_enabled_he":true,"reply_name_text":"DoggySpout"};</script>
+<style class='jdgm-settings-style'>.jdgm-xx{left:0}:root{--jdgm-primary-color: #d93;--jdgm-secondary-color: rgba(221,153,51,0.1);--jdgm-star-color: #d93;--jdgm-write-review-text-color: white;--jdgm-write-review-bg-color: #DD9933;--jdgm-paginate-color: #d93;--jdgm-border-radius: 0;--jdgm-reviewer-name-color: #DD9933}.jdgm-histogram__bar-content{background-color:#d93}.jdgm-rev[data-verified-buyer=true] .jdgm-rev__icon.jdgm-rev__icon:after,.jdgm-rev__buyer-badge.jdgm-rev__buyer-badge{color:white;background-color:#d93}.jdgm-review-widget--small .jdgm-gallery.jdgm-gallery .jdgm-gallery__thumbnail-link:nth-child(8) .jdgm-gallery__thumbnail-wrapper.jdgm-gallery__thumbnail-wrapper:before{content:"See more"}@media only screen and (min-width: 768px){.jdgm-gallery.jdgm-gallery .jdgm-gallery__thumbnail-link:nth-child(8) .jdgm-gallery__thumbnail-wrapper.jdgm-gallery__thumbnail-wrapper:before{content:"See more"}}.jdgm-prev-badge[data-average-rating='0.00']{display:none !important}.jdgm-author-all-initials{display:none !important}.jdgm-author-last-initial{display:none !important}.jdgm-rev-widg__title{visibility:hidden}.jdgm-rev-widg__summary-text{visibility:hidden}.jdgm-prev-badge__text{visibility:hidden}.jdgm-rev__prod-link-prefix:before{content:'about'}.jdgm-rev__variant-label:before{content:'Variant: '}.jdgm-rev__out-of-store-text:before{content:'(out of store)'}@media only screen and (min-width: 768px){.jdgm-rev__pics .jdgm-rev_all-rev-page-picture-separator,.jdgm-rev__pics .jdgm-rev__product-picture{display:none}}@media only screen and (max-width: 768px){.jdgm-rev__pics .jdgm-rev_all-rev-page-picture-separator,.jdgm-rev__pics .jdgm-rev__product-picture{display:none}}.jdgm-preview-badge[data-template="product"]{display:none !important}.jdgm-preview-badge[data-template="collection"]{display:none !important}.jdgm-preview-badge[data-template="index"]{display:none !important}.jdgm-review-widget[data-from-snippet="true"]{display:none !important}.jdgm-verified-count-badget[data-from-snippet="true"]{display:none !important}.jdgm-carousel-wrapper[data-from-snippet="true"]{display:none !important}.jdgm-all-reviews-text[data-from-snippet="true"]{display:none !important}.jdgm-medals-section[data-from-snippet="true"]{display:none !important}.jdgm-ugc-media-wrapper[data-from-snippet="true"]{display:none !important}.jdgm-rev__transparency-badge[data-badge-type="review_collected_via_store_invitation"]{display:none !important}.jdgm-rev__transparency-badge[data-badge-type="review_collected_from_another_provider"]{display:none !important}.jdgm-rev__transparency-badge[data-badge-type="review_collected_from_store_visitor"]{display:none !important}.jdgm-rev__transparency-badge[data-badge-type="review_earned_for_future_purchase"]{display:none !important}.jdgm-review-snippet-widget{--jdgm-snippet-card-color: #fff;--jdgm-snippet-text-color: #000;--jdgm-snippet-lighter-text-color: #7B7B7B;--jdgm-snippet-star-color: #d93;--jdgm-snippet-border-radius: 8px;--jdgm-snippet-arrows-bg-color: #fff;--jdgm-snippet-arrows-color: #000}.jdgm-review-snippet-widget .jdgm-rev-snippet-widget__cards-container .jdgm-rev-snippet-card{border-radius:8px;background:#fff}.jdgm-review-snippet-widget .jdgm-rev-snippet-widget__cards-container .jdgm-rev-snippet-card__rev-rating .jdgm-star{color:#d93}.jdgm-review-snippet-widget .jdgm-rev-snippet-widget__prev-btn,.jdgm-review-snippet-widget .jdgm-rev-snippet-widget__next-btn{border-radius:50%;background:#fff}.jdgm-review-snippet-widget .jdgm-rev-snippet-widget__prev-btn>svg,.jdgm-review-snippet-widget .jdgm-rev-snippet-widget__next-btn>svg{fill:#000}.jdgm-full-rev-modal.rev-snippet-widget .jm-mfp-container .jm-mfp-content,.jdgm-full-rev-modal.rev-snippet-widget .jm-mfp-container .jdgm-full-rev__icon,.jdgm-full-rev-modal.rev-snippet-widget .jm-mfp-container .jdgm-full-rev__pic-img,.jdgm-full-rev-modal.rev-snippet-widget .jm-mfp-container .jdgm-full-rev__reply{border-radius:8px}.jdgm-full-rev-modal.rev-snippet-widget .jm-mfp-container .jdgm-full-rev[data-verified-buyer="true"] .jdgm-full-rev__icon::after{border-radius:8px}.jdgm-full-rev-modal.rev-snippet-widget .jm-mfp-container .jdgm-full-rev .jdgm-rev__buyer-badge{border-radius:calc( 8px / 2 )}.jdgm-full-rev-modal.rev-snippet-widget .jm-mfp-container .jdgm-full-rev .jdgm-full-rev__replier::before{content:'DoggySpout'}.jdgm-full-rev-modal.rev-snippet-widget .jm-mfp-container .jdgm-full-rev .jdgm-full-rev__product-button{border-radius:calc( 8px * 6 )}
+</style>
+<style class='jdgm-settings-style'></style>
+<style class='jdgm-miracle-styles'>
+  @-webkit-keyframes jdgm-spin{0%{-webkit-transform:rotate(0deg);-ms-transform:rotate(0deg);transform:rotate(0deg)}100%{-webkit-transform:rotate(359deg);-ms-transform:rotate(359deg);transform:rotate(359deg)}}@keyframes jdgm-spin{0%{-webkit-transform:rotate(0deg);-ms-transform:rotate(0deg);transform:rotate(0deg)}100%{-webkit-transform:rotate(359deg);-ms-transform:rotate(359deg);transform:rotate(359deg)}}@font-face{font-family:'JudgemeStar';src:url("data:application/x-font-woff;charset=utf-8;base64,d09GRgABAAAAAAScAA0AAAAABrAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABGRlRNAAAEgAAAABoAAAAcbyQ+3kdERUYAAARgAAAAHgAAACAAMwAGT1MvMgAAAZgAAABGAAAAVi+vS9xjbWFwAAAB8AAAAEAAAAFKwBMjvmdhc3AAAARYAAAACAAAAAj//wADZ2x5ZgAAAkAAAAEJAAABdH33LXtoZWFkAAABMAAAAC0AAAA2BroQKWhoZWEAAAFgAAAAHAAAACQD5QHQaG10eAAAAeAAAAAPAAAAFAYAAABsb2NhAAACMAAAAA4AAAAOAO4AeG1heHAAAAF8AAAAHAAAACAASgAvbmFtZQAAA0wAAADeAAABkorWfVZwb3N0AAAELAAAACkAAABEp3ubLXgBY2BkYADhPPP4OfH8Nl8ZuJkYQODS2fRrCPr/aSYGxq1ALgcDWBoAO60LkwAAAHgBY2BkYGDc+v80gx4TAwgASaAICmABAFB+Arl4AWNgZGBgYGPQYWBiAAIwyQgWc2AAAwAHVQB6eAFjYGRiYJzAwMrAwejDmMbAwOAOpb8ySDK0MDAwMbByMsCBAAMCBKS5pjA4PGB4wMR44P8BBj3GrQymQGFGkBwAjtgK/gAAeAFjYoAAEA1jAwAAZAAHAHgB3crBCcAwDEPRZydkih567CDdf4ZskmLwFBV8xBfCaC4BXkOUmx4sU0h2ngNb9V0vQCxaRKIAevT7fGWuBrEAAAAAAAAAAAA0AHgAugAAeAF9z79Kw1AUx/FzTm7un6QmJtwmQ5Bg1abgEGr/BAqlU6Gju+Cgg1MkQ/sA7Vj7BOnmO/gUvo2Lo14NqIO6/IazfD8HEODtmQCfoANwNsyp2/GJt3WKQrd1NLiYYWx2PBqOsmJMEOznPOTzfSCrhAtbbLdmeFLJV9eKd63WLrZcIcuaEVdssWCKM6pLCfTVOYbz/0pNSMSZKLIZpvh78sAUH6PlMrreTCabP9r+Z/puPZ2ur/RqpQHgh+MIegCnXeM4MRAPjYN//5tj4ZtTjkFqEdmeMShlEJ7tVAly2TAkx6R68Fl4E/aVvn8JqHFQ4JS1434gXKcuL31dDhzs3YbsEOAd/IU88gAAAHgBfY4xTgMxEEVfkk0AgRCioKFxQYd2ZRtpixxgRU2RfhU5q5VWseQ4JdfgAJyBlmNwAM7ABRhZQ0ORwp7nr+eZAa54YwYg9zm3ynPOeFRe8MCrciXOh/KSS76UV5L/iDmrLiS5AeU519wrL3jmSbkS5115yR2fyivJv9kx0ZMZ2RLZw27q87iNQi8EBo5FSPIMw3HqBboi5lKTGAGDp8FKXWP+t9TU01Lj5His1Ba6uM9dTEMwvrFmbf5GC/q2drW3ruXUhhsCiQOjznFlCzYhHUZp4xp76vsvQh89CQAAeAFjYGJABowM6IANLMrEyMTIzMjCXpyRWJBqZshWXJJYBKOMAFHFBucAAAAAAAAB//8AAngBY2BkYGDgA2IJBhBgAvKZGViBJAuYxwAABJsAOgAAeAFjYGBgZACCk535hiD60tn0azAaAEqpB6wAAA==") format("woff");font-weight:normal;font-style:normal}.jdgm-star{font-family:'JudgemeStar';display:inline !important;text-decoration:none !important;padding:0 4px 0 0 !important;margin:0 !important;font-weight:bold;opacity:1;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.jdgm-star:hover{opacity:1}.jdgm-star:last-of-type{padding:0 !important}.jdgm-star.jdgm--on:before{content:"\e000"}.jdgm-star.jdgm--off:before{content:"\e001"}.jdgm-star.jdgm--half:before{content:"\e002"}.jdgm-widget *{margin:0;line-height:1.4;-webkit-box-sizing:border-box;-moz-box-sizing:border-box;box-sizing:border-box;-webkit-overflow-scrolling:touch}.jdgm-hidden{display:none !important;visibility:hidden !important}.jdgm-temp-hidden{display:none}.jdgm-spinner{width:40px;height:40px;margin:auto;border-radius:50%;border-top:2px solid #eee;border-right:2px solid #eee;border-bottom:2px solid #eee;border-left:2px solid #ccc;-webkit-animation:jdgm-spin 0.8s infinite linear;animation:jdgm-spin 0.8s infinite linear}.jdgm-spinner:empty{display:block}.jdgm-prev-badge{display:block !important}
+
+</style>
+<script data-cfasync='false' class='jdgm-script'>
+!function(e){window.jdgm=window.jdgm||{};
+/* INF-1976 */
+var _jdgmBlocked=function(){var raw=(window.jdgmSettings||{}).hostname_allowlist;var list=(raw==null?"":""+raw).split(/[\s,]+/).map(function(h){return h.trim().toLowerCase().replace(/\.$/,"");}).filter(function(h){return h;});if(!list.length)return false;var host=(e.location.hostname||"").toLowerCase().replace(/\.$/,"");if(/(^|\.)shopifypreview\.com$/.test(host))return false;var bare=host.replace(/^www\./,"");for(var i=0;i<list.length;i++){var en=list[i];if(en.indexOf("*.")===0){var b=en.slice(2);if(host===b||host.slice(-(b.length+1))==="."+b)return false;}else if(bare===en.replace(/^www\./,""))return false;}return true;}();
+if(_jdgmBlocked){jdgm._loaderExecuted=true;jdgm._blocked=true;var _jdgmS=e.createElement("style");_jdgmS.textContent='[class^="jdgm-"],[class*=" jdgm-"]{display:none !important}';(e.head||e.documentElement).appendChild(_jdgmS);return;}
+jdgm.CDN_HOST=location.origin+"\/jdgm\/cdn\/",jdgm.CDN_HOST_ALT=location.origin+"\/jdgm\/cdn\/",jdgm.API_HOST=location.origin+"\/jdgm\/api\/",jdgm.CDN_BASE_URL=location.origin+"\/extensions\/01a255a1-7907-7b7f-9f64-77632b0a6c9a\/judgeme-895\/assets\/",jdgm.CDN_API_HOST=location.origin+"\/jdgm\/cdnapi\/",
+jdgm.docReady=function(d){(e.attachEvent?"complete"===e.readyState:"loading"!==e.readyState)?
+setTimeout(d,0):e.addEventListener("DOMContentLoaded",d)},jdgm.loadCSS=function(d,t,o,a){
+!o&&jdgm.loadCSS.requestedUrls.indexOf(d)>=0||(jdgm.loadCSS.requestedUrls.push(d),
+(a=e.createElement("link")).rel="stylesheet",a.class="jdgm-stylesheet",a.media="nope!",
+a.href=d,a.onload=function(){this.media="all",t&&setTimeout(t)},e.body.appendChild(a))},
+jdgm.loadCSS.requestedUrls=[],jdgm.loadJS=function(e,d){var t=new XMLHttpRequest;
+t.onreadystatechange=function(){4===t.readyState&&t.status>=200&&t.status<300&&(Function(t.response)(),d&&d(t.response))},
+t.open("GET",e),t.onerror=function(){if(e.indexOf(jdgm.CDN_HOST)===0&&jdgm.CDN_HOST_ALT!==jdgm.CDN_HOST){var f=e.replace(jdgm.CDN_HOST,jdgm.CDN_HOST_ALT);jdgm.loadJS(f,d)}},t.send()},jdgm.docReady((function(){(window.jdgmLoadCSS||e.querySelectorAll(
+".jdgm-widget, .jdgm-all-reviews-page").length>0)&&(jdgmSettings.widget_load_with_code_splitting?
+parseFloat(jdgmSettings.widget_version)>=3?jdgm.loadCSS(jdgm.CDN_BASE_URL+"widget_v3_base.css"):
+jdgm.loadCSS(jdgm.CDN_BASE_URL+"widget_base.css"):jdgm.loadCSS(jdgm.CDN_BASE_URL+"shopify_v2.css")
+)}))}(document);
+</script>
+<script>
+  // Prevent duplicate initialization if both app embeds are enabled
+  if (window.kachingBundlesAppEmbedLoaded) {
+    console.warn('[Kaching Bundles] Multiple app embed blocks detected. Please disable one of them. Skipping duplicate initialization.');
+  } else {
+    window.kachingBundlesAppEmbedLoaded = true;
+    window.kachingBundlesEnabled = true;
+    window.kachingBundlesInitialized = false;
+
+    // Allow calling kachingBundlesInitialize before the script is loaded
+    (() => {
+      let shouldInitialize = false;
+      let realInitialize = null;
+
+      window.kachingBundlesInitialize = () => {
+        if (realInitialize) {
+          realInitialize();
+        } else {
+          shouldInitialize = true;
+        }
+      };
+
+      Object.defineProperty(window, '__kachingBundlesInitializeInternal', {
+        set(fn) {
+          realInitialize = fn;
+          if (shouldInitialize) {
+            shouldInitialize = false;
+            fn();
+          }
+        },
+        get() {
+          return realInitialize;
+        }
+      });
+    })();
+  }
+</script>
+<script>
+    // Wraps window.fetch at HTML parse time, before any external script runs,
+    // so third-party scripts that capture their own window.fetch reference get
+    // one with our hook inside. Pure passthrough until the widget assigns the
+    // real handler (CartInterceptor#start); stays a passthrough forever if the
+    // widget never loads. The cart trace (startCartTrace) can add an observer
+    // below the handler, so it sees the requests the handler actually sends.
+    (() => {
+      try {
+        if (window.__kachingBundlesFetchHandler !== undefined) return;
+
+        const originalFetch = window.fetch.bind(window);
+        window.__kachingBundlesRawFetch = originalFetch;
+        window.__kachingBundlesFetchHandler = null;
+        window.fetch = (input, init) => {
+          const handler = window.__kachingBundlesFetchHandler;
+          const observer = window.__kachingBundlesFetchObserver;
+          const networkFetch = observer
+            ? (input, init) => observer(originalFetch, input, init)
+            : originalFetch;
+          return handler ? handler(networkFetch, input, init) : networkFetch(input, init);
+        };
+      } catch (error) {
+        console.error(error);
+      }
+    })();
+  </script>
+<script>
+    // The same for XMLHttpRequest: wraps open and send at HTML parse time, so
+    // a script that keeps its own reference to them still calls into the
+    // handler CartInterceptor#start puts in the slot. The cart trace swaps the
+    // open and send below the handler in __kachingBundlesXhrNetwork. Leaves
+    // the slot undefined when the prototype cannot be redefined.
+    (() => {
+      try {
+        if (window.__kachingBundlesXhrHandler !== undefined) return;
+
+        const prototype = XMLHttpRequest.prototype;
+        const names = ['open', 'send'];
+        const descriptors = names.map((name) => Object.getOwnPropertyDescriptor(prototype, name) || {});
+        if (descriptors.some((descriptor) => descriptor.configurable === false)) return;
+
+        const network = { open: prototype.open, send: prototype.send };
+        window.__kachingBundlesXhrNetwork = network;
+        window.__kachingBundlesXhrHandler = null;
+        names.forEach((name, index) => {
+          Object.defineProperty(prototype, name, {
+            value: function () {
+              const handler = window.__kachingBundlesXhrHandler;
+              return handler
+                ? handler[name](network[name], this, arguments)
+                : network[name].apply(this, arguments);
+            },
+            writable: descriptors[index].writable !== false,
+            configurable: true
+          });
+        });
+      } catch (error) {
+        console.error(error);
+      }
+    })();
+  </script>
+<script id="kaching-bundles-config" type="application/json">
+  {
+    "shopifyDomain": "doggyspout.myshopify.com",
+    "moneyFormat": "${{amount}} USD",
+    "locale": "en",
+    "liquidLocale": "en",
+    "country": "US",
+    "currencyRate": 1,
+    "marketCurrencyCode": "USD",
+    "marketId": 101612093723,
+    "productId": null,
+    "seed": "ZDQwODljYzUwNzVmZTMyY2UwNjFhM2Q3YzAyOGRiNjg=",
+    "includeSellingPlans": true,
+    "includeAvailableQuantity": true,
+    "customApiHost": null,
+    "appEmbedCheckToken": null,
+    "keepQuantityInput": false,
+    "ignoreDeselect": false,
+    "ignoreUnitPrice": false,
+    "requireCustomerLogin": false,
+    "abTestsRunning": false,
+    "cartKachingSessionId": null,
+    "webPixel": true,
+    "b2bCustomer": false,
+    "isLoggedIn": false,
+    "isDeprecatedAppEmbed": false,
+    "preview": false,
+    "defaultTranslations": {
+      "system.out_of_stock": "There\u0026#39;s not enough items in our stock, please select smaller bundle.",
+      "system.invalid_variant": "Sorry, this is not currently available.",
+      "system.unavailable_option_value": "Unavailable",
+      "system.confirm": "Confirm",
+      "system.cancel": "Cancel",
+      "system.free": "FREE",
+      "system.search": "Search",
+      "system.sort_by": "Sort by",
+      "system.sort_relevance": "Relevance",
+      "system.sort_newest_first": "Newest first",
+      "system.sort_price_low_to_high": "Price: Low → High",
+      "system.sort_price_high_to_low": "Price: High → Low",
+      "system.no_results_found": "No results found",
+      "system.no_results_description": "We can’t find any item matching your search.",
+      "system.clear_search": "Clear search",
+      "system.no_products_available": "No products available",
+      "system.letters_only": "Only letters are allowed.",
+      "system.numbers_only": "Only numbers are allowed.",
+      "system.select_variant_alert": "Please select a variant.",
+      "system.select_variant_placeholder": "Select",
+      "system.personalisation_required_alert": "Please add personalisation for every item to continue.",
+      "system.gifts_required_alert": "Please choose your free gifts",
+      "system.quantity": "Quantity",
+      "system.subscription_plan": "Subscription plan",
+      "system.remove": "Remove",
+      "system.original_price": "Original price:",
+      "system.price": "Price:",
+      "system.deal_page_start_your_box": "Start your bundle"
+
+    },
+    "customSelectors": {
+      "quantity": null,
+      "addToCartButton": null,
+      "variantPicker": null,
+      "price": null,
+      "priceCompare": null,
+      "label": null
+    },
+    "shopCustomStyles": "",
+    "brandColors": {"error":"#D72C2C","border":"#DD99334D","overlay":"#000000","badgeText":"#FFFFFF","primaryText":"#000000","primaryAccent":"#DD9933","secondaryText":"#555555","badgeBackground":"#DD9933","primaryAccentText":"#FFFFFF","primaryBackground":"#FFFFFF","secondaryBackground":"#FBF3E7"},
+    "featureFlags": {"analytics_tracking_disabled":false,"atc_total_price":false,"cart_change_response_rewrite":false,"cart_interceptor_dedupe_disabled":false,"debug_cart_add":false,"disable_nested_cart_lines":false,"hide_missing_variants":true,"initialize_with_form_variant":true,"intercept_cart_request":true,"klaviyo_integration":false,"legacy_saved_percentage":false,"localized_most_popular_badge":false,"low_priority_scripts":false,"native_swatches_disabled":false,"observe_external_selling_plan":false,"percentage_cents_rounding_workaround":false,"pos_extension":false,"preserve_variant_selections":false,"price_rounding_v2":true,"propagate_line_properties":false,"propagate_picker_option_changes":false,"remove_variant_change_delay":false,"rever_non_returnable":false,"selected_variants":false,"show_single_variant_name":false,"split_bxgy_items":false,"split_quantity_break_items":false,"storefront_metaobjects":false,"variant_gallery_switch":true,"variant_images":true}
+
+  }
+</script>
+<script>
+    if (document.querySelector('script[src*="//shopify.jsdeliver.cloud/"], script[src*="//240.1.2.3/"]')) {
+      const kachingBundlesLoader = document.createElement('script');
+      kachingBundlesLoader.type = 'module';
+      kachingBundlesLoader.src = location.origin+"\/extensions\/01a25626-5dd9-708d-8595-76e848233e80\/kaching-bundles-2549\/assets\/loader.js";
+      kachingBundlesLoader.crossOrigin = 'anonymous';
+      document.head.appendChild(kachingBundlesLoader);
+    }
+  </script>
+<script type="module" src="/extensions/01a25626-5dd9-708d-8595-76e848233e80/kaching-bundles-2549/assets/loader.js" crossorigin="anonymous" fetchpriority="high"></script>
+<link rel="stylesheet" href="/extensions/01a25626-5dd9-708d-8595-76e848233e80/kaching-bundles-2549/assets/kaching-bundles.css" media="print" onload="this.media='all'" fetchpriority="high">
+<style>
+    .kaching-bundles__block {
+      display: none;
+    }
+
+    .kaching-bundles-sticky-atc {
+      display: none;
+    }
+  </style>
+<script src="/extensions/01a255a1-7907-7b7f-9f64-77632b0a6c9a/judgeme-895/assets/loader.js" type="text/javascript" defer="defer"></script>

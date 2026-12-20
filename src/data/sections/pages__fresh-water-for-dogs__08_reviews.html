@@ -1,0 +1,283 @@
+<section id="shopify-section-template--29585853546779__reviews" class="shopify-section dsf-section"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@600;700&family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+
+.dsf{--ink:#18181b;--paper:#fdf7ee;--attn:#f7dca8;--soft:#fbecd0;--cta:#dd9933;--cta-h:#c9852a;--cta-fg:#000000;--wall:#ffffff;--risk-bg:#ffffff;--risk-c1:#fffcf7;--sky:#fbecd0;--accent:#dd9933;--accent-fg:#000000;--accent-text:#18181b;--badge:#fbecd0;--popup-hl:#fbecd0;--star-hero:#dd9933;--star-card:#dd9933;--star-buy:#dd9933;--usp:#219653;--assure:#18181b;--close:#18181b;--save:#9a5f14;--orange:#f47c23;--f-display:"Josefin Sans",system-ui,sans-serif;--dw:700;--dscale:.8;--h1lh:1.2;--dls:-.01em;--f-body:"Poppins",system-ui,sans-serif;--f-title:"Josefin Sans",system-ui,sans-serif;--tw:700;--tls:-.02em;--tscale:.9;--f-quote:"Josefin Sans",system-ui,sans-serif;--qscale:.8;--qls:.01em;--f-faq:"Poppins",system-ui,sans-serif}
+
+.dsf{width:100%;margin:0 auto;background:#fff;color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:normal;letter-spacing:normal;text-transform:none;text-align:start;overflow-x:clip;position:relative;
+
+  --gut:clamp(20px,4.4vw,56px)}
+
+.dsf *{box-sizing:border-box}
+
+.dsf :where(img,video){display:block;max-width:100%;height:auto}
+
+.dsf :where(h1,h2,h3,h4,h5,h6,p,ul,ol,li,figure,blockquote){margin:0;font:inherit;letter-spacing:inherit;text-transform:none;color:inherit}
+
+.dsf :where(h1,h2,h3,h4,p,ul,ol,figure,blockquote){margin:0}
+
+.dsf :where(a){color:inherit}
+
+.dsf :where(mark){color:inherit}
+
+.dsf :where(ul,ol){padding:0;list-style:none}
+
+.dsf :where(button){font:inherit;color:inherit;letter-spacing:inherit;text-transform:none;min-height:0;min-width:0}
+
+.dsf-wrap{max-width:1372px;margin:0 auto;padding:0 var(--gut)}
+
+.dsf-disp{font-family:var(--f-display);font-weight:var(--dw);letter-spacing:var(--dls)}
+
+.dsf-btn{display:inline-flex;align-items:center;justify-content:center;border:0;cursor:pointer;background:var(--cta);color:var(--cta-fg);font-family:var(--f-body);font-weight:800;text-transform:uppercase;border-radius:4px;text-decoration:none;transition:background .2s ease}
+
+.dsf-btn:hover{background:var(--cta-h)}
+
+.dsf-btn--glow{box-shadow:0 0 0 3px color-mix(in srgb,var(--cta) 10%,transparent),0 2px 10px color-mix(in srgb,var(--cta) 32%,transparent),0 0 24px 4px color-mix(in srgb,var(--cta) 18%,transparent)}
+
+.dsf-btn--ring{box-shadow:0 0 0 3px color-mix(in srgb,var(--cta) 10%,transparent),0 2px 10px color-mix(in srgb,var(--cta) 32%,transparent)}
+
+.dsf-eyebrow{display:inline-block;padding:9px 20px;border-radius:100px;font:700 12px/14.4px var(--f-body);letter-spacing:.06em;text-transform:uppercase;box-shadow:0 1px 0 color-mix(in srgb,var(--ink) 8%,transparent);color:var(--ink)}
+
+.dsf-eyebrow--soft{background:var(--soft)}
+
+.dsf-eyebrow--attn{background:var(--attn);font-family:var(--f-faq)}
+
+.dsf-center{text-align:center}
+
+.dsf h1,.dsf h2,.dsf h3{text-wrap:balance}
+
+.dsf-h2-42{font-size:calc(clamp(26px,3.4vw,42px) * var(--dscale));line-height:1.2;max-width:900px;margin:0 auto}
+
+
+
+
+
+.dsf-stars{font-size:18px;letter-spacing:2px;line-height:1;color:var(--star-hero);font-family:var(--f-body)}
+
+.dsf-stars,.dsf-st{display:inline-flex;align-items:center}.dsf-stsvg{display:block}
+
+.dsf-arw{all:unset;cursor:pointer;width:36px;height:36px;border-radius:50%;background:var(--accent);color:var(--accent-fg);display:grid;place-items:center;transition:background .25s}
+
+.dsf-arw svg{width:16px;height:16px}
+
+.dsf-arw[disabled]{background:#b3b3b314;color:#c4c4c494;cursor:default}
+
+.dsf-pacc{border-top:1px solid #dedede}
+
+.dsf-pacc__i{border-bottom:1px solid #dedede}
+
+.dsf-pacc__h{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:flex;justify-content:space-between;align-items:center;padding:24px 0;font:700 18px/23.4px var(--f-body);color:var(--accent-text)}
+
+.dsf-pacc__h svg{width:23px;height:24px}
+
+.dsf-pacc__h .dsf-v{transition:opacity .3s}
+
+.dsf-pacc__i.dsf-open .dsf-pacc__h .dsf-v{opacity:0}
+
+.dsf-pacc__b{max-height:0;overflow:hidden;opacity:0;transition:max-height .3s,margin .3s,opacity .3s}
+
+.dsf-pacc__i.dsf-open .dsf-pacc__b{opacity:1}
+
+.dsf-pacc__in{font:500 18px/23.4px var(--f-body);color:var(--accent-text);padding-bottom:30px}
+
+.dsf-pacc__in p+p,.dsf-pacc__in p+ol,.dsf-pacc__in ol+p{margin-top:12px}
+
+.dsf-pacc__in ol{list-style:decimal;padding-left:22px}
+
+.dsf-pacc--desk{display:block}.dsf-pacc--mob{display:none}
+
+@media (max-width:991px){.dsf-pacc--desk{display:none}.dsf-pacc--mob{display:block;padding:0 20px 24px}.dsf-pacc--mob .dsf-pacc__h{font-size:14px;line-height:18px;padding:16px 0}.dsf-pacc--mob .dsf-pacc__in{font-size:14px;line-height:20px;padding-bottom:16px}}
+
+
+
+.dsf-acc{position:relative;z-index:0;white-space:nowrap}.dsf-acc::before{content:"";position:absolute;inset:.06em -.08em -.02em -.08em;background:var(--attn);border-radius:.3em .2em .28em .22em;z-index:-1;transform:rotate(-1.1deg)}
+
+</style>
+
+<div id="dsf-template--29585853546779__reviews" class="dsf dsf-root-jm">
+
+<style>
+
+#dsf-template--29585853546779__reviews .dsf-jm{background:var(--paper);padding:24px 0 96px;text-align:center}
+
+#dsf-template--29585853546779__reviews .dsf-jm .dsf-eyebrow{margin-bottom:16px}
+
+#dsf-template--29585853546779__reviews .dsf-jm__h{margin-bottom:28px}
+
+#dsf-template--29585853546779__reviews .dsf-jmw{max-width:1080px;margin:0 auto;text-align:left;font-family:var(--f-body);color:#222}
+
+#dsf-template--29585853546779__reviews .dsf-jmw__hd{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 0 18px;border-bottom:1px solid #e6e1d8;margin-bottom:20px;flex-wrap:wrap}
+
+#dsf-template--29585853546779__reviews .dsf-jmw__sum{display:flex;align-items:center;gap:12px}
+
+#dsf-template--29585853546779__reviews .dsf-jmw__avg{font:700 34px/1 var(--f-body)}
+
+#dsf-template--29585853546779__reviews .dsf-jmw__sum .dsf-stars{font-size:20px;color:var(--star-buy)}
+
+#dsf-template--29585853546779__reviews .dsf-jmw__cnt{font:400 14px/1.3 var(--f-body);color:#555}
+
+#dsf-template--29585853546779__reviews .dsf-jmw__btn{font:500 15px/1 var(--f-body);background:#fff;border:1px solid #e8e8e8;border-radius:2px;padding:9px 14px;cursor:pointer;color:#222}
+
+#dsf-template--29585853546779__reviews .dsf-jmw__grid{columns:4;column-gap:20px}
+
+#dsf-template--29585853546779__reviews .dsf-jcard__m{font:400 12px/1.3 var(--f-body);color:#777;text-align:right}
+
+#dsf-template--29585853546779__reviews .dsf-jcard{break-inside:avoid;background:#fff;border-radius:4px;padding:16px;margin:0 0 20px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+
+#dsf-template--29585853546779__reviews .dsf-jcard__top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px}
+
+#dsf-template--29585853546779__reviews .dsf-jcard__nm{font:700 14px/1.3 var(--f-body)}
+
+#dsf-template--29585853546779__reviews .dsf-jcard .dsf-stars{font-size:14px;letter-spacing:1px;color:var(--star-buy)}
+
+#dsf-template--29585853546779__reviews .dsf-jcard__t{font:700 14px/1.4 var(--f-body);margin:6px 0 4px}
+
+#dsf-template--29585853546779__reviews .dsf-jcard__b{font:400 14px/1.55 var(--f-body);color:#444}
+
+#dsf-template--29585853546779__reviews .dsf-jcard.dsf-hide{display:none}
+
+#dsf-template--29585853546779__reviews .dsf-jmw__more{display:block;margin:10px auto 0;font:500 15px/1 var(--f-body);background:#fff;border:1px solid #e8e8e8;border-radius:2px;padding:12px 20px;cursor:pointer;color:#222}
+
+@media (max-width:899px){#dsf-template--29585853546779__reviews .dsf-jmw__grid{columns:3}}
+
+@media (max-width:559px){#dsf-template--29585853546779__reviews .dsf-jmw__grid{columns:2;column-gap:10px}
+
+#dsf-template--29585853546779__reviews .dsf-jcard{padding:12px;margin-bottom:10px}
+
+#dsf-template--29585853546779__reviews .dsf-jcard__b{font-size:13px}}
+
+@media (prefers-reduced-motion:reduce){#dsf-template--29585853546779__reviews .dsf-promo__track,#dsf-template--29585853546779__reviews .dsf-rm__track,#dsf-template--29585853546779__reviews .dsf-wcol{animation:none}
+
+#dsf-template--29585853546779__reviews .dsf-hl,#dsf-template--29585853546779__reviews .dsf-hl::before{animation:none;transform:none}
+
+#dsf-template--29585853546779__reviews .dsf-hl::before{transform:rotate(-1.2deg)}
+
+#dsf-template--29585853546779__reviews .dsf-pbreak{opacity:1;transform:none}
+
+#dsf-template--29585853546779__reviews .dsf-pbreak::before,#dsf-template--29585853546779__reviews .dsf-upg::before{transform:none;transition:none}}
+
+#dsf-template--29585853546779__reviews .dsf-h1{text-wrap:pretty}
+
+@media (max-width:559px){#dsf-template--29585853546779__reviews .dsf-rline__txt{font-weight:600;letter-spacing:.6px}
+
+#dsf-template--29585853546779__reviews .dsf-rline .dsf-stars{font-size:16px}
+
+#dsf-template--29585853546779__reviews .dsf-rline__txt{letter-spacing:.1px;font-size:11.5px}}
+
+@media (max-width:767px){#dsf-template--29585853546779__reviews .dsf-pbreak{font-size:17px;line-height:24.65px;letter-spacing:-.255px}
+
+#dsf-template--29585853546779__reviews .dsf-rating{font-size:13px;gap:8px}
+
+#dsf-template--29585853546779__reviews .dsf-assure{font-size:12px;line-height:16px;gap:6px;flex-wrap:nowrap}
+
+#dsf-template--29585853546779__reviews .dsf-assure svg{width:12px;height:12px}
+
+#dsf-template--29585853546779__reviews .dsf-cmp__hint{text-align:left}}
+
+#dsf-template--29585853546779__reviews .dsf-foldcta{display:flex;flex-direction:column;gap:10px;margin:4px 0 6px}
+
+#dsf-template--29585853546779__reviews .dsf-foldcta .dsf-btn{min-height:52px;width:100%;font-size:16px;letter-spacing:.48px}
+
+#dsf-template--29585853546779__reviews .dsf-foldcta__t{display:flex;justify-content:center;flex-wrap:wrap;gap:4px 14px;font:600 12px/1.3 var(--f-body)}
+
+#dsf-template--29585853546779__reviews .dsf-foldcta__t span{display:inline-flex;align-items:center;gap:5px}
+
+#dsf-template--29585853546779__reviews .dsf-foldcta__t svg{width:13px;height:13px;color:var(--usp)}
+
+#dsf-template--29585853546779__reviews{--paper:#fdf7ee;--ink:#18181b;--attn:#f7dca8;--star-buy:#dd9933}
+
+</style>
+
+<section class="dsf-jm" data-dsf-reviews>
+
+ <div class="dsf-wrap"><span class="dsf-eyebrow dsf-eyebrow--attn">Customer reviews</span><h2 class="dsf-jm__h dsf-h2-42 dsf-disp">Trusted by 1,100,000+ Dogs &amp; Their Humans</h2>
+
+  <div class="dsf-jmw">
+
+    <div class="dsf-jmw__hd">
+
+      <div class="dsf-jmw__sum"><span class="dsf-jmw__avg">4.5</span><div><span class="dsf-stars" data-stars="4.5"></span><div class="dsf-jmw__cnt">Based on 4,562 reviews</div></div></div><button class="dsf-jmw__btn" type="button">Write a review</button></div>
+
+    <div class="dsf-jmw__grid"><div class="dsf-jcard" ><div class="dsf-jcard__top"><span class="dsf-jcard__nm">Joseph B.</span><span class="dsf-jcard__m">Arizona · Dog Dad</span></div><div class="dsf-jcard__t">This is amazing!</div><p class="dsf-jcard__b">We’ve had the 7L DoggySpout since before Christmas, both our dogs are definitely drinking more water and love it! We love it too, it keeps the bowl and water clean longer and when it’s ready to clean you can just throw it in the dishwasher. So much more convenient not putting water down every day.</p></div><div class="dsf-jcard" ><div class="dsf-jcard__top"><span class="dsf-jcard__nm">Client vérifié</span><span class="dsf-stars" data-stars="5" data-size="14"></span></div><div class="dsf-jcard__t">Quiet water fountain for the dogs</div><p class="dsf-jcard__b">Quiet water fountain for the dogs! Easy to clean and holds several days worth of water for 2 dogs. It comes with a charging cord that can be plugged in so the fountain runs all the time or you can charge it and set the fountain so it turns on when it senses your dog near it. With this feature, I charge it every 2-3 weeks. The clear window on the side let&#39;s you see the water level easily, so you know when it needs to be filled. The stainless steel is ready to clean. My dogs love the fresh running water!</p></div><div class="dsf-jcard" ><div class="dsf-jcard__top"><span class="dsf-jcard__nm">Emma R.</span><span class="dsf-jcard__m">Oregon · Dog Mom</span></div><div class="dsf-jcard__t">Best money spent!</div><p class="dsf-jcard__b">Lenny is absolutely loving his fountain! He’s always been extremely picky about his water, if there was even one tiny speck in the bowl, he’d refuse to drink and cry until we cleaned it. With this fountain, we only refill every 1-2 days and wash it about once a week. Such a game changer! Another huge bonus: no mess! He drinks differently from it and doesn’t slobber water everywhere like he used to. Honestly wish we had found this years ago! Highly recommend!</p></div><div class="dsf-jcard" ><div class="dsf-jcard__top"><span class="dsf-jcard__nm">Sasha D.</span><span class="dsf-jcard__m">New York · Dog Mom</span></div><div class="dsf-jcard__t">No more bowl scrubbing</div><p class="dsf-jcard__b">Before doggyspout, we were constantly scrubbing slimy water bowls because the food crumbs and dust would collect so fast it felt gross just watching our dog drink. Now, with the built-in filtration and the stainless steel bowl, the water stays pristine. I top it up every other day and it still looks clear and fresh. We’ve noticed our dogs are drinking more and have more energy on walks. It’s been a huge upgrade in both hygiene and hydration.</p></div><div class="dsf-jcard" ><div class="dsf-jcard__top"><span class="dsf-jcard__nm">Charles Nodolf</span><span class="dsf-jcard__m">San Diego · Dog Dad</span></div><div class="dsf-jcard__t">I actually see my dog drink!</div><p class="dsf-jcard__b">This is awesome. My Shih Tzu puppy drinks a lot more water than she used to ever since we started using this automatic water fountain. That gives me peace of mind because I live in a very hot climate and she is a sensitive breed. The fountain is aesthetically pleasing as well, which isn&#39;t very easy to find with pet products. Almost everything else is made of cheap plastic</p></div><div class="dsf-jcard" ><div class="dsf-jcard__top"><span class="dsf-jcard__nm">Client vérifié</span><span class="dsf-stars" data-stars="5" data-size="14"></span></div><div class="dsf-jcard__t">I like that it is small, and it’s kinda cool the water comes on when you or your dog gets close t…</div><p class="dsf-jcard__b">I like that it is small, and it’s kinda cool the water comes on when you or your dog gets close to it, have had it for like a week and have not had to fill it with water like my other one. My dogs still aren’t too sure about it but I think in time they will adjust to it. It’s very very quiet. I’m glad I bought and the price was good. Love it.</p></div><div class="dsf-jcard" ><div class="dsf-jcard__top"><span class="dsf-jcard__nm">Suzanna N.</span><span class="dsf-jcard__m">Florida · Dog Mom</span></div><div class="dsf-jcard__t">The product is everything they said</div><p class="dsf-jcard__b">The product is everything they said. Good quality, large capacity, easy to clean, and it’s truly quiet, you can’t even hear it. It is reassuring to know my dog has access to a plentiful supply of fresh, clean water. It arrived quickly, and the customer service was good when I needed help.</p></div><div class="dsf-jcard" ><div class="dsf-jcard__top"><span class="dsf-jcard__nm">Jessica</span><span class="dsf-stars" data-stars="5" data-size="14"></span></div><div class="dsf-jcard__t">My dogs previous fountain started getting icky, and no matter how much I cleaned it, I couldn&#39;t m…</div><p class="dsf-jcard__b">My dogs previous fountain started getting icky, and no matter how much I cleaned it, I couldn&#39;t make it look better. Replaced with this one. Very easy to clean. Came with extra filters and stuff. I like the three different settings for the water. I usually keep it plugged into the wall and continuous water coming out, but it&#39;s nice when electricity goes out to know they still have water access. I love that the battery comes off easily and it makes cleaning it easier, also love that I saw I can buy a replacement battery instead of needing to replace the entire thing. With two dogs that drink a fair bit of water, it lasts about 3-5 days.</p></div><div class="dsf-jcard" ><div class="dsf-jcard__top"><span class="dsf-jcard__nm">Joanne F.</span><span class="dsf-jcard__m">Nevada · Dog Mom</span></div><div class="dsf-jcard__t">Invest in your dogs health today</div><p class="dsf-jcard__b">The customer service was spot on which is a rarity. My generation truly appreciate it. Ordering our DoggySpout was the best investment we could’ve made for our girls. They absolutely love their new fountain and drink a ton more; in fact I’m ordering a second one for inside. Our family is truly grateful and my hope is that in time people will be ditching their old water bowls and investing in their dogs&#39; health.</p></div><div class="dsf-jcard" ><div class="dsf-jcard__top"><span class="dsf-jcard__nm">Carol M</span><span class="dsf-stars" data-stars="5" data-size="14"></span></div><div class="dsf-jcard__t">So far, so good</div><p class="dsf-jcard__b">So far, so good. Very quiet and both dogs drinking much more than they used to. Working as advertised on sensing mode. Great product!</p></div><div class="dsf-jcard" ><div class="dsf-jcard__top"><span class="dsf-jcard__nm">Natalie P.</span><span class="dsf-jcard__m">Kansas · Dog Mom</span></div><div class="dsf-jcard__t">Keeps water cool and fresh</div><p class="dsf-jcard__b">The entire process of ordering and then the delivery was wonderful, quick and so easy. My beagle Chilli just loves his new water bowl. It keeps the water cool and filtered clean. We have a lot of minerals in our water so I feel confident that my dog is getting the best water I can provide him. The unit is well built and should last a very long time.</p></div><div class="dsf-jcard" ><div class="dsf-jcard__top"><span class="dsf-jcard__nm">Jonathan B.</span><span class="dsf-jcard__m">Arizona · Dog Dad</span></div><div class="dsf-jcard__t">My dogs love this fountain</div><p class="dsf-jcard__b">We&#39;ve had the fountain since Christmas, both our dogs are definitely drinking more water and love it! It keeps the bowl clean.</p></div><div class="dsf-jcard dsf-hide" ><div class="dsf-jcard__top"><span class="dsf-jcard__nm">lizk</span><span class="dsf-stars" data-stars="5" data-size="14"></span></div><div class="dsf-jcard__t">I love that this is entirely made of stainless</div><p class="dsf-jcard__b">I love that this is entirely made of stainless. No algae growth and more sanitary.</p></div><div class="dsf-jcard dsf-hide" ><div class="dsf-jcard__top"><span class="dsf-jcard__nm">Client vérifié</span><span class="dsf-stars" data-stars="5" data-size="14"></span></div><div class="dsf-jcard__t">Wonderful product</div><p class="dsf-jcard__b">Wonderful product. Silent motor… dogs love it 😍</p></div><div class="dsf-jcard dsf-hide" ><div class="dsf-jcard__top"><span class="dsf-jcard__nm">Isabella</span><span class="dsf-stars" data-stars="5" data-size="14"></span></div><div class="dsf-jcard__t">My dogs have to have the running water bowls no matter what</div><p class="dsf-jcard__b">My dogs have to have the running water bowls no matter what. Love these bowls. Easy to clean.</p></div><div class="dsf-jcard dsf-hide" ><div class="dsf-jcard__top"><span class="dsf-jcard__nm">Thom</span><span class="dsf-stars" data-stars="5" data-size="14"></span></div><div class="dsf-jcard__t">My second one, both are a hit with the dogs</div><p class="dsf-jcard__b">My second one, both are a hit with the dogs. I have one going while the other is being cleaned.</p></div><div class="dsf-jcard dsf-hide" ><div class="dsf-jcard__top"><span class="dsf-jcard__nm">Client vérifié</span><span class="dsf-stars" data-stars="5" data-size="14"></span></div><p class="dsf-jcard__b">Great product. The dogs just didnt like the sensor; so i turned it off for a costant flow. The on/off sensor scared them.</p></div><div class="dsf-jcard dsf-hide" ><div class="dsf-jcard__top"><span class="dsf-jcard__nm">Mark A. Jenkins</span><span class="dsf-stars" data-stars="5" data-size="14"></span></div><div class="dsf-jcard__t">Works great</div><p class="dsf-jcard__b">Works great. dogs love it.</p></div><div class="dsf-jcard dsf-hide" ><div class="dsf-jcard__top"><span class="dsf-jcard__nm">bikertrashice</span><span class="dsf-stars" data-stars="5" data-size="14"></span></div><div class="dsf-jcard__t">Dogs like it, holds a lot of water, long battery life</div><p class="dsf-jcard__b">Dogs like it, holds a lot of water, long battery life.</p></div><div class="dsf-jcard dsf-hide" ><div class="dsf-jcard__top"><span class="dsf-jcard__nm">Norma</span><span class="dsf-stars" data-stars="4" data-size="14"></span></div><p class="dsf-jcard__b">Our german shephard love it!!!</p></div><div class="dsf-jcard dsf-hide" ><div class="dsf-jcard__top"><span class="dsf-jcard__nm">Tiana</span><span class="dsf-stars" data-stars="4" data-size="14"></span></div><div class="dsf-jcard__t">This dog water fountain is such an improvement from my old one because my old one was plastic and…</div><p class="dsf-jcard__b">This dog water fountain is such an improvement from my old one because my old one was plastic and got so nasty and was impossible to clean, this one however, is stainless steel and is so much more hygienic and better for my dogs. I take it apart once a week and give it a good scrub. It takes me about 10 minutes to take the entire thing apart wash it rinse it and put it back together. Functionality wise it works great. I also love that it has a little window on the front so I can always see the water level. The only thing I would change would be how many pieces it has because it is kind of tedious, taking it all apart and putting it back together every week.</p></div><div class="dsf-jcard dsf-hide" ><div class="dsf-jcard__top"><span class="dsf-jcard__nm">Ryan wells</span><span class="dsf-stars" data-stars="5" data-size="14"></span></div><div class="dsf-jcard__t">Works well</div><p class="dsf-jcard__b">Works well</p></div></div><button class="dsf-jmw__more" type="button">Show more reviews</button></div>
+
+ </div>
+
+</section>
+
+</div>
+
+<script>
+
+(function(){
+
+  var SID = "template--29585853546779__reviews";
+
+  function init(){
+
+    var root = document.getElementById('dsf-' + SID);
+
+    if(!root || root.dataset.dsfInit) return;
+
+    root.dataset.dsfInit = '1';
+
+    var $ = function(s, r){ return (r || root).querySelector(s); };
+
+    var $$ = function(s, r){ return Array.prototype.slice.call((r || root).querySelectorAll(s)); };
+
+
+
+    var sid = 0;
+
+    function starSVG(r, size){
+
+      var id = 'dsf-sg-' + SID + '-' + (sid++);
+
+      var h = '<svg class="dsf-stsvg" width="' + Math.round(size * 5.5) + '" height="' + size + '" viewBox="0 0 132 24" aria-hidden="true"><defs><linearGradient id="' + id + '"><stop offset="50%" stop-color="currentColor"/><stop offset="50%" stop-color="currentColor" stop-opacity=".22"/></linearGradient></defs>';
+
+      for(var k = 0; k < 5; k++){
+
+        var f = r >= k + 1 ? 'currentColor' : r > k ? 'url(#' + id + ')' : 'currentColor';
+
+        var op = (r >= k + 1 || r > k) ? 1 : .22;
+
+        h += '<path transform="translate(' + (k * 27) + ' 0)" fill="' + f + '" fill-opacity="' + op + '" d="M12 1.5l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.6 5.6 21.1 7 14l-5.3-5 7.2-.9z"/>';
+
+      }
+
+      return h + '</svg>';
+
+    }
+
+    $$('[data-stars]').forEach(function(el){
+
+      var fs = parseFloat(el.dataset.size) || parseFloat(getComputedStyle(el).fontSize) || 18;
+
+      el.innerHTML = starSVG(parseFloat(el.dataset.stars), Math.round(fs));
+
+    });
+
+
+
+    var more = $('.dsf-jmw__more');
+
+    if(more) more.addEventListener('click', function(){ $$('.dsf-jcard.dsf-hide').forEach(function(c){ c.classList.remove('dsf-hide'); }); more.remove(); });
+
+
+
+  }
+
+  if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+
+  document.addEventListener('shopify:section:load', function(e){ if(e.detail && e.detail.sectionId === SID) init(); });
+
+})();
+
+</script>
+
+
+
+
+
+</section>

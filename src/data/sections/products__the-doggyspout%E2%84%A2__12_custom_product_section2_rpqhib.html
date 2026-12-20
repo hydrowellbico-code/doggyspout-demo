@@ -1,0 +1,5839 @@
+<div id="shopify-section-template--28620688458011__custom_product_section2_rPqhib" class="shopify-section"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+
+
+  <style>
+
+    .page-container, .transition-body {
+
+        overflow:visible !important;
+
+    }
+
+    :root {
+
+      --showcase-gap: 40px;
+
+      --text-color: #121212;
+
+      --price-color: #555555;
+
+    }
+
+
+
+    .product-showcase {
+
+      display: flex;
+
+      flex-direction: column;
+
+      gap: 24px;
+
+      max-width: 1200px;
+
+      margin: 0 auto;
+
+      padding: 20px 20px 40px;
+
+      box-sizing: border-box;
+
+      font-family: inherit;
+
+      border-bottom:1px solid #e5e7eb;
+
+    }
+
+
+
+    .product-showcase__media {
+
+      width: 100%;
+
+    }
+
+
+
+    .product-showcase__main-slider {
+
+      width: 100%;
+
+      overflow: hidden;
+
+      border-radius: 8px;
+
+      cursor: grab;
+
+    }
+
+
+
+    .product-showcase__main-slider:active {
+
+      cursor: grabbing;
+
+    }
+
+
+
+    .countdown-timer-row-wrapper {
+
+      padding: 0 20px;
+
+      display: flex;
+
+      justify-content: center;
+
+      align-items: center;
+
+    }
+
+
+
+    .section-header-template--28620688458011__custom_product_section2_rPqhib {
+
+        padding:0 20px;
+
+        display:flex;
+
+        flex-direction:column;
+
+        align-items:center;
+
+        text-align:center;
+
+        margin:40px 0 20px;
+
+        gap:6px;
+
+    }
+
+
+
+    .section-header-template--28620688458011__custom_product_section2_rPqhib h2{
+
+        font-size: 28px;
+
+        font-family: inherit;
+
+        font-weight: 700;
+
+        line-height: 1.2;
+
+        color: #000000;
+
+        margin:0;
+
+        text-align:center;
+
+        width:100%;
+
+    }
+
+
+
+    .section-header-template--28620688458011__custom_product_section2_rPqhib p {
+
+        font-size: 28px;
+
+        font-family: inherit;
+
+        font-weight: 700;
+
+        line-height: 1.2;
+
+        color: #000000;
+
+        margin:0;
+
+        text-align:center;
+
+        width:100%;
+
+    }
+
+
+
+    .section-header-template--28620688458011__custom_product_section2_rPqhib p em {
+
+        color: #d29a46;
+
+        font-style:normal;
+
+    }
+
+
+
+    .section-header-template--28620688458011__custom_product_section2_rPqhib .sh-line3 {
+
+        font-size: 28px;
+
+        font-family: inherit;
+
+        font-weight: 700;
+
+        line-height: 1.2;
+
+        color: #000000;
+
+        margin:0;
+
+        text-align:center;
+
+        width:100%;
+
+        display:block;
+
+    }
+
+    /* Hide the inline version on mobile — Line 3 shows as its own block instead */
+
+    .section-header-template--28620688458011__custom_product_section2_rPqhib p .sh-line3-inline {
+
+        display: none;
+
+    }
+
+
+
+    .product-showcase__main-slider .swiper-slide img {
+
+      width: 100%;
+
+      height: auto;
+
+      object-fit: cover;
+
+      display: block;
+
+    }
+
+
+
+    .product-showcase__thumbs {
+
+      margin-top: 12px;
+
+      overflow: hidden;
+
+    }
+
+
+
+   .product-showcase__thumbs .swiper-slide {
+
+      width: calc(20% - 6.4px ); /* Selene: 5-up with 8px gap on every breakpoint */
+
+     cursor: pointer;
+
+     transition: opacity 0.3s ease;
+
+   }
+
+
+
+    /* Fallback gap when Swiper has not initialized yet (Swiper overrides with spaceBetween) */
+
+    .product-showcase__thumbs:not(.swiper-initialized) .swiper-wrapper {
+
+      display: flex;
+
+      gap: 8px;
+
+    }
+
+
+
+    .product-showcase__thumbs .swiper-slide-thumb-active {
+
+      border: 1px solid #121212;
+
+      border-radius: 8px;
+
+      overflow: hidden;
+
+    }
+
+
+
+    .product-showcase__thumbs .swiper-slide img {
+
+      width: 100%;
+
+      height: auto;
+
+      object-fit: cover;
+
+      border-radius: 4px;
+
+      display: block;
+
+    }
+
+
+
+    .product-showcase__info {
+
+      width: 100%;
+
+      display: flex;
+
+      flex-direction: column;
+
+      
+
+    }
+
+
+
+    .product-showcase__title {
+
+      font-size: 24px;
+
+      font-weight: 600;
+
+      line-height: 1.2;
+
+      margin: 0;
+
+      color: var(--text-color);
+
+    }
+
+
+
+    /* --- Product Price Block (Mobile First) --- */
+
+    .main-product__price-block {
+
+      display: flex;
+
+      align-items: center;
+
+      gap: 6px;
+
+      margin-bottom: 16px;
+
+      font-family: Poppins, sans-serif;
+
+    }
+
+
+
+    .main-product__price-compare {
+
+      color: #000;
+
+      text-align: center;
+
+      font-family: Poppins;
+
+      font-size: 14px;
+
+      font-style: normal;
+
+      font-weight: 400;
+
+      line-height: normal;
+
+      text-decoration-line: line-through;
+
+    }
+
+
+
+    .main-product__price-current {
+
+      color: var(--Green, #219653);
+
+      text-align: center;
+
+      font-family: Poppins;
+
+      font-size: 16px;
+
+      font-style: normal;
+
+      font-weight: 700;
+
+      line-height: normal;
+
+    }
+
+
+
+    .main-product__price-badge {
+
+      background-color: var(--v-green, #2A9D57);
+
+      color: var(--White, #FFF);
+
+      text-align: center;
+
+      font-family: Poppins;
+
+      font-size: 13px;
+
+      font-style: normal;
+
+      font-weight: 700;
+
+      letter-spacing: -0.88px;
+
+      padding: 4px 8px;
+
+      border-radius: 200px;
+
+      text-transform: uppercase;
+
+      letter-spacing: normal;
+
+    }
+
+
+
+    @media (min-width: 769px) {
+
+      .main-product__price-compare {
+
+        font-size: 20px;
+
+        line-height: 43.934px;
+
+      }
+
+
+
+      .main-product__price-current {
+
+        font-size: 26px;
+
+        line-height: 41.188px;
+
+      }
+
+
+
+      .main-product__price-badge {
+
+        font-size: 20px;
+
+      }
+
+    }
+
+
+
+    @media screen and (min-width: 769px) {
+
+
+
+    .section-header-template--28620688458011__custom_product_section2_rPqhib{
+
+        margin:60px 0 30px;
+
+    }
+
+
+
+    .section-header-template--28620688458011__custom_product_section2_rPqhib h2{
+
+        font-size: 32px;
+
+    }
+
+
+
+    .section-header-template--28620688458011__custom_product_section2_rPqhib p {
+
+        font-size: 32px;
+
+    }
+
+
+
+    /* On desktop: hide the standalone Line 3 block and instead show it
+
+       appended inline after the subheading via a pseudo-approach.
+
+       We achieve this by hiding the block element and showing a
+
+       desktop-only inline span inside the subheading paragraph. */
+
+    .section-header-template--28620688458011__custom_product_section2_rPqhib .sh-line3 {
+
+        display: none;
+
+    }
+
+    .section-header-template--28620688458011__custom_product_section2_rPqhib p .sh-line3-inline {
+
+        display: inline;
+
+        font-size: 32px;
+
+        font-weight: 700;
+
+        color: #000000;
+
+    }
+
+
+
+      .product-showcase {
+
+        flex-direction: row;
+
+        align-items: flex-start;
+
+        gap: var(--showcase-gap);
+
+        padding: 40px 20px 80px;
+
+      }
+
+
+
+      .product-showcase__media,
+
+      .product-showcase__info {
+
+        flex: 1;
+
+        width: calc(50% - (var(--showcase-gap) / 2));
+
+      }
+
+
+
+      .product-showcase__media {
+
+        position: sticky;
+
+        top: 100px;
+
+        height: auto;
+
+      }
+
+
+
+      .product-showcase__title {
+
+        font-size: 30px;
+
+      }
+
+    }
+
+
+
+    
+
+     #showcaseMainSlider-template--28620688458011__custom_product_section2_rPqhib .swiper-navigation-wrapper {
+
+        position: absolute;
+
+        top: 50%;
+
+        display: flex;
+
+        justify-content: space-between;
+
+        align-items: center;
+
+        width: 100%;
+
+        padding:0 12px;
+
+    }
+
+
+
+    #showcaseMainSlider-template--28620688458011__custom_product_section2_rPqhib .swiper-navigation-wrapper .buttonss{
+
+        background: #D29A46;
+
+        padding: 12px;
+
+        border-radius: 10px;
+
+        margin: 0;
+
+        color: white;
+
+        z-index: 3;
+
+        cursor: pointer;
+
+        line-height: 100%;
+
+        letter-spacing: 100%;
+
+        font-size: 0.0px;
+
+    }
+
+  </style>
+
+
+
+  <div class="section-header-template--28620688458011__custom_product_section2_rPqhib">
+
+    
+
+      <h2>
+
+        Special Offer Ending Today!
+
+      </h2>
+
+    
+
+    
+
+      <p>
+
+        <em>🎄</em><em>HAPPY HOWLIDAYS SALE</em><em>:</em> <span class="sh-line3-inline">[save] OFF + 4 Free Gifts</span>
+
+      </p>
+
+    
+
+    
+
+      <p class="sh-line3">
+
+        [save] OFF + 4 Free Gifts
+
+      </p>
+
+    
+
+  </div>
+
+  <div class="countdown-timer-row-wrapper">
+
+    <style>
+
+      .cd-wrap{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    flex-wrap:wrap;
+
+    font-family: inherit;
+
+    font-weight: var(--cd-font-weight, 700);
+
+  }
+
+  .cd-text{
+
+    color: var(--cd-text-color);
+
+    font-size: var(--cd-text-size-d);
+
+    font-weight: inherit;
+
+    line-height:1.2;
+
+    margin:0;
+
+  }
+
+  .cd-text p{ margin:0; display:inline; }
+
+  .cd-sep{
+
+    color: var(--cd-text-color);
+
+    font-size: var(--cd-text-size-d);
+
+  }
+
+  .cd-timer{
+
+    color: var(--cd-timer-color);
+
+    font-size: var(--cd-timer-size-d);
+
+    font-variant-numeric: tabular-nums;
+
+    font-weight: 700;
+
+    line-height:1.2;
+
+    transition: transform .25s ease;
+
+  }
+
+  .cd-wrap.cd-ended .cd-timer{
+
+    animation: cd-pulse 1s ease-in-out infinite;
+
+  }
+
+  @keyframes cd-pulse{
+
+    0%,100%{ transform: scale(1); }
+
+    50%   { transform: scale(1.15); }
+
+  }
+
+  @media (max-width: 749px){
+
+    .cd-text, .cd-sep{ font-size: var(--cd-text-size-m); }
+
+    .cd-timer{ font-size: var(--cd-timer-size-m); }
+
+  }
+
+</style><div
+
+  class="cd-wrap"
+
+  id="countdown-template--28620688458011__custom_product_section2_rPqhib"
+
+  data-ended-text="SALE ENDS!"
+
+  style="
+
+    --cd-text-color: #000000;
+
+    --cd-timer-color: #fa0b0b;
+
+    --cd-text-size-d: 16px;
+
+    --cd-text-size-m: 13px;
+
+    --cd-timer-size-d: 16px;
+
+    --cd-timer-size-m: 14px;
+
+    --cd-font-weight: ;
+
+  "
+
+  
+
+>
+
+  <div class="cd-text" data-active-text><p><strong>🚨 Last chance! Sale ending soon - </strong></p></div>
+
+  <div class="cd-text cd-ended-text" data-ended-text-el hidden>SALE ENDS!</div>
+
+  <div class="cd-timer" data-timer>00:00:00</div>
+
+</div>
+
+
+
+<script>
+
+  (function(){
+
+    var el = document.getElementById("countdown-template--28620688458011__custom_product_section2_rPqhib");
+
+    if(!el || el.dataset.init) return;
+
+    el.dataset.init = '1';
+
+
+
+    var timerEl = el.querySelector('[data-timer]');
+
+    var activeText = el.querySelector('[data-active-text]');
+
+    var endedText = el.querySelector('[data-ended-text-el]');
+
+    /* Counts down to midnight in the visitor's OWN timezone, recomputed every tick so
+
+       it rolls over on its own. The same expression as the buy box's ribbon countdown
+
+       (ds-buybox-lp-test.liquid), the ribbon timer on the product page, and the promo
+
+       bars on the listicles.
+
+
+
+       The shared localStorage deadline is gone. It only ever existed to keep two
+
+       EVERGREEN timers in step with each other; two timers both derived from midnight
+
+       agree by construction — same page or across templates, whichever script runs
+
+       first — with nothing stored and nothing that can go stale in a browser. */
+
+function cwSaleEstMidnight(){
+
+      /* BFCM 2026 (Dante 11-26): Nov 27-Dec 1 count down to the next 12am EST for everyone; off from Dec 2 12am EST. */
+
+      var t = Date.now();
+
+      if (t < 1795755600000 || t >= 1796187600000) return 0;
+
+      try {
+
+        var p = new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', hourCycle: 'h23', hour: '2-digit', minute: '2-digit', second: '2-digit' }).formatToParts(new Date(t));
+
+        var g = function (k) { for (var i = 0; i < p.length; i++) if (p[i].type === k) return +p[i].value; return 0; };
+
+        return t - (t % 1000) + (86400 - ((g('hour') % 24) * 3600 + g('minute') * 60 + g('second'))) * 1000;
+
+      } catch (e) { return 0; }
+
+    }
+
+    function nextMidnight(){
+
+      var now = new Date();
+
+      var est = cwSaleEstMidnight(); if (est) return est;
+
+      return new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1, 0, 0, 0, 0).getTime();
+
+    }
+
+
+
+    function pad(n){ return n < 10 ? '0'+n : ''+n; }
+
+
+
+    function render(){
+
+      var diff = Math.max(0, Math.floor((nextMidnight() - Date.now())/1000));
+
+      timerEl.textContent = pad(Math.floor(diff/3600))+':'+pad(Math.floor((diff%3600)/60))+':'+pad(diff%60);
+
+    }
+
+    render();
+
+    setInterval(render, 1000);
+
+  })();
+
+</script>
+
+  </div><div class="product-showcase">
+
+    <div class="product-showcase__media">
+
+      <div class="swiper product-showcase__main-slider" id="showcaseMainSlider-template--28620688458011__custom_product_section2_rPqhib">
+
+        <div class="swiper-wrapper"><div class="swiper-slide">
+
+              <img
+
+                src="/cdn/shop/files/7ldogwgifts_1.png"
+
+                alt=""
+
+                loading="eager"
+
+                width="800"
+
+                height="800"
+
+                data-media-key="/cdn/shop/files/7ldogwgifts_1.png"
+
+              >
+
+            </div><div class="swiper-slide">
+
+              <img
+
+                src="/cdn/shop/files/DS_4L_img.png"
+
+                alt=""
+
+                loading="lazy"
+
+                width="800"
+
+                height="800"
+
+                data-media-key="/cdn/shop/files/DS_4L_img.png"
+
+              >
+
+            </div><div class="swiper-slide">
+
+                  <img
+
+                    src="/cdn/shop/files/Features.png"
+
+                    alt="The DoggySpout™"
+
+                    loading="lazy"
+
+                    width="800"
+
+                    height="800"
+
+                    data-media-key="/cdn/shop/files/Features.png"
+
+                  >
+
+                </div><div class="swiper-slide">
+
+                  <img
+
+                    src="/cdn/shop/files/Vet_recommended_464bb623-bb59-4c31-9ba2-05006eef7ff6.png"
+
+                    alt="The DoggySpout™"
+
+                    loading="lazy"
+
+                    width="800"
+
+                    height="800"
+
+                    data-media-key="/cdn/shop/files/Vet_recommended_464bb623-bb59-4c31-9ba2-05006eef7ff6.png"
+
+                  >
+
+                </div><div class="swiper-slide">
+
+                  <img
+
+                    src="/cdn/shop/files/7L_biofilm.png"
+
+                    alt="The DoggySpout™"
+
+                    loading="lazy"
+
+                    width="800"
+
+                    height="800"
+
+                    data-media-key="/cdn/shop/files/7L_biofilm.png"
+
+                  >
+
+                </div><div class="swiper-slide">
+
+                  <img
+
+                    src="/cdn/shop/files/Science_behind_the_filter_biofilm.png"
+
+                    alt="The DoggySpout™"
+
+                    loading="lazy"
+
+                    width="800"
+
+                    height="800"
+
+                    data-media-key="/cdn/shop/files/Science_behind_the_filter_biofilm.png"
+
+                  >
+
+                </div><div class="swiper-slide">
+
+                  <img
+
+                    src="/cdn/shop/files/Size_guide_DoggySpout.svg"
+
+                    alt="The DoggySpout™"
+
+                    loading="lazy"
+
+                    width="800"
+
+                    height="800"
+
+                    data-media-key="/cdn/shop/files/Size_guide_DoggySpout.svg"
+
+                  >
+
+                </div><div class="swiper-slide">
+
+                  <img
+
+                    src="/cdn/shop/files/Social_proof.svg"
+
+                    alt="The DoggySpout™"
+
+                    loading="lazy"
+
+                    width="800"
+
+                    height="800"
+
+                    data-media-key="/cdn/shop/files/Social_proof.svg"
+
+                  >
+
+                </div></div>
+
+        <div class="swiper-navigation-wrapper">
+
+          <div class="swiper-btn-prev buttonss">
+
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+              <path d="M12.5 15L7.5 10L12.5 5" stroke="white" stroke-width="1.66667"/>
+
+            </svg>
+
+          </div>
+
+          <div class="swiper-btn-next buttonss">
+
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+              <path d="M7.5 15L12.5 10L7.5 5" stroke="white" stroke-width="1.66667"/>
+
+            </svg>
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+
+     <div class="swiper product-showcase__thumbs" id="showcaseThumbsSlider-template--28620688458011__custom_product_section2_rPqhib">
+
+       <div class="swiper-wrapper"><div class="swiper-slide">
+
+             <img
+
+               src="/cdn/shop/files/7ldogwgifts_1.png"
+
+               alt=" thumbnail"
+
+               loading="lazy"
+
+               width="160"
+
+               height="160"
+
+             >
+
+           </div><div class="swiper-slide">
+
+             <img
+
+               src="/cdn/shop/files/DS_4L_img.png"
+
+               alt=" thumbnail"
+
+               loading="lazy"
+
+               width="160"
+
+               height="160"
+
+             >
+
+           </div><div class="swiper-slide">
+
+                 <img
+
+                   src="/cdn/shop/files/Features.png"
+
+                   alt="The DoggySpout™ thumbnail"
+
+                   loading="lazy"
+
+                   width="160"
+
+                   height="160"
+
+                 >
+
+               </div><div class="swiper-slide">
+
+                 <img
+
+                   src="/cdn/shop/files/Vet_recommended_464bb623-bb59-4c31-9ba2-05006eef7ff6.png"
+
+                   alt="The DoggySpout™ thumbnail"
+
+                   loading="lazy"
+
+                   width="160"
+
+                   height="160"
+
+                 >
+
+               </div><div class="swiper-slide">
+
+                 <img
+
+                   src="/cdn/shop/files/7L_biofilm.png"
+
+                   alt="The DoggySpout™ thumbnail"
+
+                   loading="lazy"
+
+                   width="160"
+
+                   height="160"
+
+                 >
+
+               </div><div class="swiper-slide">
+
+                 <img
+
+                   src="/cdn/shop/files/Science_behind_the_filter_biofilm.png"
+
+                   alt="The DoggySpout™ thumbnail"
+
+                   loading="lazy"
+
+                   width="160"
+
+                   height="160"
+
+                 >
+
+               </div><div class="swiper-slide">
+
+                 <img
+
+                   src="/cdn/shop/files/Size_guide_DoggySpout.svg"
+
+                   alt="The DoggySpout™ thumbnail"
+
+                   loading="lazy"
+
+                   width="160"
+
+                   height="160"
+
+                 >
+
+               </div><div class="swiper-slide">
+
+                 <img
+
+                   src="/cdn/shop/files/Social_proof.svg"
+
+                   alt="The DoggySpout™ thumbnail"
+
+                   loading="lazy"
+
+                   width="160"
+
+                   height="160"
+
+                 >
+
+               </div></div>
+
+     </div>
+
+
+
+      <script type="application/json" data-variant-main-image-map="template--28620688458011__custom_product_section2_rPqhib">
+
+        {
+
+          "big": "\/cdn\/shop\/files\/7ldogwgifts_1.png",
+
+          "small": "\/cdn\/shop\/files\/DS_4L_img.png"
+
+        }
+
+      </script>
+
+
+
+      
+
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      <style>
+
+            .waranty-card-wrapper {
+
+              margin:30px 0;
+
+            }
+
+            .waranty-card-wrapper #waranty-card-container {
+
+                display: none !important;
+
+              }
+
+            @media (min-width:750px) {
+
+              .waranty-card-wrapper #waranty-card-container {
+
+                display: flex !important;
+
+              }
+
+            }
+
+          </style>
+
+          <div class="waranty-card-wrapper">
+
+            <style data-shopify>#waranty-card-container {
+
+    background-color: transparent;
+
+    display: flex;
+
+    justify-content: center;
+
+    margin:10px 0;
+
+  }
+
+
+
+  .dog-health-card {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+    background-color: #ffffff;
+
+    border: 1px solid #000000;
+
+    border-radius: 14px;
+
+    padding: 10px 14px;
+
+    width: 100%;
+
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+
+    box-sizing: border-box;
+
+  }
+
+
+
+  .dog-health-card__image-wrapper {
+
+    flex: 0 0 auto;
+
+    width: 52px;
+
+    height: 52px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+  }
+
+
+
+  .dog-health-card__image-wrapper img {
+
+    width: 100%;
+
+    height: auto;
+
+    object-fit: contain;
+
+  }
+
+
+
+  .dog-health-card__image-wrapper svg {
+
+    width: 100%;
+
+    height: 100%;
+
+    fill: #ccc;
+
+  }
+
+
+
+  .dog-health-card__content {
+
+    flex: 1 1 auto;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 3px;
+
+  }
+
+
+
+  .dog-health-card__heading {
+
+    margin: 0;
+
+    font-weight: 700;
+
+    line-height: 1.2;
+
+    color: #000000;
+
+    font-size: 15px;
+
+  }
+
+
+
+  .dog-health-card__subheading {
+
+    margin: 0;
+
+    line-height: 1.4;
+
+    color: #000000;
+
+    font-size: 13px;
+
+  }
+
+
+
+  /* Handle Shopify Rich Text defaults inside subheading */
+
+  .dog-health-card__subheading p {
+
+    margin: 0;
+
+  }
+
+  .dog-health-card__subheading strong {
+
+    font-weight: 700;
+
+    color: #000000; /* Match reference strong text emphasis */
+
+  }
+
+
+
+  @media screen and (min-width: 750px) {
+
+    #waranty-card-container {
+
+      display: none;
+
+    }
+
+
+
+    .dog-health-card {
+
+      gap: 16px;
+
+    }
+
+
+
+    .dog-health-card__image-wrapper {
+
+      width: 60px;
+
+      height: 60px;
+
+    }
+
+
+
+    .dog-health-card__heading {
+
+      font-size: 18px;
+
+    }
+
+
+
+    .dog-health-card__subheading {
+
+      font-size: 15px;
+
+    }
+
+  }</style><div id="waranty-card-container">
+
+  <div class="dog-health-card">
+
+    <div class="dog-health-card__image-wrapper"><img
+
+          src="/cdn/shop/files/Untitled_design_13.svg"
+
+          alt=""
+
+          loading="lazy"
+
+          width="100"
+
+          height="100"
+
+        ></div>
+
+
+
+    <div class="dog-health-card__content"><h3 class="dog-health-card__heading">A Smarter Investment in Your Dog’s Health</h3><div class="dog-health-card__subheading">
+
+          <p>Built to last a lifetime. Protected forever with our<strong> lifetime warranty</strong>.</p>
+
+        </div></div>
+
+  </div>
+
+</div>
+
+
+
+          </div>
+
+        
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+    </div>
+
+
+
+    <div class="product-showcase__info"><div class="tp-reviews-bar tpb-dynamic-left-24-17-0-12" data-tp-style="dynamic"><div
+        class="trustpilot-widget"
+        data-locale="en-US"
+        data-template-id="5419b6ffb0d04a076446a9af"
+        data-businessunit-id="612696f3a34a67001d2748e7"
+        data-style-height="24px"
+        data-style-width="420px"
+        data-theme="light"
+        data-text-color="#191919"
+      >
+        <a href="https://www.trustpilot.com/review/kittyspout.com?utm_medium=trustbox&utm_source=MicroCombo" target="_blank" rel="noopener noreferrer">Trustpilot</a>
+      </div>
+      <script>
+        /* Load the TrustBox bootstrap once per page, then init any widgets rendered after load */
+        (function () {
+          function initAll() {
+            if (!window.Trustpilot) return;
+            document.querySelectorAll('.tp-reviews-bar .trustpilot-widget').forEach(function (el) {
+              if (!el.dataset.tpLoaded) {
+                el.dataset.tpLoaded = '1';
+                window.Trustpilot.loadFromElement(el, true);
+              }
+            });
+          }
+          if (window.__tpBootstrapRequested) { initAll(); return; }
+          window.__tpBootstrapRequested = true;
+          var s = document.createElement('script');
+          s.src = '/tp/bootstrap.js';
+          s.async = true;
+          s.onload = initAll;
+          document.head.appendChild(s );
+        })();
+      </script></div>
+
+<style>
+  .tp-reviews-bar.tpb-dynamic-left-24-17-0-12 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: flex-start !important;
+    text-align: left !important; margin-left: 0 !important; margin-right: auto !important; width: 100%;
+    margin-top: 0px;
+    margin-bottom: 12px;
+    /* Crop-proofing: never let a parent clip or shrink the widget */
+    overflow: visible !important;
+    flex-shrink: 0;
+  }
+  
+  /* Sections often center everything on mobile (text-align:center or
+     justify-content:center on .review-row / column wrappers ). Force the
+     bar's direct parent back to left so mobile matches desktop. */
+  .review-row:has(.tp-reviews-bar.tpb-dynamic-left-24-17-0-12),
+  div:has(> .tp-reviews-bar.tpb-dynamic-left-24-17-0-12) {
+    text-align: left !important;
+    justify-content: flex-start !important;
+    align-items: flex-start !important;
+    overflow: visible !important;
+  }
+  
+  /* Snug mode: sections wrap this snippet in their own spacer divs
+     (e.g. the hero's .review-row has margin-bottom:15px). Collapse those
+     so the "Space below" slider is the ONLY gap between the bar and the
+     headline — same tight look in every section. */
+  .review-row:has(> .tp-reviews-bar.tpb-dynamic-left-24-17-0-12),
+  .review-row:has(.tp-reviews-bar.tpb-dynamic-left-24-17-0-12) {
+    margin-bottom: 0 !important;
+    margin-top: 0 !important;
+  }
+  .tp-reviews-bar.tpb-dynamic-left-24-17-0-12 .trustpilot-widget {
+    width: 420px;
+    max-width: 100%;
+    height: 24px;
+    flex-shrink: 0;
+  }
+  .tp-reviews-bar.tpb-dynamic-left-24-17-0-12 .trustpilot-widget iframe {
+    /* The TrustBox sets its own inline size; guard against theme CSS
+       that squeezes iframes (e.g. iframe { max-width:100% } on a
+       narrower parent would crop/center the widget content) */
+    min-width: 100%;
+  }
+  .tp-reviews-bar.tpb-dynamic-left-24-17-0-12 .tp-static-link {
+    display: inline-flex;
+    align-items: center;
+  }
+  .tp-reviews-bar.tpb-dynamic-left-24-17-0-12 .tp-static-img {
+    display: block;
+    height: 24px;
+    width: auto;
+    max-width: none;
+    mix-blend-mode: multiply;
+  }
+  .tp-reviews-bar.tpb-dynamic-left-24-17-0-12 .tp-gold-stars { display: flex; }
+  .tp-reviews-bar.tpb-dynamic-left-24-17-0-12 .tp-gold-stars svg {
+    width: 16px;
+    height: 16px;
+    fill: #f5a623;
+  }
+  .tp-reviews-bar.tpb-dynamic-left-24-17-0-12 .tp-gold-text p {
+    margin: 0;
+    font-size: 16px;
+    line-height: normal;
+    font-family: inherit;
+  }
+  @media screen and (max-width: 768px) {
+    .tp-reviews-bar.tpb-dynamic-left-24-17-0-12 .tp-static-img {
+      height: 17px;
+    }
+    /* MOBILE FIX — keep the full desktop widget (stars + "4,562 reviews
+       on Trustpilot") and scale it down proportionally, anchored LEFT.
+       Shrinking the iframe width instead (old behavior) makes the widget
+       drop the review count and center itself. */
+    .tp-reviews-bar.tpb-dynamic-left-24-17-0-12 .trustpilot-widget {
+      width: 420px;
+      max-width: none;
+      height: 24px;
+      transform: scale(calc(17 / 24));
+      transform-origin: left center;
+      /* remove the layout gap left behind by the scale-down */
+      margin-right: calc(-420px * (1 - (17 / 24)));
+      margin-top: calc(-24px * (1 - (17 / 24)) / 2);
+      margin-bottom: calc(-24px * (1 - (17 / 24)) / 2);
+    }
+    
+  }
+</style>
+
+
+
+     
+
+            
+
+            <p class="h2 product-single__title" >
+
+              
+
+                The DoggySpout™ Health & Happiness Kit
+
+              
+
+            </p>
+
+          
+
+     <style>
+
+              .points-list {
+
+                list-style: none;
+
+                padding: 0;
+
+                margin:0 !important;
+
+              }
+
+
+
+              .point-item {
+
+                display: flex;
+
+                align-items:center;
+
+                width: 100%;
+
+                margin-bottom: 12px;
+
+                gap:10px;
+
+              }
+
+
+
+              .point-icon {
+
+                display: flex;
+
+              }
+
+
+
+              .point-text p { margin: 0;text-align: left; }
+
+            </style>
+
+            <ul class="points-list">
+
+              <li class="point-item" >
+
+                <span class="point-icon"><svg height="20" width="20" data-name="check-circle-bold" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 256 256" fill="#D29A46" data-id="508817562045579624">
+              <path fill="#D29A46" strokelinecap="round" strokelinejoin="round" d="M176.49,95.51a12,12,0,0,1,0,17l-56,56a12,12,0,0,1-17,0l-24-24a12,12,0,1,1,17-17L112,143l47.51-47.52A12,12,0,0,1,176.49,95.51ZM236,128A108,108,0,1,1,128,20,108.12,108.12,0,0,1,236,128Zm-24,0a84,84,0,1,0-84,84A84.09,84.09,0,0,0,212,128Z"></path></svg></span>
+
+                <span
+
+                  class="point-text"
+
+                  style="color: #000000; font-size: 14px; --p-fs-desk: 18px;"
+
+                >
+
+                  <style>
+
+                    @media(min-width: 768px) { [data-block-id="points_3k7bAQ"] { font-size: 18px !important; } }
+
+                  </style>
+
+                  <div data-block-id="points_3k7bAQ"><p>Helps Your Dog Drink 3x More Water</p></div>
+
+                </span>
+
+              </li>
+
+            </ul>
+
+     <style>
+
+              .points-list {
+
+                list-style: none;
+
+                padding: 0;
+
+                margin:0 !important;
+
+              }
+
+
+
+              .point-item {
+
+                display: flex;
+
+                align-items:center;
+
+                width: 100%;
+
+                margin-bottom: 12px;
+
+                gap:10px;
+
+              }
+
+
+
+              .point-icon {
+
+                display: flex;
+
+              }
+
+
+
+              .point-text p { margin: 0;text-align: left; }
+
+            </style>
+
+            <ul class="points-list">
+
+              <li class="point-item" >
+
+                <span class="point-icon"><svg height="20" width="20" data-name="check-circle-bold" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 256 256" fill="#D29A46" data-id="508817562045579624">
+              <path fill="#D29A46" strokelinecap="round" strokelinejoin="round" d="M176.49,95.51a12,12,0,0,1,0,17l-56,56a12,12,0,0,1-17,0l-24-24a12,12,0,1,1,17-17L112,143l47.51-47.52A12,12,0,0,1,176.49,95.51ZM236,128A108,108,0,1,1,128,20,108.12,108.12,0,0,1,236,128Zm-24,0a84,84,0,1,0-84,84A84.09,84.09,0,0,0,212,128Z"></path></svg></span>
+
+                <span
+
+                  class="point-text"
+
+                  style="color: #000000; font-size: 14px; --p-fs-desk: 18px;"
+
+                >
+
+                  <style>
+
+                    @media(min-width: 768px) { [data-block-id="points_3JcdUG"] { font-size: 18px !important; } }
+
+                  </style>
+
+                  <div data-block-id="points_3JcdUG"><p>Supports Kidney & Urinary Health</p></div>
+
+                </span>
+
+              </li>
+
+            </ul>
+
+     <style>
+
+              .points-list {
+
+                list-style: none;
+
+                padding: 0;
+
+                margin:0 !important;
+
+              }
+
+
+
+              .point-item {
+
+                display: flex;
+
+                align-items:center;
+
+                width: 100%;
+
+                margin-bottom: 12px;
+
+                gap:10px;
+
+              }
+
+
+
+              .point-icon {
+
+                display: flex;
+
+              }
+
+
+
+              .point-text p { margin: 0;text-align: left; }
+
+            </style>
+
+            <ul class="points-list">
+
+              <li class="point-item" >
+
+                <span class="point-icon"><svg height="20" width="20" data-name="check-circle-bold" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 256 256" fill="#D29A46" data-id="508817562045579624">
+              <path fill="#D29A46" strokelinecap="round" strokelinejoin="round" d="M176.49,95.51a12,12,0,0,1,0,17l-56,56a12,12,0,0,1-17,0l-24-24a12,12,0,1,1,17-17L112,143l47.51-47.52A12,12,0,0,1,176.49,95.51ZM236,128A108,108,0,1,1,128,20,108.12,108.12,0,0,1,236,128Zm-24,0a84,84,0,1,0-84,84A84.09,84.09,0,0,0,212,128Z"></path></svg></span>
+
+                <span
+
+                  class="point-text"
+
+                  style="color: #000000; font-size: 14px; --p-fs-desk: 18px;"
+
+                >
+
+                  <style>
+
+                    @media(min-width: 768px) { [data-block-id="points_KJmCVA"] { font-size: 18px !important; } }
+
+                  </style>
+
+                  <div data-block-id="points_KJmCVA"><p>Stops Bacteria & Slimy Biofilm</p></div>
+
+                </span>
+
+              </li>
+
+            </ul>
+
+     <style>
+
+              .points-list {
+
+                list-style: none;
+
+                padding: 0;
+
+                margin:0 !important;
+
+              }
+
+
+
+              .point-item {
+
+                display: flex;
+
+                align-items:center;
+
+                width: 100%;
+
+                margin-bottom: 12px;
+
+                gap:10px;
+
+              }
+
+
+
+              .point-icon {
+
+                display: flex;
+
+              }
+
+
+
+              .point-text p { margin: 0;text-align: left; }
+
+            </style>
+
+            <ul class="points-list">
+
+              <li class="point-item" >
+
+                <span class="point-icon"><svg height="20" width="20" data-name="check-circle-bold" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 256 256" fill="#D29A46" data-id="508817562045579624">
+              <path fill="#D29A46" strokelinecap="round" strokelinejoin="round" d="M176.49,95.51a12,12,0,0,1,0,17l-56,56a12,12,0,0,1-17,0l-24-24a12,12,0,1,1,17-17L112,143l47.51-47.52A12,12,0,0,1,176.49,95.51ZM236,128A108,108,0,1,1,128,20,108.12,108.12,0,0,1,236,128Zm-24,0a84,84,0,1,0-84,84A84.09,84.09,0,0,0,212,128Z"></path></svg></span>
+
+                <span
+
+                  class="point-text"
+
+                  style="color: #000000; font-size: 14px; --p-fs-desk: 18px;"
+
+                >
+
+                  <style>
+
+                    @media(min-width: 768px) { [data-block-id="points_BeDfFE"] { font-size: 18px !important; } }
+
+                  </style>
+
+                  <div data-block-id="points_BeDfFE"><p>3 Main Parts - Easy To Clean</p></div>
+
+                </span>
+
+              </li>
+
+            </ul>
+
+     <style>
+
+              .points-list {
+
+                list-style: none;
+
+                padding: 0;
+
+                margin:0 !important;
+
+              }
+
+
+
+              .point-item {
+
+                display: flex;
+
+                align-items:center;
+
+                width: 100%;
+
+                margin-bottom: 12px;
+
+                gap:10px;
+
+              }
+
+
+
+              .point-icon {
+
+                display: flex;
+
+              }
+
+
+
+              .point-text p { margin: 0;text-align: left; }
+
+            </style>
+
+            <ul class="points-list">
+
+              <li class="point-item" >
+
+                <span class="point-icon"><svg height="20" width="20" data-name="check-circle-bold" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 256 256" fill="#D29A46" data-id="508817562045579624">
+              <path fill="#D29A46" strokelinecap="round" strokelinejoin="round" d="M176.49,95.51a12,12,0,0,1,0,17l-56,56a12,12,0,0,1-17,0l-24-24a12,12,0,1,1,17-17L112,143l47.51-47.52A12,12,0,0,1,176.49,95.51ZM236,128A108,108,0,1,1,128,20,108.12,108.12,0,0,1,236,128Zm-24,0a84,84,0,1,0-84,84A84.09,84.09,0,0,0,212,128Z"></path></svg></span>
+
+                <span
+
+                  class="point-text"
+
+                  style="color: #000000; font-size: 14px; --p-fs-desk: 18px;"
+
+                >
+
+                  <style>
+
+                    @media(min-width: 768px) { [data-block-id="points_7dHyPY"] { font-size: 18px !important; } }
+
+                  </style>
+
+                  <div data-block-id="points_7dHyPY"><p>Rechargeable Pump Lasts 30 Days</p></div>
+
+                </span>
+
+              </li>
+
+            </ul>
+
+     
+<div class="ds-buybox" id="ds-buybox-dsbuyboxmain">
+<div class="c-product-variant-picker-wrapper"><div class="c-product-variant-ribbon" aria-label="Sale promotion">
+    <span class="c-product-variant-ribbon__ear c-product-variant-ribbon__ear--left" aria-hidden="true"></span>
+    <span class="c-product-variant-ribbon__ear c-product-variant-ribbon__ear--right" aria-hidden="true"></span>
+    <div class="c-product-variant-ribbon__body">
+      <div class="c-product-variant-ribbon__promo">
+        <span class="c-product-variant-ribbon__promo-line">HAPPY HOWLIDAYS SALE-</span>
+        <span class="c-product-variant-ribbon__promo-line">[save] OFF + 4 FREE GIFTS!</span>
+      </div>
+      <div class="c-product-variant-ribbon__countdown" aria-live="polite">
+        <div class="c-product-variant-ribbon__countdown-unit">
+          <span class="c-product-variant-ribbon__countdown-box" data-countdown-day>00</span>
+          <span class="c-product-variant-ribbon__countdown-label">Day</span>
+        </div>
+        <div class="c-product-variant-ribbon__countdown-unit">
+          <span class="c-product-variant-ribbon__countdown-box" data-countdown-hr>00</span>
+          <span class="c-product-variant-ribbon__countdown-label">Hr</span>
+        </div>
+        <div class="c-product-variant-ribbon__countdown-unit">
+          <span class="c-product-variant-ribbon__countdown-box" data-countdown-min>00</span>
+          <span class="c-product-variant-ribbon__countdown-label">Min</span>
+        </div>
+        <div class="c-product-variant-ribbon__countdown-unit">
+          <span class="c-product-variant-ribbon__countdown-box" data-countdown-sec>00</span>
+          <span class="c-product-variant-ribbon__countdown-label">Sec</span>
+        </div>
+      </div>
+    </div>
+  </div><div class="c-product-variant-picker-card">
+    <div class="c-product-variant-picker-h">
+
+      <div class="c-variant-group c-variant-group--size">
+        <div class="c-variant-group-header c-variant-group-header-with-guide c-variant-group-header--size">
+          <h3 class="c-variant-group-title">Choose Size</h3><button type="button" class="c-guide-trigger c-size-guide-trigger">Fountain Size Guide</button>
+          <div class="c-guide-popup c-size-guide-popup" aria-hidden="true">
+            <div class="c-guide-row">
+              <span class="c-guide-row-icon">🐕</span>
+              <div class="c-guide-row-text">
+                <strong>4L — 1.1 Gal</strong>
+                <span>Best for 1 dog under 25 lb (11 kg)</span>
+              </div>
+            </div>
+            <div class="c-guide-divider"></div>
+            <div class="c-guide-row">
+              <span class="c-guide-row-icon">🐕‍🦺</span>
+              <div class="c-guide-row-text">
+                <strong>7L — 1.85 Gal</strong>
+                <span>Dogs over 25 lb or multi-dog homes</span>
+              </div>
+            </div>
+            <div class="c-guide-footer">Not sure? Go 7L — more fresh water is always better.</div>
+          </div></div>
+        <div class="c-variant-size-options">
+          <div class="c-variant-size-option is-active"
+               data-size="big"
+               data-variant-id="52673608941851"
+               role="button" tabindex="0" aria-pressed="true"><span class="c-variant-size-title-row"><span class="c-size-icon-wrap c-size-icon-wrap--big"><svg class="c-size-icon c-size-icon--big" aria-hidden="true" width="54" height="56" viewBox="0 0 54 56" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9.85788 51.6588L12.4202 51.5764C13.4409 51.3316 14.0895 50.6081 14.4944 49.9276C14.4944 49.9276 14.5347 49.8914 14.6061 49.8199C15.1656 49.2782 17.7137 46.826 18.931 45.8409L23.6212 38.3516C24.7655 39.0254 25.9735 39.5932 27.2328 40.0542C26.7145 41.014 26.4163 42.0832 26.4163 43.2163C26.4163 45.369 27.4714 47.2189 29.1424 48.5379C28.8652 48.5934 28.6291 48.7019 28.4266 48.8416L27.2681 48.5143C24.8755 48.2064 24.2732 50.9404 25.5905 51.6597C25.5905 51.6597 27.8831 51.6597 28.6829 51.6597H39.731C39.7344 51.6597 39.7386 51.6588 39.7419 51.6588H41.6809H42.4387C43.0612 51.6588 43.6207 51.4056 44.0306 50.9993C44.1121 50.9185 44.1844 50.8319 44.2558 50.7377C44.5036 50.4079 44.6574 49.9974 44.6842 49.5541C45.3832 49.8746 46.1006 50.1278 46.782 50.3717C47.5708 50.6519 48.9242 51.239 48.9242 51.239C48.9242 51.239 49.5736 52.4857 42.8713 52.9148C42.4025 52.9375 39.8318 52.8289 37.572 53.226C36.1287 53.4834 34.8164 53.9444 34.2477 54.7797C33.7604 55.3173 38.3608 55.8725 42.9839 55.981C46.43 56.0626 49.8845 55.891 51.2463 55.2811C52.7526 54.6039 53.6506 53.6332 53.9161 52.4041C54.3177 50.5568 53.2759 48.9534 50.8312 47.6529C50.7842 47.6277 50.7246 47.6041 50.654 47.5806C50.6111 47.5663 50.5565 47.552 50.5061 47.5385C50.4759 47.5301 50.449 47.5217 50.4154 47.5133C50.344 47.4956 50.2633 47.4788 50.1802 47.4611C50.1617 47.4578 50.1457 47.4536 50.1264 47.4502C49.2477 47.2752 47.8187 47.1297 46.5627 46.9488L45.7478 43.7606C44.7288 39.3442 42.8881 35.1524 40.3266 31.4132L37.0477 26.635C34.6753 23.1709 31.7164 20.145 28.3073 17.6979L26.0794 16.0988L18.7008 8.80964L18.5025 8.63381L17.3558 7.62351L17.3566 7.62182L17.2541 7.53348L14.9363 5.49187C14.9044 5.43046 14.8119 5.36231 14.717 5.29838L14.7094 5.29165C14.7027 5.2866 14.696 5.28407 14.6893 5.27987C14.6196 5.2336 14.5515 5.18901 14.5103 5.15284C12.9814 3.8296 12.2471 1.14106 11.4356 0.260303C11.2105 0.016349 10.9803 -0.073651 10.7274 0.0659914C10.5316 0.489966 10.3913 0.918987 10.283 1.35306C9.73859 0.626242 9.26813 0.187127 8.85564 0.486601C8.3037 2.16567 8.40956 3.82456 8.99847 5.62813C8.82625 5.7274 8.65318 5.82245 8.486 5.93265C7.64674 6.49291 7.00658 7.30131 6.61005 8.22665C6.56973 8.30825 6.5336 8.38902 6.50168 8.47482L6.16816 9.35558L0.322735 13.194C-0.0334663 13.4338 -0.105709 13.9343 0.160603 14.2734L0.345425 14.5038L0.683998 14.9236C1.35104 15.7589 2.40704 16.188 3.47144 16.0525L8.07182 15.3619C8.3919 15.3215 8.70358 15.4931 8.8338 15.7867L8.84303 15.8002C9.01021 16.1619 8.85648 16.5909 8.50028 16.7667L7.92315 17.0561C7.57786 17.0982 7.20569 17.1444 6.86125 17.205L6.83689 17.1831V17.2092C6.57142 17.2571 6.32359 17.3135 6.12952 17.3867C5.92538 17.4632 5.73048 17.5465 5.53642 17.6407L5.30957 17.3497L5.33898 17.7367C5.07603 17.8797 4.80635 18.0605 4.5056 18.3146C4.05698 18.6931 3.95534 18.858 3.87721 19.441C3.79657 20.0433 3.53278 20.728 3.72264 21.2849C3.85454 21.6719 4.34177 21.8931 4.51231 21.6096C4.68201 21.3261 4.53417 19.536 4.68119 19.1205C4.72655 18.9917 4.78117 18.8866 4.83745 18.7932C4.82401 18.911 4.86434 19.0346 4.96431 19.1196L4.97774 19.1331C5.10208 19.2407 5.23816 19.324 5.37762 19.3972C5.41794 19.4183 5.45913 19.4368 5.50029 19.4553C5.5381 19.4721 5.57504 19.4948 5.61369 19.5083C5.69938 19.5402 5.7876 19.5613 5.87581 19.5823C5.89933 19.5873 5.92202 19.5974 5.94555 19.6016C6.09508 19.6311 6.24797 19.6378 6.40087 19.6344C6.44036 19.6336 6.47899 19.6311 6.51847 19.6277C6.67641 19.6151 6.83437 19.5907 6.98895 19.5394L11.1021 17.814C11.1382 17.8006 11.1878 17.8098 11.2424 17.841C11.7338 18.0849 12.8839 19.8599 13.6913 21.671C14.192 22.7865 14.5574 23.9154 14.5616 24.7061C14.318 26.7293 14.7506 28.7936 15.8108 30.5686L15.8738 30.6771C16.0578 30.9825 16.2595 31.2769 16.4577 31.573L12.9293 42.7377C12.7025 43.5596 10.1654 46.9631 9.22445 48.2073C8.77331 48.8853 6.67893 48.9989 5.92117 49.756C5.16339 50.5131 4.80552 51.6605 7.15275 51.6605L9.05054 51.5991C9.27401 51.6361 9.53948 51.6588 9.85788 51.6588Z" fill="currentColor"/></svg></span><span class="c-variant-size-label">Big Dog</span></span>
+            <span class="c-variant-size-label-supporting">7 Liters / 1.85 Gal</span>
+          </div>
+          <div class="c-variant-size-option"
+               data-size="small"
+               data-variant-id="52673608909083"
+               role="button" tabindex="0" aria-pressed="false"><span class="c-variant-size-title-row"><span class="c-size-icon-wrap c-size-icon-wrap--small"><svg class="c-size-icon c-size-icon--small" aria-hidden="true" width="67" height="30" viewBox="0 0 67 30" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M34.815 29.2035L34.497 29.2635C33.175 29.2635 32.366 29.3314 31.816 28.6224L30.589 27.0274C30.46 26.8594 30.413 26.6215 30.406 26.3875C27.03 26.2195 23.816 25.9204 20.885 25.4414L20.78 26.2365L20.583 26.5655L20.099 27.9145C19.514 28.8335 19.204 29.2605 18.307 29.2635H16.067C15.994 29.2635 15.92 29.2494 15.846 29.2274C15.761 29.2374 15.692 29.2635 15.594 29.2635H13.354C12.782 29.2635 12.167 28.4734 12.167 28.4734C12.167 27.5644 13.164 26.8965 14.166 26.8325L14.673 25.5724L14.468 23.3894C13.749 22.7844 13.2 22.0155 12.819 21.0825C12.455 20.1995 12.241 19.1744 12.166 18.0114C12.106 17.4554 11.982 16.9994 11.815 16.6024C11.21 15.1554 10.069 14.4654 9.67499 12.3524V12.3495C9.54799 11.6855 8.935 11.2725 8.315 11.3375C8.153 11.3535 7.99101 11.4024 7.83701 11.4854L6.65201 12.1335C5.73201 12.4085 4.752 12.3955 3.948 11.9875C3.843 11.9335 3.74001 11.8744 3.63501 11.8094C3.59201 11.7794 3.54599 11.7505 3.50299 11.7205C3.45499 11.6885 3.40899 11.6525 3.35999 11.6205C3.04999 11.3885 2.74499 11.1044 2.45599 10.7914C1.80299 10.0894 1.21699 9.23144 0.760986 8.44644C0.433986 7.87744 0.173 7.34544 0 6.93244C0.108 6.81144 0.216005 6.69546 0.324005 6.58746C0.335005 6.57646 0.343013 6.56846 0.351013 6.56046C0.408013 6.50646 0.462005 6.45246 0.518005 6.40146C0.693005 6.23946 0.866011 6.09346 1.03601 5.96146C1.86401 5.31646 2.57101 5.02545 2.57101 5.02545C3.82901 4.59645 4.44699 4.38845 4.89999 4.08945C4.89499 4.07845 4.88599 4.07045 4.87799 4.05945C4.90499 4.05645 4.93501 4.05446 4.96201 4.04846C4.97301 4.04046 4.98399 4.03245 4.99399 4.02445C5.43899 3.70545 5.74199 3.27446 6.41299 2.40546C6.41799 2.40246 6.41799 2.40046 6.41299 2.39746C6.46399 2.30346 6.54501 2.18946 6.64801 2.06546C7.12601 1.48246 8.05699 0.65446 8.52899 0.47046C8.57799 0.45746 8.62599 0.446456 8.67499 0.435456C9.46299 0.241456 10.135 0.122435 10.734 0.0574348C12.51 -0.134565 13.673 0.178447 15.489 0.645447C16.283 1.01245 16.936 1.63045 17.335 2.41345L19.734 5.11246L22.665 9.08246C23.286 9.23646 23.877 8.59644 24.519 8.73444C24.571 8.74544 24.624 8.77446 24.678 8.81146C24.696 8.82346 24.714 8.84144 24.732 8.85544C24.768 8.88444 24.804 8.91444 24.84 8.95044C24.865 8.97544 24.891 9.00246 24.916 9.03046C24.944 9.06046 24.972 9.09144 25 9.12344C25.07 9.20344 25.14 9.28646 25.21 9.36646C25.286 9.45446 25.362 9.53445 25.438 9.60245C25.451 9.61445 25.465 9.62346 25.478 9.63446C25.554 9.69646 25.629 9.74544 25.702 9.76044C25.736 9.76744 25.774 9.75844 25.814 9.74344C25.829 9.73744 25.845 9.72845 25.861 9.71945C25.888 9.70445 25.915 9.68846 25.943 9.66846C25.959 9.65746 25.975 9.64645 25.991 9.63345C26.026 9.60645 26.061 9.57746 26.096 9.54746C26.149 9.50246 26.201 9.45744 26.253 9.41644C26.267 9.40544 26.281 9.39544 26.295 9.38544C26.327 9.36144 26.358 9.34244 26.389 9.32544C26.404 9.31744 26.419 9.30846 26.434 9.30246C26.476 9.28546 26.516 9.27446 26.552 9.28146C26.959 9.35946 27.246 9.99944 27.645 10.1314C27.667 10.1394 27.688 10.1445 27.71 10.1505C28.15 10.2345 28.592 10.3155 29.035 10.3965C37.163 11.8915 45.492 13.3115 47.691 19.6125C48.158 20.8265 48.757 21.7684 49.445 22.8774C49.578 23.0914 49.733 23.2924 49.9 23.4865C49.952 23.5475 50.01 23.6034 50.065 23.6624C50.188 23.7934 50.317 23.9214 50.454 24.0424C50.521 24.1014 50.589 24.1595 50.659 24.2165C50.808 24.3375 50.964 24.4535 51.126 24.5645C51.188 24.6075 51.248 24.6515 51.312 24.6935C51.394 24.7465 51.484 24.7935 51.569 24.8445C51.894 25.0395 52.238 25.2204 52.602 25.3864C52.67 25.4174 52.734 25.4514 52.803 25.4814C53.216 25.6614 53.651 25.8245 54.1 25.9745C54.198 26.0075 54.298 26.0384 54.398 26.0704C55.338 26.3684 56.333 26.6105 57.34 26.8155C57.431 26.8345 57.522 26.8535 57.614 26.8715C58.114 26.9705 58.616 27.0625 59.113 27.1475C59.175 27.1585 59.237 27.1684 59.299 27.1784C59.801 27.2634 60.3 27.3434 60.784 27.4204C61.243 27.4934 61.691 27.5644 62.124 27.6354C62.239 27.6544 62.353 27.6734 62.466 27.6924C62.917 27.7674 63.355 27.8435 63.761 27.9235C64.147 27.9995 64.508 28.0775 64.843 28.1635C65.631 28.3635 66.26 28.5924 66.662 28.8894C64.557 29.0134 62.02 29.1785 59.667 29.1865C58.703 29.1895 57.77 29.1674 56.909 29.1054C55.87 29.0324 54.831 28.9705 53.795 28.8705C52.397 28.7325 50.867 28.4955 49.623 27.8015C48.716 27.2945 48.179 26.7305 47.632 26.0345C47.521 26.3075 47.393 26.5734 47.247 26.8294C47.246 26.8314 47.245 26.8324 47.244 26.8344C47.175 26.9544 47.101 27.0725 47.024 27.1865C47.018 27.1945 47.013 27.2035 47.008 27.2125C46.935 27.3195 46.857 27.4234 46.777 27.5244C46.765 27.5394 46.755 27.5545 46.743 27.5695C46.665 27.6665 46.581 27.7585 46.495 27.8495C46.479 27.8665 46.465 27.8845 46.449 27.9005C46.366 27.9855 46.279 28.0655 46.19 28.1435C46.168 28.1635 46.147 28.1845 46.124 28.2035C46.038 28.2765 45.947 28.3435 45.855 28.4095C45.825 28.4315 45.798 28.4545 45.767 28.4755C45.679 28.5355 45.586 28.5894 45.492 28.6444C45.453 28.6664 45.417 28.6914 45.378 28.7134C45.29 28.7604 45.196 28.8024 45.104 28.8434C45.054 28.8664 45.007 28.8914 44.956 28.9124C44.869 28.9474 44.776 28.9764 44.685 29.0064C44.623 29.0274 44.563 29.0515 44.499 29.0695C44.414 29.0935 44.324 29.1105 44.235 29.1305C44.159 29.1475 44.085 29.1684 44.006 29.1824C43.927 29.1964 43.841 29.2034 43.759 29.2134C43.665 29.2254 43.574 29.2404 43.477 29.2474C43.402 29.2534 43.321 29.2514 43.243 29.2534C43.133 29.2574 43.026 29.2634 42.912 29.2614C42.84 29.2594 42.762 29.2505 42.689 29.2465C42.564 29.2395 42.44 29.2355 42.309 29.2205C42.241 29.2125 42.169 29.1984 42.1 29.1884C41.958 29.1684 41.816 29.1514 41.668 29.1224C41.448 29.0794 41.221 29.0274 40.988 28.9634L39.679 28.6614L38.931 28.8015L37.725 29.0284L36.473 29.2635C35.789 29.2625 35.251 29.2785 34.815 29.2035Z" fill="currentColor"/></svg></span><span class="c-variant-size-label">Small Dog</span></span>
+            <span class="c-variant-size-label-supporting">4 Liters / 1.1 Gal</span>
+          </div>
+        </div>
+      </div>
+
+      <script type="application/json" data-ds-buybox-data>
+        {
+          "variants": {
+            "big": {
+              "id": 52673608941851,
+              "price": 10995,
+              "compare_at_price": 21995,
+              "selling_plan_id": 697611288859,
+              "title": "7L Fountain +2x Filter Sets",
+              "image": "\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_Doggy_Spout_2.svg"
+            },
+            "small": {
+              "id": 52673608909083,
+              "price": 7495,
+              "compare_at_price": 14995,
+              "selling_plan_id": 697611288859,
+              "title": "4L Fountain",
+              "image": "\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_Doggy_Spout_1_d5d939ff-8129-4fd5-ac39-4bc999a9bc7c.svg"
+            }
+          },
+          "default_size": "big",
+          "use_selling_plan": true,
+          "money_prefix": "$",
+          "currency": "USD",
+          "shop_currency": "USD",
+          "gift_compare_total": 5000,
+          "gift_variant_ids": ["51926674899227","54629716590875","51910455034139"],
+          "after_add": "checkout",
+          "product_id": 10340506403099,
+          "countdown_hours": 24,
+          "counter_min": 340,
+          "counter_max": 440
+        }
+      </script>
+
+      <div class="c-bundle-included" data-bundle-included>
+        <div class="c-bundle-included__header">
+          <span class="c-bundle-included__line" aria-hidden="true"></span>
+          <h3 class="c-bundle-included__title">WHAT'S INCLUDED</h3>
+          <span class="c-bundle-included__line" aria-hidden="true"></span>
+        </div>
+        <div class="c-bundle-included__grid">
+          <div class="c-bundle-included__item" data-included-item="fountain">
+            <div class="c-bundle-included__thumb">
+              <img src="/cdn/shop/files/Imagery_web_assets_for_pdps_sebmannyjc_Doggy_Spout_2.svg" alt="7L Fountain +2x Filter Sets" data-included-fountain-img width="64" height="64" loading="lazy">
+            </div>
+            <p class="c-bundle-included__name" data-included-fountain-title>7L Fountain +2x Filter Sets</p>
+            <div class="c-bundle-included__prices">
+              <span class="c-bundle-included__compare" data-included-fountain-compare data-product-id="10340506403099"></span>
+              <span class="c-bundle-included__price" data-included-fountain-price data-product-id="10340506403099"></span>
+            </div>
+          </div><div class="c-bundle-included__item" data-included-item="gift">
+              <div class="c-bundle-included__thumb"><img src="/cdn/shop/files/Frame_2085667238.png" alt="Free Shipping" width="64" height="64" loading="lazy"></div>
+              <p class="c-bundle-included__name">Free Shipping</p>
+              <div class="c-bundle-included__prices"><span class="c-bundle-included__compare" data-gift-compare-cents="2000">20</span><span class="c-bundle-included__price c-bundle-included__price--free">FREE</span>
+              </div>
+            </div><div class="c-bundle-included__item" data-included-item="gift">
+              <div class="c-bundle-included__thumb"><img src="/cdn/shop/files/Untitled_design_18.svg" alt="2 Dog Toys" width="64" height="64" loading="lazy"></div>
+              <p class="c-bundle-included__name">2 Dog Toys</p>
+              <div class="c-bundle-included__prices"><span class="c-bundle-included__compare" data-gift-compare-cents="2000">$20.00</span><span class="c-bundle-included__price c-bundle-included__price--free">FREE</span>
+              </div>
+            </div><div class="c-bundle-included__item" data-included-item="gift">
+              <div class="c-bundle-included__thumb"><img src="/cdn/shop/files/Valentines_day_sale_2026_bundles_2.png" alt="Cleaning Kit" width="64" height="64" loading="lazy"></div>
+              <p class="c-bundle-included__name">Cleaning Kit</p>
+              <div class="c-bundle-included__prices"><span class="c-bundle-included__compare" data-gift-compare-cents="1000">$10.00</span><span class="c-bundle-included__price c-bundle-included__price--free">FREE</span>
+              </div>
+            </div></div>
+      </div>
+
+      <div class="c-bundle-summary" data-bundle-summary>
+        <div class="c-bundle-summary__row">
+          <span class="c-bundle-summary__label">Total:</span>
+          <span class="c-bundle-summary__compare" data-bundle-total-compare></span>
+          <span class="c-bundle-summary__price" data-bundle-total-price data-product-id="10340506403099"></span>
+          <span class="c-bundle-summary__save" data-bundle-save-badge></span>
+        </div>
+        <p class="c-bundle-summary__gifts"><p><strong>4 FREE GIFTS</strong> INCLUDED</p></p>
+      </div>
+
+    </div>
+  </div><div class="c-dog-parents-proof" aria-live="polite">
+    <span class="c-dog-parents-proof-dot" aria-hidden="true"></span>
+    <span class="c-dog-parents-proof-text"><span class="c-dog-parents-count">0</span> <span class="c-dog-parents-highlight">Dog Parents</span> bought this in the last 24 hours</span>
+  </div><div class="c-add-to-cart-section">
+   <button class="c-add-to-cart-btn" type="button" data-ds-atc>CLAIM OFFER - [save] OFF</button>
+   <div class="c-add-to-cart-loading" aria-hidden="true">
+     <div class="c-add-to-cart-loading-spinner"></div>
+     <span class="c-add-to-cart-loading-text">Adding to cart...</span>
+   </div></div>
+
+</div>
+</div><style data-shopify>/* ===== DS Buy Box — exact port of the Selene buy box styles, scoped ===== */
+.ds-buybox { --ds-brown: #000000;
+  --ds-brown-dark: #000000;
+  --ds-accent: #dd9933;
+  --ds-accent-dark: #202020;
+  --ds-ear: #dd9933;
+  --ds-cream: #ffe7d2;
+  --ds-border: #d29a46;
+  --ds-card-border: #d29a46;
+  --ds-muted: #a08468;
+  --ds-green: #29c58d;
+  --ds-green-dark: #0d9967;
+  --ds-cta-bg: #29c58d;
+  --ds-cta-hover: #0d9967;
+  --ds-cta-shadow: #0d9967;
+  --ds-cta-text: #ffffff;
+  --ds-summary-bg: #fff8f2;
+  --ds-summary-border: #f6e2cf;
+  --ds-ribbon-text: #ffffff;
+}
+.ds-buybox div.c-product-variant-picker-wrapper {
+  width: 100%; max-width: 920px; margin: 0 auto;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  position: relative; padding-top: 25px;
+}
+/* Ribbon */
+.ds-buybox .c-product-variant-ribbon { position: absolute; top: 0; left: 0; right: 0; width: 100%; z-index: 3; padding: 0 4px; max-width: fit-content !important; margin: 0 auto; }
+.ds-buybox .c-product-variant-ribbon__ear { position: absolute; top: 0; width: 0; height: 0; border-style: solid; z-index: 1; pointer-events: none; }
+.ds-buybox .c-product-variant-ribbon__ear--left { left: -18px; border-width: 0 0 25px 22px; border-color: transparent transparent var(--ds-ear) transparent; }
+.ds-buybox .c-product-variant-ribbon__ear--right { right: -18px; border-width: 0 22px 25px 0; border-color: transparent transparent var(--ds-ear) transparent; }
+.ds-buybox .c-product-variant-ribbon__body { position: relative; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 0 auto; padding: 5px 14px 7px; background: var(--ds-accent); border-radius: 0 0 10px 10px; box-shadow: 0 4px 14px rgba(213,90,11,.22); max-width: fit-content !important; }
+.ds-buybox .c-product-variant-ribbon__promo { display: flex; flex-direction: column; gap: 1px; flex: 1; min-width: 0; }
+.ds-buybox .c-product-variant-ribbon__promo-line { display: block; font-size: clamp(12px, 1.8vw, 13px); font-weight: 700 !important; color: var(--ds-ribbon-text); text-transform: uppercase; font-style: normal; letter-spacing: .01em; line-height: 1.25; white-space: nowrap; }
+.ds-buybox .c-product-variant-ribbon__countdown { display: flex; align-items: flex-start; gap: clamp(4px, 1vw, 8px); flex-shrink: 0; }
+.ds-buybox .c-product-variant-ribbon__countdown-unit { display: flex; flex-direction: column; align-items: center; gap: 4px; min-width: 36px; }
+.ds-buybox .c-product-variant-ribbon__countdown-box { display: flex; align-items: center; justify-content: center; min-width: 36px; height: 32px; padding: 0 4px; background: #fff; border-radius: 5px; font-size: clamp(14px, 2vw, 16px); font-weight: 800; color: var(--ds-accent-dark); line-height: 1; font-variant-numeric: tabular-nums; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+.ds-buybox .c-product-variant-ribbon__countdown-label { font-size: 9px; font-weight: 800; color: var(--ds-ribbon-text); text-transform: uppercase; letter-spacing: .04em; line-height: 1; }
+/* Card */
+.ds-buybox .c-product-variant-picker-card { background: #fff; border: 1px solid var(--ds-card-border); border-radius: 12px; padding: clamp(20px, 3vw, 28px); padding-top: clamp(32px, 4vw, 40px); box-shadow: 0 4px 24px rgba(79,46,9,.06); }
+/* Groups */
+.ds-buybox div.c-variant-group { margin-bottom: clamp(18px, 2vw, 25px); }
+.ds-buybox div.c-variant-group:last-child { margin-bottom: 0; }
+.ds-buybox div.c-variant-group-header { margin-bottom: clamp(7px, 2vw, 10px); }
+.ds-buybox .c-variant-group-header-with-guide { display: flex; align-items: center; justify-content: space-between; gap: 12px; position: relative; }
+.ds-buybox .c-variant-group-header-with-guide .c-variant-group-title { flex: 0 0 auto; text-align: left; text-transform: none; letter-spacing: normal; white-space: nowrap; font-size: clamp(15px, 2vw, 18px) !important; font-weight: 700 !important; color: var(--ds-brown); margin: 0; line-height: normal; }
+.ds-buybox .c-guide-trigger { padding: 0 !important; border: none; background: none; font-size: clamp(12px, 2vw, 14px) !important; font-weight: 400 !important; color: var(--ds-muted) !important; text-decoration: underline; cursor: pointer; flex: 0 0 auto; margin-left: auto; text-align: right !important; }
+.ds-buybox .c-guide-popup { position: absolute; right: 0; top: 100%; margin-top: 8px; width: 320px; max-width: 90vw; background: #fff; border-radius: 8px; box-shadow: 0 8px 20px rgba(0,0,0,.15); padding: 14px 16px; font-size: 13px; color: var(--ds-brown); z-index: 20; opacity: 0; visibility: hidden; transform: translateY(4px); transition: opacity .15s ease, transform .15s ease, visibility .15s ease; }
+.ds-buybox .c-variant-group-header--size.is-open .c-size-guide-popup { opacity: 1; visibility: visible; transform: translateY(0); }
+.ds-buybox .c-guide-row { display: flex; gap: 10px; align-items: flex-start; padding: 2px 0; }
+.ds-buybox .c-guide-row-icon { font-size: 15px; width: 24px; flex-shrink: 0; text-align: center; padding-top: 1px; }
+.ds-buybox .c-guide-row-text { display: flex; flex-direction: column; gap: 1px; }
+.ds-buybox .c-guide-row-text strong { font-size: 13px; font-weight: 600; color: var(--ds-brown); }
+.ds-buybox .c-guide-row-text span { font-size: 12px; color: var(--ds-muted); }
+.ds-buybox .c-guide-divider { height: 1px; background: #f0e6d8; margin: 6px 0; }
+.ds-buybox .c-guide-footer { margin-top: 8px; padding-top: 8px; border-top: 1px solid #f0e6d8; font-size: 12px; font-weight: 600; color: var(--ds-brown); }
+/* Size pills */
+.ds-buybox div.c-variant-size-options { display: flex; gap: clamp(10px, 2vw, 15px); }
+.ds-buybox div.c-variant-size-option { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: clamp(8px, 2vw, 12px) clamp(10px, 2vw, 15px); border: 1px solid var(--ds-border); cursor: pointer; transition: border-color .2s ease, background-color .2s ease; position: relative; border-radius: 15px; background: #fff; }
+.ds-buybox div.c-variant-size-option.is-active { border-color: var(--ds-accent) !important; background: var(--ds-cream) !important; }
+.ds-buybox div.c-variant-size-option:focus-visible { outline: 2px solid var(--ds-accent); outline-offset: 2px; }
+.ds-buybox span.c-variant-size-label { font-size: clamp(15px, 2vw, 18px) !important; font-weight: 600 !important; color: var(--ds-brown); line-height: normal; transition: color .2s ease; }
+.ds-buybox span.c-variant-size-label-supporting { font-size: clamp(11px, 2vw, 14px) !important; font-weight: 400 !important; color: var(--ds-brown); line-height: normal; transition: color .2s ease; margin-top: 3px; }
+/* DoggySpout dog icons inside the pills (improvement over Selene) */
+.ds-buybox .c-variant-size-title-row { display: inline-flex; align-items: center; justify-content: center; gap: 7px; }
+.ds-buybox .c-size-icon-wrap { display: inline-flex; align-items: center; justify-content: center; height: 20px; color: var(--ds-brown); flex-shrink: 0; }
+.ds-buybox .c-size-icon--big { width: auto; height: 20px; }
+.ds-buybox .c-size-icon--small { width: auto; height: 16px; }
+/* MOST POPULAR badge */
+.ds-buybox div.c-variant-quantity-badge { padding: clamp(2px, 2vw, 4px) clamp(12px, 2vw, 20px); background: var(--ds-accent); color: var(--ds-ribbon-text); font-weight: 700 !important; position: absolute; top: -15px; left: 50%; transform: translateX(-50%); border-radius: 10px; font-size: clamp(12px, 2vw, 14px); width: max-content; text-align: center; line-height: normal !important; white-space: nowrap; }
+/* What's Included */
+.ds-buybox .c-bundle-included__header { display: flex; align-items: center; gap: 12px; margin-bottom: clamp(16px, 2.5vw, 20px); }
+.ds-buybox .c-bundle-included__line { flex: 1; height: 0; border-bottom: 1px solid var(--ds-border); }
+.ds-buybox .c-bundle-included__title { margin: 0; font-size: clamp(13px, 1.8vw, 15px) !important; font-weight: 700 !important; text-transform: uppercase; letter-spacing: .06em; color: var(--ds-brown); white-space: nowrap; }
+.ds-buybox .c-bundle-included__grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; }
+.ds-buybox .c-bundle-included__item { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 8px; }
+.ds-buybox .c-bundle-included__thumb { width: 72px; height: 72px; border: 1px solid var(--ds-border); border-radius: 8px; background: #fff; display: flex; align-items: center; justify-content: center; overflow: hidden; padding: 6px; }
+.ds-buybox .c-bundle-included__thumb img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.ds-buybox .c-bundle-included__name { margin: 0 !important; font-size: clamp(11px, 1.4vw, 12px) !important; font-weight: 600 !important; color: var(--ds-brown) !important; line-height: 1.35 !important; min-height: 2.4em; text-wrap: balance; }
+.ds-buybox .c-bundle-included__prices { display: flex; flex-direction: column; align-items: center; gap: 2px; line-height: 1.2; margin-top: auto !important; }
+.ds-buybox .c-bundle-included__compare { font-size: clamp(11px, 1.3vw, 12px); color: var(--ds-muted); text-decoration: line-through; }
+.ds-buybox .c-bundle-included__compare:empty { display: none; }
+.ds-buybox .c-bundle-included__price { font-size: clamp(12px, 1.5vw, 14px); font-weight: 700; color: var(--ds-green-dark); }
+/* Summary */
+.ds-buybox .c-bundle-summary { margin-top: clamp(14px, 2vw, 20px); padding: 16px 20px; background: var(--ds-summary-bg); border: 1px solid var(--ds-summary-border); border-radius: 10px; text-align: center; }
+.ds-buybox .c-bundle-summary__row { display: flex; flex-wrap: nowrap; align-items: baseline; justify-content: center; gap: 6px 8px; margin-bottom: 6px; white-space: nowrap; }
+.ds-buybox .c-bundle-summary__label { font-size: 20px; font-weight: 700; color: var(--ds-brown); }
+.ds-buybox .c-bundle-summary__compare { font-size: 20px; color: var(--ds-muted); text-decoration: line-through; }
+.ds-buybox .c-bundle-summary__compare:empty { display: none; }
+.ds-buybox .c-bundle-summary__price { font-size: 26px; font-weight: 800; color: var(--ds-brown); }
+.ds-buybox .c-bundle-summary__save { display: inline-flex; align-items: center; padding: 4px 12px; border-radius: 999px; background: var(--ds-green); color: #fff; font-size: 16px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; }
+.ds-buybox .c-bundle-summary__save:empty { display: none; }
+.ds-buybox .c-bundle-summary__gifts { margin: 0; font-size: 18px !important; font-weight: 700 !important; color: var(--ds-brown-dark) !important; text-transform: uppercase; letter-spacing: .03em; }
+.ds-buybox .c-bundle-summary__gifts p, .ds-buybox .c-bundle-summary__gifts strong { font-size: 18px !important; font-weight: 700 !important; color: var(--ds-brown-dark) !important; text-transform: uppercase; margin: 0; }
+/* Proof */
+.ds-buybox div.c-dog-parents-proof { display: flex; align-items: center; justify-content: center; gap: 10px; margin: 15px 0 5px; border-radius: 999px; }
+.ds-buybox span.c-dog-parents-proof-dot { width: 15px; height: 15px; border-radius: 50%; background: var(--ds-green); box-shadow: 0 0 0 0 rgba(41,197,141,.55); animation: ds-proof-dot-pulse 1.8s ease-out infinite; flex-shrink: 0; }
+.ds-buybox span.c-dog-parents-proof-text { font-size: clamp(14px, 2vw, 16px); line-height: 1.2; color: var(--ds-brown); font-weight: 500; }
+.ds-buybox span.c-dog-parents-count, .ds-buybox span.c-dog-parents-highlight { font-weight: 700; color: var(--ds-green-dark); margin-right: 2px; }
+@keyframes ds-proof-dot-pulse {
+  0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(41,197,141,.5); }
+  70% { transform: scale(1.05); box-shadow: 0 0 0 10px rgba(41,197,141,0); }
+  100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(41,197,141,0); }
+}
+/* CTA */
+.ds-buybox div.c-add-to-cart-section { padding-top: 10px; position: relative; }
+/* Match the 12px the source PDP leaves between the ATC and whatever follows it in
+   the info column. Lives on the buy box itself rather than on the next sibling: this
+   snippet emits its own <style> and <script> as siblings straight after .ds-buybox, so
+   an adjacent-sibling selector never reaches the following block. */
+.ds-buybox { margin-bottom: 12px; }
+.ds-buybox button.c-add-to-cart-btn { width: 100%; padding: 25px; background-color: var(--ds-cta-bg) !important; border: none; border-bottom: 5px solid var(--ds-cta-shadow); border-radius: 50px !important; color: var(--ds-cta-text); font-size: clamp(20px, 2vw, 25px) !important; font-weight: 700 !important; line-height: normal; cursor: pointer; transition: background-color .2s ease; text-transform: uppercase; letter-spacing: .02em; display: flex; gap: 10px; align-items: center; justify-content: center; position: relative; overflow: hidden; isolation: isolate; }
+.ds-buybox button.c-add-to-cart-btn:hover, .ds-buybox button.c-add-to-cart-btn:active { background-color: var(--ds-cta-hover) !important; }
+.ds-buybox button.c-add-to-cart-btn:focus-visible { outline: 2px solid var(--ds-accent); outline-offset: 2px; }
+.ds-buybox button.c-add-to-cart-btn:disabled { opacity: .6; cursor: not-allowed; }
+.ds-buybox .c-atc-subtext { margin: 10px 0 0; text-align: center; font-size: clamp(11px, 1.5vw, 13px); color: var(--ds-muted); }
+.ds-buybox div.c-add-to-cart-loading { position: absolute; top: 0; left: 0; right: 0; bottom: 0; background-color: rgba(255,255,255,.95); display: none; flex-direction: column; align-items: center; justify-content: center; gap: 16px; z-index: 10; border-radius: 5px; }
+.ds-buybox div.c-add-to-cart-loading.is-active { display: flex; }
+.ds-buybox div.c-add-to-cart-loading-spinner { width: 40px; height: 40px; border: 4px solid #f0f0f0; border-top-color: var(--ds-accent); border-radius: 50%; animation: ds-atc-spin .8s linear infinite; }
+@keyframes ds-atc-spin { to { transform: rotate(360deg); } }
+.ds-buybox span.c-add-to-cart-loading-text { font-size: clamp(16px, 2vw, 18px); font-weight: 500; color: var(--ds-brown); }
+/* Responsive */
+@media (max-width: 1024px) {
+  .ds-buybox .c-bundle-included__grid { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; }
+  .ds-buybox .c-bundle-included__thumb { width: 100%; max-width: 64px; height: auto; aspect-ratio: 1; }
+  .ds-buybox .c-bundle-included__name { min-height: auto; }
+}
+@media (max-width: 768px) {
+  /* Fold-over ribbon (Selene geometry): ribbon absolute at top, card top edge crosses behind the ribbon body; ears (22px) end at the card's top edge (21px) */
+  .ds-buybox div.c-product-variant-picker-wrapper { padding-top: 21px; box-sizing: border-box; }
+  .ds-buybox .c-product-variant-ribbon { position: absolute; top: 0; left: 50%; right: auto; width: max-content; max-width: calc(100% - 16px) !important; margin: 0; padding: 0; transform: translateX(-50%); }
+  .ds-buybox .c-product-variant-ribbon__ear--left { left: -18px; top: 0; bottom: auto; border-width: 0 0 22px 18px; }
+  .ds-buybox .c-product-variant-ribbon__ear--right { right: -18px; top: 0; bottom: auto; border-width: 0 18px 22px 0; }
+  .ds-buybox .c-product-variant-ribbon__body { flex-wrap: nowrap; justify-content: space-between; gap: 8px; padding: 5px 10px 7px; max-width: 100% !important; }
+  .ds-buybox .c-product-variant-ribbon__promo { align-items: flex-start; text-align: left; flex: 1 1 auto; min-width: 0; }
+  .ds-buybox .c-product-variant-ribbon__promo-line { white-space: nowrap; line-height: 1.2; }
+  .ds-buybox .c-product-variant-ribbon__countdown { width: auto; justify-content: flex-end; gap: 4px; }
+  .ds-buybox .c-product-variant-ribbon__countdown-unit { min-width: 28px; gap: 2px; }
+  .ds-buybox .c-product-variant-ribbon__countdown-box { min-width: 28px; height: 26px; padding: 0 2px; }
+  .ds-buybox .c-product-variant-picker-card { padding: 14px 12px; padding-top: clamp(34px, 5vw, 34px); }
+  .ds-buybox div.c-variant-size-options { flex-direction: row; gap: 10px; }
+  .ds-buybox div.c-variant-size-option { flex: 1; min-width: 0; width: auto; }
+  .ds-buybox .c-bundle-included__grid { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px 6px; }
+  .ds-buybox .c-bundle-included__item { gap: 4px; }
+  .ds-buybox .c-bundle-included__thumb { width: 100%; max-width: 52px; height: auto; aspect-ratio: 1; padding: 3px; }
+  .ds-buybox .c-bundle-included__name { line-height: 1.2 !important; min-height: auto; font-size: 10px !important; }
+  .ds-buybox .c-bundle-summary__row { flex-direction: row; flex-wrap: nowrap; }
+}
+@media (max-width: 599px) {
+  .ds-buybox .c-bundle-summary { padding: 12px 14px; }
+  .ds-buybox .c-bundle-summary__row { gap: 4px 8px; flex-wrap: nowrap; white-space: nowrap; }
+  .ds-buybox .c-bundle-summary__label { font-size: 15px; }
+  .ds-buybox .c-bundle-summary__compare { font-size: 15px; }
+  .ds-buybox .c-bundle-summary__price { font-size: 20px; }
+  .ds-buybox .c-bundle-summary__save { padding: 3px 10px; font-size: 12px; }
+  .ds-buybox .c-bundle-summary__gifts { font-size: 14px !important; }
+  .ds-buybox .c-bundle-summary__gifts p, .ds-buybox .c-bundle-summary__gifts strong { font-size: 14px !important; }
+}
+@media (max-width: 599px) {
+  .ds-buybox .c-variant-group-header-with-guide .c-variant-group-title { white-space: normal; }
+  .ds-buybox span.c-dog-parents-proof-dot { width: 10px; height: 10px; }
+}
+@media (max-width: 480px) {
+  .ds-buybox div.c-product-variant-picker-wrapper { padding-top: 21px; }
+  .ds-buybox .c-variant-size-options { margin-top: 14px; }
+  .ds-buybox .c-product-variant-ribbon__countdown-unit { min-width: 26px; }
+  .ds-buybox .c-product-variant-ribbon__countdown-box { min-width: 26px; height: 24px; }
+  .ds-buybox .c-bundle-included__grid { gap: 3px 4px; }
+  .ds-buybox .c-bundle-included__thumb { max-width: 44px; padding: 2px; }
+  .ds-buybox .c-size-icon--big { height: 17px; }
+  .ds-buybox .c-size-icon--small { height: 14px; }
+  .ds-buybox .c-size-icon-wrap { height: 17px; }
+  .ds-buybox .c-variant-size-title-row { gap: 5px; }
+}</style><script>
+(function () {
+  var root = document.getElementById('ds-buybox-dsbuyboxmain');
+  if (!root || root.dataset.dsInit) return;
+  root.dataset.dsInit = '1';
+
+  var dataEl = root.querySelector('[data-ds-buybox-data]');
+  var cfg;
+  try { cfg = JSON.parse(dataEl.textContent); } catch (e) { return; }
+
+  function money(cents) {
+    var n = cents / 100;
+    var s = n.toFixed(2);
+    if (s.slice(-3) === '.00') s = s.slice(0, -3);
+    return cfg.money_prefix + s;
+  }
+
+  /* Intelligems price tests (Dave 2026-10-13): this box writes its prices from the variant data
+     above, which would overwrite a test price. When Intelligems has a test price for the variant,
+     use it instead. Its API returns dollars as a string ("84.95") in the shop currency, so it's
+     only applied when the visitor sees the shop currency. */
+  function igVariant(v) {
+    var ig = window.igData && window.igData.price;
+    if (!ig || cfg.currency !== cfg.shop_currency) return v;
+    var p = null, c = null;
+    try { p = ig.getPriceByVariantId(v.id); c = ig.getComparePriceByVariantId(v.id); } catch (e) { return v; }
+    if (p == null || isNaN(parseFloat(p))) return v;
+    var out = {};
+    for (var k in v) out[k] = v[k];
+    out.price = Math.round(parseFloat(p) * 100);
+    if (c != null && !isNaN(parseFloat(c))) out.compare_at_price = Math.round(parseFloat(c) * 100);
+    return out;
+  }
+
+  /* gift_compare_total is merchant-entered in the shop's base currency and
+     isn't a real variant price, so it never gets auto-converted by Shopify
+     like big_variant/small_variant prices are. Convert it ourselves using
+     the same Shopify.currency.rate the rest of the theme already relies on
+     (see product-offer-bundle-doggyspout.liquid) before adding it in. */
+  function fxRate() {
+    if (window.Currency && window.Currency.currentRate) {
+      return parseFloat(window.Currency.currentRate) || 1;
+    }
+    if (window.Shopify && window.Shopify.currency && window.Shopify.currency.rate) {
+      return parseFloat(window.Shopify.currency.rate) || 1;
+    }
+    return 1;
+  }
+
+  /* ---------- Countdown (evergreen, persisted) ---------- */
+  (function initCountdown() {
+    var dayEl = root.querySelector('[data-countdown-day]');
+    if (!dayEl) return;
+    var hrEl = root.querySelector('[data-countdown-hr]');
+    var minEl = root.querySelector('[data-countdown-min]');
+    var secEl = root.querySelector('[data-countdown-sec]');
+    /* Counts down to midnight in the visitor's OWN timezone, recomputed every tick so
+       it rolls over on its own. Identical expression to countdown-timer-block.liquid,
+       so the ribbon here and the promo-bar timers agree by construction.
+
+       The shared localStorage deadline is gone. It only ever existed to keep two
+       EVERGREEN timers in step; two timers both derived from midnight agree on their
+       own, with nothing stored that can go stale in a browser. The Day box always
+       reads 00 because midnight is under 24 hours away by definition. */
+function cwSaleEstMidnight(){
+      /* BFCM 2026 (Dante 11-26): Nov 27-Dec 1 count down to the next 12am EST for everyone; off from Dec 2 12am EST. */
+      var t = Date.now();
+      if (t < 1795755600000 || t >= 1796187600000) return 0;
+      try {
+        var p = new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', hourCycle: 'h23', hour: '2-digit', minute: '2-digit', second: '2-digit' }).formatToParts(new Date(t));
+        var g = function (k) { for (var i = 0; i < p.length; i++) if (p[i].type === k) return +p[i].value; return 0; };
+        return t - (t % 1000) + (86400 - ((g('hour') % 24) * 3600 + g('minute') * 60 + g('second'))) * 1000;
+      } catch (e) { return 0; }
+    }
+    function nextMidnight() {
+      var now = new Date();
+      var est = cwSaleEstMidnight(); if (est) return est;
+      return new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1, 0, 0, 0, 0).getTime();
+    }
+    function pad2(n) { return n < 10 ? '0' + n : '' + n; }
+    function tick() {
+      var diff = Math.max(0, nextMidnight() - Date.now());
+      var s = Math.floor(diff / 1000);
+      dayEl.textContent = pad2(Math.floor(s / 86400));
+      hrEl.textContent = pad2(Math.floor(s % 86400 / 3600));
+      minEl.textContent = pad2(Math.floor(s % 3600 / 60));
+      secEl.textContent = pad2(s % 60);
+    }
+    tick();
+    setInterval(tick, 1000);
+  })();
+
+  /* ---------- Social proof counter (persisted, resets daily) ---------- */
+  (function initProof() {
+    var countEl = root.querySelector('.c-dog-parents-count');
+    if (!countEl) return;
+    var KEY = 'dsDogParentsCounterV1';
+    var today = new Date().toDateString();
+    var state = null;
+    try { state = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) {}
+    if (!state || state.day !== today) {
+      var min = cfg.counter_min || 340, max = cfg.counter_max || 440;
+      state = { day: today, value: Math.floor(min + Math.random() * (max - min + 1)) };
+    }
+    function save() { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} }
+    function render() { countEl.textContent = state.value; }
+    render(); save();
+    (function scheduleBump() {
+      var delay = (10 + Math.random() * 50) * 1000;
+      setTimeout(function () { state.value += 1; render(); save(); scheduleBump(); }, delay);
+    })();
+  })();
+
+  /* ---------- Guide popup ---------- */
+  (function initGuide() {
+    var header = root.querySelector('.c-variant-group-header--size');
+    var trigger = root.querySelector('.c-size-guide-trigger');
+    if (!header || !trigger) return;
+    trigger.addEventListener('click', function (e) {
+      e.stopPropagation();
+      header.classList.toggle('is-open');
+      var popup = header.querySelector('.c-guide-popup');
+      if (popup) popup.setAttribute('aria-hidden', header.classList.contains('is-open') ? 'false' : 'true');
+    });
+    document.addEventListener('click', function (e) {
+      if (!header.contains(e.target)) header.classList.remove('is-open');
+    });
+  })();
+
+  /* ---------- Size selection + price updates ---------- */
+  var currentSize = cfg.default_size === 'small' ? 'small' : 'big';
+  var fountainTitle = root.querySelector('[data-included-fountain-title]');
+  var fountainImg = root.querySelector('[data-included-fountain-img]');
+  var fountainCompare = root.querySelector('[data-included-fountain-compare]');
+  var fountainPrice = root.querySelector('[data-included-fountain-price]');
+  var totalCompare = root.querySelector('[data-bundle-total-compare]');
+  var totalPrice = root.querySelector('[data-bundle-total-price]');
+  var saveBadge = root.querySelector('[data-bundle-save-badge]');
+
+  /* Merchant-typed strings that can carry [save]/[price]/[compare] tokens: the CTA
+     label, the ribbon promo lines, and the section header's Line 3. Captured once so
+     the tokens can be re-substituted on every variant change — otherwise whatever
+     number was typed in stays frozen while the SAVE badge next to it updates. */
+  var sectionRoot = root.closest('.shopify-section') || document;
+  var tokenEls = [];
+  [root.querySelector('[data-ds-atc]')]
+    .concat([].slice.call(root.querySelectorAll('.c-product-variant-ribbon__promo-line')))
+    .concat([].slice.call(sectionRoot.querySelectorAll('.sh-line3, .sh-line3-inline')))
+    .forEach(function (el) {
+      if (el && /\[(save|price|compare)\]/.test(el.textContent)) {
+        tokenEls.push({ el: el, tpl: el.textContent });
+      }
+    });
+
+  /* [save] renders as a percentage off, so unlike money values it needs no FX conversion. */
+  function fillTokens(v, savePct) {
+    tokenEls.forEach(function (t) {
+      t.el.textContent = t.tpl
+        .replace(/\[save\]/g, savePct > 0 ? savePct + '%' : '')
+        .replace(/\[price\]/g, money(v.price))
+        .replace(/\[compare\]/g, v.compare_at_price > v.price ? money(v.compare_at_price) : '')
+        .replace(/\s{2,}/g, ' ')
+        .trim();
+    });
+  }
+
+  function renderPrices() {
+    var v = cfg.variants[currentSize];
+    if (!v) return;
+    [fountainCompare, fountainPrice, totalPrice].forEach(function (el) { if (el) el.setAttribute('data-variant-id', v.id); });
+    v = igVariant(v);
+    if (fountainTitle) fountainTitle.textContent = v.title;
+    if (fountainImg && v.image) fountainImg.src = v.image;
+    if (fountainCompare) fountainCompare.textContent = v.compare_at_price > v.price ? money(v.compare_at_price) : '';
+    if (fountainPrice) fountainPrice.textContent = money(v.price);
+    var giftTotalConverted = Math.round((cfg.gift_compare_total || 0) * fxRate());
+    var cmpTotal = (v.compare_at_price > v.price ? v.compare_at_price : v.price) + giftTotalConverted;
+    if (totalCompare) totalCompare.textContent = cmpTotal > v.price ? money(cmpTotal) : '';
+    if (totalPrice) totalPrice.textContent = money(v.price);
+    /* SAVE = fountain compare-at minus fountain price only (per selected variant), not the
+       bundle total. Shown as a percentage off rather than a money amount. */
+    var savePct = v.compare_at_price > v.price
+      ? Math.round((v.compare_at_price - v.price) / v.compare_at_price * 100)
+      : 0;
+    if (saveBadge) {
+      saveBadge.textContent = savePct > 0 ? 'SAVE ' + savePct + '%' : '';
+    }
+    fillTokens(v, savePct);
+  }
+
+  /* The 4 free-gift tiles (Filter Sets, Toys, Warranty, etc.) are merchant-typed
+     base-currency values too, same issue as gift_compare_total above. */
+  function convertGiftCompares() {
+    root.querySelectorAll('[data-gift-compare-cents]').forEach(function (el) {
+      var baseCents = parseFloat(el.getAttribute('data-gift-compare-cents'));
+      if (!baseCents) return;
+      el.textContent = money(Math.round(baseCents * fxRate()));
+    });
+  }
+  convertGiftCompares();
+
+ var pills = root.querySelectorAll('.c-variant-size-option');
+ pills.forEach(function (pill) {
+   function select() {
+     pills.forEach(function (p) { p.classList.remove('is-active'); p.setAttribute('aria-pressed', 'false'); });
+     pill.classList.add('is-active');
+     pill.setAttribute('aria-pressed', 'true');
+     currentSize = pill.dataset.size;
+     renderPrices();
+      /* Tell the section gallery (and anything else) which size is selected */
+      document.dispatchEvent(new CustomEvent('ds:variant-change', { detail: { size: currentSize } }));
+   }
+   pill.addEventListener('click', select);
+   pill.addEventListener('keydown', function (e) {
+     if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); select(); }
+   });
+ });
+ renderPrices();
+  /* Intelligems loads after this script; re-render once its test prices are known. */
+  window.addEventListener('ig:ready', renderPrices);
+  if (window.igData) renderPrices();
+  /* Announce the default size on load so the gallery starts on the right image set */
+  document.dispatchEvent(new CustomEvent('ds:variant-change', { detail: { size: currentSize } }));
+
+  /* ---------- Add to cart ---------- */
+  var atcBtn = root.querySelector('[data-ds-atc]');
+  var loading = root.querySelector('.c-add-to-cart-loading');
+  if (atcBtn) {
+    atcBtn.addEventListener('click', function () {
+      var v = cfg.variants[currentSize];
+      if (!v) return;
+      atcBtn.disabled = true;
+      if (loading) loading.classList.add('is-active');
+
+      var mainItem = { id: v.id, quantity: 1 };
+      if (cfg.use_selling_plan && v.selling_plan_id) mainItem.selling_plan = v.selling_plan_id;
+
+      var items = [mainItem];
+      (cfg.gift_variant_ids || []).forEach(function (gid) {
+        gid = String(gid).trim();
+        if (!gid) return;
+        items.push({
+          id: parseInt(gid, 10),
+          quantity: 1,
+          properties: { _gift: 'true', _parent_product_id: String(cfg.product_id), _parent_variant_id: String(v.id) }
+        });
+      });
+
+      var atcHeaders = { 'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Requested-With': 'XMLHttpRequest' };
+
+      function notifyCartUpdated(cart) {
+        document.dispatchEvent(new CustomEvent('cart:updated', { bubbles: true, detail: { cart: cart } }));
+        document.dispatchEvent(new CustomEvent('cart:refresh', { bubbles: true, detail: { cart: cart } }));
+        window.dispatchEvent(new CustomEvent('cart:refresh', { detail: { cart: cart } }));
+      }
+
+      fetch('/cart/add.js', {
+        method: 'POST',
+        headers: atcHeaders,
+        body: JSON.stringify({ items: items })
+      })
+        .then(function (res) {
+          if (!res.ok) return res.json().then(function (j) { throw new Error(j.description || j.message || 'Add to cart failed'); });
+          return res.json();
+        })
+        .then(function (cart) {
+          notifyCartUpdated(cart);
+          if (cfg.after_add === 'cart') { window.location.href = '/cart'; }
+          else { window.location.href = '/checkout'; }
+        })
+        .catch(function (err) {
+          /* Gifts may fail (sold out etc.) — retry with main item only before giving up */
+          if (items.length > 1) {
+            return fetch('/cart/add.js', {
+              method: 'POST',
+              headers: atcHeaders,
+              body: JSON.stringify({ items: [mainItem] })
+            }).then(function (res) {
+              if (!res.ok) throw err;
+              return res.json();
+            }).then(function (cart) {
+              notifyCartUpdated(cart);
+              if (cfg.after_add === 'cart') { window.location.href = '/cart'; }
+              else { window.location.href = '/checkout'; }
+            }).catch(function () {
+              (window.ksToast || window.alert)(err.message || 'Sorry, something went wrong. Please try again.');
+              atcBtn.disabled = false;
+              if (loading) loading.classList.remove('is-active');
+            });
+          }
+          (window.ksToast || window.alert)(err.message || 'Sorry, something went wrong. Please try again.');
+          atcBtn.disabled = false;
+          if (loading) loading.classList.remove('is-active');
+        });
+    });
+  }
+})();
+</script>
+
+
+     <style>
+
+              .shipping-banner-shipping_banner_6ndn7E {
+
+                display: flex;
+
+                flex-direction: row;
+
+                align-items: center;
+
+                justify-content: space-between;
+
+                width: 100%;
+
+                background-color: #f6ead4;
+
+                border-radius: 30px;
+
+                padding: 12px 24px;
+
+                box-sizing: border-box;
+
+                margin: 15px 0;
+
+                gap: 15px;
+
+              }
+
+
+
+              .sb-col-shipping_banner_6ndn7E {
+
+                display: flex;
+
+                align-items: center;
+
+                gap: 10px;
+
+              }
+
+
+
+              /* Left Column Icon & Dynamic Text styling */
+
+              .sb-icon-wrap-shipping_banner_6ndn7E {
+
+                display: inline-flex;
+
+                align-items: center;
+
+                justify-content: center;
+
+                flex-shrink: 0;
+
+              }
+
+
+
+              .sb-icon-wrap-shipping_banner_6ndn7E svg,
+
+              .sb-icon-wrap-shipping_banner_6ndn7E img {
+
+                width: 18px;
+
+                height: auto;
+
+                color: #4a2306;
+
+                fill: currentColor;
+
+              }
+
+
+
+              .sb-text-left-shipping_banner_6ndn7E {
+
+                font-size: 9px;
+
+                color: #4a2306;
+
+                font-weight: 400;
+
+                margin: 0;
+
+                line-height: 1.3;
+
+              }
+
+
+
+              /* Target dynamic bracket substitution rule */
+
+              .sb-text-left-shipping_banner_6ndn7E strong,
+
+              .sb-dynamic-date-shipping_banner_6ndn7E {
+
+                font-weight: 700;
+
+                color: #4a2306;
+
+              }
+
+
+
+              /* Right Column Static Badging */
+
+              .sb-text-right-shipping_banner_6ndn7E {
+
+                font-size: 9px;
+
+                color: #4a2306;
+
+                font-weight: 700;
+
+                margin: 0;
+
+                line-height: 1.3;
+
+                text-align: right;
+
+                white-space: nowrap;
+
+                flex-shrink: 0;
+
+              }
+
+
+
+              .sb-text-right-shipping_banner_6ndn7E span {
+
+                font-size: 0.75em;
+
+                font-weight: 400;
+
+                text-transform: uppercase;
+
+                margin-left: 2px;
+
+                vertical-align: baseline;
+
+              }
+
+
+
+              .sb-text-right-shipping_banner_6ndn7E span img.sb-flag-icon-shipping_banner_6ndn7E {
+
+                display: inline-block;
+
+                vertical-align: middle;
+
+                border-radius: 2px;
+
+                object-fit: cover;
+
+                margin-left: 4px;
+
+              }
+
+
+
+              /* Mobile Layout optimization constraint */
+
+              @media (max-width: 480px) {
+
+                .shipping-banner-shipping_banner_6ndn7E {
+
+                  padding: 12px 16px;
+
+                }
+
+                .tm-stars-top p {
+
+                    font-size: 14px;
+
+                }
+
+              }
+
+
+
+              /* Desktop Adjustments */
+
+              @media (min-width: 769px) {
+
+                .sb-icon-wrap-shipping_banner_6ndn7E svg,
+
+                .sb-icon-wrap-shipping_banner_6ndn7E img {
+
+                  width: 22px;
+
+                }
+
+
+
+                .sb-text-left-shipping_banner_6ndn7E,
+
+                .sb-text-right-shipping_banner_6ndn7E {
+
+                  font-size: 16px;
+
+                }
+
+              }
+
+            </style>
+
+
+
+            <div class="shipping-banner-shipping_banner_6ndn7E" >
+
+              <div class="sb-col-shipping_banner_6ndn7E"><div class="sb-icon-wrap-shipping_banner_6ndn7E">
+
+                    <svg height="20" width="20" data-name="truck-filled" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 256 256" fill="currentColor" data-id="508817762852405608">
+              <path fill="currentColor" strokelinecap="round" strokelinejoin="round" d="M255.43,117l-14-35A15.93,15.93,0,0,0,226.58,72H192V64a8,8,0,0,0-8-8H32A16,16,0,0,0,16,72V184a16,16,0,0,0,16,16H49a32,32,0,0,0,62,0h50a32,32,0,0,0,62,0h17a16,16,0,0,0,16-16V120A8.13,8.13,0,0,0,255.43,117ZM80,208a16,16,0,1,1,16-16A16,16,0,0,1,80,208ZM32,136V72H176v64Zm160,72a16,16,0,1,1,16-16A16,16,0,0,1,192,208Zm0-96V88h34.58l9.6,24Z"></path></svg>
+
+                  </div><p class="sb-text-left-shipping_banner_6ndn7E" id="sbTargetText-shipping_banner_6ndn7E">
+
+                  
+
+                  Ships by ...
+
+                </p>
+
+              </div>
+
+
+
+              <div class="sb-col-shipping_banner_6ndn7E"><p class="sb-text-right-shipping_banner_6ndn7E">
+
+                  Fast Tracked Shipping <span><img class="sb-flag-icon-shipping_banner_6ndn7E" src="/ext/flagcdn.com/w40/us.png" alt="United States flag" width="20" height="14" loading="lazy"></span>
+
+                </p>
+
+              </div>
+
+            </div>
+
+
+
+            <script>
+
+              (function () {
+
+                document.addEventListener('DOMContentLoaded', function () {
+
+                  // 1. Calculate future date baseline directly client-side
+
+                  const dynamicDaysOffset = parseInt('1', 10) || 0;
+
+                  const targetDate = new Date();
+
+                  targetDate.setDate(targetDate.getDate() + dynamicDaysOffset);
+
+
+
+                  // 2. Format components (e.g., "Tue, Jun 09")
+
+                  const daysArray = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+
+                  const monthsArray = [
+
+                    'Jan',
+
+                    'Feb',
+
+                    'Mar',
+
+                    'Apr',
+
+                    'May',
+
+                    'Jun',
+
+                    'Jul',
+
+                    'Aug',
+
+                    'Sep',
+
+                    'Oct',
+
+                    'Nov',
+
+                    'Dec',
+
+                  ];
+
+
+
+                  const formatDayName = daysArray[targetDate.getDay()];
+
+                  const formatMonthName = monthsArray[targetDate.getMonth()];
+
+                  let formatDayNumber = targetDate.getDate();
+
+
+
+                  // Pad single digits with leading zero for precise matching to image style
+
+                  if (formatDayNumber < 10) {
+
+                    formatDayNumber = '0' + formatDayNumber;
+
+                  }
+
+
+
+                  const generatedDateString = `<strong class="sb-dynamic-date-shipping_banner_6ndn7E">${formatDayName}, ${formatMonthName} ${formatDayNumber}</strong>`;
+
+
+
+                  // 3. Inject replacement string directly into your layout wrapper DOM
+
+                  const textContainer = document.getElementById('sbTargetText-shipping_banner_6ndn7E');
+
+                  if (textContainer) {
+
+                    let rawContentString = `Ships by [date]`;
+
+                    // Replaces custom user config markup anchor hook securely
+
+                    if (rawContentString.includes('[date]')) {
+
+                      textContainer.innerHTML = rawContentString.replace('[date]', generatedDateString);
+
+                    }
+
+                  }
+
+                });
+
+              })();
+
+            </script>
+
+     <div class="product-info-liquid-block" style="width: 100%; box-sizing: border-box;">
+
+              <style>
+  .ks-status-pill {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 8px 14px;
+    border: 1px solid #dd9933;
+    border-radius: 50px;
+    background: #fdf8f0;
+    font-family: Poppins, sans-serif;
+margin-bottom: 12px;
+  }
+
+  .ks-status-icon {
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+  }
+
+  .ks-status-label {
+    color: #000000;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.3;
+    letter-spacing: 0.2px;
+  }
+</style>
+
+<div class="ks-status-pill">
+  <svg
+    class="ks-status-icon"
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 24 24"
+    fill="none"
+  >
+    <circle
+      cx="12"
+      cy="12"
+      r="9"
+      stroke="#219653"
+      stroke-width="2"
+    ></circle>
+
+    <path
+      d="M8.5 12.2l2.4 2.4 4.6-4.9"
+      stroke="#219653"
+      stroke-width="2"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    ></path>
+  </svg>
+
+  <span class="ks-status-label">
+    Limited-time discount auto-applied 
+  </span>
+</div>
+
+            </div>
+
+       
+
+     <div class="product-info-liquid-block" style="width: 100%; box-sizing: border-box;">
+
+              <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    .custom-shipping-container {
+display: none;
+      padding: 6px 16px;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #f6f6f6;
+      border-radius: 20px;
+margin-bottom: 20px;
+    }
+
+    .custom-shipping-item {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .text-block-shipping {
+      font-size: 12px;
+      color: #000;
+    }
+
+    .shipping-date {
+      font-weight: bold;
+    }
+
+    .shipping-worldwide {
+      font-size: 12px;
+      color: #000;
+    }
+
+    .shipping-worldwide .bold {
+      font-weight: bold;
+    }
+
+    .green-circle {
+      animation: fade 1s ease-in-out infinite;
+    }
+
+    @keyframes fade {
+      0%,
+      100% {
+        opacity: 1;
+      }
+
+      50% {
+        opacity: 0.5;
+      }
+    }
+
+    .flags-container {
+      display: flex;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .custom-icon {
+      width: 16px;
+      height: 12px;
+    }
+  </style>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      function getShippingDate(date) {
+        var shippingDate = new Date(date);
+        shippingDate.setDate(shippingDate.getDate() + 2);
+        return shippingDate;
+      }
+
+      var today = new Date();
+      var shipDate = getShippingDate(today);
+
+      var options = {
+        weekday: "short",
+        month: "short",
+        day: "numeric"
+      };
+
+      var formattedDate = shipDate.toLocaleDateString("en-US", options);
+
+      document.getElementById("shipping-date").textContent = formattedDate;
+
+      fetch("/geo/geojs.json")
+        .then(function (response) {
+          if (!response.ok) {
+            throw new Error("Geolocation request failed");
+          }
+
+          return response.json();
+        })
+        .then(function (data) {
+          if (!data || !data.country_code) {
+            throw new Error("Invalid data from API");
+          }
+
+          var countryCode = data.country_code.toUpperCase();
+          var flagUrl =
+            "/ext/flagcdn.com/w40/" +
+            countryCode.toLowerCase() +
+            ".png";
+
+          var countryFlag = document.getElementById("country-flag");
+          var countryText = document.getElementById("country-text");
+
+          countryFlag.src = flagUrl;
+          countryFlag.alt = countryCode + " Flag";
+          countryFlag.style.display = "inline";
+
+          countryText.innerHTML =
+            'Fast <span class="bold">' +
+            countryCode +
+            "</span> Shipping";
+        })
+        .catch(function (error) {
+          console.error("Error fetching the IP information:", error);
+
+          document.getElementById("country-flag").style.display = "none";
+          document.getElementById("country-text").innerHTML =
+            "Fast Worldwide Shipping";
+        });
+    });
+  </script>
+</head>
+
+<body>
+  <div class="custom-shipping-container">
+    <div class="custom-shipping-item">
+      <svg
+        class="green-circle"
+        xmlns="http://www.w3.org/2000/svg"
+        width="12"
+        height="13"
+        viewBox="0 0 12 13"
+        fill="none"
+      >
+        <circle cx="6" cy="6.5" r="6" fill="#137333"></circle>
+      </svg>
+
+      <div class="text-block-shipping">
+        Ships by
+        <span id="shipping-date" class="shipping-date"></span>
+      </div>
+    </div>
+
+    <div class="custom-shipping-item flags-container">
+      <img
+        id="country-flag"
+        class="custom-icon"
+        src=""
+        alt="Country Flag"
+        style="display: none;"
+      >
+
+      <div id="country-text" class="shipping-worldwide">
+        Loading...
+      </div>
+    </div>
+  </div>
+<style> #ProductSection-template--17664041746652__main-8360186151132 .scm-reviews-rate,#ProductSection-template--17395781337308__main-8369671045340 .scm-reviews-rate {margin-bottom: -20px !important;} </style>
+<div id="shopify-block-AVElYbHJnemxjbVVrN__10840395464443086010" class="shopify-block shopify-app-block">
+
+
+<script>
+  console.log("[Alia app extension] v1.0.5");
+
+  const BACKEND_URL = "/alia";
+
+  window.ALIA_SHOPIFY_EXTENSION_INFO = {
+    customerID: "",
+    country: "US",
+    market: "united-states",
+    language: "en"
+  }
+
+  if (document.readyState !== "loading") {
+    initAlia();
+  } else {
+    document.addEventListener("DOMContentLoaded", () => initAlia(), { once: true });
+  }
+
+  async function initAlia() {
+    const url = BACKEND_URL + "/public/launcher/doggyspout.myshopify.com.js";
+    const script = document.createElement("script");
+    script.src = url;
+    script.async = true;
+    script.referrerPolicy = "strict-origin";
+    document.head.appendChild(script);
+  }
+</script>
+
+</div></body>
+</html>
+
+            </div>
+
+       
+
+     <div class="product-info-liquid-block" style="width: 100%; box-sizing: border-box;">
+
+              <style>
+.ca-duties-badge {
+  display: none;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #1a7a4c; 
+  margin: 8px 0;
+}
+.ca-duties-badge svg {
+  flex-shrink: 0;
+  stroke: #1a7a4c;
+}
+</style>
+  <div class="ca-duties-badge">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M20 6L9 17l-5-5"/>
+    </svg>
+    <span>All Taxes & Duties to Canada Included — Nothing Extra Due at Delivery</span>
+  </div>
+
+            </div>
+
+       
+
+     <style>
+
+              .secure-block-secure_guarantee_main { width: 100%; box-sizing: border-box; margin-bottom: 14px; }
+
+              .secure-block-secure_guarantee_main .main-product__secure-header {
+
+                display: flex; align-items: center; justify-content: center; gap: 4px;
+
+                margin-bottom: 12px; color: #000; font-family: Poppins, sans-serif;
+
+                font-size: 14px; font-weight: 700; line-height: 19.6px;
+
+              }
+
+              .secure-block-secure_guarantee_main .main-product__flags-container {
+
+                list-style: none; margin: 0 0 12px; padding: 0; display: flex;
+
+                flex-wrap: wrap; gap: 4px; justify-content: center;
+
+              }
+
+              .secure-block-secure_guarantee_main .main-product__flags-container li { margin: 0; line-height: 0; }
+
+              .secure-block-secure_guarantee_main .main-product__flags-container li svg { width: 38px; height: 24px; display: block; }
+
+              .secure-block-secure_guarantee_main .ks-usp-row {
+
+                display: flex; justify-content: space-between; gap: 12px;
+
+                margin: 6px 0 14px; font-family: Poppins, sans-serif;
+
+              }
+
+              .secure-block-secure_guarantee_main .ks-usp-item {
+
+                flex: 1; display: flex; flex-direction: column; align-items: center;
+
+                text-align: center; gap: 6px;
+
+              }
+
+              .secure-block-secure_guarantee_main .ks-usp-icon { width: 22px; height: 22px; }
+
+              .secure-block-secure_guarantee_main .ks-usp-label {
+
+                color: #000; font-family: Poppins, sans-serif; font-size: 13px;
+
+                font-weight: 600; line-height: 18px;
+
+              }
+
+              .secure-block-secure_guarantee_main .main-product__disclaimer { display: flex; justify-content: center; }
+
+              .secure-block-secure_guarantee_main .main-product__disclaimer-text {
+
+                width: 100%; margin-bottom: 12px; color: #000; text-align: center;
+
+                font-family: Poppins, sans-serif; font-size: 11px; font-weight: 400;
+
+                line-height: 22px;
+
+              }
+
+              .secure-block-secure_guarantee_main .main-product__disclaimer-text p { margin: 0; }
+
+              @media (max-width: 768px) {
+
+                .secure-block-secure_guarantee_main .ks-usp-label { font-size: 11px; }
+
+              }
+
+            </style>
+
+
+
+            <div class="main-product__secure-block secure-block-secure_guarantee_main" ><div class="main-product__secure-header">
+
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M4.5 16.5C4.0875 16.5 3.73438 16.3531 3.44063 16.0594C3.14687 15.7656 3 15.4125 3 15V7.5C3 7.0875 3.14687 6.73438 3.44063 6.44063C3.73438 6.14688 4.0875 6 4.5 6H5.25V4.5C5.25 3.4625 5.61563 2.57813 6.34688 1.84688C7.07812 1.11563 7.9625 0.75 9 0.75C10.0375 0.75 10.9219 1.11563 11.6531 1.84688C12.3844 2.57813 12.75 3.4625 12.75 4.5V6H13.5C13.9125 6 14.2656 6.14688 14.5594 6.44063C14.8531 6.73438 15 7.0875 15 7.5V15C15 15.4125 14.8531 15.7656 14.5594 16.0594C14.2656 16.3531 13.9125 16.5 13.5 16.5H4.5ZM9 12.75C9.4125 12.75 9.76563 12.6031 10.0594 12.3094C10.3531 12.0156 10.5 11.6625 10.5 11.25C10.5 10.8375 10.3531 10.4844 10.0594 10.1906C9.76563 9.89688 9.4125 9.75 9 9.75C8.5875 9.75 8.23438 9.89688 7.94063 10.1906C7.64688 10.4844 7.5 10.8375 7.5 11.25C7.5 11.6625 7.64688 12.0156 7.94063 12.3094C8.23438 12.6031 8.5875 12.75 9 12.75ZM6.75 6H11.25V4.5C11.25 3.875 11.0312 3.34375 10.5938 2.90625C10.1563 2.46875 9.625 2.25 9 2.25C8.375 2.25 7.84375 2.46875 7.40625 2.90625C6.96875 3.34375 6.75 3.875 6.75 4.5V6Z" fill="black" /></svg>
+
+                  Guaranteed Secure Checkout
+
+                </div><ul class="main-product__flags-container inline-list payment-icons"><li class="icon--payment"><svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 38 24" width="38" height="24" fill="none" aria-labelledby="pi-american_express"><title id="pi-american_express">American Express</title><rect x=".5" y=".5" width="37" height="23" rx="2.5" stroke="#000" stroke-opacity=".07" fill="none"/><path d="M35 0H3C1.3 0 0 1.3 0 3V21C0 22.7 1.4 24 3 24H35C36.7 24 38 22.7 38 21V3C38 1.3 36.6 0 35 0Z" fill="#0071CE" style="fill:#0071CE;fill:color(display-p3 0.0000 0.4431 0.8078);fill-opacity:1;"/><path d="M3 0.5H35C36.3348 0.5 37.5 1.58692 37.5 3V21C37.5 22.4239 36.4239 23.5 35 23.5H3C1.66524 23.5 0.5 22.4131 0.5 21V3C0.5 1.57614 1.57614 0.5 3 0.5Z" stroke="black" stroke-opacity="0.07" style="stroke:black;stroke-opacity:0.07;"/><path d="M25.8662 6.33203V3H31L31.8662 5.5332L32.7334 3H37V14.2002H36.7998L34.8672 16.2656L36.7998 18.3594H37V21.2666H33.5996L31.9336 19.3994L30.2002 21.2666H19.4668V12.666H16L20.2666 3H24.4004L25.8662 6.33203ZM20.5996 20.2656H27V18.5322H22.666V17.3994H26.8662V15.666H22.666V14.5322H27V12.7988H20.5996V20.2656ZM30.5332 16.5322L27 20.2656H29.5996L31.8662 17.8662L34.0664 20.2656H36.7324L33.1992 16.4658L36.7324 12.7988H34.1328L31.8662 15.1992L29.7324 12.7988H27L30.5332 16.5322ZM17.666 11.7324H19.9326L20.5332 10.1992H23.999L24.666 11.7324H26.999L23.666 4.19922H20.999L17.666 11.7324ZM33.5996 4.19922L31.9326 8.86621L30.1992 4.19922H27V11.666H29.0664V6.39941L31 11.666H32.7998L34.7324 6.39941V11.666H36.7324V4.13281L33.5996 4.19922ZM23.2656 8.46582H21.2656L22.2656 5.99902L23.2656 8.46582Z" fill="white" style="fill:white;fill-opacity:1;"/></svg>
+</li><li class="icon--payment"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" role="img" x="0" y="0" width="38" height="24" viewBox="0 0 165.521 105.965" xml:space="preserve" aria-labelledby="pi-apple_pay"><title id="pi-apple_pay">Apple Pay</title><path fill="#000" d="M150.698 0H14.823c-.566 0-1.133 0-1.698.003-.477.004-.953.009-1.43.022-1.039.028-2.087.09-3.113.274a10.51 10.51 0 0 0-2.958.975 9.932 9.932 0 0 0-4.35 4.35 10.463 10.463 0 0 0-.975 2.96C.113 9.611.052 10.658.024 11.696a70.22 70.22 0 0 0-.022 1.43C0 13.69 0 14.256 0 14.823v76.318c0 .567 0 1.132.002 1.699.003.476.009.953.022 1.43.028 1.036.09 2.084.275 3.11a10.46 10.46 0 0 0 .974 2.96 9.897 9.897 0 0 0 1.83 2.52 9.874 9.874 0 0 0 2.52 1.83c.947.483 1.917.79 2.96.977 1.025.183 2.073.245 3.112.273.477.011.953.017 1.43.02.565.004 1.132.004 1.698.004h135.875c.565 0 1.132 0 1.697-.004.476-.002.952-.009 1.431-.02 1.037-.028 2.085-.09 3.113-.273a10.478 10.478 0 0 0 2.958-.977 9.955 9.955 0 0 0 4.35-4.35c.483-.947.789-1.917.974-2.96.186-1.026.246-2.074.274-3.11.013-.477.02-.954.022-1.43.004-.567.004-1.132.004-1.699V14.824c0-.567 0-1.133-.004-1.699a63.067 63.067 0 0 0-.022-1.429c-.028-1.038-.088-2.085-.274-3.112a10.4 10.4 0 0 0-.974-2.96 9.94 9.94 0 0 0-4.35-4.35A10.52 10.52 0 0 0 156.939.3c-1.028-.185-2.076-.246-3.113-.274a71.417 71.417 0 0 0-1.431-.022C151.83 0 151.263 0 150.698 0z" /><path fill="#FFF" d="M150.698 3.532l1.672.003c.452.003.905.008 1.36.02.793.022 1.719.065 2.583.22.75.135 1.38.34 1.984.648a6.392 6.392 0 0 1 2.804 2.807c.306.6.51 1.226.645 1.983.154.854.197 1.783.218 2.58.013.45.019.9.02 1.36.005.557.005 1.113.005 1.671v76.318c0 .558 0 1.114-.004 1.682-.002.45-.008.9-.02 1.35-.022.796-.065 1.725-.221 2.589a6.855 6.855 0 0 1-.645 1.975 6.397 6.397 0 0 1-2.808 2.807c-.6.306-1.228.511-1.971.645-.881.157-1.847.2-2.574.22-.457.01-.912.017-1.379.019-.555.004-1.113.004-1.669.004H14.801c-.55 0-1.1 0-1.66-.004a74.993 74.993 0 0 1-1.35-.018c-.744-.02-1.71-.064-2.584-.22a6.938 6.938 0 0 1-1.986-.65 6.337 6.337 0 0 1-1.622-1.18 6.355 6.355 0 0 1-1.178-1.623 6.935 6.935 0 0 1-.646-1.985c-.156-.863-.2-1.788-.22-2.578a66.088 66.088 0 0 1-.02-1.355l-.003-1.327V14.474l.002-1.325a66.7 66.7 0 0 1 .02-1.357c.022-.792.065-1.717.222-2.587a6.924 6.924 0 0 1 .646-1.981c.304-.598.7-1.144 1.18-1.623a6.386 6.386 0 0 1 1.624-1.18 6.96 6.96 0 0 1 1.98-.646c.865-.155 1.792-.198 2.586-.22.452-.012.905-.017 1.354-.02l1.677-.003h135.875" /><g><g><path fill="#000" d="M43.508 35.77c1.404-1.755 2.356-4.112 2.105-6.52-2.054.102-4.56 1.355-6.012 3.112-1.303 1.504-2.456 3.959-2.156 6.266 2.306.2 4.61-1.152 6.063-2.858" /><path fill="#000" d="M45.587 39.079c-3.35-.2-6.196 1.9-7.795 1.9-1.6 0-4.049-1.8-6.698-1.751-3.447.05-6.645 2-8.395 5.1-3.598 6.2-.95 15.4 2.55 20.45 1.699 2.5 3.747 5.25 6.445 5.151 2.55-.1 3.549-1.65 6.647-1.65 3.097 0 3.997 1.65 6.696 1.6 2.798-.05 4.548-2.5 6.247-5 1.95-2.85 2.747-5.6 2.797-5.75-.05-.05-5.396-2.101-5.446-8.251-.05-5.15 4.198-7.6 4.398-7.751-2.399-3.548-6.147-3.948-7.447-4.048" /></g><g><path fill="#000" d="M78.973 32.11c7.278 0 12.347 5.017 12.347 12.321 0 7.33-5.173 12.373-12.529 12.373h-8.058V69.62h-5.822V32.11h14.062zm-8.24 19.807h6.68c5.07 0 7.954-2.729 7.954-7.46 0-4.73-2.885-7.434-7.928-7.434h-6.706v14.894z" /><path fill="#000" d="M92.764 61.847c0-4.809 3.665-7.564 10.423-7.98l7.252-.442v-2.08c0-3.04-2.001-4.704-5.562-4.704-2.938 0-5.07 1.507-5.51 3.82h-5.252c.157-4.86 4.731-8.395 10.918-8.395 6.654 0 10.995 3.483 10.995 8.89v18.663h-5.38v-4.497h-.13c-1.534 2.937-4.914 4.782-8.579 4.782-5.406 0-9.175-3.222-9.175-8.057zm17.675-2.417v-2.106l-6.472.416c-3.64.234-5.536 1.585-5.536 3.95 0 2.288 1.975 3.77 5.068 3.77 3.95 0 6.94-2.522 6.94-6.03z" /><path fill="#000" d="M120.975 79.652v-4.496c.364.051 1.247.103 1.715.103 2.573 0 4.029-1.09 4.913-3.899l.52-1.663-9.852-27.293h6.082l6.863 22.146h.13l6.862-22.146h5.927l-10.216 28.67c-2.34 6.577-5.017 8.735-10.683 8.735-.442 0-1.872-.052-2.261-.157z" /></g></g></svg>
+</li><li class="icon--payment"><svg xmlns="http://www.w3.org/2000/svg" aria-labelledby="pi-bancontact" role="img" viewBox="0 0 38 24" width="38" height="24"><title id="pi-bancontact">Bancontact</title><path fill="#000" opacity=".07" d="M35 0H3C1.3 0 0 1.3 0 3v18c0 1.7 1.4 3 3 3h32c1.7 0 3-1.3 3-3V3c0-1.7-1.4-3-3-3z"/><path fill="#fff" d="M35 1c1.1 0 2 .9 2 2v18c0 1.1-.9 2-2 2H3c-1.1 0-2-.9-2-2V3c0-1.1.9-2 2-2h32"/><path d="M4.703 3.077h28.594c.139 0 .276.023.405.068.128.045.244.11.343.194a.9.9 0 0 1 .229.29c.053.107.08.223.08.34V20.03a.829.829 0 0 1-.31.631 1.164 1.164 0 0 1-.747.262H4.703a1.23 1.23 0 0 1-.405-.068 1.09 1.09 0 0 1-.343-.194.9.9 0 0 1-.229-.29.773.773 0 0 1-.08-.34V3.97c0-.118.027-.234.08-.342a.899.899 0 0 1 .23-.29c.098-.082.214-.148.342-.193a1.23 1.23 0 0 1 .405-.068Z" fill="#fff"/><path d="M6.38 18.562v-3.077h1.125c.818 0 1.344.259 1.344.795 0 .304-.167.515-.401.638.338.132.536.387.536.734 0 .62-.536.91-1.37.91H6.38Zm.724-1.798h.537c.328 0 .468-.136.468-.387 0-.268-.255-.356-.599-.356h-.406v.743Zm0 1.262h.448c.438 0 .693-.093.693-.383 0-.286-.219-.404-.63-.404h-.51v.787Zm3.284.589c-.713 0-1.073-.295-1.073-.69 0-.436.422-.69 1.047-.695.156.002.31.014.464.035v-.105c0-.269-.183-.396-.531-.396a2.128 2.128 0 0 0-.688.105l-.13-.474a3.01 3.01 0 0 1 .9-.132c.767 0 1.147.343 1.147.936v1.222c-.214.093-.615.194-1.136.194Zm.438-.497v-.47a2.06 2.06 0 0 0-.37-.036c-.24 0-.427.08-.427.286 0 .185.156.281.432.281a.947.947 0 0 0 .365-.061Zm1.204.444v-2.106a3.699 3.699 0 0 1 1.177-.193c.76 0 1.198.316 1.198.9v1.399h-.719v-1.354c0-.303-.167-.444-.484-.444a1.267 1.267 0 0 0-.459.079v1.719h-.713Zm4.886-2.167-.135.479a1.834 1.834 0 0 0-.588-.11c-.422 0-.652.25-.652.664 0 .453.24.685.688.685.2-.004.397-.043.578-.114l.115.488a2.035 2.035 0 0 1-.75.128c-.865 0-1.365-.453-1.365-1.17 0-.712.495-1.182 1.323-1.182.27-.001.538.043.787.132Zm1.553 2.22c-.802 0-1.302-.47-1.302-1.178 0-.704.5-1.174 1.302-1.174.807 0 1.297.47 1.297 1.173 0 .708-.49 1.179-1.297 1.179Zm0-.502c.37 0 .563-.259.563-.677 0-.413-.193-.672-.563-.672-.364 0-.568.26-.568.672 0 .418.204.677.568.677Zm1.713.449v-2.106a3.699 3.699 0 0 1 1.177-.193c.76 0 1.198.316 1.198.9v1.399h-.719v-1.354c0-.303-.166-.444-.484-.444a1.268 1.268 0 0 0-.459.079v1.719h-.713Zm3.996.053c-.62 0-.938-.286-.938-.866v-.95h-.354v-.484h.355v-.488l.718-.03v.518h.578v.484h-.578v.94c0 .256.125.374.36.374.093 0 .185-.008.276-.026l.036.488c-.149.028-.3.041-.453.04Zm1.814 0c-.713 0-1.073-.295-1.073-.69 0-.436.422-.69 1.047-.695.155.002.31.014.464.035v-.105c0-.269-.183-.396-.532-.396a2.128 2.128 0 0 0-.687.105l-.13-.474a3.01 3.01 0 0 1 .9-.132c.766 0 1.146.343 1.146.936v1.222c-.213.093-.614.194-1.135.194Zm.438-.497v-.47a2.06 2.06 0 0 0-.37-.036c-.24 0-.427.08-.427.286 0 .185.156.281.432.281a.946.946 0 0 0 .365-.061Zm3.157-1.723-.136.479a1.834 1.834 0 0 0-.588-.11c-.422 0-.651.25-.651.664 0 .453.24.685.687.685.2-.004.397-.043.578-.114l.115.488a2.035 2.035 0 0 1-.75.128c-.865 0-1.365-.453-1.365-1.17 0-.712.495-1.182 1.323-1.182.27-.001.538.043.787.132Zm1.58 2.22c-.62 0-.938-.286-.938-.866v-.95h-.354v-.484h.354v-.488l.72-.03v.518h.577v.484h-.578v.94c0 .256.125.374.36.374.092 0 .185-.008.276-.026l.036.488c-.149.028-.3.041-.453.04Z" fill="#1E3764"/><path d="M11.394 13.946c3.803 0 5.705-2.14 7.606-4.28H6.38v4.28h5.014Z" fill="url(#pi-bancontact-a)"/><path d="M26.607 5.385c-3.804 0-5.705 2.14-7.607 4.28h12.62v-4.28h-5.013Z" fill="url(#pi-bancontact-b)"/><defs><linearGradient id="pi-bancontact-a" x1="8.933" y1="12.003" x2="17.734" y2="8.13" gradientUnits="userSpaceOnUse"><stop stop-color="#005AB9"/><stop offset="1" stop-color="#1E3764"/></linearGradient><linearGradient id="pi-bancontact-b" x1="19.764" y1="10.037" x2="29.171" y2="6.235" gradientUnits="userSpaceOnUse"><stop stop-color="#FBA900"/><stop offset="1" stop-color="#FFD800"/></linearGradient></defs></svg></li><li class="icon--payment"><svg width="38" height="24" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 38 24" aria-labelledby="pi-bizum"><title id="pi-bizum">Bizum</title><path d="M35 0H3C1.3 0 0 1.3 0 3v18a3 3 0 003 3h32c1.7 0 3-1.3 3-3V3a3 3 0 00-3-3z" opacity=".07"/><path fill="#fff" d="M35 1a2 2 0 012 2v18a2 2 0 01-2 2H3a2 2 0 01-2-2V3c0-1.1.9-2 2-2h32"/><path fill="#05c0c7" fill-rule="evenodd" d="M18.81 10.55a.52.52 0 00-.52.51v3.88a.52.52 0 101.05 0v-3.88a.52.52 0 00-.53-.51zm0-1.93a.6.6 0 00-.59.59c0 .32.27.6.6.6a.6.6 0 000-1.2zm5.12 2.44c0-.32-.26-.44-.5-.44h-2.6c-.25 0-.46.2-.46.44 0 .26.2.46.46.46h1.71l-2.21 3.08a.55.55 0 00-.1.31c0 .33.26.5.48.5h2.76c.25 0 .46-.2.46-.45 0-.26-.2-.46-.46-.46H21.6l2.17-3.01a.7.7 0 00.15-.43zm-7.66 2.44c0 .63-.28 1.02-.92 1.02s-.9-.39-.9-1.02v-1.98h.94c.78 0 .88.42.88.9v1.08zm1.05-1.1c0-1.1-.57-1.8-1.9-1.8h-.96V9.14a.52.52 0 00-.52-.52.52.52 0 00-.52.52v4.36c0 1.08.58 1.96 1.95 1.96 1.36 0 1.96-.9 1.96-1.96v-1.11h-.01zm10.7-1.85a.52.52 0 00-.52.52v2.43c0 .63-.28 1.02-.92 1.02-.63 0-.9-.39-.9-1.02v-2.43a.52.52 0 00-.51-.52.52.52 0 00-.53.52v2.43c0 1.08.58 1.96 1.95 1.96s1.96-.9 1.96-1.96v-2.43a.54.54 0 00-.53-.52zM36 12.52c0-1.08-.5-1.96-1.87-1.96-.61 0-1.05.18-1.35.48-.3-.3-.74-.48-1.35-.48-1.36 0-1.87.9-1.87 1.96v2.43c0 .29.24.52.52.52.29 0 .52-.23.52-.52v-2.43c0-.63.2-1.02.83-1.02.63 0 .82.39.82 1.02v2.43c0 .29.24.52.52.52.29 0 .52-.23.52-.52v-2.43c0-.63.2-1.02.83-1.02.64 0 .83.39.83 1.02v2.43c0 .29.23.52.5.52.3 0 .53-.23.53-.52l.02-2.43zM3.87 10.56c.37.27.88.19 1.15-.18l.96-1.33a.82.82 0 10-1.33-.97l-.97 1.33a.83.83 0 00.2 1.15zm4.4-1.88a.82.82 0 00-1.15.18l-3.86 5.32a.82.82 0 101.33.97l3.86-5.32a.81.81 0 00-.18-1.15zM3.5 8.26a.82.82 0 10-1.32-.97.82.82 0 001.32.97zm5.86 7.3a.82.82 0 10-.97 1.33.82.82 0 10.97-1.33zm-1.5-2.1a.82.82 0 00-1.15.17l-.97 1.33a.82.82 0 101.32.97l.98-1.33a.82.82 0 00-.18-1.15z" clip-rule="evenodd"/></svg></li><li class="icon--payment"><svg viewBox="0 0 38 24" xmlns="http://www.w3.org/2000/svg" role="img" width="38" height="24" aria-labelledby="pi-diners_club"><title id="pi-diners_club">Diners Club</title><path opacity=".07" d="M35 0H3C1.3 0 0 1.3 0 3v18c0 1.7 1.4 3 3 3h32c1.7 0 3-1.3 3-3V3c0-1.7-1.4-3-3-3z"/><path fill="#fff" d="M35 1c1.1 0 2 .9 2 2v18c0 1.1-.9 2-2 2H3c-1.1 0-2-.9-2-2V3c0-1.1.9-2 2-2h32"/><path d="M12 12v3.7c0 .3-.2.3-.5.2-1.9-.8-3-3.3-2.3-5.4.4-1.1 1.2-2 2.3-2.4.4-.2.5-.1.5.2V12zm2 0V8.3c0-.3 0-.3.3-.2 2.1.8 3.2 3.3 2.4 5.4-.4 1.1-1.2 2-2.3 2.4-.4.2-.4.1-.4-.2V12zm7.2-7H13c3.8 0 6.8 3.1 6.8 7s-3 7-6.8 7h8.2c3.8 0 6.8-3.1 6.8-7s-3-7-6.8-7z" fill="#3086C8"/></svg></li><li class="icon--payment"><svg viewBox="0 0 38 24" width="38" height="24" role="img" aria-labelledby="pi-discover" fill="none" xmlns="http://www.w3.org/2000/svg"><title id="pi-discover">Discover</title><path fill="#000" opacity=".07" d="M35 0H3C1.3 0 0 1.3 0 3v18c0 1.7 1.4 3 3 3h32c1.7 0 3-1.3 3-3V3c0-1.7-1.4-3-3-3z"/><path d="M35 1c1.1 0 2 .9 2 2v18c0 1.1-.9 2-2 2H3c-1.1 0-2-.9-2-2V3c0-1.1.9-2 2-2h32z" fill="#fff"/><path d="M3.57 7.16H2v5.5h1.57c.83 0 1.43-.2 1.96-.63.63-.52 1-1.3 1-2.11-.01-1.63-1.22-2.76-2.96-2.76zm1.26 4.14c-.34.3-.77.44-1.47.44h-.29V8.1h.29c.69 0 1.11.12 1.47.44.37.33.59.84.59 1.37 0 .53-.22 1.06-.59 1.39zm2.19-4.14h1.07v5.5H7.02v-5.5zm3.69 2.11c-.64-.24-.83-.4-.83-.69 0-.35.34-.61.8-.61.32 0 .59.13.86.45l.56-.73c-.46-.4-1.01-.61-1.62-.61-.97 0-1.72.68-1.72 1.58 0 .76.35 1.15 1.35 1.51.42.15.63.25.74.31.21.14.32.34.32.57 0 .45-.35.78-.83.78-.51 0-.92-.26-1.17-.73l-.69.67c.49.73 1.09 1.05 1.9 1.05 1.11 0 1.9-.74 1.9-1.81.02-.89-.35-1.29-1.57-1.74zm1.92.65c0 1.62 1.27 2.87 2.9 2.87.46 0 .86-.09 1.34-.32v-1.26c-.43.43-.81.6-1.29.6-1.08 0-1.85-.78-1.85-1.9 0-1.06.79-1.89 1.8-1.89.51 0 .9.18 1.34.62V7.38c-.47-.24-.86-.34-1.32-.34-1.61 0-2.92 1.28-2.92 2.88zm12.76.94l-1.47-3.7h-1.17l2.33 5.64h.58l2.37-5.64h-1.16l-1.48 3.7zm3.13 1.8h3.04v-.93h-1.97v-1.48h1.9v-.93h-1.9V8.1h1.97v-.94h-3.04v5.5zm7.29-3.87c0-1.03-.71-1.62-1.95-1.62h-1.59v5.5h1.07v-2.21h.14l1.48 2.21h1.32l-1.73-2.32c.81-.17 1.26-.72 1.26-1.56zm-2.16.91h-.31V8.03h.33c.67 0 1.03.28 1.03.82 0 .55-.36.85-1.05.85z" fill="#231F20"/><path d="M20.16 12.86a2.931 2.931 0 100-5.862 2.931 2.931 0 000 5.862z" fill="url(#pi-paint0_linear)"/><path opacity=".65" d="M20.16 12.86a2.931 2.931 0 100-5.862 2.931 2.931 0 000 5.862z" fill="url(#pi-paint1_linear)"/><path d="M36.57 7.506c0-.1-.07-.15-.18-.15h-.16v.48h.12v-.19l.14.19h.14l-.16-.2c.06-.01.1-.06.1-.13zm-.2.07h-.02v-.13h.02c.06 0 .09.02.09.06 0 .05-.03.07-.09.07z" fill="#231F20"/><path d="M36.41 7.176c-.23 0-.42.19-.42.42 0 .23.19.42.42.42.23 0 .42-.19.42-.42 0-.23-.19-.42-.42-.42zm0 .77c-.18 0-.34-.15-.34-.35 0-.19.15-.35.34-.35.18 0 .33.16.33.35 0 .19-.15.35-.33.35z" fill="#231F20"/><path d="M37 12.984S27.09 19.873 8.976 23h26.023a2 2 0 002-1.984l.024-3.02L37 12.985z" fill="#F48120"/><defs><linearGradient id="pi-paint0_linear" x1="21.657" y1="12.275" x2="19.632" y2="9.104" gradientUnits="userSpaceOnUse"><stop stop-color="#F89F20"/><stop offset=".25" stop-color="#F79A20"/><stop offset=".533" stop-color="#F68D20"/><stop offset=".62" stop-color="#F58720"/><stop offset=".723" stop-color="#F48120"/><stop offset="1" stop-color="#F37521"/></linearGradient><linearGradient id="pi-paint1_linear" x1="21.338" y1="12.232" x2="18.378" y2="6.446" gradientUnits="userSpaceOnUse"><stop stop-color="#F58720"/><stop offset=".359" stop-color="#E16F27"/><stop offset=".703" stop-color="#D4602C"/><stop offset=".982" stop-color="#D05B2E"/></linearGradient></defs></svg></li><li class="icon--payment"><svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 38 24" width="38" height="24" aria-labelledby="pi-google_pay"><title id="pi-google_pay">Google Pay</title><path d="M35 0H3C1.3 0 0 1.3 0 3v18c0 1.7 1.4 3 3 3h32c1.7 0 3-1.3 3-3V3c0-1.7-1.4-3-3-3z" fill="#000" opacity=".07"/><path d="M35 1c1.1 0 2 .9 2 2v18c0 1.1-.9 2-2 2H3c-1.1 0-2-.9-2-2V3c0-1.1.9-2 2-2h32" fill="#FFF"/><path d="M18.093 11.976v3.2h-1.018v-7.9h2.691a2.447 2.447 0 0 1 1.747.692 2.28 2.28 0 0 1 .11 3.224l-.11.116c-.47.447-1.098.69-1.747.674l-1.673-.006zm0-3.732v2.788h1.698c.377.012.741-.135 1.005-.404a1.391 1.391 0 0 0-1.005-2.354l-1.698-.03zm6.484 1.348c.65-.03 1.286.188 1.778.613.445.43.682 1.03.65 1.649v3.334h-.969v-.766h-.049a1.93 1.93 0 0 1-1.673.931 2.17 2.17 0 0 1-1.496-.533 1.667 1.667 0 0 1-.613-1.324 1.606 1.606 0 0 1 .613-1.336 2.746 2.746 0 0 1 1.698-.515c.517-.02 1.03.093 1.49.331v-.208a1.134 1.134 0 0 0-.417-.901 1.416 1.416 0 0 0-.98-.368 1.545 1.545 0 0 0-1.319.717l-.895-.564a2.488 2.488 0 0 1 2.182-1.06zM23.29 13.52a.79.79 0 0 0 .337.662c.223.176.5.269.785.263.429-.001.84-.17 1.146-.472.305-.286.478-.685.478-1.103a2.047 2.047 0 0 0-1.324-.374 1.716 1.716 0 0 0-1.03.294.883.883 0 0 0-.392.73zm9.286-3.75l-3.39 7.79h-1.048l1.281-2.728-2.224-5.062h1.103l1.612 3.885 1.569-3.885h1.097z" fill="#5F6368"/><path d="M13.986 11.284c0-.308-.024-.616-.073-.92h-4.29v1.747h2.451a2.096 2.096 0 0 1-.9 1.373v1.134h1.464a4.433 4.433 0 0 0 1.348-3.334z" fill="#4285F4"/><path d="M9.629 15.721a4.352 4.352 0 0 0 3.01-1.097l-1.466-1.14a2.752 2.752 0 0 1-4.094-1.44H5.577v1.17a4.53 4.53 0 0 0 4.052 2.507z" fill="#34A853"/><path d="M7.079 12.05a2.709 2.709 0 0 1 0-1.735v-1.17H5.577a4.505 4.505 0 0 0 0 4.075l1.502-1.17z" fill="#FBBC04"/><path d="M9.629 8.44a2.452 2.452 0 0 1 1.74.68l1.3-1.293a4.37 4.37 0 0 0-3.065-1.183 4.53 4.53 0 0 0-4.027 2.5l1.502 1.171a2.715 2.715 0 0 1 2.55-1.875z" fill="#EA4335"/></svg>
+</li><li class="icon--payment"><svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 38 24" width="38" height="24" fill="none" aria-labelledby="pi-master"><title id="pi-master">Mastercard</title><rect x=".5" y=".5" width="37" height="23" rx="2.5" stroke="#000" stroke-opacity=".07" fill="none"/><path d="M35 0H3C1.3 0 0 1.3 0 3V21C0 22.7 1.4 24 3 24H35C36.7 24 38 22.7 38 21V3C38 1.3 36.6 0 35 0Z" fill="#1C1C1C" style="fill:#1C1C1C;fill:color(display-p3 0.1098 0.1098 0.1098);fill-opacity:1;"/><path d="M35 1C36.1 1 37 1.9 37 3V21C37 22.1 36.1 23 35 23H3C1.9 23 1 22.1 1 21V3C1 1.9 1.9 1 3 1H35Z" fill="#232323" style="fill:#232323;fill:color(display-p3 0.1373 0.1373 0.1373);fill-opacity:1;"/><path d="M14.6364 19.2727C18.8538 19.2727 22.2727 15.8538 22.2727 11.6364C22.2727 7.41892 18.8538 4 14.6364 4C10.4189 4 7 7.41892 7 11.6364C7 15.8538 10.4189 19.2727 14.6364 19.2727Z" fill="#EB001B" style="fill:#EB001B;fill:color(display-p3 0.9216 0.0000 0.1059);fill-opacity:1;"/><path d="M23.3637 19.2727C27.5811 19.2727 31 15.8538 31 11.6364C31 7.41892 27.5811 4 23.3637 4C19.1462 4 15.7273 7.41892 15.7273 11.6364C15.7273 15.8538 19.1462 19.2727 23.3637 19.2727Z" fill="#F79E1B" style="fill:#F79E1B;fill:color(display-p3 0.9686 0.6196 0.1059);fill-opacity:1;"/><path d="M22.2727 11.6362C22.2727 9.01797 20.9637 6.72706 19 5.41797C17.0364 6.83615 15.7273 9.12706 15.7273 11.6362C15.7273 14.1452 17.0364 16.5452 19 17.8543C20.9637 16.5452 22.2727 14.2543 22.2727 11.6362Z" fill="#FF5F00" style="fill:#FF5F00;fill:color(display-p3 1.0000 0.3725 0.0000);fill-opacity:1;"/></svg>
+</li><li class="icon--payment"><svg viewBox="0 0 38 24" role="img" width="38" height="24" aria-labelledby="pi-mbway" xmlns="http://www.w3.org/2000/svg"><title id="pi-mbway">MB WAY</title><path opacity=".07" d="M35 0H3C1.3 0 0 1.3 0 3v18c0 1.7 1.4 3 3 3h32c1.7 0 3-1.3 3-3V3c0-1.7-1.4-3-3-3z"/><path fill="#fff" d="M35 1c1.1 0 2 .9 2 2v18c0 1.1-.9 2-2 2H3c-1.1 0-2-.9-2-2V3c0-1.1.9-2 2-2h32"/><path d="M2.652 18.267l-.059.459a.38.38 0 00.381.424H17.88c.232 0 .41-.198.383-.424l-.061-.459a.658.658 0 01.579-.72.646.646 0 01.712.579l.057.445c.116.998-.448 1.872-1.456 1.872H2.761c-1.008 0-1.573-.874-1.457-1.872l.058-.445a.646.646 0 01.711-.579.657.657 0 01.579.72" fill="#d81e25"/><path d="M18.225 10.154c0 .608-.215.952-.571 1.374l-.036.043.05.029c.705.43 1.197 1.079 1.234 1.991.055 1.359-1.097 2.482-2.463 2.479h-3.602a.642.642 0 01-.634-.65V8.435c0-.361.283-.652.632-.652l2.974.009c1.297.002 2.416.955 2.416 2.362m-1.793 4.659c.726 0 1.303-.528 1.288-1.223-.016-.712-.663-1.172-1.385-1.174h-1.46a.595.595 0 01-.588-.605c0-.337.264-.606.588-.606h.974c.658-.026 1.165-.424 1.196-1.046.032-.666-.539-1.165-1.238-1.165H13.44l-.008 5.819h3" fill="#100f0d"/><path d="M6.616 13.676l.016.049.018-.049c.168-.46.369-.969.583-1.525.22-.584.439-1.143.658-1.675.221-.541.431-1.024.631-1.444.2-.429.366-.724.493-.886a.97.97 0 01.781-.354h.149c.199 0 .354.053.47.15.107.093.171.2.188.323l.931 7.219a.593.593 0 01-.159.437c-.105.1-.256.149-.453.149-.198 0-.353-.047-.469-.138a.506.506 0 01-.218-.361c-.03-.24-.06-.507-.089-.8-.04-.292-.186-1.552-.226-1.868-.038-.327-.301-2.368-.389-3.109l-.008-.062-.299.625c-.101.215-.21.474-.331.776-.119.3-.241.618-.36.954-.13.325-.707 1.972-.707 1.972-.052.15-.154.451-.245.727a12.48 12.48 0 01-.202.572.82.82 0 01-.744.455.813.813 0 01-.746-.455 10.32 10.32 0 01-.202-.572c-.093-.276-.193-.577-.248-.727 0 0-.577-1.647-.704-1.972a29.247 29.247 0 00-.363-.954c-.12-.302-.229-.561-.328-.776l-.3-.625-.007.062c-.09.741-.35 2.782-.39 3.109-.041.316-.186 1.576-.226 1.868-.03.293-.06.56-.093.8a.502.502 0 01-.215.361c-.116.091-.273.138-.47.138-.197 0-.345-.049-.451-.149-.106-.106-.159-.252-.16-.437l.931-7.219a.529.529 0 01.189-.323.703.703 0 01.467-.15h.151c.325 0 .585.119.781.354.128.162.292.457.492.886.202.42.41.903.632 1.444.219.532.439 1.091.659 1.675.214.556.415 1.065.582 1.525" fill="#100f0d"/><path d="M4.79 3.419h11.322c1.066 0 1.597.8 1.722 1.856l.047.339a.662.662 0 01-.583.725.652.652 0 01-.715-.587l-.046-.323c-.047-.401-.217-.711-.625-.711H4.989c-.407 0-.577.31-.625.711l-.043.323a.653.653 0 11-1.301-.138l.047-.339c.126-1.056.656-1.856 1.723-1.856" fill="#d81e25"/><path d="M25.154 11.027c-.079.302-.159.625-.244.969-.085.343-.17.67-.253.984-.082.313-.161.588-.236.825a3.002 3.002 0 01-.185.486c-.089.154-.243.232-.464.232-.061 0-.141-.013-.241-.039-.098-.025-.18-.096-.248-.21a3.005 3.005 0 01-.185-.511 24.53 24.53 0 01-.235-.873c-.084-.33-.165-.679-.249-1.047a79.928 79.928 0 01-.223-1.026c-.066-.316-.121-.587-.166-.808a13.422 13.422 0 01-.074-.4c-.004-.028-.007-.047-.007-.058v-.033c0-.093.033-.169.106-.228a.42.42 0 01.264-.086c.1 0 .179.022.241.064.06.039.105.113.132.218 0 .01.016.091.045.239.032.148.07.338.116.568.048.232.101.49.158.776.058.285.117.576.182.869.063.293.128.576.191.853.063.275.12.512.176.708a36.527 36.527 0 00.381-1.38c.066-.256.13-.51.19-.767l.17-.712c.053-.221.098-.415.136-.586.039-.171.069-.297.091-.379a.46.46 0 01.157-.248c.079-.06.17-.09.281-.09a.46.46 0 01.299.095.437.437 0 01.148.243c.062.268.127.57.199.903a59.514 59.514 0 00.463 2.011c.084.327.163.617.24.869.055-.197.115-.434.178-.708l.194-.85c.067-.289.129-.578.19-.865l.167-.771a106.486 106.486 0 00.164-.778c.027-.105.072-.179.132-.218a.418.418 0 01.24-.064c.104 0 .193.03.264.086a.28.28 0 01.109.228v.033a6.253 6.253 0 01-.088.458 108.095 108.095 0 01-.392 1.829 49.61 49.61 0 01-.244 1.042c-.08.33-.156.621-.232.872a2.898 2.898 0 01-.185.506.439.439 0 01-.252.218.92.92 0 01-.245.047.663.663 0 01-.099-.01.748.748 0 01-.141-.033.516.516 0 01-.148-.078.362.362 0 01-.117-.144 3.826 3.826 0 01-.178-.52 37.54 37.54 0 01-.458-1.776c-.077-.332-.15-.645-.215-.935" fill="#100f0d"/><path d="M31.315 12.279a40 40 0 00-.33-.984 17.49 17.49 0 00-.411-1.065l-.052-.142a.692.692 0 00-.053.136 16.567 16.567 0 00-.408 1.071c-.1.299-.209.627-.325.984zm-1.835.718a24.52 24.52 0 00-.22.732 5.932 5.932 0 01-.178.553c-.06.16-.181.241-.363.241-.127 0-.219-.032-.278-.096a.347.347 0 01-.086-.243.36.36 0 01.016-.109c.011-.031.045-.144.105-.337.057-.191.132-.431.226-.717.093-.286.197-.599.31-.939a34.26 34.26 0 01.707-1.941c.115-.289.224-.522.322-.696a.382.382 0 01.178-.192.785.785 0 01.303-.049c.123 0 .225.021.309.059a.324.324 0 01.178.198c.078.164.171.386.279.662.106.278.22.578.338.899.118.322.235.651.352.985.115.336.223.648.318.937l.248.738c.068.203.113.335.128.393.01.035.017.071.017.109a.32.32 0 01-.099.243c-.067.064-.163.096-.289.096-.096 0-.164-.022-.213-.064a.404.404 0 01-.11-.177 11.55 11.55 0 01-.196-.553c-.073-.225-.153-.468-.235-.732H29.48" fill="#100f0d"/><path d="M34.12 12.443a.654.654 0 01-.079-.091 5.456 5.456 0 01-.33-.514 9.736 9.736 0 01-.275-.497c-.09-.177-.177-.356-.262-.534a12.458 12.458 0 01-.231-.496c-.071-.155-.13-.289-.178-.4a1.671 1.671 0 01-.112-.298.428.428 0 01-.005-.062c0-.099.034-.182.103-.246a.395.395 0 01.286-.101c.11 0 .187.028.235.083.047.056.082.11.103.165.01.029.038.088.079.181l.152.346c.061.138.13.289.207.453.079.166.156.328.237.488.079.159.158.311.232.458.073.144.145.264.21.359a6.14 6.14 0 00.34-.603c.12-.242.236-.48.347-.716.11-.238.204-.447.286-.627.079-.182.127-.295.144-.339a.666.666 0 01.103-.165c.046-.055.126-.083.235-.083.122 0 .216.034.287.101a.327.327 0 01.101.246c0 .026 0 .048-.002.062-.003.014-.011.035-.02.062l-.096.239a24.658 24.658 0 01-.405.903c-.087.178-.174.355-.265.531-.091.175-.182.344-.274.503-.09.158-.175.295-.252.404a1.237 1.237 0 01-.156.188v1.707c0 .11-.035.199-.105.27a.37.37 0 01-.268.103.37.37 0 01-.268-.103.366.366 0 01-.104-.27v-1.707" fill="#100f0d"/></svg>
+</li><li class="icon--payment"><svg viewBox="0 0 38 24" xmlns="http://www.w3.org/2000/svg" width="38" height="24" role="img" aria-labelledby="pi-paypal"><title id="pi-paypal">PayPal</title><path opacity=".07" d="M35 0H3C1.3 0 0 1.3 0 3v18c0 1.7 1.4 3 3 3h32c1.7 0 3-1.3 3-3V3c0-1.7-1.4-3-3-3z"/><path fill="#fff" d="M35 1c1.1 0 2 .9 2 2v18c0 1.1-.9 2-2 2H3c-1.1 0-2-.9-2-2V3c0-1.1.9-2 2-2h32"/><path fill="#003087" d="M23.9 8.3c.2-1 0-1.7-.6-2.3-.6-.7-1.7-1-3.1-1h-4.1c-.3 0-.5.2-.6.5L14 15.6c0 .2.1.4.3.4H17l.4-3.4 1.8-2.2 4.7-2.1z"/><path fill="#3086C8" d="M23.9 8.3l-.2.2c-.5 2.8-2.2 3.8-4.6 3.8H18c-.3 0-.5.2-.6.5l-.6 3.9-.2 1c0 .2.1.4.3.4H19c.3 0 .5-.2.5-.4v-.1l.4-2.4v-.1c0-.2.3-.4.5-.4h.3c2.1 0 3.7-.8 4.1-3.2.2-1 .1-1.8-.4-2.4-.1-.5-.3-.7-.5-.8z"/><path fill="#012169" d="M23.3 8.1c-.1-.1-.2-.1-.3-.1-.1 0-.2 0-.3-.1-.3-.1-.7-.1-1.1-.1h-3c-.1 0-.2 0-.2.1-.2.1-.3.2-.3.4l-.7 4.4v.1c0-.3.3-.5.6-.5h1.3c2.5 0 4.1-1 4.6-3.8v-.2c-.1-.1-.3-.2-.5-.2h-.1z"/></svg></li><li class="icon--payment"><svg width="38" height="24" viewBox="0 0 38 24" xmlns="http://www.w3.org/2000/svg" role="img" xml:space="preserve" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2" aria-labelledby="pi-satispay"><title id="pi-satispay">Satispay</title><path d="M35 0H3C1.3 0 0 1.3 0 3v18c0 1.7 1.4 3 3 3h32c1.7 0 3-1.3 3-3V3c0-1.7-1.4-3-3-3Z" style="fill-opacity:.07;fill-rule:nonzero"/><path d="M35 1c1.1 0 2 .9 2 2v18c0 1.1-.9 2-2 2H3c-1.1 0-2-.9-2-2V3c0-1.1.9-2 2-2h32" style="fill:#ef4323;fill-rule:nonzero"/><path d="M673.066 283.461h640.814l1012.66 924.379c50.64 46.22 79.68 112.06 79.68 180.62 0 68.57-29.04 134.4-79.68 180.63l-1012.66 924.37H673.066c-24.632 0-39.66-16.09-45.492-31.15-5.847-15.06-5.605-37.06 12.582-53.68L1724.9 1418.47a40.74 40.74 0 0 0 13.24-30.01c0-11.39-4.83-22.32-13.24-30L640.156 368.289c-18.187-16.609-18.429-38.617-12.582-53.668 5.832-15.062 20.86-31.16 45.492-31.16" style="fill:#fffcf0;fill-rule:nonzero" transform="matrix(.00765 0 0 -.00765 8.716 22.617)"/><path d="m868.125 2030.03-504.973-460.94c-50.636-46.23-79.683-112.06-79.683-180.63 0-68.56 29.047-134.4 79.683-180.62l504.973-460.949L1251.45 1096.8l-286.657 261.66a40.723 40.723 0 0 0-13.242 30 40.723 40.723 0 0 0 13.242 30.01l286.657 261.66-383.325 349.9Zm1148.515 463.43h-515.95l320.89-292.91 227.95 208.08c18.19 16.62 18.44 38.62 12.6 53.68-5.85 15.06-20.86 31.15-45.49 31.15M1821.58 576.379l-320.89-292.918h515.95c24.63 0 39.64 16.098 45.49 31.16 5.84 15.051 5.59 37.059-12.6 53.668l-227.95 208.09Z" style="fill:#fffcf0;fill-rule:nonzero" transform="matrix(.00765 0 0 -.00765 8.716 22.617)"/></svg></li><li class="icon--payment"><svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 38 24" width="38" height="24" aria-labelledby="pi-shopify_pay"><title id="pi-shopify_pay">Shop Pay</title><path opacity=".07" d="M35 0H3C1.3 0 0 1.3 0 3v18c0 1.7 1.4 3 3 3h32c1.7 0 3-1.3 3-3V3c0-1.7-1.4-3-3-3z" fill="#000"/><path d="M35.889 0C37.05 0 38 .982 38 2.182v19.636c0 1.2-.95 2.182-2.111 2.182H2.11C.95 24 0 23.018 0 21.818V2.182C0 .982.95 0 2.111 0H35.89z" fill="#5A31F4"/><path d="M9.35 11.368c-1.017-.223-1.47-.31-1.47-.705 0-.372.306-.558.92-.558.54 0 .934.238 1.225.704a.079.079 0 00.104.03l1.146-.584a.082.082 0 00.032-.114c-.475-.831-1.353-1.286-2.51-1.286-1.52 0-2.464.755-2.464 1.956 0 1.275 1.15 1.597 2.17 1.82 1.02.222 1.474.31 1.474.705 0 .396-.332.582-.993.582-.612 0-1.065-.282-1.34-.83a.08.08 0 00-.107-.035l-1.143.57a.083.083 0 00-.036.111c.454.92 1.384 1.437 2.627 1.437 1.583 0 2.539-.742 2.539-1.98s-1.155-1.598-2.173-1.82v-.003zM15.49 8.855c-.65 0-1.224.232-1.636.646a.04.04 0 01-.069-.03v-2.64a.08.08 0 00-.08-.081H12.27a.08.08 0 00-.08.082v8.194a.08.08 0 00.08.082h1.433a.08.08 0 00.081-.082v-3.594c0-.695.528-1.227 1.239-1.227.71 0 1.226.521 1.226 1.227v3.594a.08.08 0 00.081.082h1.433a.08.08 0 00.081-.082v-3.594c0-1.51-.981-2.577-2.355-2.577zM20.753 8.62c-.778 0-1.507.24-2.03.588a.082.082 0 00-.027.109l.632 1.088a.08.08 0 00.11.03 2.5 2.5 0 011.318-.366c1.25 0 2.17.891 2.17 2.068 0 1.003-.736 1.745-1.669 1.745-.76 0-1.288-.446-1.288-1.077 0-.361.152-.657.548-.866a.08.08 0 00.032-.113l-.596-1.018a.08.08 0 00-.098-.035c-.799.299-1.359 1.018-1.359 1.984 0 1.46 1.152 2.55 2.76 2.55 1.877 0 3.227-1.313 3.227-3.195 0-2.018-1.57-3.492-3.73-3.492zM28.675 8.843c-.724 0-1.373.27-1.845.746-.026.027-.069.007-.069-.029v-.572a.08.08 0 00-.08-.082h-1.397a.08.08 0 00-.08.082v8.182a.08.08 0 00.08.081h1.433a.08.08 0 00.081-.081v-2.683c0-.036.043-.054.069-.03a2.6 2.6 0 001.808.7c1.682 0 2.993-1.373 2.993-3.157s-1.313-3.157-2.993-3.157zm-.271 4.929c-.956 0-1.681-.768-1.681-1.783s.723-1.783 1.681-1.783c.958 0 1.68.755 1.68 1.783 0 1.027-.713 1.783-1.681 1.783h.001z" fill="#fff"/></svg>
+</li><li class="icon--payment"><svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 38 24" width="38" height="24" fill="none" aria-labelledby="pi-visa"><title id="pi-visa">Visa</title><rect x=".5" y=".5" width="37" height="23" rx="2.5" stroke="#000" stroke-opacity=".07" fill="none"/><path d="M35 0H3C1.3 0 0 1.3 0 3V21C0 22.7 1.4 24 3 24H35C36.7 24 38 22.7 38 21V3C38 1.3 36.6 0 35 0Z" fill="#142FBD" style="fill:#142FBD;fill:color(display-p3 0.0784 0.1843 0.7412);fill-opacity:1;"/><path d="M35 1C36.1 1 37 1.9 37 3V21C37 22.1 36.1 23 35 23H3C1.9 23 1 22.1 1 21V3C1 1.9 1.9 1 3 1H35Z" fill="#1532CB" style="fill:#1532CB;fill:color(display-p3 0.0824 0.1961 0.7961);fill-opacity:1;"/><path d="M29.5944 10.2167H29.2778C28.8556 11.2722 28.5389 11.8 28.2222 13.3833H30.2278C29.9111 11.8 29.9111 11.0611 29.5944 10.2167V10.2167ZM32.6556 16.4444H30.8611C30.7556 16.4444 30.7556 16.4444 30.65 16.3389L30.4389 15.3889L30.3333 15.1778H27.8C27.6944 15.1778 27.5889 15.1778 27.5889 15.3889L27.2722 16.3389C27.2722 16.4444 27.1667 16.4444 27.1667 16.4444H24.95L25.1611 15.9167L28.2222 8.73889C28.2222 8.21111 28.5389 8 29.0667 8H30.65C30.7556 8 30.8611 8 30.8611 8.21111L32.3389 15.0722C32.4444 15.4944 32.55 15.8111 32.55 16.2333C32.6556 16.3389 32.6556 16.3389 32.6556 16.4444V16.4444ZM18.5111 16.1278L18.9333 14.2278C19.0389 14.2278 19.1444 14.3333 19.1444 14.3333C19.8833 14.65 20.6222 14.8611 21.3611 14.7556C21.5722 14.7556 21.8889 14.65 22.1 14.5444C22.6278 14.3333 22.6278 13.8056 22.2056 13.3833C21.9944 13.1722 21.6778 13.0667 21.3611 12.8556C20.9389 12.6444 20.5167 12.4333 20.2 12.1167C18.9333 11.0611 19.3556 9.58333 20.0944 8.84444C20.7278 8.42222 21.0444 8 21.8889 8C23.1556 8 24.5278 8 25.1611 8.21111H25.2667C25.1611 8.84444 25.0556 9.37222 24.8444 10.0056C24.3167 9.79444 23.7889 9.58333 23.2611 9.58333C22.9444 9.58333 22.6278 9.58333 22.3111 9.68889C22.1 9.68889 21.9944 9.79444 21.8889 9.9C21.6778 10.1111 21.6778 10.4278 21.8889 10.6389L22.4167 11.0611C22.8389 11.2722 23.2611 11.4833 23.5778 11.6944C24.1056 12.0111 24.6333 12.5389 24.7389 13.1722C24.95 14.1222 24.6333 14.9667 23.7889 15.6C23.2611 16.0222 23.05 16.2333 22.3111 16.2333C20.8333 16.2333 19.6722 16.3389 18.7222 16.0222C18.6167 16.2333 18.6167 16.2333 18.5111 16.1278V16.1278ZM14.8167 16.4444C14.9222 15.7056 14.9222 15.7056 15.0278 15.3889C15.5556 13.0667 16.0833 10.6389 16.5056 8.31667C16.6111 8.10556 16.6111 8 16.8222 8H18.7222C18.5111 9.26667 18.3 10.2167 17.9833 11.3778C17.6667 12.9611 17.35 14.5444 16.9278 16.1278C16.9278 16.3389 16.8222 16.3389 16.6111 16.3389L14.8167 16.4444ZM5 8.21111C5 8.10556 5.21111 8 5.31667 8H8.90556C9.43333 8 9.85556 8.31667 9.96111 8.84444L10.9111 13.4889C10.9111 13.5944 10.9111 13.5944 11.0167 13.7C11.0167 13.5944 11.1222 13.5944 11.1222 13.5944L13.3389 8.21111C13.2333 8.10556 13.3389 8 13.4444 8H15.6611C15.6611 8.10556 15.6611 8.10556 15.5556 8.21111L12.2833 15.9167C12.1778 16.1278 12.1778 16.2333 12.0722 16.3389C11.9667 16.4444 11.7556 16.3389 11.5444 16.3389H9.96111C9.85556 16.3389 9.75 16.3389 9.75 16.1278L8.06111 9.58333C7.85 9.37222 7.53333 9.05556 7.11111 8.95C6.47778 8.63333 5.31667 8.42222 5.10556 8.42222L5 8.21111Z" fill="white" style="fill:white;fill-opacity:1;"/></svg>
+</li></ul><div class="ks-usp-row">
+
+                <div class="ks-usp-item">
+
+                  <svg class="ks-usp-icon" viewBox="0 0 24 24" fill="none" stroke="#DD9933" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"></path><polyline points="21 3 21 9 15 9"></polyline></svg>
+
+                  <div class="ks-usp-label">Refills ship every 4 weeks</div>
+
+                </div>
+
+                <div class="ks-usp-item">
+
+                  <svg class="ks-usp-icon" viewBox="0 0 24 24" fill="none" stroke="#DD9933" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91 0z"></path><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"></path><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"></path><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path></svg>
+
+                  <div class="ks-usp-label">Change or cancel anytime</div>
+
+                </div>
+
+                <div class="ks-usp-item">
+
+                  <svg class="ks-usp-icon" viewBox="0 0 24 24" fill="none" stroke="#DD9933" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+
+                  <div class="ks-usp-label">Free shipping</div>
+
+                </div>
+
+              </div><div class="main-product__disclaimer">
+
+                  <div class="main-product__disclaimer-text"><p>Filters renew at $29.99 + shipping every 4 weeks for fresh, filtered water at the lowest cost. Pause or cancel anytime.</p></div>
+
+                </div></div>
+
+     
+
+            <style data-shopify>#waranty-card-container {
+
+    background-color: transparent;
+
+    display: flex;
+
+    justify-content: center;
+
+    margin:10px 0;
+
+  }
+
+
+
+  .dog-health-card {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+    background-color: #ffffff;
+
+    border: 1px solid #000000;
+
+    border-radius: 14px;
+
+    padding: 10px 14px;
+
+    width: 100%;
+
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+
+    box-sizing: border-box;
+
+  }
+
+
+
+  .dog-health-card__image-wrapper {
+
+    flex: 0 0 auto;
+
+    width: 52px;
+
+    height: 52px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+  }
+
+
+
+  .dog-health-card__image-wrapper img {
+
+    width: 100%;
+
+    height: auto;
+
+    object-fit: contain;
+
+  }
+
+
+
+  .dog-health-card__image-wrapper svg {
+
+    width: 100%;
+
+    height: 100%;
+
+    fill: #ccc;
+
+  }
+
+
+
+  .dog-health-card__content {
+
+    flex: 1 1 auto;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 3px;
+
+  }
+
+
+
+  .dog-health-card__heading {
+
+    margin: 0;
+
+    font-weight: 700;
+
+    line-height: 1.2;
+
+    color: #000000;
+
+    font-size: 15px;
+
+  }
+
+
+
+  .dog-health-card__subheading {
+
+    margin: 0;
+
+    line-height: 1.4;
+
+    color: #000000;
+
+    font-size: 13px;
+
+  }
+
+
+
+  /* Handle Shopify Rich Text defaults inside subheading */
+
+  .dog-health-card__subheading p {
+
+    margin: 0;
+
+  }
+
+  .dog-health-card__subheading strong {
+
+    font-weight: 700;
+
+    color: #000000; /* Match reference strong text emphasis */
+
+  }
+
+
+
+  @media screen and (min-width: 750px) {
+
+    #waranty-card-container {
+
+      display: none;
+
+    }
+
+
+
+    .dog-health-card {
+
+      gap: 16px;
+
+    }
+
+
+
+    .dog-health-card__image-wrapper {
+
+      width: 60px;
+
+      height: 60px;
+
+    }
+
+
+
+    .dog-health-card__heading {
+
+      font-size: 18px;
+
+    }
+
+
+
+    .dog-health-card__subheading {
+
+      font-size: 15px;
+
+    }
+
+  }</style><div id="waranty-card-container">
+
+  <div class="dog-health-card">
+
+    <div class="dog-health-card__image-wrapper"><img
+
+          src="/cdn/shop/files/Untitled_design_13.svg"
+
+          alt=""
+
+          loading="lazy"
+
+          width="100"
+
+          height="100"
+
+        ></div>
+
+
+
+    <div class="dog-health-card__content"><h3 class="dog-health-card__heading">A Smarter Investment in Your Dog’s Health</h3><div class="dog-health-card__subheading">
+
+          <p>Built to last a lifetime. Protected forever with our<strong> lifetime warranty</strong>.</p>
+
+        </div></div>
+
+  </div>
+
+</div>
+
+
+
+
+     <style>
+
+              .single-tm-testimonial_tBipA6 {
+
+                display: flex;
+
+                flex-direction: row;
+
+                align-items: flex-start;
+
+                gap: 16px;
+
+                width: 100%;
+
+                padding: 20px 0;
+
+                box-sizing: border-box;
+
+              }
+
+
+
+              /* Left Side: Circular Avatar Layout */
+
+              .single-tm-avatar-testimonial_tBipA6 {
+
+                flex-shrink: 0;
+
+                width: 70px;
+
+                height: 70px;
+
+              }
+
+
+
+              .single-tm-avatar-testimonial_tBipA6 img {
+
+                width: 100%;
+
+                height: 100%;
+
+                object-fit: cover;
+
+                border-radius: 50%;
+
+              }
+
+
+
+              /* Right Side: Content Stack */
+
+              .single-tm-content-testimonial_tBipA6 {
+
+                flex-grow: 1;
+
+                display: flex;
+
+                flex-direction: column;
+
+                gap: 8px;
+
+              }
+
+
+
+              /* Star Rating Block */
+
+              .single-tm-stars-testimonial_tBipA6 {
+
+                display: flex;
+
+                align-items: center;
+
+                gap: 3px;
+
+                margin: 0;
+
+              }
+
+
+
+              .single-tm-stars-testimonial_tBipA6 svg {
+
+                width: 16px;
+
+                height: 16px;
+
+                fill: #fabd05;
+
+              }
+
+
+
+              /* Description Body Typography */
+
+              .single-tm-desc-testimonial_tBipA6 {
+
+                color: #4a2306;
+
+                font-size: 14px;
+
+                line-height: 1.5;
+
+                font-weight: 400;
+
+                margin: 0;.
+
+                text-align:left;
+
+              }
+
+
+
+              .single-tm-desc-testimonial_tBipA6 p {
+
+                margin: 0;
+
+              }
+
+
+
+              /* Author Signature Line Typography */
+
+              .single-tm-author-testimonial_tBipA6 {
+
+                color: #4a2306;
+
+                font-size: 12px;
+
+                font-weight: 700;
+
+                margin: 4px 0 0 0;
+
+                line-height: 1.2;
+
+              }
+
+
+
+              /* Desktop View Adjustments */
+
+              @media (min-width: 769px) {
+
+                .single-tm-avatar-testimonial_tBipA6 {
+
+                  width: 85px;
+
+                  height: 85px;
+
+                }
+
+
+
+                .single-tm-desc-testimonial_tBipA6 {
+
+                  font-size: 16px;
+
+                }
+
+
+
+                .single-tm-author-testimonial_tBipA6 {
+
+                  font-size: 14px;
+
+                }
+
+              }
+
+            </style>
+
+
+
+            <div class="single-tm-testimonial_tBipA6" >
+
+              <div class="single-tm-avatar-testimonial_tBipA6"><img
+
+                    src="/cdn/shop/files/kittyspout_website_-_Earn_18_commission._Give_your_audience_15_off._1.webp"
+
+                    alt="Jennifer L., Dog Mom"
+
+                    loading="lazy"
+
+                  ></div>
+
+
+
+              <div class="single-tm-content-testimonial_tBipA6"><div class="single-tm-stars-testimonial_tBipA6">
+
+                    <svg viewbox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg viewbox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg viewbox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg viewbox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg viewbox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg>
+
+                  </div><div class="single-tm-desc-testimonial_tBipA6">
+
+                  <p>"She means everything, and I never want to take her health for granted. I can clearly see her drinking more and having more energy since switching. What the filters remove is disgusting, and I can’t believe she was drinking all of this."</p>
+
+                </div>
+
+
+
+                <p class="single-tm-author-testimonial_tBipA6">
+
+                  Jennifer L., Dog Mom
+
+                </p>
+
+              </div>
+
+            </div>
+
+     <style>
+
+              .trust-badges-product_trust_badges_ihkjkf {
+
+                display: flex;
+
+                flex-direction: row;
+
+                justify-content: space-between;
+
+                align-items: flex-start;
+
+                width: 100%;
+
+                gap: 10px;
+
+                padding: 15px 0;
+
+                box-sizing: border-box;
+
+              }
+
+
+
+              .tb-item-product_trust_badges_ihkjkf {
+
+                flex: 1;
+
+                display: flex;
+
+                flex-direction: column;
+
+                align-items: center;
+
+                text-align: center;
+
+              }
+
+
+
+              /* Icon Container Badge Circles */
+
+              .tb-icon-wrap-product_trust_badges_ihkjkf {
+
+                border-radius: 50%;
+
+                background-color: rgba(0,0,0,0);
+
+                display: flex;
+
+                align-items: center;
+
+                justify-content: center;
+
+                flex-shrink: 0;
+
+                margin-bottom: 12px;
+
+                padding: 10px;
+
+                box-sizing: border-box;
+
+              }
+
+
+
+              .tb-icon-wrap-product_trust_badges_ihkjkf svg,
+
+              .tb-icon-wrap-product_trust_badges_ihkjkf img {
+
+                object-fit: contain;
+
+                fill: #000000;
+
+                color: #000000;
+
+              }
+
+
+
+              /* Typography Design Scaling Engine */
+
+              .tb-text-product_trust_badges_ihkjkf {
+
+                font-size: 12px;
+
+                color: #000000;
+
+                font-weight: 700;
+
+                line-height: 1.3;
+
+                margin: 0;
+
+                word-wrap: break-word;
+
+              }
+
+
+
+              /* Desktop View Adjustments */
+
+              @media (min-width: 769px) {
+
+                .tb-icon-wrap-product_trust_badges_ihkjkf {
+
+                  padding: 12px;
+
+                }
+
+
+
+                .tb-icon-wrap-product_trust_badges_ihkjkf svg,
+
+                .tb-icon-wrap-product_trust_badges_ihkjkf img {
+
+                  height: 80px;
+
+                  width: 110px;
+
+                }
+
+
+
+                .tb-text-product_trust_badges_ihkjkf {
+
+                  font-size: 14px;
+
+                }
+
+              }
+
+            </style>
+
+
+
+            <div class="trust-badges-product_trust_badges_ihkjkf" >
+
+              <div class="tb-item-product_trust_badges_ihkjkf">
+
+                <div class="tb-icon-wrap-product_trust_badges_ihkjkf"><img src="/cdn/shop/files/Imagery_web_assets_for_pdps_sebmannyjc_Doggy_Spout_7.svg" alt="Badge 1" loading="lazy"></div>
+
+                <p class="tb-text-product_trust_badges_ihkjkf">1,100,000+ Happy Dog Parents</p>
+
+              </div>
+
+
+
+              <div class="tb-item-product_trust_badges_ihkjkf">
+
+                <div class="tb-icon-wrap-product_trust_badges_ihkjkf"><img src="/cdn/shop/files/Imagery_web_assets_for_pdps_sebmannyjc_Doggy_Spout_9.svg" alt="Badge 2" loading="lazy"></div>
+
+                <p class="tb-text-product_trust_badges_ihkjkf">1-Year Satisfaction Guarantee</p>
+
+              </div>
+
+
+
+              <div class="tb-item-product_trust_badges_ihkjkf">
+
+                <div class="tb-icon-wrap-product_trust_badges_ihkjkf"><img src="/cdn/shop/files/Imagery_web_assets_for_pdps_sebmannyjc_Doggy_Spout_8.svg" alt="Badge 3" loading="lazy"></div>
+
+                <p class="tb-text-product_trust_badges_ihkjkf">Ships Within 1 Business Day</p>
+
+              </div>
+
+            </div>
+
+     <style>
+
+              .faq-block-collapsible_jWr6DL {
+
+                border-bottom: 1px solid #121212;
+
+                padding: 15px 0;
+
+                width: 100%;
+
+              }
+
+
+
+              /* Reset details arrow */
+
+              .faq-details-collapsible_jWr6DL summary::-webkit-details-marker { display: none; }
+
+              .faq-details-collapsible_jWr6DL summary {
+
+                list-style: none;
+
+                cursor: pointer;
+
+                display: flex;
+
+                align-items: center;
+
+                gap: 10px;
+
+                outline: none;
+
+              }
+
+
+
+              .faq-icon-collapsible_jWr6DL {
+
+                width: 24px;
+
+                height: 24px;
+
+                display: flex;
+
+                align-items: center;
+
+                justify-content: center;
+
+              }
+
+
+
+              .faq-icon-collapsible_jWr6DL img, .faq-icon-collapsible_jWr6DL svg {
+
+                width: 100%;
+
+                height: auto;
+
+                object-fit: contain;
+
+              }
+
+
+
+              .faq-question-collapsible_jWr6DL p{
+
+                margin: 0;
+
+                color: #000000;
+
+                font-size: 16px;
+
+                font-weight: 700;
+
+                line-height: 1.4;
+
+                text-align: left;
+
+              }
+
+
+
+              .faq-answer-collapsible_jWr6DL {
+
+                margin-top: 15px;
+
+                color: #000000;
+
+                font-size: 16px;
+
+                line-height: 1.6;
+
+              }
+
+
+
+              .faq-answer-collapsible_jWr6DL p { margin-bottom: 10px; }
+
+              .faq-answer-collapsible_jWr6DL p:last-child { margin-bottom: 0; }
+
+
+
+              /* Desktop Adjustments */
+
+              @media (min-width: 769px) {
+
+                .faq-question-collapsible_jWr6DL {
+
+                  font-size: 18px;
+
+                }
+
+                .faq-answer-collapsible_jWr6DL {
+
+                  font-size: 18px;
+
+                }
+
+              }
+
+
+
+              .faq-details-collapsible_jWr6DL[open] .faq-answer-collapsible_jWr6DL {
+
+                padding-bottom: 5px;
+
+              }
+
+            </style>
+
+
+
+            <div class="faq-block-collapsible_jWr6DL" >
+
+              <details class="faq-details-collapsible_jWr6DL">
+
+                <summary>
+
+                  
+
+                    <div class="faq-icon-collapsible_jWr6DL">
+
+                      <svg height="20" width="20" data-name="dog-light" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 256 256" fill="currentColor" data-id="508817623413686632">
+              <path fill="currentColor" strokelinecap="round" strokelinejoin="round" d="M102,140a10,10,0,1,1-10-10A10,10,0,0,1,102,140Zm62-10a10,10,0,1,0,10,10A10,10,0,0,0,164,130Zm65.77,10.72a14.24,14.24,0,0,1-5.89,1.29,13.72,13.72,0,0,1-9.88-4.23V184a38,38,0,0,1-38,38H80a38,38,0,0,1-38-38V137.78A13.76,13.76,0,0,1,32.11,142a14.23,14.23,0,0,1-5.88-1.29,13.82,13.82,0,0,1-8-15.34l16.42-88a14,14,0,0,1,17.16-11l.24.07L104.86,42h46.28l52.79-15.51.24-.07a14,14,0,0,1,17.16,11l16.42,88A13.81,13.81,0,0,1,229.77,140.72ZM93.88,51.27,48.84,38a1.9,1.9,0,0,0-1.49.27,2,2,0,0,0-.88,1.32l-16.42,88a2,2,0,0,0,3.54,1.61ZM202,184V122.43L149.06,54H106.94L54,122.43V184a26,26,0,0,0,26,26h42V194.48l-14.24-14.24a6,6,0,0,1,8.48-8.48L128,183.51l11.76-11.75a6,6,0,0,1,8.48,8.48L134,194.48V210h42A26,26,0,0,0,202,184ZM226,127.6l-16.42-88a2,2,0,0,0-.88-1.31,2.07,2.07,0,0,0-1.49-.27l-45,13.23,60.32,78A2,2,0,0,0,226,127.6Z"></path></svg>
+
+                    </div>
+
+                  
+
+
+
+                  <div class="faq-question-collapsible_jWr6DL">
+
+                    <p><strong>What if my dog doesn't use it?</strong></p>
+
+                  </div>
+
+                </summary>
+
+
+
+                <div class="faq-answer-collapsible_jWr6DL">
+
+                  <p>Don’t worry! Dogs are naturally curious and love flowing water, so chances are they’ll start drinking from it right away.</p><p>From customer surveys, 95% of dog owners notice their dog drinking 3 times more water within the first day of setting up the DoggySpout. </p><p>And if not, <strong>you’re covered with our 1-year satisfaction guarantee. </strong></p>
+
+                </div>
+
+              </details>
+
+            </div>
+
+     <style>
+
+              .faq-block-collapsible_KwLcUe {
+
+                border-bottom: 1px solid #121212;
+
+                padding: 15px 0;
+
+                width: 100%;
+
+              }
+
+
+
+              /* Reset details arrow */
+
+              .faq-details-collapsible_KwLcUe summary::-webkit-details-marker { display: none; }
+
+              .faq-details-collapsible_KwLcUe summary {
+
+                list-style: none;
+
+                cursor: pointer;
+
+                display: flex;
+
+                align-items: center;
+
+                gap: 10px;
+
+                outline: none;
+
+              }
+
+
+
+              .faq-icon-collapsible_KwLcUe {
+
+                width: 24px;
+
+                height: 24px;
+
+                display: flex;
+
+                align-items: center;
+
+                justify-content: center;
+
+              }
+
+
+
+              .faq-icon-collapsible_KwLcUe img, .faq-icon-collapsible_KwLcUe svg {
+
+                width: 100%;
+
+                height: auto;
+
+                object-fit: contain;
+
+              }
+
+
+
+              .faq-question-collapsible_KwLcUe p{
+
+                margin: 0;
+
+                color: #000000;
+
+                font-size: 16px;
+
+                font-weight: 700;
+
+                line-height: 1.4;
+
+                text-align: left;
+
+              }
+
+
+
+              .faq-answer-collapsible_KwLcUe {
+
+                margin-top: 15px;
+
+                color: #000000;
+
+                font-size: 16px;
+
+                line-height: 1.6;
+
+              }
+
+
+
+              .faq-answer-collapsible_KwLcUe p { margin-bottom: 10px; }
+
+              .faq-answer-collapsible_KwLcUe p:last-child { margin-bottom: 0; }
+
+
+
+              /* Desktop Adjustments */
+
+              @media (min-width: 769px) {
+
+                .faq-question-collapsible_KwLcUe {
+
+                  font-size: 18px;
+
+                }
+
+                .faq-answer-collapsible_KwLcUe {
+
+                  font-size: 18px;
+
+                }
+
+              }
+
+
+
+              .faq-details-collapsible_KwLcUe[open] .faq-answer-collapsible_KwLcUe {
+
+                padding-bottom: 5px;
+
+              }
+
+            </style>
+
+
+
+            <div class="faq-block-collapsible_KwLcUe" >
+
+              <details class="faq-details-collapsible_KwLcUe">
+
+                <summary>
+
+                  
+
+                    <div class="faq-icon-collapsible_KwLcUe">
+
+                      <svg height="20" width="20" data-name="battery-charging-vertical-light" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 256 256" fill="currentColor" data-id="508817609073754472">
+              <path fill="currentColor" strokelinecap="round" strokelinejoin="round" d="M149.1,132.85a6,6,0,0,1,.27,5.83l-16,32a6,6,0,1,1-10.74-5.36L134.29,142H112a6,6,0,0,1-5.37-8.68l16-32a6,6,0,0,1,10.74,5.36L121.71,130H144A6,6,0,0,1,149.1,132.85ZM96,14h64a6,6,0,0,0,0-12H96a6,6,0,0,0,0,12ZM198,56V224a22,22,0,0,1-22,22H80a22,22,0,0,1-22-22V56A22,22,0,0,1,80,34h96A22,22,0,0,1,198,56Zm-12,0a10,10,0,0,0-10-10H80A10,10,0,0,0,70,56V224a10,10,0,0,0,10,10h96a10,10,0,0,0,10-10Z"></path></svg>
+
+                    </div>
+
+                  
+
+
+
+                  <div class="faq-question-collapsible_KwLcUe">
+
+                    <p><strong>How long does the battery last?</strong></p>
+
+                  </div>
+
+                </summary>
+
+
+
+                <div class="faq-answer-collapsible_KwLcUe">
+
+                  <p>On a full charge, <strong>the battery can last up to 30 days</strong>, depending on the selected mode and how often your pet uses the fountain.<br/></p><p>For extra convenience, the fountain can also be <strong>used while plugged in at all times,</strong> so you never have to worry about running out of power.<br/></p><p>This gives you the flexibility to use it wirelessly for a clean, cord-free setup that you can place anywhere, or keep it connected—whatever works best for your home and your pet’s routine.</p>
+
+                </div>
+
+              </details>
+
+            </div>
+
+     <style>
+
+              .faq-block-collapsible_BReNTw {
+
+                border-bottom: 1px solid #121212;
+
+                padding: 15px 0;
+
+                width: 100%;
+
+              }
+
+
+
+              /* Reset details arrow */
+
+              .faq-details-collapsible_BReNTw summary::-webkit-details-marker { display: none; }
+
+              .faq-details-collapsible_BReNTw summary {
+
+                list-style: none;
+
+                cursor: pointer;
+
+                display: flex;
+
+                align-items: center;
+
+                gap: 10px;
+
+                outline: none;
+
+              }
+
+
+
+              .faq-icon-collapsible_BReNTw {
+
+                width: 24px;
+
+                height: 24px;
+
+                display: flex;
+
+                align-items: center;
+
+                justify-content: center;
+
+              }
+
+
+
+              .faq-icon-collapsible_BReNTw img, .faq-icon-collapsible_BReNTw svg {
+
+                width: 100%;
+
+                height: auto;
+
+                object-fit: contain;
+
+              }
+
+
+
+              .faq-question-collapsible_BReNTw p{
+
+                margin: 0;
+
+                color: #000000;
+
+                font-size: 16px;
+
+                font-weight: 700;
+
+                line-height: 1.4;
+
+                text-align: left;
+
+              }
+
+
+
+              .faq-answer-collapsible_BReNTw {
+
+                margin-top: 15px;
+
+                color: #000000;
+
+                font-size: 16px;
+
+                line-height: 1.6;
+
+              }
+
+
+
+              .faq-answer-collapsible_BReNTw p { margin-bottom: 10px; }
+
+              .faq-answer-collapsible_BReNTw p:last-child { margin-bottom: 0; }
+
+
+
+              /* Desktop Adjustments */
+
+              @media (min-width: 769px) {
+
+                .faq-question-collapsible_BReNTw {
+
+                  font-size: 18px;
+
+                }
+
+                .faq-answer-collapsible_BReNTw {
+
+                  font-size: 18px;
+
+                }
+
+              }
+
+
+
+              .faq-details-collapsible_BReNTw[open] .faq-answer-collapsible_BReNTw {
+
+                padding-bottom: 5px;
+
+              }
+
+            </style>
+
+
+
+            <div class="faq-block-collapsible_BReNTw" >
+
+              <details class="faq-details-collapsible_BReNTw">
+
+                <summary>
+
+                  
+
+                    <div class="faq-icon-collapsible_BReNTw">
+
+                      <svg height="20" width="20" data-name="paw-print-light" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 256 256" fill="currentColor" data-id="508817641568403816">
+              <path fill="currentColor" strokelinecap="round" strokelinejoin="round" d="M212,82a26,26,0,1,0,26,26A26,26,0,0,0,212,82Zm0,40a14,14,0,1,1,14-14A14,14,0,0,1,212,122ZM70,108a26,26,0,1,0-26,26A26,26,0,0,0,70,108ZM44,122a14,14,0,1,1,14-14A14,14,0,0,1,44,122ZM92,86A26,26,0,1,0,66,60,26,26,0,0,0,92,86Zm0-40A14,14,0,1,1,78,60,14,14,0,0,1,92,46Zm72,40a26,26,0,1,0-26-26A26,26,0,0,0,164,86Zm0-40a14,14,0,1,1-14,14A14,14,0,0,1,164,46Zm22.15,104.61a37.32,37.32,0,0,1-17.82-22.33,42,42,0,0,0-80.66,0A37.26,37.26,0,0,1,69.9,150.58,38,38,0,0,0,88,222a37.58,37.58,0,0,0,14.76-3,66.14,66.14,0,0,1,50.41,0A37.66,37.66,0,0,0,168,222a38,38,0,0,0,18.15-71.39ZM168,210a25.93,25.93,0,0,1-10.21-2.08,78.15,78.15,0,0,0-59.65,0A26,26,0,0,1,75.68,161.1a49.28,49.28,0,0,0,23.51-29.48,30,30,0,0,1,57.62,0,49.27,49.27,0,0,0,23.57,29.5A26,26,0,0,1,168,210Z"></path></svg>
+
+                    </div>
+
+                  
+
+
+
+                  <div class="faq-question-collapsible_BReNTw">
+
+                    <p><strong>Which size does my dog need?</strong></p>
+
+                  </div>
+
+                </summary>
+
+
+
+                <div class="faq-answer-collapsible_BReNTw">
+
+                  <p>The 4L fountain is designed for small dogs. This size will be more than enough for daily use. </p><p> </p><p>The 7L fountain is better suited for medium or large dogs, or households with multiple dogs. It holds more water, so you won’t have to refill it as often, especially if your dog drinks more throughout the day.</p>
+
+                </div>
+
+              </details>
+
+            </div>
+
+     <style>
+
+              .faq-block-collapsible_wjLU6e {
+
+                border-bottom: 1px solid #121212;
+
+                padding: 15px 0;
+
+                width: 100%;
+
+              }
+
+
+
+              /* Reset details arrow */
+
+              .faq-details-collapsible_wjLU6e summary::-webkit-details-marker { display: none; }
+
+              .faq-details-collapsible_wjLU6e summary {
+
+                list-style: none;
+
+                cursor: pointer;
+
+                display: flex;
+
+                align-items: center;
+
+                gap: 10px;
+
+                outline: none;
+
+              }
+
+
+
+              .faq-icon-collapsible_wjLU6e {
+
+                width: 24px;
+
+                height: 24px;
+
+                display: flex;
+
+                align-items: center;
+
+                justify-content: center;
+
+              }
+
+
+
+              .faq-icon-collapsible_wjLU6e img, .faq-icon-collapsible_wjLU6e svg {
+
+                width: 100%;
+
+                height: auto;
+
+                object-fit: contain;
+
+              }
+
+
+
+              .faq-question-collapsible_wjLU6e p{
+
+                margin: 0;
+
+                color: #000000;
+
+                font-size: 16px;
+
+                font-weight: 700;
+
+                line-height: 1.4;
+
+                text-align: left;
+
+              }
+
+
+
+              .faq-answer-collapsible_wjLU6e {
+
+                margin-top: 15px;
+
+                color: #000000;
+
+                font-size: 16px;
+
+                line-height: 1.6;
+
+              }
+
+
+
+              .faq-answer-collapsible_wjLU6e p { margin-bottom: 10px; }
+
+              .faq-answer-collapsible_wjLU6e p:last-child { margin-bottom: 0; }
+
+
+
+              /* Desktop Adjustments */
+
+              @media (min-width: 769px) {
+
+                .faq-question-collapsible_wjLU6e {
+
+                  font-size: 18px;
+
+                }
+
+                .faq-answer-collapsible_wjLU6e {
+
+                  font-size: 18px;
+
+                }
+
+              }
+
+
+
+              .faq-details-collapsible_wjLU6e[open] .faq-answer-collapsible_wjLU6e {
+
+                padding-bottom: 5px;
+
+              }
+
+            </style>
+
+
+
+            <div class="faq-block-collapsible_wjLU6e" >
+
+              <details class="faq-details-collapsible_wjLU6e">
+
+                <summary>
+
+                  
+
+                    <div class="faq-icon-collapsible_wjLU6e">
+
+                      <svg height="20" width="20" data-name="spray-bottle-light" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 256 256" fill="currentColor" data-id="508817649809097064">
+              <path fill="currentColor" strokelinecap="round" strokelinejoin="round" d="M200,78a6,6,0,0,0,6-6,54.06,54.06,0,0,0-54-54H80A14,14,0,0,0,66,32V80a26,26,0,0,1-26,26,6,6,0,0,0,0,12A38,38,0,0,0,78,80V78h36v26.62a25.87,25.87,0,0,1-9.76,20.3l-16,12.79A37.81,37.81,0,0,0,74,167.38V224a14,14,0,0,0,14,14H192a14,14,0,0,0,14-14V211.47A268.92,268.92,0,0,0,170.57,78ZM78,32a2,2,0,0,1,2-2h72a42.06,42.06,0,0,1,41.57,36H78ZM194,211.47V224a2,2,0,0,1-2,2H88a2,2,0,0,1-2-2V167.38a25.87,25.87,0,0,1,9.76-20.3l16-12.79A37.81,37.81,0,0,0,126,104.62V78h30.64A256.84,256.84,0,0,1,194,211.47Z"></path></svg>
+
+                    </div>
+
+                  
+
+
+
+                  <div class="faq-question-collapsible_wjLU6e">
+
+                    <p><strong>How often do I need to change the filters?</strong></p>
+
+                  </div>
+
+                </summary>
+
+
+
+                <div class="faq-answer-collapsible_wjLU6e">
+
+                  <p>At least 45% of U.S. tap water is estimated to contain detectable levels of PFAS "forever chemicals, for that reason, <strong>we recommend changing the filter every 2 weeks</strong> to keep your dog’s water clean, fresh, and properly filtered 24/7.</p>
+
+                </div>
+
+              </details>
+
+            </div>
+
+     <style>
+
+              .faq-block-collapsible_RyLUa9 {
+
+                border-bottom: 1px solid #121212;
+
+                padding: 15px 0;
+
+                width: 100%;
+
+              }
+
+
+
+              /* Reset details arrow */
+
+              .faq-details-collapsible_RyLUa9 summary::-webkit-details-marker { display: none; }
+
+              .faq-details-collapsible_RyLUa9 summary {
+
+                list-style: none;
+
+                cursor: pointer;
+
+                display: flex;
+
+                align-items: center;
+
+                gap: 10px;
+
+                outline: none;
+
+              }
+
+
+
+              .faq-icon-collapsible_RyLUa9 {
+
+                width: 24px;
+
+                height: 24px;
+
+                display: flex;
+
+                align-items: center;
+
+                justify-content: center;
+
+              }
+
+
+
+              .faq-icon-collapsible_RyLUa9 img, .faq-icon-collapsible_RyLUa9 svg {
+
+                width: 100%;
+
+                height: auto;
+
+                object-fit: contain;
+
+              }
+
+
+
+              .faq-question-collapsible_RyLUa9 p{
+
+                margin: 0;
+
+                color: #000000;
+
+                font-size: 16px;
+
+                font-weight: 700;
+
+                line-height: 1.4;
+
+                text-align: left;
+
+              }
+
+
+
+              .faq-answer-collapsible_RyLUa9 {
+
+                margin-top: 15px;
+
+                color: #000000;
+
+                font-size: 16px;
+
+                line-height: 1.6;
+
+              }
+
+
+
+              .faq-answer-collapsible_RyLUa9 p { margin-bottom: 10px; }
+
+              .faq-answer-collapsible_RyLUa9 p:last-child { margin-bottom: 0; }
+
+
+
+              /* Desktop Adjustments */
+
+              @media (min-width: 769px) {
+
+                .faq-question-collapsible_RyLUa9 {
+
+                  font-size: 18px;
+
+                }
+
+                .faq-answer-collapsible_RyLUa9 {
+
+                  font-size: 18px;
+
+                }
+
+              }
+
+
+
+              .faq-details-collapsible_RyLUa9[open] .faq-answer-collapsible_RyLUa9 {
+
+                padding-bottom: 5px;
+
+              }
+
+            </style>
+
+
+
+            <div class="faq-block-collapsible_RyLUa9" >
+
+              <details class="faq-details-collapsible_RyLUa9">
+
+                <summary>
+
+                  
+
+                    <div class="faq-icon-collapsible_RyLUa9">
+
+                      <svg height="20" width="20" data-name="gear-light" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 256 256" fill="currentColor" data-id="508817626371522920">
+              <path fill="currentColor" strokelinecap="round" strokelinejoin="round" d="M128,82a46,46,0,1,0,46,46A46.06,46.06,0,0,0,128,82Zm0,80a34,34,0,1,1,34-34A34,34,0,0,1,128,162ZM214,130.84c.06-1.89.06-3.79,0-5.68L229.33,106a6,6,0,0,0,1.11-5.29A105.34,105.34,0,0,0,219.76,74.9a6,6,0,0,0-4.53-3l-24.45-2.71q-1.93-2.07-4-4l-2.72-24.46a6,6,0,0,0-3-4.53,105.65,105.65,0,0,0-25.77-10.66A6,6,0,0,0,150,26.68l-19.2,15.37c-1.89-.06-3.79-.06-5.68,0L106,26.67a6,6,0,0,0-5.29-1.11A105.34,105.34,0,0,0,74.9,36.24a6,6,0,0,0-3,4.53L69.23,65.22q-2.07,1.94-4,4L40.76,72a6,6,0,0,0-4.53,3,105.65,105.65,0,0,0-10.66,25.77A6,6,0,0,0,26.68,106l15.37,19.2c-.06,1.89-.06,3.79,0,5.68L26.67,150.05a6,6,0,0,0-1.11,5.29A105.34,105.34,0,0,0,36.24,181.1a6,6,0,0,0,4.53,3l24.45,2.71q1.94,2.07,4,4L72,215.24a6,6,0,0,0,3,4.53,105.65,105.65,0,0,0,25.77,10.66,6,6,0,0,0,5.29-1.11L125.16,214c1.89.06,3.79.06,5.68,0l19.21,15.38a6,6,0,0,0,3.75,1.31,6.2,6.2,0,0,0,1.54-.2,105.34,105.34,0,0,0,25.76-10.68,6,6,0,0,0,3-4.53l2.71-24.45q2.07-1.93,4-4l24.46-2.72a6,6,0,0,0,4.53-3,105.49,105.49,0,0,0,10.66-25.77,6,6,0,0,0-1.11-5.29Zm-3.1,41.63-23.64,2.63a6,6,0,0,0-3.82,2,75.14,75.14,0,0,1-6.31,6.31,6,6,0,0,0-2,3.82l-2.63,23.63A94.28,94.28,0,0,1,155.14,218l-18.57-14.86a6,6,0,0,0-3.75-1.31h-.36a78.07,78.07,0,0,1-8.92,0,6,6,0,0,0-4.11,1.3L100.87,218a94.13,94.13,0,0,1-17.34-7.17L80.9,187.21a6,6,0,0,0-2-3.82,75.14,75.14,0,0,1-6.31-6.31,6,6,0,0,0-3.82-2l-23.63-2.63A94.28,94.28,0,0,1,38,155.14l14.86-18.57a6,6,0,0,0,1.3-4.11,78.07,78.07,0,0,1,0-8.92,6,6,0,0,0-1.3-4.11L38,100.87a94.13,94.13,0,0,1,7.17-17.34L68.79,80.9a6,6,0,0,0,3.82-2,75.14,75.14,0,0,1,6.31-6.31,6,6,0,0,0,2-3.82l2.63-23.63A94.28,94.28,0,0,1,100.86,38l18.57,14.86a6,6,0,0,0,4.11,1.3,78.07,78.07,0,0,1,8.92,0,6,6,0,0,0,4.11-1.3L155.13,38a94.13,94.13,0,0,1,17.34,7.17l2.63,23.64a6,6,0,0,0,2,3.82,75.14,75.14,0,0,1,6.31,6.31,6,6,0,0,0,3.82,2l23.63,2.63A94.28,94.28,0,0,1,218,100.86l-14.86,18.57a6,6,0,0,0-1.3,4.11,78.07,78.07,0,0,1,0,8.92,6,6,0,0,0,1.3,4.11L218,155.13A94.13,94.13,0,0,1,210.85,172.47Z"></path></svg>
+
+                    </div>
+
+                  
+
+
+
+                  <div class="faq-question-collapsible_RyLUa9">
+
+                    <p><strong>Is it easy to setup?</strong></p>
+
+                  </div>
+
+                </summary>
+
+
+
+                <div class="faq-answer-collapsible_RyLUa9">
+
+                  <p>Yes! Because we designed it with just 3 main parts, setting it up takes less than 2 minutes. Here’s how:</p><p>Step 1: Insert the filter into the designated slot.<br/>Step 2: Fill the stainless steel bowl with fresh, clean water.<br/>Step 3: Turn it on—and that’s it! Your dog now has constant access to clean, filtered water.</p>
+
+                </div>
+
+              </details>
+
+            </div>
+
+     <style>
+
+              .faq-block-collapsible_iANeUJ {
+
+                border-bottom: 1px solid #121212;
+
+                padding: 15px 0;
+
+                width: 100%;
+
+              }
+
+
+
+              /* Reset details arrow */
+
+              .faq-details-collapsible_iANeUJ summary::-webkit-details-marker { display: none; }
+
+              .faq-details-collapsible_iANeUJ summary {
+
+                list-style: none;
+
+                cursor: pointer;
+
+                display: flex;
+
+                align-items: center;
+
+                gap: 10px;
+
+                outline: none;
+
+              }
+
+
+
+              .faq-icon-collapsible_iANeUJ {
+
+                width: 24px;
+
+                height: 24px;
+
+                display: flex;
+
+                align-items: center;
+
+                justify-content: center;
+
+              }
+
+
+
+              .faq-icon-collapsible_iANeUJ img, .faq-icon-collapsible_iANeUJ svg {
+
+                width: 100%;
+
+                height: auto;
+
+                object-fit: contain;
+
+              }
+
+
+
+              .faq-question-collapsible_iANeUJ p{
+
+                margin: 0;
+
+                color: #000000;
+
+                font-size: 16px;
+
+                font-weight: 700;
+
+                line-height: 1.4;
+
+                text-align: left;
+
+              }
+
+
+
+              .faq-answer-collapsible_iANeUJ {
+
+                margin-top: 15px;
+
+                color: #000000;
+
+                font-size: 16px;
+
+                line-height: 1.6;
+
+              }
+
+
+
+              .faq-answer-collapsible_iANeUJ p { margin-bottom: 10px; }
+
+              .faq-answer-collapsible_iANeUJ p:last-child { margin-bottom: 0; }
+
+
+
+              /* Desktop Adjustments */
+
+              @media (min-width: 769px) {
+
+                .faq-question-collapsible_iANeUJ {
+
+                  font-size: 18px;
+
+                }
+
+                .faq-answer-collapsible_iANeUJ {
+
+                  font-size: 18px;
+
+                }
+
+              }
+
+
+
+              .faq-details-collapsible_iANeUJ[open] .faq-answer-collapsible_iANeUJ {
+
+                padding-bottom: 5px;
+
+              }
+
+            </style>
+
+
+
+            <div class="faq-block-collapsible_iANeUJ" >
+
+              <details class="faq-details-collapsible_iANeUJ">
+
+                <summary>
+
+                  
+
+                    <div class="faq-icon-collapsible_iANeUJ">
+
+                      <svg height="20" width="20" data-name="cube-light" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 256 256" fill="currentColor" data-id="508817619860259176">
+              <path fill="currentColor" strokelinecap="round" strokelinejoin="round" d="M222.72,67.9l-88-48.17a13.9,13.9,0,0,0-13.44,0l-88,48.18A14,14,0,0,0,26,80.18v95.64a14,14,0,0,0,7.28,12.27l88,48.18a13.92,13.92,0,0,0,13.44,0l88-48.18A14,14,0,0,0,230,175.82V80.18A14,14,0,0,0,222.72,67.9ZM127,30.25a2,2,0,0,1,1.92,0L212.51,76,128,122.24,43.49,76ZM39,177.57a2,2,0,0,1-1-1.75V86.66l84,46V223Zm177.92,0L134,223V132.64l84-46v89.16A2,2,0,0,1,217,177.57Z"></path></svg>
+
+                    </div>
+
+                  
+
+
+
+                  <div class="faq-question-collapsible_iANeUJ">
+
+                    <p><strong>What's included in the box?</strong></p>
+
+                  </div>
+
+                </summary>
+
+
+
+                <div class="faq-answer-collapsible_iANeUJ">
+
+                  <p>Here's everything you'll receive with your order:</p><p>🐶 <strong>DoggySpout™</strong> – our stainless-steel wireless smart water fountain</p><p>⚙️ <strong>Water pump –</strong> ultra-quiet and energy-efficient</p><p>🧽 <strong>2</strong> <strong>Replacement filters –</strong> to keep water fresh and clean</p><p>🦴 <strong>Free Fog Toy - </strong>To keep your pup happy and active</p><p>🎁 <strong>Free Surprise Gift –</strong> A fun surprise gift for your pup</p><p>🧼 <strong>Cleaning Brush - </strong>To help clean the fountain and pump</p><p>📖 <strong>User manual –</strong> quick setup and care instructions</p>
+
+                </div>
+
+              </details>
+
+            </div>
+
+     <style>
+
+              .faq-block-collapsible_JwhdNh {
+
+                border-bottom: 1px solid #121212;
+
+                padding: 15px 0;
+
+                width: 100%;
+
+              }
+
+
+
+              /* Reset details arrow */
+
+              .faq-details-collapsible_JwhdNh summary::-webkit-details-marker { display: none; }
+
+              .faq-details-collapsible_JwhdNh summary {
+
+                list-style: none;
+
+                cursor: pointer;
+
+                display: flex;
+
+                align-items: center;
+
+                gap: 10px;
+
+                outline: none;
+
+              }
+
+
+
+              .faq-icon-collapsible_JwhdNh {
+
+                width: 24px;
+
+                height: 24px;
+
+                display: flex;
+
+                align-items: center;
+
+                justify-content: center;
+
+              }
+
+
+
+              .faq-icon-collapsible_JwhdNh img, .faq-icon-collapsible_JwhdNh svg {
+
+                width: 100%;
+
+                height: auto;
+
+                object-fit: contain;
+
+              }
+
+
+
+              .faq-question-collapsible_JwhdNh p{
+
+                margin: 0;
+
+                color: #000000;
+
+                font-size: 16px;
+
+                font-weight: 700;
+
+                line-height: 1.4;
+
+                text-align: left;
+
+              }
+
+
+
+              .faq-answer-collapsible_JwhdNh {
+
+                margin-top: 15px;
+
+                color: #000000;
+
+                font-size: 16px;
+
+                line-height: 1.6;
+
+              }
+
+
+
+              .faq-answer-collapsible_JwhdNh p { margin-bottom: 10px; }
+
+              .faq-answer-collapsible_JwhdNh p:last-child { margin-bottom: 0; }
+
+
+
+              /* Desktop Adjustments */
+
+              @media (min-width: 769px) {
+
+                .faq-question-collapsible_JwhdNh {
+
+                  font-size: 18px;
+
+                }
+
+                .faq-answer-collapsible_JwhdNh {
+
+                  font-size: 18px;
+
+                }
+
+              }
+
+
+
+              .faq-details-collapsible_JwhdNh[open] .faq-answer-collapsible_JwhdNh {
+
+                padding-bottom: 5px;
+
+              }
+
+            </style>
+
+
+
+            <div class="faq-block-collapsible_JwhdNh" >
+
+              <details class="faq-details-collapsible_JwhdNh">
+
+                <summary>
+
+                  
+
+                    <div class="faq-icon-collapsible_JwhdNh">
+
+                      <svg height="20" width="20" data-name="shield-check-light" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 256 256" fill="currentColor" data-id="508817645683016040">
+              <path fill="currentColor" strokelinecap="round" strokelinejoin="round" d="M208,42H48A14,14,0,0,0,34,56v56c0,51.94,25.12,83.4,46.2,100.64,22.73,18.6,45.27,24.89,46.22,25.15a6,6,0,0,0,3.16,0c.95-.26,23.49-6.55,46.22-25.15C196.88,195.4,222,163.94,222,112V56A14,14,0,0,0,208,42Zm2,70c0,37.76-13.94,68.39-41.44,91.06A131.17,131.17,0,0,1,128,225.72a130.94,130.94,0,0,1-40.56-22.66C59.94,180.39,46,149.76,46,112V56a2,2,0,0,1,2-2H208a2,2,0,0,1,2,2ZM172.24,99.76a6,6,0,0,1,0,8.48l-56,56a6,6,0,0,1-8.48,0l-24-24a6,6,0,0,1,8.48-8.48L112,151.51l51.76-51.75A6,6,0,0,1,172.24,99.76Z"></path></svg>
+
+                    </div>
+
+                  
+
+
+
+                  <div class="faq-question-collapsible_JwhdNh">
+
+                    <p><strong>1-Year Full Satisfaction Guarantee</strong></p>
+
+                  </div>
+
+                </summary>
+
+
+
+                <div class="faq-answer-collapsible_JwhdNh">
+
+                  <p>30 min or 365 days from now... If you are not satisfied as a customer, we’ll fix it, swap it, or refund it within 45 days.</p><p>Simply contact us via <strong>support@kittyspout.com,</strong> and we'll get back to you within 24 hours to make it right.</p>
+
+                </div>
+
+              </details>
+
+            </div>
+
+     <style>
+
+              .faq-block-collapsible_HidyVC {
+
+                border-bottom: 1px solid #121212;
+
+                padding: 15px 0;
+
+                width: 100%;
+
+              }
+
+
+
+              /* Reset details arrow */
+
+              .faq-details-collapsible_HidyVC summary::-webkit-details-marker { display: none; }
+
+              .faq-details-collapsible_HidyVC summary {
+
+                list-style: none;
+
+                cursor: pointer;
+
+                display: flex;
+
+                align-items: center;
+
+                gap: 10px;
+
+                outline: none;
+
+              }
+
+
+
+              .faq-icon-collapsible_HidyVC {
+
+                width: 24px;
+
+                height: 24px;
+
+                display: flex;
+
+                align-items: center;
+
+                justify-content: center;
+
+              }
+
+
+
+              .faq-icon-collapsible_HidyVC img, .faq-icon-collapsible_HidyVC svg {
+
+                width: 100%;
+
+                height: auto;
+
+                object-fit: contain;
+
+              }
+
+
+
+              .faq-question-collapsible_HidyVC p{
+
+                margin: 0;
+
+                color: #000000;
+
+                font-size: 16px;
+
+                font-weight: 700;
+
+                line-height: 1.4;
+
+                text-align: left;
+
+              }
+
+
+
+              .faq-answer-collapsible_HidyVC {
+
+                margin-top: 15px;
+
+                color: #000000;
+
+                font-size: 16px;
+
+                line-height: 1.6;
+
+              }
+
+
+
+              .faq-answer-collapsible_HidyVC p { margin-bottom: 10px; }
+
+              .faq-answer-collapsible_HidyVC p:last-child { margin-bottom: 0; }
+
+
+
+              /* Desktop Adjustments */
+
+              @media (min-width: 769px) {
+
+                .faq-question-collapsible_HidyVC {
+
+                  font-size: 18px;
+
+                }
+
+                .faq-answer-collapsible_HidyVC {
+
+                  font-size: 18px;
+
+                }
+
+              }
+
+
+
+              .faq-details-collapsible_HidyVC[open] .faq-answer-collapsible_HidyVC {
+
+                padding-bottom: 5px;
+
+              }
+
+            </style>
+
+
+
+            <div class="faq-block-collapsible_HidyVC" >
+
+              <details class="faq-details-collapsible_HidyVC">
+
+                <summary>
+
+                  
+
+                    <div class="faq-icon-collapsible_HidyVC">
+
+                      <svg height="20" width="20" data-name="shield-check-light" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 256 256" fill="currentColor" data-id="508817645683016040">
+              <path fill="currentColor" strokelinecap="round" strokelinejoin="round" d="M208,42H48A14,14,0,0,0,34,56v56c0,51.94,25.12,83.4,46.2,100.64,22.73,18.6,45.27,24.89,46.22,25.15a6,6,0,0,0,3.16,0c.95-.26,23.49-6.55,46.22-25.15C196.88,195.4,222,163.94,222,112V56A14,14,0,0,0,208,42Zm2,70c0,37.76-13.94,68.39-41.44,91.06A131.17,131.17,0,0,1,128,225.72a130.94,130.94,0,0,1-40.56-22.66C59.94,180.39,46,149.76,46,112V56a2,2,0,0,1,2-2H208a2,2,0,0,1,2,2ZM172.24,99.76a6,6,0,0,1,0,8.48l-56,56a6,6,0,0,1-8.48,0l-24-24a6,6,0,0,1,8.48-8.48L112,151.51l51.76-51.75A6,6,0,0,1,172.24,99.76Z"></path></svg>
+
+                    </div>
+
+                  
+
+
+
+                  <div class="faq-question-collapsible_HidyVC">
+
+                    <p><strong>Lifetime Warranty</strong></p>
+
+                  </div>
+
+                </summary>
+
+
+
+                <div class="faq-answer-collapsible_HidyVC">
+
+                  <p>We stand behind our fountain, seriously.</p><p>That’s why your fountain comes with a <strong>lifetime warranty</strong>, covering manufacturing defects and material issues under normal use.</p><p>If something isn’t right, you won’t be stuck figuring it out alone. Just reach out to our support team at <strong>support@kittyspout.com </strong>and we’ll take care of it within 24 hours and without hassle.</p><p>Because when it comes to your dog’s water and health, peace of mind matters.</p>
+
+                </div>
+
+              </details>
+
+            </div>
+
+     <style>
+
+              .faq-block-collapsible_XjmUhT {
+
+                border-bottom: 1px solid #121212;
+
+                padding: 15px 0;
+
+                width: 100%;
+
+              }
+
+
+
+              /* Reset details arrow */
+
+              .faq-details-collapsible_XjmUhT summary::-webkit-details-marker { display: none; }
+
+              .faq-details-collapsible_XjmUhT summary {
+
+                list-style: none;
+
+                cursor: pointer;
+
+                display: flex;
+
+                align-items: center;
+
+                gap: 10px;
+
+                outline: none;
+
+              }
+
+
+
+              .faq-icon-collapsible_XjmUhT {
+
+                width: 24px;
+
+                height: 24px;
+
+                display: flex;
+
+                align-items: center;
+
+                justify-content: center;
+
+              }
+
+
+
+              .faq-icon-collapsible_XjmUhT img, .faq-icon-collapsible_XjmUhT svg {
+
+                width: 100%;
+
+                height: auto;
+
+                object-fit: contain;
+
+              }
+
+
+
+              .faq-question-collapsible_XjmUhT p{
+
+                margin: 0;
+
+                color: #000000;
+
+                font-size: 16px;
+
+                font-weight: 700;
+
+                line-height: 1.4;
+
+                text-align: left;
+
+              }
+
+
+
+              .faq-answer-collapsible_XjmUhT {
+
+                margin-top: 15px;
+
+                color: #000000;
+
+                font-size: 16px;
+
+                line-height: 1.6;
+
+              }
+
+
+
+              .faq-answer-collapsible_XjmUhT p { margin-bottom: 10px; }
+
+              .faq-answer-collapsible_XjmUhT p:last-child { margin-bottom: 0; }
+
+
+
+              /* Desktop Adjustments */
+
+              @media (min-width: 769px) {
+
+                .faq-question-collapsible_XjmUhT {
+
+                  font-size: 18px;
+
+                }
+
+                .faq-answer-collapsible_XjmUhT {
+
+                  font-size: 18px;
+
+                }
+
+              }
+
+
+
+              .faq-details-collapsible_XjmUhT[open] .faq-answer-collapsible_XjmUhT {
+
+                padding-bottom: 5px;
+
+              }
+
+            </style>
+
+
+
+            <div class="faq-block-collapsible_XjmUhT" >
+
+              <details class="faq-details-collapsible_XjmUhT">
+
+                <summary>
+
+                  
+
+                    <div class="faq-icon-collapsible_XjmUhT">
+
+                      <svg height="20" width="20" data-name="truck-light" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 256 256" fill="currentColor" data-id="508817656349065576">
+              <path fill="currentColor" strokelinecap="round" strokelinejoin="round" d="M253.57,117.78l-14-35a13.93,13.93,0,0,0-13-8.8H190V64a6,6,0,0,0-6-6H32A14,14,0,0,0,18,72V184a14,14,0,0,0,14,14H50.6a30,30,0,0,0,58.8,0h53.2a30,30,0,0,0,58.8,0H240a14,14,0,0,0,14-14V120A6,6,0,0,0,253.57,117.78ZM190,86h36.58a2,2,0,0,1,1.86,1.26L239.14,114H190ZM30,72a2,2,0,0,1,2-2H178v68H30ZM80,210a18,18,0,1,1,18-18A18,18,0,0,1,80,210Zm82.6-24H109.4a30,30,0,0,0-58.8,0H32a2,2,0,0,1-2-2V150H178v15.48A30.1,30.1,0,0,0,162.6,186ZM192,210a18,18,0,1,1,18-18A18,18,0,0,1,192,210Zm50-26a2,2,0,0,1-2,2H221.4A30.05,30.05,0,0,0,192,162c-.67,0-1.34,0-2,.07V126h52Z"></path></svg>
+
+                    </div>
+
+                  
+
+
+
+                  <div class="faq-question-collapsible_XjmUhT">
+
+                    <p><strong>Shipping Information</strong></p>
+
+                  </div>
+
+                </summary>
+
+
+
+                <div class="faq-answer-collapsible_XjmUhT">
+
+                  <p>Your order ships within <strong>1 business day</strong>, and delivery typically takes <strong>3–5 business days</strong> after it ships. A few items ship from our second warehouse and take <strong>7–11 business days</strong>. You'll get your tracking details as soon as it's on the way. <strong>Free expedited tracked shipping is included on this order.</strong></p>
+
+
+                </div>
+
+              </details>
+
+            </div>
+
+     <style>
+
+              .faq-block-collapsible_enrjH9 {
+
+                border-bottom: 1px solid #121212;
+
+                padding: 15px 0;
+
+                width: 100%;
+
+              }
+
+
+
+              /* Reset details arrow */
+
+              .faq-details-collapsible_enrjH9 summary::-webkit-details-marker { display: none; }
+
+              .faq-details-collapsible_enrjH9 summary {
+
+                list-style: none;
+
+                cursor: pointer;
+
+                display: flex;
+
+                align-items: center;
+
+                gap: 10px;
+
+                outline: none;
+
+              }
+
+
+
+              .faq-icon-collapsible_enrjH9 {
+
+                width: 24px;
+
+                height: 24px;
+
+                display: flex;
+
+                align-items: center;
+
+                justify-content: center;
+
+              }
+
+
+
+              .faq-icon-collapsible_enrjH9 img, .faq-icon-collapsible_enrjH9 svg {
+
+                width: 100%;
+
+                height: auto;
+
+                object-fit: contain;
+
+              }
+
+
+
+              .faq-question-collapsible_enrjH9 p{
+
+                margin: 0;
+
+                color: #000000;
+
+                font-size: 16px;
+
+                font-weight: 700;
+
+                line-height: 1.4;
+
+                text-align: left;
+
+              }
+
+
+
+              .faq-answer-collapsible_enrjH9 {
+
+                margin-top: 15px;
+
+                color: #000000;
+
+                font-size: 16px;
+
+                line-height: 1.6;
+
+              }
+
+
+
+              .faq-answer-collapsible_enrjH9 p { margin-bottom: 10px; }
+
+              .faq-answer-collapsible_enrjH9 p:last-child { margin-bottom: 0; }
+
+
+
+              /* Desktop Adjustments */
+
+              @media (min-width: 769px) {
+
+                .faq-question-collapsible_enrjH9 {
+
+                  font-size: 18px;
+
+                }
+
+                .faq-answer-collapsible_enrjH9 {
+
+                  font-size: 18px;
+
+                }
+
+              }
+
+
+
+              .faq-details-collapsible_enrjH9[open] .faq-answer-collapsible_enrjH9 {
+
+                padding-bottom: 5px;
+
+              }
+
+            </style>
+
+
+
+            <div class="faq-block-collapsible_enrjH9" >
+
+              <details class="faq-details-collapsible_enrjH9">
+
+                <summary>
+
+                  
+
+                    <div class="faq-icon-collapsible_enrjH9">
+
+                      <svg height="20" width="20" data-name="info-light" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 256 256" fill="currentColor" data-id="508817633463239016">
+              <path fill="currentColor" strokelinecap="round" strokelinejoin="round" d="M142,176a6,6,0,0,1-6,6,14,14,0,0,1-14-14V128a2,2,0,0,0-2-2,6,6,0,0,1,0-12,14,14,0,0,1,14,14v40a2,2,0,0,0,2,2A6,6,0,0,1,142,176ZM124,94a10,10,0,1,0-10-10A10,10,0,0,0,124,94Zm106,34A102,102,0,1,1,128,26,102.12,102.12,0,0,1,230,128Zm-12,0a90,90,0,1,0-90,90A90.1,90.1,0,0,0,218,128Z"></path></svg>
+
+                    </div>
+
+                  
+
+
+
+                  <div class="faq-question-collapsible_enrjH9">
+
+                    <p><strong>Contact Us</strong></p>
+
+                  </div>
+
+                </summary>
+
+
+
+                <div class="faq-answer-collapsible_enrjH9">
+
+                  <p>Have a question or need help? We’re here for you.</p><p>Email us at <strong>support@kittyspout.com </strong>to reach our support team.</p><p>We typically respond within 24 hours.</p>
+
+                </div>
+
+              </details>
+
+            </div>
+
+     
+
+   </div>
+
+ </div>
+
+
+
+ <script>
+
+    (function () {
+
+      var mainEl = document.getElementById('showcaseMainSlider-template--28620688458011__custom_product_section2_rPqhib');
+
+      var thumbsEl = document.getElementById('showcaseThumbsSlider-template--28620688458011__custom_product_section2_rPqhib');
+
+      if (!mainEl || !thumbsEl) return;
+
+
+
+      var thumbsSlider = null;
+
+      var mainSlider = null;
+
+
+
+      /* ---- Traditional gallery: one static media set, never rebuilt ----
+
+         Per size, we only know which existing slide to jump to. Nothing is ever
+
+         removed or recreated, so there's no collapse/flash to guard against —
+
+         Swiper's own slideTo animates the move exactly like clicking a thumbnail. */
+
+      var mainImageMap = null;
+
+      var dataEl = document.querySelector('[data-variant-main-image-map="template--28620688458011__custom_product_section2_rPqhib"]');
+
+      if (dataEl) {
+
+        try { mainImageMap = JSON.parse(dataEl.textContent); } catch (e) { mainImageMap = null; }
+
+      }
+
+
+
+      function slideIndexForKey(key) {
+
+        if (!key) return -1;
+
+        var imgs = mainEl.querySelectorAll('.swiper-slide img');
+
+        for (var i = 0; i < imgs.length; i++) {
+
+          if (imgs[i].dataset.mediaKey === key) return i;
+
+        }
+
+        return -1;
+
+      }
+
+
+
+      function goToSize(size, speed) {
+
+        if (!mainImageMap || !mainSlider) return;
+
+        var index = slideIndexForKey(mainImageMap[size]);
+
+        /* No match (setting left blank, or picked image isn't one of the product's
+
+           own media) — leave the gallery exactly where it is rather than guessing. */
+
+        if (index === -1) return;
+
+        mainSlider.slideTo(index, speed);
+
+      }
+
+
+
+      function initSliders() {
+
+        if (mainEl.dataset.dsGalleryInit) return;
+
+        mainEl.dataset.dsGalleryInit = '1';
+
+
+
+        thumbsSlider = new Swiper('#showcaseThumbsSlider-template--28620688458011__custom_product_section2_rPqhib', {
+
+          spaceBetween: 8, /* Selene: 8px gap between thumbnails on all breakpoints */
+
+          slidesPerView: 5,
+
+          freeMode: true,
+
+          watchSlidesProgress: true,
+
+          slideToClickedSlide: true, /* without this, clicking a thumbnail does nothing */
+
+        });
+
+
+
+        mainSlider = new Swiper('#showcaseMainSlider-template--28620688458011__custom_product_section2_rPqhib', {
+
+          spaceBetween: 10,
+
+          grabCursor: true,
+
+          thumbs: { swiper: thumbsSlider },
+
+          navigation: {
+
+            nextEl: '#showcaseMainSlider-template--28620688458011__custom_product_section2_rPqhib .swiper-btn-next',
+
+            prevEl: '#showcaseMainSlider-template--28620688458011__custom_product_section2_rPqhib .swiper-btn-prev',
+
+            disabledClass: 'swiper-btn-disabled',
+
+          },
+
+        });
+
+
+
+        /* Move to the matching slide when the buy box variant changes (event fired by ds-buybox snippet) */
+
+        document.addEventListener('ds:variant-change', function (e) {
+
+          if (e && e.detail && e.detail.size) goToSize(e.detail.size);
+
+        });
+
+
+
+        /* Apply the default variant's slide on load if a main image is configured for it */
+
+        if (mainImageMap) {
+
+          var defaultSize = 'big';
+
+          var activePill = document.querySelector('.c-variant-size-option.is-active');
+
+          if (activePill && activePill.dataset.size) defaultSize = activePill.dataset.size;
+
+          goToSize(defaultSize, 0);
+
+        }
+
+      }
+
+
+
+      /* Robust init: run when Swiper is available; poll briefly to survive deferred CDN loads */
+
+      function tryInit(attempts) {
+
+        if (window.Swiper) { initSliders(); return; }
+
+        if (attempts <= 0) return;
+
+        setTimeout(function () { tryInit(attempts - 1); }, 150);
+
+      }
+
+      if (document.readyState === 'loading') {
+
+        document.addEventListener('DOMContentLoaded', function () { tryInit(40); });
+
+      } else {
+
+        tryInit(40);
+
+      }
+
+    })();
+
+ </script></div>

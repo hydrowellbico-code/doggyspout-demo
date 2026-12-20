@@ -1,0 +1,41 @@
+<div id="shopify-section-template--27852628197659__advanced_content_7FadiQ" class="shopify-section"><div class="page-width"><div class="custom-content"><div class="custom__item one-whole align--center" >
+      <div class="custom__item-inner custom__item-inner--image"><div class="aos-animate"><div class="image-wrap" style="height: 0; padding-bottom: 100.0%;">
+
+
+
+<image-element data-aos="image-fade-in" data-aos-offset="150">
+
+
+  
+<img src="/cdn/shop/files/3_4L.png" alt="" srcset="/cdn/shop/files/3_4L.png 360w, /cdn/shop/files/3_4L.png 540w, /cdn/shop/files/3_4L.png 720w, /cdn/shop/files/3_4L.png 900w, /cdn/shop/files/3_4L.png 1080w, /cdn/shop/files/3_4L.png 1600w" width="1600" height="1600.0" loading="lazy" class=" image-element" sizes="(min-width: 769px) 100vw, 100vw">
+  
+
+
+</image-element>
+</div></div></div>
+    </div></div></div><script>
+document.addEventListener('DOMContentLoaded', function() {
+  document.querySelectorAll('a[href="#addtocart"]').forEach(function(link) {
+    link.addEventListener('click', function(e) {
+      e.preventDefault();
+
+      // Find the Add to Cart form (works with Shopify's dynamic IDs)
+      const form = document.querySelector('form[action*="/cart/add"]');
+      if (!form) return;
+
+      const targetY = form.getBoundingClientRect().top + window.scrollY;
+
+      // Scroll to 85% of its vertical position (or adjust to your liking)
+      const scrollY = targetY * 0.85;
+
+      window.scrollTo({
+        top: scrollY,
+        behavior: 'smooth'
+      });
+    });
+  });
+});
+</script>
+
+
+</div>

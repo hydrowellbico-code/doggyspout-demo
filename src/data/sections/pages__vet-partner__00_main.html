@@ -1,0 +1,179 @@
+<section id="shopify-section-template--30543529705755__main" class="shopify-section section-vet-join"><style>
+  #vj-template--30543529705755__main { --ink:#1f1f1f; --muted:#555; --body:#4a4a4a; --gold:#d49d47; --eyebrow:#8a5f17; --link:#7a5310; --cream:#f2eee7; --mint:#f4f5f2; --line:#e6e6e2; --req:#a33a1f; font-family:'Poppins',system-ui,sans-serif; color:var(--ink); background:#fff; }
+  #vj-template--30543529705755__main *, #vj-template--30543529705755__main *::before, #vj-template--30543529705755__main *::after { box-sizing:border-box; }
+  #vj-template--30543529705755__main h1, #vj-template--30543529705755__main h2, #vj-template--30543529705755__main h3 { font-family:'Poppins',system-ui,sans-serif; color:var(--ink); text-transform:none; letter-spacing:normal; margin:0; }
+  #vj-template--30543529705755__main p { margin:0; }
+  #vj-template--30543529705755__main a { color:var(--link); }
+  #vj-template--30543529705755__main .vj-wrap { max-width:1000px; margin:0 auto; }
+  #vj-template--30543529705755__main .vj-eyebrow { font-size:15px; font-weight:600; color:var(--eyebrow); }
+  #vj-template--30543529705755__main .vj-hero { background:var(--cream); padding:72px 5% 56px; }
+  #vj-template--30543529705755__main .vj-hero .vj-wrap { display:flex; flex-direction:column; gap:18px; }
+  #vj-template--30543529705755__main .vj-hero h1 { font-size:48px; line-height:1.1; font-weight:700; }
+  #vj-template--30543529705755__main .vj-lead { font-size:18px; line-height:1.7; color:var(--body); max-width:720px; }
+  #vj-template--30543529705755__main .vj-get { padding:56px 5% 24px; }
+  #vj-template--30543529705755__main .vj-col { display:flex; flex-direction:column; gap:20px; }
+  #vj-template--30543529705755__main .vj-h2 { font-size:28px; font-weight:600; }
+  #vj-template--30543529705755__main .vj-cards { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:20px; }
+  #vj-template--30543529705755__main .vj-card { background:#fff; border:1px solid var(--line); border-radius:16px; padding:24px; display:flex; flex-direction:column; gap:8px; }
+  #vj-template--30543529705755__main .vj-big { font-size:30px; font-weight:700; color:var(--eyebrow); }
+  #vj-template--30543529705755__main .vj-card-t { font-weight:600; }
+  #vj-template--30543529705755__main .vj-card-d { font-size:15px; color:var(--body); line-height:1.6; }
+  #vj-template--30543529705755__main .vj-small { font-size:15px; color:var(--muted); }
+  #vj-template--30543529705755__main .vj-review { padding:32px 5%; }
+  #vj-template--30543529705755__main .vj-review .vj-wrap { background:var(--mint); border-radius:16px; padding:32px; display:flex; flex-direction:column; gap:20px; }
+  #vj-template--30543529705755__main .vj-review h2 { font-size:24px; font-weight:600; }
+  #vj-template--30543529705755__main .vj-review p { font-size:16px; color:var(--body); line-height:1.6; }
+  #vj-template--30543529705755__main .vj-steps { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:18px 32px; }
+  #vj-template--30543529705755__main .vj-step { display:flex; gap:14px; align-items:flex-start; font-size:16px; line-height:1.6; }
+  #vj-template--30543529705755__main .vj-num { flex:0 0 32px; height:32px; border-radius:50%; background:var(--ink); color:#fff; display:flex; align-items:center; justify-content:center; font-size:14px; font-weight:600; }
+  #vj-template--30543529705755__main .vj-form-sec { padding:32px 5% 96px; }
+  #vj-template--30543529705755__main form { margin:0; }
+  #vj-template--30543529705755__main .vj-form { display:flex; flex-direction:column; gap:22px; }
+  #vj-template--30543529705755__main .vj-req { color:var(--req); }
+  #vj-template--30543529705755__main .vj-note { font-size:14px; color:var(--muted); }
+  #vj-template--30543529705755__main .vj-sec { display:flex; flex-direction:column; gap:18px; padding:28px; border:1px solid var(--line); border-radius:16px; background:#fff; }
+  #vj-template--30543529705755__main .vj-sec h3 { font-size:20px; font-weight:600; }
+  #vj-template--30543529705755__main .vj-grid2 { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:18px; }
+  #vj-template--30543529705755__main .vj-field { display:flex; flex-direction:column; gap:6px; font-size:14px; font-weight:500; color:var(--ink); margin:0; }
+  #vj-template--30543529705755__main .vj-field, #vj-template--30543529705755__main .vj-confirm, #vj-template--30543529705755__main .vj-lab { text-transform:none; letter-spacing:normal; }
+  #vj-template--30543529705755__main .vj-lab, #vj-template--30543529705755__main .vj-lab .vj-req { display:inline; }
+  #vj-template--30543529705755__main .vj-field input, #vj-template--30543529705755__main .vj-field select, #vj-template--30543529705755__main .vj-field textarea { width:100%; max-width:none; min-height:0; height:auto; margin:0; font-family:inherit; font-size:15px; font-weight:400; line-height:1.4; color:var(--ink); padding:12px 14px; border:1px solid #cfcfcf; border-radius:8px; background:#fff; box-shadow:none; }
+  #vj-template--30543529705755__main .vj-field select { -webkit-appearance:none; appearance:none; padding-right:38px; background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%231f1f1f' stroke-width='1.5'/%3E%3C/svg%3E"); background-repeat:no-repeat; background-position:right 14px center; }
+  #vj-template--30543529705755__main .vj-field textarea { resize:vertical; }
+  #vj-template--30543529705755__main .vj-field input:focus, #vj-template--30543529705755__main .vj-field select:focus, #vj-template--30543529705755__main .vj-field textarea:focus { outline:2px solid var(--gold); outline-offset:1px; border-color:var(--gold); }
+  #vj-template--30543529705755__main .vj-confirm { display:flex; gap:12px; align-items:flex-start; font-size:15px; line-height:1.6; cursor:pointer; margin:0; }
+  #vj-template--30543529705755__main .vj-confirm input { flex:0 0 18px; margin:5px 0 0; width:18px; height:18px; accent-color:var(--eyebrow); }
+  #vj-template--30543529705755__main .vj-submit { background:var(--gold); color:var(--ink); border:none; border-radius:8px; font-family:inherit; font-weight:600; font-size:18px; padding:18px 0; width:100%; cursor:pointer; }
+  #vj-template--30543529705755__main .vj-submit:hover { filter:brightness(.95); }
+  #vj-template--30543529705755__main .vj-after { text-align:center; font-size:15px; color:var(--muted); }
+  #vj-template--30543529705755__main .vj-errors { background:#fbeeea; border:1px solid #e9c3b8; color:var(--req); border-radius:8px; padding:14px 16px; font-size:15px; }
+  #vj-template--30543529705755__main .vj-errors ul { margin:0; padding-left:18px; }
+  #vj-template--30543529705755__main .vj-thanks { background:var(--mint); border-radius:20px; padding:64px 48px; display:flex; flex-direction:column; align-items:center; gap:28px; text-align:center; }
+  #vj-template--30543529705755__main .vj-thanks h2 { font-size:38px; font-weight:700; }
+  #vj-template--30543529705755__main .vj-thanks-lead { font-size:18px; line-height:1.7; color:var(--body); max-width:600px; }
+  #vj-template--30543529705755__main .vj-why { background:#fff; border:1px solid var(--line); border-radius:16px; padding:28px 32px; max-width:640px; text-align:left; display:flex; flex-direction:column; gap:10px; }
+  #vj-template--30543529705755__main .vj-why-t, #vj-template--30543529705755__main .vj-next-t { font-size:18px; font-weight:600; }
+  #vj-template--30543529705755__main .vj-why p { font-size:16px; line-height:1.7; color:var(--body); }
+  #vj-template--30543529705755__main .vj-next { max-width:640px; width:100%; display:flex; flex-direction:column; gap:14px; text-align:left; }
+  #vj-template--30543529705755__main .vj-next .vj-num { flex-basis:30px; height:30px; }
+  #vj-template--30543529705755__main .vj-back { display:inline-block; background:var(--gold); color:var(--ink); font-weight:600; font-size:17px; padding:16px 36px; border-radius:8px; text-decoration:none; }
+  #vj-template--30543529705755__main .vj-back:hover { color:var(--ink); filter:brightness(.95); }
+  @media (max-width: 749px) {
+    #vj-template--30543529705755__main .vj-hero { padding:48px 16px 40px; }
+    #vj-template--30543529705755__main .vj-hero h1 { font-size:34px; }
+    #vj-template--30543529705755__main .vj-lead { font-size:16px; }
+    #vj-template--30543529705755__main .vj-get { padding:40px 16px 16px; }
+    #vj-template--30543529705755__main .vj-review { padding:24px 16px; }
+    #vj-template--30543529705755__main .vj-review .vj-wrap { padding:24px 20px; }
+    #vj-template--30543529705755__main .vj-form-sec { padding:24px 16px 64px; }
+    #vj-template--30543529705755__main .vj-cards, #vj-template--30543529705755__main .vj-steps, #vj-template--30543529705755__main .vj-grid2 { grid-template-columns:1fr; }
+    #vj-template--30543529705755__main .vj-sec { padding:20px; }
+    #vj-template--30543529705755__main .vj-h2 { font-size:24px; }
+    #vj-template--30543529705755__main .vj-thanks { padding:40px 20px; }
+    #vj-template--30543529705755__main .vj-thanks h2 { font-size:28px; }
+    #vj-template--30543529705755__main .vj-why { padding:22px 20px; }
+  }
+</style>
+
+<div id="vj-template--30543529705755__main" class="vj">
+  <section class="vj-hero">
+    <div class="vj-wrap">
+      <div class="vj-eyebrow">Vet partner program</div>
+      <h1>Join as a vet partner</h1>
+      <p class="vj-lead">We partner with licensed veterinarians who use and trust our fountains. Tell us about yourself and your practice, and our team will review your application.</p>
+    </div>
+  </section>
+
+  <section class="vj-get">
+    <div class="vj-wrap vj-col">
+      <h2 class="vj-h2">What you get as a partner</h2>
+      <div class="vj-cards">
+        <div class="vj-card"><div class="vj-big">20% off</div><div class="vj-card-t">For your clients</div><div class="vj-card-d">Your own code to share with the cat and dog owners you see.</div></div>
+        <div class="vj-card"><div class="vj-big">50% commission</div><div class="vj-card-t">On every sale</div><div class="vj-card-d">You earn on every order placed with your code.</div></div>
+      </div>
+      <p class="vj-small">Other partnership terms are agreed with our team one on one.</p>
+    </div>
+  </section>
+
+  <section class="vj-review">
+    <div class="vj-wrap">
+      <h2>How we review applications</h2>
+      <p>We only partner with licensed veterinarians, so we check every application before we say yes.</p>
+      <div class="vj-steps">
+        <div class="vj-step"><span class="vj-num">1</span><span>You fill in the form below.</span></div>
+        <div class="vj-step"><span class="vj-num">2</span><span>Our team checks your license and practice details.</span></div>
+        <div class="vj-step"><span class="vj-num">3</span><span>If we need more information, we'll contact you with a few questions.</span></div>
+        <div class="vj-step"><span class="vj-num">4</span><span>You'll hear back from us within 5 business days.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="vj-form-sec" id="vet-application">
+    <div class="vj-wrap"><form method="post" action="/contact#VetJoinForm" id="VetJoinForm" accept-charset="UTF-8" class="contact-form"><input type="hidden" name="form_type" value="contact" /><input type="hidden" name="utf8" value="✓" /><div class="vj-form">
+            <h2 class="vj-h2">Your application</h2>
+            <p class="vj-note">Fields marked <span class="vj-req">*</span> are required.</p><input type="hidden" name="contact[Form]" value="Vet partner application (DoggySpout)">
+
+            <div class="vj-sec">
+              <h3>About you</h3>
+              <div class="vj-grid2">
+                <label class="vj-field"><span class="vj-lab">Full name <span class="vj-req">*</span></span><input type="text" name="contact[Full name]" placeholder="Dr. Jane Smith" autocomplete="name" required></label>
+                <label class="vj-field"><span class="vj-lab">Credentials <span class="vj-req">*</span></span><input type="text" name="contact[Credentials]" placeholder="DVM, VMD, BVSc" required></label>
+                <label class="vj-field"><span class="vj-lab">Email <span class="vj-req">*</span></span><input type="email" name="contact[email]" autocomplete="email" autocapitalize="off" spellcheck="false" required></label>
+                <label class="vj-field"><span class="vj-lab">Phone</span><input type="tel" name="contact[Phone]" autocomplete="tel"></label>
+              </div>
+            </div>
+
+            <div class="vj-sec">
+              <h3>Your license</h3>
+              <div class="vj-grid2">
+                <label class="vj-field"><span class="vj-lab">License number <span class="vj-req">*</span></span><input type="text" name="contact[License number]" required></label>
+                <label class="vj-field"><span class="vj-lab">State or country of license <span class="vj-req">*</span></span><input type="text" name="contact[State or country of license]" required></label>
+                <label class="vj-field"><span class="vj-lab">Year you were licensed <span class="vj-req">*</span></span><input type="text" name="contact[Year licensed]" placeholder="2015" inputmode="numeric" required></label>
+                <label class="vj-field"><span class="vj-lab">Your role <span class="vj-req">*</span></span><select name="contact[Role]" required><option>Practice owner</option><option>Associate veterinarian</option><option>Specialist</option><option>Other</option></select></label>
+              </div>
+            </div>
+
+            <div class="vj-sec">
+              <h3>Your practice</h3>
+              <div class="vj-grid2">
+                <label class="vj-field"><span class="vj-lab">Clinic or practice name <span class="vj-req">*</span></span><input type="text" name="contact[Clinic or practice name]" required></label>
+                <label class="vj-field"><span class="vj-lab">City, state and country <span class="vj-req">*</span></span><input type="text" name="contact[City, state and country]" required></label>
+                <label class="vj-field"><span class="vj-lab">Main patients <span class="vj-req">*</span></span><select name="contact[Main patients]" required><option>Cats</option><option>Dogs</option><option>Cats and dogs</option></select></label>
+              </div>
+            </div>
+
+            <div class="vj-sec">
+              <h3>Your pets</h3>
+              <div class="vj-grid2">
+                <label class="vj-field"><span class="vj-lab">Your own pets <span class="vj-req">*</span></span><select name="contact[Own pets]" required><option>Cat owner</option><option>Dog owner</option><option>Cat and dog owner</option><option>No pets right now</option></select></label>
+                <label class="vj-field"><span class="vj-lab">Do you already have one of our fountains? <span class="vj-req">*</span></span><select name="contact[Has one of our fountains]" required><option>Yes, and I use it</option><option>Yes, but I haven't used it yet</option><option>No, not yet</option></select></label>
+              </div>
+            </div>
+
+            <div class="vj-sec">
+              <h3>Your links</h3>
+              <p class="vj-note">Add any links you have. You don't need to fill in all of them.</p>
+              <div class="vj-grid2">
+                <label class="vj-field"><span class="vj-lab">Instagram</span><input type="text" name="contact[Instagram]" placeholder="instagram.com/yourhandle"></label>
+                <label class="vj-field"><span class="vj-lab">TikTok</span><input type="text" name="contact[TikTok]" placeholder="tiktok.com/@yourhandle"></label>
+                <label class="vj-field"><span class="vj-lab">YouTube</span><input type="text" name="contact[YouTube]" placeholder="youtube.com/@yourchannel"></label>
+                <label class="vj-field"><span class="vj-lab">Facebook</span><input type="text" name="contact[Facebook]" placeholder="facebook.com/yourpage"></label>
+                <label class="vj-field"><span class="vj-lab">Website</span><input type="text" name="contact[Website]" placeholder="yourpractice.com" inputmode="url"></label>
+              </div>
+            </div>
+
+            <div class="vj-sec">
+              <h3>About the partnership</h3>
+              <label class="vj-field"><span class="vj-lab">Why would you like to partner with us? <span class="vj-req">*</span></span><textarea name="contact[Why partner with us]" rows="4" required></textarea></label>
+            </div>
+
+            <label class="vj-confirm"><input type="checkbox" name="contact[Confirmed licensed vet]" value="Yes" required>I confirm that I'm a licensed veterinarian and that the details above are correct.</label>
+
+            <button type="submit" class="vj-submit">Submit application</button>
+            <p class="vj-after">Our team will review your application and get back to you within 5 business days.</p>
+          </div></form></div>
+  </section>
+</div>
+
+
+</section>

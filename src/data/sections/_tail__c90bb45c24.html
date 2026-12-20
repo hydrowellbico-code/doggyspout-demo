@@ -1,0 +1,2150 @@
+<!-- END sections: footer-group -->
+
+
+
+    </div>
+
+  </div><div id="VideoModal" class="modal modal--solid">
+  <div class="modal__inner">
+    <div class="modal__centered page-width text-center">
+      <div class="modal__centered-content">
+        <div class="video-wrapper video-wrapper--modal">
+          <div id="VideoHolder"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <button type="button" class="modal__close js-modal-close text-link">
+    <svg aria-hidden="true" focusable="false" role="presentation" class="icon icon-close" viewBox="0 0 64 64"><title>icon-X</title><path d="m19 17.61 27.12 27.13m0-27.12L19 44.74"/></svg>
+    <span class="icon__fallback-text">"Close (esc)"</span>
+  </button>
+</div>
+<div class="pswp" tabindex="-1" role="dialog" aria-hidden="true">
+  <div class="pswp__bg"></div>
+  <div class="pswp__scroll-wrap">
+    <div class="pswp__container">
+      <div class="pswp__item"></div>
+      <div class="pswp__item"></div>
+      <div class="pswp__item"></div>
+    </div>
+
+    <div class="pswp__ui pswp__ui--hidden">
+      <button class="btn btn--body btn--circle pswp__button pswp__button--arrow--left" title="Previous">
+        <svg aria-hidden="true" focusable="false" role="presentation" class="icon icon-chevron-left" viewBox="0 0 284.49 498.98"><path d="M249.49 0a35 35 0 0 1 24.75 59.75L84.49 249.49l189.75 189.74a35.002 35.002 0 1 1-49.5 49.5L10.25 274.24a35 35 0 0 1 0-49.5L224.74 10.25A34.89 34.89 0 0 1 249.49 0Z"/></svg>
+      </button>
+
+      <button class="btn btn--body btn--circle btn--large pswp__button pswp__button--close" title="Close (esc)">
+        <svg aria-hidden="true" focusable="false" role="presentation" class="icon icon-close" viewBox="0 0 64 64"><title>icon-X</title><path d="m19 17.61 27.12 27.13m0-27.12L19 44.74"/></svg>
+      </button>
+
+      <button class="btn btn--body btn--circle pswp__button pswp__button--arrow--right" title="Next">
+        <svg aria-hidden="true" focusable="false" role="presentation" class="icon icon-chevron-right" viewBox="0 0 284.49 498.98"><title>icon-chevron</title><path d="M35 498.98a35 35 0 0 1-24.75-59.75l189.74-189.74L10.25 59.75a35.002 35.002 0 0 1 49.5-49.5l214.49 214.49a35 35 0 0 1 0 49.5L59.75 488.73A34.89 34.89 0 0 1 35 498.98Z"/></svg>
+      </button>
+    </div>
+  </div>
+</div>
+<tool-tip data-tool-tip="">
+  <div class="tool-tip__inner" data-tool-tip-inner>
+    <button class="tool-tip__close" data-tool-tip-close=""><svg aria-hidden="true" focusable="false" role="presentation" class="icon icon-close" viewBox="0 0 64 64"><title>icon-X</title><path d="m19 17.61 27.12 27.13m0-27.12L19 44.74"/></svg></button>
+    <div data-tool-tip-title>Subscription Policy</div>
+    <div class="tool-tip__content" data-tool-tip-content>
+    </div>
+  </div>
+</tool-tip>
+
+
+  <template id="naturalImageMarkup">
+
+    <div class="image-wrap" style="height: 0;">
+
+      <image-element data-aos="image-fade-in" data-aos-offset="150"><img class="grid-product__image image-element" width height src srcset loading="lazy" alt></image-element>
+
+    </div>
+
+  </template>
+
+  <template id="fixedRatioImageMarkup">
+
+    <div class="grid__image-ratio">
+
+      <image-element data-aos="image-fade-in" data-aos-offset="150">
+
+        <img class="image-element" width height src srcset loading="lazy" alt>
+
+      </image-element>
+
+    </div>
+
+  </template>
+
+  <template id="articleImageMarkup">
+
+    <img width height src loading="lazy">
+
+  </template>
+
+
+
+  
+
+
+
+	 
+
+
+
+
+
+  
+
+<script src="/cdn/shop/t/17/assets/custom.min.js" type="text/javascript"></script>
+
+  
+
+
+
+
+
+
+
+ 
+
+<script>
+
+document.addEventListener('DOMContentLoaded', function() {
+
+  function readyForFlickity(cb) {
+
+    if (window.Flickity) return cb();
+
+    setTimeout(() => readyForFlickity(cb), 100);
+
+  }
+
+
+
+  readyForFlickity(function() {
+
+    // Run only on mobile if that's your desired behaviour. Remove the if-check to run on all sizes.
+
+    if (window.innerWidth > 768) return;
+
+
+
+    // Find all product slideshows (use selector your theme uses if different)
+
+    document.querySelectorAll('.product-slideshow').forEach((slideshow) => {
+
+      // Save current slide index if Flickity already exists
+
+      const existing = Flickity.data(slideshow);
+
+      const currentIndex = existing ? existing.selectedIndex : 0;
+
+
+
+      // Destroy existing instance if present
+
+      if (existing) {
+
+        try { existing.destroy(); } catch (e) { /* ignore */ }
+
+      }
+
+
+
+      // Re-create with arrows enabled
+
+      const flk = new Flickity(slideshow, {
+
+        prevNextButtons: true,
+
+        pageDots: false,
+
+        cellAlign: 'left',
+
+        contain: true,
+
+        wrapAround: true,
+
+        draggable: true,
+
+        imagesLoaded: true,
+
+        adaptiveHeight: true
+
+      });
+
+
+
+      // restore selected index
+
+      try { flk.select(currentIndex); } catch (e) {}
+
+
+
+      // Find thumbnails that belong to this slideshow.
+
+      // We scope by nearest ancestor that likely contains both. If your mark-up differs,
+
+      // update the ancestor selector (e.g., '.product__photos-' or similar)
+
+      const scope = slideshow.closest('.product__photos') || slideshow.parentElement || document;
+
+      const thumbs = Array.from(scope.querySelectorAll('[data-product-thumb][data-index]'));
+
+
+
+      // Helper: remove any existing handlers we previously attached (avoid duplicates)
+
+      thumbs.forEach(t => t.removeEventListener('click', t._flick_thumb_click));
+
+
+
+      // Attach click handlers to thumbs so they control this Flickity instance
+
+      thumbs.forEach((thumb) => {
+
+        const handler = function(event) {
+
+          event.preventDefault();
+
+          const idx = parseInt(this.dataset.index, 10);
+
+          if (!Number.isNaN(idx)) flk.select(idx);
+
+        };
+
+        thumb._flick_thumb_click = handler; // keep ref so we can remove later
+
+        thumb.addEventListener('click', handler);
+
+      });
+
+
+
+      // When main carousel changes, toggle a class on the thumbnails to show active state
+
+      const updateThumbActive = () => {
+
+        thumbs.forEach(t => {
+
+          const idx = parseInt(t.dataset.index, 10);
+
+          t.classList.toggle('is-selected', (idx === flk.selectedIndex));
+
+        });
+
+      };
+
+
+
+      // Run for initial state
+
+      updateThumbActive();
+
+
+
+      // Bind Flickity 'select' to update thumbnails
+
+      flk.on('select', updateThumbActive);
+
+
+
+      // Optional: ensure arrow buttons are visible in case theme hides them with CSS
+
+      const buttons = scope.querySelectorAll('.flickity-button');
+
+      buttons.forEach(btn => {
+
+        btn.style.display = 'block';
+
+        btn.style.opacity = '1';
+
+        btn.style.visibility = 'visible';
+
+      });
+
+    });
+
+  });
+
+});
+
+</script>
+
+
+
+
+
+
+
+
+
+<script>
+
+(function () {
+
+   // FROM #40 TEST
+
+  if (location.pathname !== "/products/wf-cw40-1") return;
+
+
+
+  var CSS = `
+
+/* =========================
+
+   SALES POINTS
+
+========================= */
+
+
+
+.ks-sp {
+
+  margin: 10px 0 12px !important;
+
+}
+
+
+
+.ks-sp__list {
+
+  list-style: none !important;
+
+  margin: 0 !important;
+
+  padding: 0 !important;
+
+  display: flex !important;
+
+  flex-direction: column !important;
+
+  gap: 10px !important;
+
+}
+
+
+
+.ks-sp__item {
+
+  display: flex !important;
+
+  align-items: center !important;
+
+  gap: 12px !important;
+
+}
+
+
+
+.ks-sp__icon {
+
+  width: 26px !important;
+
+  height: 26px !important;
+
+  display: inline-flex !important;
+
+  align-items: center !important;
+
+  justify-content: center !important;
+
+  flex: 0 0 26px !important;
+
+}
+
+
+
+.ks-sp__text {
+
+  font-family: Poppins, sans-serif !important;
+
+  font-weight: 400 !important;
+
+  font-size: 16px !important;
+
+  line-height: 25.6px !important;
+
+  letter-spacing: 0.4px !important;
+
+  vertical-align: middle !important;
+
+  color: #111111 !important;
+
+}
+
+
+
+/* =========================
+
+   INCLUDED SECTION
+
+========================= */
+
+
+
+.ks-included {
+
+  margin: 14px 0 18px !important;
+
+}
+
+
+
+.ks-included__heading {
+
+  font-family: Poppins, sans-serif !important;
+
+  font-weight: 700 !important;
+
+  font-size: 20px !important;
+
+  line-height: 30px !important;
+
+  margin: 10px 0 !important;
+
+}
+
+
+
+.ks-included__list {
+
+  border-top: 1px solid rgba(0,0,0,.12) !important;
+
+}
+
+
+
+.ks-included__row {
+
+  display: grid !important;
+
+  grid-template-columns: 34px 1fr auto auto !important;
+
+  gap: 10px 12px !important;
+
+  align-items: center !important;
+
+  padding: 14px 0 !important;
+
+  border-bottom: 1px solid rgba(0,0,0,.12) !important;
+
+}
+
+
+
+.ks-included__check {
+
+  width: 26px !important;
+
+  height: 26px !important;
+
+  border-radius: 999px !important;
+
+  background: #C98A1E !important;
+
+  display: grid !important;
+
+  place-items: center !important;
+
+  font-family: Poppins, sans-serif !important;
+
+  font-weight: 700 !important;
+
+  font-size: 14px !important;
+
+  color: #111 !important;
+
+}
+
+
+
+.ks-included__title {
+
+  font-family: Poppins, sans-serif !important;
+
+  font-weight: 700 !important;
+
+  font-size: 20px !important;
+
+  line-height: 30px !important;
+
+  color: #111 !important;
+
+}
+
+
+
+/* OLD PRICE (RISCADO) */
+
+
+
+.ks-included__old {
+
+  font-family: Poppins, sans-serif !important;
+
+  font-weight: 400 !important;
+
+  font-size: 20px !important;
+
+  line-height: 32px !important;
+
+  letter-spacing: 0% !important;
+
+  text-align: center !important;
+
+  vertical-align: middle !important;
+
+  text-decoration: line-through !important;
+
+  color: #000000 !important;
+
+  white-space: nowrap !important;
+
+}
+
+
+
+/* NEW PRICE + FREE */
+
+
+
+.ks-included__new,
+
+.ks-included__free {
+
+  font-family: Poppins, sans-serif !important;
+
+  font-weight: 700 !important;
+
+  font-size: 20px !important;
+
+  line-height: 32px !important;
+
+  letter-spacing: 0% !important;
+
+  text-align: center !important;
+
+  vertical-align: middle !important;
+
+  color: #219653 !important;
+
+  white-space: nowrap !important;
+
+}
+
+
+
+/* =========================
+
+   TOTAL
+
+========================= */
+
+
+
+.ks-included__total {
+
+  display: flex !important;
+
+  align-items: center !important;
+
+  justify-content: center !important;
+
+  gap: 10px !important;
+
+  padding: 16px 0 10px !important;
+
+}
+
+
+
+.ks-included__total-label {
+
+  font-family: Poppins, sans-serif !important;
+
+  font-weight: 500 !important;
+
+  font-size: 22px !important;
+
+  color: #111 !important;
+
+}
+
+
+
+.ks-included__total-old {
+
+  font-family: Poppins, sans-serif !important;
+
+  font-weight: 400 !important;
+
+  font-size: 22px !important;
+
+  text-decoration: line-through !important;
+
+  color: #000 !important;
+
+  opacity: .55 !important;
+
+}
+
+
+
+.ks-included__total-new {
+
+  font-family: Poppins, sans-serif !important;
+
+  font-weight: 800 !important;
+
+  font-size: 24px !important;
+
+  color: #219653 !important;
+
+}
+
+
+
+.ks-included__pill {
+
+  display: inline-flex !important;
+
+  align-items: center !important;
+
+  justify-content: center !important;
+
+  padding: 6px 12px !important;
+
+  border-radius: 999px !important;
+
+  background: #219653 !important;
+
+  color: #fff !important;
+
+  font-family: Poppins, sans-serif !important;
+
+  font-weight: 700 !important;
+
+  font-size: 14px !important;
+
+}
+
+
+
+.ks-included__gifts {
+
+  text-align: center !important;
+
+  font-family: Poppins, sans-serif !important;
+
+  font-weight: 700 !important;
+
+  font-size: 20px !important;
+
+  margin-top: 6px !important;
+
+}
+
+
+
+/* =========================
+
+   MOBILE FIX
+
+========================= */
+
+
+
+@media (max-width: 600px) {
+
+
+
+  .ks-sp__text {
+
+    font-size: 14.7px !important;
+
+  }
+
+
+
+  .ks-included__row {
+
+    grid-template-columns: 34px 1fr auto auto !important;
+
+    gap: 8px 10px !important;
+
+    align-items: center !important;
+
+  }
+
+
+
+  .ks-included__title {
+
+    font-family: Poppins, sans-serif !important;
+
+    font-weight: 700 !important;
+
+    font-style: normal !important;
+
+    font-size: 12.2px !important;
+
+    line-height: 18.29px !important;
+
+    letter-spacing: 0% !important;
+
+    text-align: left !important;
+
+    vertical-align: middle !important;
+
+  }
+
+
+
+  .ks-included__old {
+
+    display: block !important;
+
+    font-weight: 400 !important;
+
+    font-size: 12.2px !important;
+
+    line-height: 18.29px !important;
+
+    text-align: center !important;
+
+    margin-left: 0 !important;
+
+    justify-self: end !important;
+
+  }
+
+
+
+  .ks-included__new,
+
+  .ks-included__free {
+
+    font-weight: 400 !important;
+
+    font-size: 12.2px !important;
+
+    line-height: 18.29px !important;
+
+    text-align: center !important;
+
+    margin-left: 0 !important;
+
+    justify-self: end !important;
+
+  }
+
+}
+
+
+
+.ks-badge{display:none !important;}
+
+`.trim();
+
+
+
+  function injectStyleOnce() {
+
+    if (document.getElementById("ks-bundle-style")) return;
+
+    var s = document.createElement("style");
+
+    s.id = "ks-bundle-style";
+
+    s.type = "text/css";
+
+    s.appendChild(document.createTextNode(CSS));
+
+    document.head.appendChild(s);
+
+  }
+
+
+
+  function qs(sel, root) {
+
+    return (root || document).querySelector(sel);
+
+  }
+
+
+
+  function qsa(sel, root) {
+
+    return Array.prototype.slice.call((root || document).querySelectorAll(sel));
+
+  }
+
+
+
+  function moneyFromCents(cents, symbol) {
+
+    var v = Math.round(Number(cents || 0));
+
+    var s = String(Math.abs(v));
+
+    while (s.length < 3) s = "0" + s;
+
+    var dollars = s.slice(0, -2);
+
+    var centsPart = s.slice(-2);
+
+    return (symbol || "$") + dollars + "." + centsPart;
+
+  }
+
+
+
+  function safeText(text) {
+
+    return String(text == null ? "" : text);
+
+  }
+
+
+
+ function buildSalesPointsHTML() {
+
+  var svg1 = `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+<g clip-path="url(#clip0_2071_67)">
+
+<path d="M15.3953 13.0767C14.4092 13.3887 13.138 13.6198 11.5295 13.6198C9.92531 13.6198 8.65678 13.39 7.67175 13.0793C4.07185 17.0998 7.749 21.0512 8.90353 22.1225C9.036 22.2454 8.99588 22.4533 8.8276 22.5278C8.40788 22.7135 8.26172 23.0088 8.22263 23.2645C8.18213 23.53 8.40816 23.7655 8.69325 23.7655H10.386C11.0991 23.7655 11.4205 23.3247 11.5068 22.673H11.544C11.6303 23.3247 11.9517 23.7655 12.6648 23.7655H14.3759C14.661 23.7655 14.887 23.5299 14.8465 23.2645C14.8075 23.0088 14.6614 22.7135 14.2417 22.5278C14.0733 22.4533 14.0333 22.2454 14.1657 22.1225C15.3205 21.0509 18.9991 17.0981 15.3953 13.0767Z" fill="#F9BD55"/>
+
+<path d="M11.622 15.8906H11.429C10.6883 15.8906 10.088 16.491 10.088 17.2316V17.2528C10.088 17.2528 11.4232 20.1138 11.5254 22.0433C11.6276 20.1137 12.9629 17.2528 12.9629 17.2528C12.9747 16.504 12.371 15.8906 11.622 15.8906Z" fill="#F4DBCE"/>
+
+<path d="M11.5254 22.0435C11.5174 22.1954 11.5169 22.3417 11.5254 22.4802C11.534 22.3418 11.5335 22.1955 11.5254 22.0435Z" fill="#F4DBCE"/>
+
+<path d="M18.0267 8.78852C18.6684 8.78852 19.3903 8.19518 19.3903 8.19518C18.4315 8.03524 18.2344 7.10346 17.7209 5.90674C19.8321 4.85205 19.2968 1.60999 19.0064 0.381393C18.9688 0.222206 18.7636 0.181706 18.6654 0.312487C18.4124 0.649425 17.8738 1.11217 16.7502 1.37149C15.665 1.62189 15.0547 2.18064 14.7297 2.61639C13.203 2.00177 11.5296 2.09233 11.5296 2.09233C11.5296 2.09233 9.85603 2.00177 8.32941 2.61639C8.00428 2.18064 7.39397 1.62189 6.30872 1.37149C5.18512 1.11217 4.64653 0.649425 4.3935 0.312487C4.29525 0.181706 4.09012 0.2223 4.05253 0.381393C3.76209 1.60989 3.22687 4.85205 5.33803 5.90674C4.82456 7.10336 4.62741 8.03514 3.66862 8.19518C3.66862 8.19518 4.3905 8.78852 5.03222 8.78852C5.03222 8.78852 4.71141 9.55136 3.82903 9.72086C3.82903 9.72086 4.31034 10.5685 5.83434 10.5685C5.83434 10.5685 5.35303 11.2466 4.79156 11.416C4.79156 11.416 6.55622 13.6198 11.5295 13.6198C16.5027 13.6198 18.2674 11.416 18.2674 11.416C17.7059 11.2466 17.2246 10.5685 17.2246 10.5685C18.7486 10.5685 19.2299 9.72086 19.2299 9.72086C18.3475 9.55136 18.0267 8.78852 18.0267 8.78852Z" fill="#F9BD55"/>
+
+<path d="M11.5778 9.51709C11.5778 9.51709 11.5749 10.4757 10.4666 10.5563C10.5652 11.4959 11.0248 12.2072 11.5778 12.2072C12.1309 12.2072 12.5905 11.4959 12.6891 10.5563C11.5808 10.4757 11.5778 9.51709 11.5778 9.51709Z" fill="#52565B"/>
+
+<path d="M10.8378 11.7111C11.0361 12.0197 11.2945 12.2073 11.5778 12.2073C11.8613 12.2073 12.1196 12.0197 12.3179 11.7111C12.1197 11.4021 11.8613 11.2144 11.5778 11.2144C11.2943 11.2143 11.036 11.4021 10.8378 11.7111Z" fill="#FD605B"/>
+
+<path d="M16.36 22.4107C17.2446 21.9461 20.1179 20.1295 16.8797 17.5229C16.5439 19.7106 14.8767 21.4627 14.1657 22.1224C14.0332 22.2453 14.0733 22.4533 14.2417 22.5277C14.6614 22.7134 14.8075 23.0087 14.8465 23.2644C14.887 23.5299 14.661 23.7654 14.3759 23.7654H16.2553C16.5442 23.7654 16.768 23.5242 16.7245 23.2555C16.6917 23.0529 16.5909 22.8266 16.3402 22.6502C16.2523 22.5885 16.2642 22.461 16.36 22.4107Z" fill="#F9BD55"/>
+
+<path d="M19.9871 13.3943C19.3301 13.3008 18.73 13.7907 18.6995 14.4536C18.622 16.1321 18.134 17.3104 17.5413 18.131C17.9355 18.5528 18.1717 18.9504 18.2889 19.321C19.8232 17.9726 20.5722 16.0592 20.9172 14.8147C21.0995 14.1575 20.6623 13.4904 19.9871 13.3943Z" fill="#F9BD55"/>
+
+<path d="M19.0064 0.381359C19.004 0.371047 18.9991 0.362703 18.9953 0.353516C18.7913 0.767047 18.0288 2.15398 16.8051 2.56189C15.3612 3.0432 16.1633 4.08589 16.1633 4.08589L15.7623 4.32655C15.7623 4.32655 16.0029 5.44948 16.9655 5.44948L17.7838 5.87183C19.8194 4.78377 19.2938 1.5972 19.0064 0.381359Z" fill="#F98080"/>
+
+<path d="M6.25387 2.56189C5.03015 2.15398 4.26768 0.767047 4.06359 0.353516C4.05984 0.362797 4.05496 0.371141 4.05252 0.381359C3.76509 1.5972 3.23952 4.78377 5.27512 5.87192L6.09346 5.44958C7.05599 5.44958 7.29665 4.32664 7.29665 4.32664L6.89559 4.08598C6.89559 4.08598 7.69771 3.0432 6.25387 2.56189Z" fill="#F98080"/>
+
+<path d="M12.3793 8.53005C12.3793 8.92061 11.9684 9.4729 11.5778 9.4729C11.1873 9.4729 10.7764 8.92061 10.7764 8.53005C10.7764 8.13949 11.1873 8.43574 11.5778 8.43574C11.9684 8.43574 12.3793 8.13949 12.3793 8.53005Z" fill="#52565B"/>
+
+<path d="M11.5307 16.4503C12.1035 16.4503 12.5678 15.9859 12.5678 15.4131C12.5678 14.8403 12.1035 14.376 11.5307 14.376C10.9579 14.376 10.4935 14.8403 10.4935 15.4131C10.4935 15.9859 10.9579 16.4503 11.5307 16.4503Z" fill="#F9E63A"/>
+
+<path d="M11.5295 13.6198C10.1277 13.6198 8.98219 13.4443 8.05829 13.1927C8.32004 13.9156 9.43651 14.4863 10.8566 14.6256C11.0379 14.4702 11.2732 14.3757 11.5307 14.3757C11.7882 14.3757 12.0234 14.4702 12.2048 14.6256C13.6254 14.4862 14.7422 13.9151 15.0034 13.1919C14.079 13.4439 12.9327 13.6198 11.5295 13.6198Z" fill="#039BE6"/>
+
+<path d="M6.70921 22.4107C5.82468 21.9461 2.95134 20.1295 6.18956 17.5229C6.52537 19.7106 8.19252 21.4627 8.90352 22.1224C9.03599 22.2453 8.99596 22.4533 8.82759 22.5277C8.40787 22.7134 8.26171 23.0087 8.22271 23.2644C8.18221 23.5299 8.40824 23.7654 8.69334 23.7654H6.81393C6.52509 23.7654 6.30121 23.5242 6.34471 23.2555C6.37752 23.0529 6.47831 22.8266 6.72909 22.6502C6.81693 22.5885 6.80502 22.461 6.70921 22.4107Z" fill="#F9BD55"/>
+
+</g>
+
+<defs>
+
+<clipPath id="clip0_2071_67">
+
+<rect width="24" height="24" fill="white"/>
+
+</clipPath>
+
+</defs>
+
+</svg>`;
+
+
+
+  var svg2 = `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+<path d="M12 24C11.9399 24 11.8798 23.9995 11.8199 23.9985C4.42477 23.8739 0.198001 15.5046 4.40794 9.43622L10.3591 0.857953C10.7319 0.320625 11.3451 0 12 0C12.6549 0 13.2681 0.320625 13.6409 0.857953L19.5921 9.43617C23.802 15.5046 19.5752 23.8739 12.1801 23.9984C12.1202 23.9995 12.0601 24 12 24Z" fill="#97DBFF"/>
+
+<path d="M13.6435 23.8616C13.1714 23.943 12.6831 23.99 12.18 23.9985C12.1202 23.9995 12.0601 24 12 24C11.9283 24 11.8568 23.9993 11.7855 23.9978C4.40621 23.8491 0.206769 15.4919 4.40789 9.43617L10.3591 0.857953C10.7319 0.320625 11.3451 0 12 0C12.0066 0 12.0131 4.6875e-05 12.0196 9.375e-05C12.9556 0.00928125 13.4938 1.0702 12.9613 1.83839L7.69496 9.43617C3.77138 15.0918 7.17591 22.7455 13.6435 23.8616Z" fill="#55C2EB"/>
+
+<path d="M17.7511 18.7826C17.7511 19.647 17.0489 20.3478 16.1826 20.3478C15.3163 20.3478 14.6141 19.647 14.6141 18.7826C14.6141 17.9181 15.3163 17.2174 16.1826 17.2174C17.0489 17.2173 17.7511 17.9181 17.7511 18.7826ZM18.2739 14.0869C17.6964 14.0869 17.2282 14.5541 17.2282 15.1304C17.2282 15.7067 17.6964 16.1739 18.2739 16.1739C18.8514 16.1739 19.3196 15.7067 19.3196 15.1304C19.3196 14.5541 18.8514 14.0869 18.2739 14.0869Z" fill="#B8F4FF"/>
+
+</svg>`;
+
+
+
+  var svg3 = `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+<g clip-path="url(#clip0_2071_110)">
+
+<path d="M16.8814 15.7601C16.7888 15.7601 16.696 15.7247 16.6254 15.654C16.4839 15.5125 16.4839 15.2833 16.6254 15.1418C17.4631 14.304 17.9245 13.1882 17.9245 11.9999C17.9245 10.8116 17.4631 9.69581 16.6254 8.85802C16.4839 8.71659 16.4839 8.48728 16.6254 8.34581C16.7668 8.20439 16.9961 8.20439 17.1376 8.34581C19.1524 10.3606 19.1524 13.6391 17.1376 15.654C17.0668 15.7247 16.9742 15.7601 16.8814 15.7601Z" fill="#655E67"/>
+
+<path d="M15.4004 14.8926C15.3077 14.8926 15.215 14.8573 15.1443 14.7866C15.0029 14.6451 15.0029 14.4158 15.1443 14.2744C16.3984 13.0203 16.3984 10.9798 15.1443 9.72571C15.0029 9.58429 15.0029 9.35497 15.1443 9.21351C15.2858 9.07208 15.5151 9.07204 15.6565 9.21351C17.193 10.75 17.193 13.25 15.6565 14.7865C15.5858 14.8573 15.4931 14.8926 15.4004 14.8926Z" fill="#655E67"/>
+
+<path d="M8.36429 14.9783H6.32682C5.988 14.9783 5.71336 14.7036 5.71336 14.3648V9.63494C5.71336 9.29613 5.988 9.02148 6.32682 9.02148H8.36429V14.9783Z" fill="#655E67"/>
+
+<path d="M13.3042 17.3584L8.36429 14.9784V9.02166L13.3042 6.64172C13.5214 6.53705 13.7733 6.69535 13.7733 6.93647V17.0636C13.7733 17.3048 13.5214 17.4631 13.3042 17.3584Z" fill="#766D78"/>
+
+<path d="M13.3042 6.64172L12.3247 7.11361V16.8865L13.3042 17.3584C13.5214 17.463 13.7733 17.3048 13.7733 17.0636V6.93647C13.7733 6.69535 13.5214 6.53705 13.3042 6.64172Z" fill="#655E67"/>
+
+<path d="M20.4853 3.51471C15.799 -1.17157 8.20097 -1.17157 3.51469 3.51471C-1.17159 8.20099 -1.17159 15.799 3.51469 20.4853C8.20097 25.1716 15.799 25.1716 20.4853 20.4853C25.1715 15.799 25.1716 8.20099 20.4853 3.51471ZM4.30992 17.8803C4.16142 18.0288 3.91584 18.0067 3.79406 17.8356C0.996376 13.9061 1.35858 8.40251 4.88053 4.88051C8.40248 1.35851 13.9061 0.996398 17.8357 3.79404C18.0067 3.91582 18.0288 4.1614 17.8803 4.3099L4.30992 17.8803ZM5.75241 19.4146L19.4146 5.75234C19.557 5.60993 19.7931 5.62174 19.9176 5.78004C23.0237 9.72795 22.758 15.481 19.1195 19.1194C15.481 22.7578 9.72797 23.0236 5.78011 19.9175C5.62177 19.793 5.60995 19.557 5.75241 19.4146Z" fill="#FF9900"/>
+
+<path d="M20.4853 3.51487C17.9578 0.987375 14.5835 -0.176063 11.2756 0.0227343C14.101 0.192562 16.8778 1.356 19.0366 3.51487C23.7229 8.20116 23.7229 15.7991 19.0366 20.4854C16.8778 22.6442 14.101 23.8077 11.2756 23.9775C14.5834 24.1763 17.9578 23.0129 20.4853 20.4854C25.1716 15.7991 25.1716 8.20116 20.4853 3.51487Z" fill="#FF9900"/>
+
+</g>
+
+<defs>
+
+<clipPath id="clip0_2071_110">
+
+<rect width="24" height="24" fill="white"/>
+
+</clipPath>
+
+</defs>
+
+</svg>`;
+
+
+
+  var svg4 = `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+<g clip-path="url(#clip0_2071_125)">
+
+<path d="M11.9531 18.7734C12.8074 18.7734 13.5 19.466 13.5 20.3203C13.5 21.1746 12.8074 21.8672 11.9531 21.8672C11.0988 21.8672 10.4062 21.1746 10.4062 20.3203C10.4062 19.466 11.0988 18.7734 11.9531 18.7734ZM23.7017 8.58427C24.0804 8.23125 24.1013 7.638 23.7483 7.25925C20.6672 3.95348 16.495 2.13286 11.9998 2.13281C7.50497 2.13286 3.33276 3.95348 0.251669 7.25925C-0.101347 7.638 -0.0804409 8.2312 0.298309 8.58427C0.677106 8.93723 1.27031 8.91642 1.62332 8.53763C4.34582 5.61656 8.0309 4.00786 12.0001 4.00781C15.969 4.00786 19.6542 5.61656 22.3766 8.53763C22.5613 8.73577 22.8116 8.83594 23.0626 8.83594C23.2916 8.83594 23.521 8.75259 23.7017 8.58427ZM20.3009 12.4567C20.6684 12.0919 20.6706 11.4983 20.3058 11.1308C18.0284 8.83612 15.0785 7.57242 11.9998 7.57252C8.92031 7.57256 5.97047 8.83631 3.69365 11.1309C3.32897 11.4985 3.33131 12.0921 3.69881 12.4567C4.06636 12.8214 4.65993 12.8191 5.02462 12.4516C6.94673 10.5144 9.42389 9.44756 11.9998 9.44752C14.575 9.44742 17.0522 10.5143 18.975 12.4517C19.1582 12.6363 19.3993 12.7288 19.6404 12.7288C19.8792 12.7288 20.118 12.6381 20.3009 12.4567ZM8.6789 16.3457C9.54717 15.4854 10.8202 14.9297 11.9223 14.9297C11.9224 14.9297 11.9226 14.9297 11.9227 14.9297H11.9906C11.9908 14.9297 11.9908 14.9297 11.991 14.9297C13.093 14.9297 14.3661 15.4855 15.2342 16.3457C15.602 16.71 16.1956 16.7074 16.56 16.3395C16.9244 15.9717 16.9217 15.3781 16.5539 15.0137C15.3342 13.8053 13.5859 13.0547 11.9911 13.0547C11.9909 13.0547 11.9906 13.0547 11.9904 13.0547H11.9229C11.9226 13.0547 11.9225 13.0547 11.9222 13.0547C10.3274 13.0547 8.57892 13.8053 7.35928 15.0137C6.99145 15.3781 6.98868 15.9717 7.35314 16.3395C7.53647 16.5245 7.77778 16.6172 8.01914 16.6172C8.25759 16.6172 8.49614 16.5268 8.6789 16.3457Z" fill="url(#paint0_linear_2071_125)"/>
+
+</g>
+
+<defs>
+
+<linearGradient id="paint0_linear_2071_125" x1="-3.37093e-06" y1="12" x2="24" y2="12" gradientUnits="userSpaceOnUse">
+
+<stop stop-color="#00F2FE"/>
+
+<stop offset="0.021" stop-color="#03EFFE"/>
+
+<stop offset="0.293" stop-color="#24D2FE"/>
+
+<stop offset="0.554" stop-color="#3CBDFE"/>
+
+<stop offset="0.796" stop-color="#4AB0FE"/>
+
+<stop offset="1" stop-color="#4FACFE"/>
+
+</linearGradient>
+
+<clipPath id="clip0_2071_125">
+
+<rect width="24" height="24" fill="white"/>
+
+</clipPath>
+
+</defs>
+
+</svg>`;
+
+
+
+  return (
+
+    '<div class="ks-sp" data-ks-sp>' +
+
+      '<ul class="ks-sp__list">' +
+
+
+
+        '<li class="ks-sp__item">' +
+
+          '<span class="ks-sp__icon">' + svg1 + "</span>" +
+
+          '<span class="ks-sp__text">Improves health &amp; happiness</span>' +
+
+        "</li>" +
+
+
+
+        '<li class="ks-sp__item">' +
+
+          '<span class="ks-sp__icon">' + svg2 + "</span>" +
+
+          '<span class="ks-sp__text">Entices your cat to drink more water</span>' +
+
+        "</li>" +
+
+
+
+        '<li class="ks-sp__item">' +
+
+          '<span class="ks-sp__icon">' + svg3 + "</span>" +
+
+          '<span class="ks-sp__text">Super quiet &amp; Easy to clean</span>' +
+
+        "</li>" +
+
+
+
+        '<li class="ks-sp__item">' +
+
+          '<span class="ks-sp__icon">' + svg4 + "</span>" +
+
+          '<span class="ks-sp__text">No wires to chew or trip</span>' +
+
+        "</li>" +
+
+
+
+      "</ul>" +
+
+    "</div>"
+
+  );
+
+}
+
+
+
+
+
+  function buildIncludedHTML(cfg) {
+
+    var rows = cfg.items
+
+      .map(function (it) {
+
+        var left = '<div class="ks-included__check">✓</div>';
+
+
+
+        var title =
+
+          '<div class="ks-included__title">' +
+
+          safeText(it.title) +
+
+          "</div>";
+
+
+
+        var oldPrice =
+
+          it.oldCents != null
+
+            ? '<div class="ks-included__old">' + moneyFromCents(it.oldCents, cfg.currencySymbol) + "</div>"
+
+            : "";
+
+
+
+        var rightPrice = it.free
+
+          ? '<div class="ks-included__free">FREE</div>'
+
+          : '<div class="ks-included__new">' + moneyFromCents(it.newCents, cfg.currencySymbol) + "</div>";
+
+
+
+        return '<div class="ks-included__row">' + left + title + oldPrice + rightPrice + "</div>";
+
+      })
+
+      .join("");
+
+
+
+    return (
+
+      '<div class="ks-included" data-ks-included>' +
+
+        '<div class="ks-included__heading">What\u2019s included</div>' +
+
+        '<div class="ks-included__list">' + rows + "</div>" +
+
+        '<div class="ks-included__total">' +
+
+          '<div class="ks-included__total-label">TOTAL:</div>' +
+
+          '<div class="ks-included__total-old">' + moneyFromCents(cfg.totalOldCents, cfg.currencySymbol) + "</div>" +
+
+          '<div class="ks-included__total-new">' + moneyFromCents(cfg.totalNewCents, cfg.currencySymbol) + "</div>" +
+
+          '<div class="ks-included__pill">SAVE ' + safeText(cfg.savePercent) + "%</div>" +
+
+        "</div>" +
+
+        '<div class="ks-included__gifts"><span>' + safeText(cfg.freeGiftsCount) + "</span> Free Gifts Included</div>" +
+
+      "</div>"
+
+    );
+
+  }
+
+
+
+  function computeConfig(productId) {
+
+  function getCurrencyCode() {
+
+    try {
+
+      if (window.Shopify && window.Shopify.currency && window.Shopify.currency.active) {
+
+        return String(window.Shopify.currency.active).toUpperCase();
+
+      }
+
+    } catch (e) {}
+
+    return "USD";
+
+  }
+
+
+
+  function getCurrencyRate() {
+
+    try {
+
+      if (window.Shopify && window.Shopify.currency && typeof window.Shopify.currency.rate === "number") {
+
+        return window.Shopify.currency.rate;
+
+      }
+
+    } catch (e) {}
+
+    return null;
+
+  }
+
+
+
+  function convertUsdCentsToActive(usdCents, rate) {
+
+    var usd = Number(usdCents || 0) / 100;
+
+    var out = usd * Number(rate || 1);
+
+    return Math.round(out * 100);
+
+  }
+
+
+
+  function symbolFromCurrencyCode(code) {
+
+    var x = String(code || "").toUpperCase();
+
+    if (x === "USD") return "$";
+
+    if (x === "CAD") return "CA$";
+
+    if (x === "AUD") return "A$";
+
+    if (x === "NZD") return "NZ$";
+
+    if (x === "GBP") return "£";
+
+    if (x === "EUR") return "€";
+
+    if (x === "JPY") return "¥";
+
+    if (x === "SGD") return "S$";
+
+    if (x === "CHF") return "CHF ";
+
+    if (x === "SEK") return "kr ";
+
+    if (x === "NOK") return "kr ";
+
+    if (x === "DKK") return "kr ";
+
+    if (x === "PHP") return "PHP ";
+
+    return x + " ";
+
+  }
+
+
+
+  var currencyCode = getCurrencyCode();
+
+  var currencySymbol = symbolFromCurrencyCode(currencyCode);
+
+
+
+  var loopProduct =
+
+    (window.LOOP_WIDGET && window.LOOP_WIDGET[productId] && window.LOOP_WIDGET[productId].product) ||
+
+    null;
+
+
+
+  var mainOldCents = loopProduct && loopProduct.compare_at_price ? Number(loopProduct.compare_at_price) : null;
+
+  var mainNewCents = loopProduct && loopProduct.price ? Number(loopProduct.price) : null;
+
+
+
+  if (mainOldCents == null) mainOldCents = 17995;
+
+  if (mainNewCents == null) mainNewCents = 8995;
+
+
+
+  var rate = getCurrencyRate();
+
+
+
+  if (!rate) {
+
+    var baseUsdMainNew = 8995;
+
+    if (baseUsdMainNew > 0 && Number(mainNewCents) > 0) {
+
+      rate = (Number(mainNewCents) / 100) / (baseUsdMainNew / 100);
+
+    } else {
+
+      rate = 1;
+
+    }
+
+  }
+
+
+
+  var giftsOld = {
+
+    plan: convertUsdCentsToActive(12000, rate),
+
+    warranty: convertUsdCentsToActive(6700, rate),
+
+    shipping: convertUsdCentsToActive(1000, rate),
+
+    tracker: convertUsdCentsToActive(9700, rate),
+
+    toy: convertUsdCentsToActive(1000, rate),
+
+    cleaning: convertUsdCentsToActive(1000, rate)
+
+  };
+
+
+
+  var items = [
+
+    { title: "Wireless Fountain + 2-month filters", oldCents: mainOldCents, newCents: mainNewCents, free: false },
+
+    { title: "KittySpout protection plan", oldCents: giftsOld.plan, free: true },
+
+    { title: "1-YR Warranty", oldCents: giftsOld.warranty, free: true },
+
+    { title: "Free Shipping", oldCents: giftsOld.shipping, free: true },
+
+    { title: "Cat Health Tracker", oldCents: giftsOld.tracker, free: true },
+
+    { title: "1 Cat Toy", oldCents: giftsOld.toy, free: true },
+
+    { title: "Cleaning Kit", oldCents: giftsOld.cleaning, free: true }
+
+  ];
+
+
+
+  var totalOldCents = items.reduce(function (acc, it) {
+
+    return acc + (it.oldCents != null ? Number(it.oldCents) : 0);
+
+  }, 0);
+
+
+
+  var totalNewCents = mainNewCents;
+
+
+
+  var savePercent = Math.round(((totalOldCents - totalNewCents) / totalOldCents) * 100);
+
+  if (!isFinite(savePercent) || savePercent < 0) savePercent = 50;
+
+
+
+  return {
+
+    currencySymbol: currencySymbol,
+
+    items: items,
+
+    totalOldCents: totalOldCents,
+
+    totalNewCents: totalNewCents,
+
+    savePercent: savePercent,
+
+    freeGiftsCount: 6
+
+  };
+
+}
+
+
+
+
+
+  function removeStaticThings(root) {
+
+    qsa(".product-block--sales-point", root).forEach(function (b) { b.style.display = "none"; });
+
+
+
+    qsa(".product-block", root).forEach(function (b) {
+
+      if (!b) return;
+
+      if (b.querySelector && b.querySelector(".ks-badge")) b.style.display = "none";
+
+      if (b.querySelector && b.querySelector("img[src*='FREE_ALL_svg']")) b.style.display = "none";
+
+      if (b.querySelector && b.querySelector("#custom-variant-image")) b.style.display = "none";
+
+    });
+
+  }
+
+
+
+  function run() {
+
+    injectStyleOnce();
+
+
+
+    var root = qs("[data-product-blocks]");
+
+    if (!root) return false;
+
+
+
+    var form = qs('form[action="/cart/add"]', root);
+
+    if (!form) return false;
+
+
+
+    var productId = form.getAttribute("data-productid") || (qs('input[name="product-id"]', form) ? qs('input[name="product-id"]', form).value : "");
+
+    if (!productId) return false;
+
+
+
+    var tpBlock = qsa(".product-block", root).find(function (b) {
+
+      var a = b.querySelector && b.querySelector("a[href*='trustpilot.com']");
+
+      return !!a;
+
+    });
+
+
+
+    if (tpBlock && !qs("[data-ks-sp]", root)) {
+
+      var spWrap = document.createElement("div");
+
+      spWrap.innerHTML = buildSalesPointsHTML();
+
+      var spEl = spWrap.firstElementChild;
+
+      tpBlock.parentNode.insertBefore(spEl, tpBlock.nextSibling);
+
+    }
+
+
+
+    if (!qs("[data-ks-included]", root)) {
+
+      var cfg = computeConfig(String(productId));
+
+
+
+      var saleBlock = qsa(".product-block", root).find(function (b) {
+
+        return /EARLY SPRING|VALENTINE|SALE|FREE GIFTS/i.test(b.textContent || "");
+
+      });
+
+
+
+      var anchor = saleBlock || form;
+
+
+
+      var wrap = document.createElement("div");
+
+      wrap.innerHTML = buildIncludedHTML(cfg);
+
+      var included = wrap.firstElementChild;
+
+
+
+      anchor.parentNode.insertBefore(included, anchor.nextSibling);
+
+    }
+
+
+
+    removeStaticThings(root);
+
+    return true;
+
+  }
+
+
+
+  function init() {
+
+    if (run()) return;
+
+
+
+    var mo = new MutationObserver(function () {
+
+      if (!run()) return;
+
+      mo.disconnect();
+
+    });
+
+
+
+    mo.observe(document.documentElement, { childList: true, subtree: true });
+
+  }
+
+
+
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
+
+  else init();
+
+})();
+
+
+
+(function () {
+
+  "use strict";
+
+
+
+  if (location.pathname !== "/products/wf-cw40-1") return;
+
+
+
+  var HANDLE = "wf-cw40-1";
+
+  var BASE_FILTER_CENTS = 2999;
+
+  var BASE_PROTECTION_CENTS = 999;
+
+
+
+  var EUR_COUNTRIES = {
+
+    AT: 1, BE: 1, BG: 1, HR: 1, CY: 1, CZ: 1, DK: 1, EE: 1, FI: 1, FR: 1,
+
+    DE: 1, GR: 1, HU: 1, IE: 1, IT: 1, LV: 1, LT: 1, LU: 1, MT: 1, NL: 1,
+
+    PL: 1, PT: 1, RO: 1, SK: 1, SI: 1, ES: 1, SE: 1
+
+  };
+
+
+
+  var GBP_COUNTRIES = { GB: 1, UK: 1 };
+
+
+
+  function getCountry() {
+
+    try { return new URLSearchParams(location.search).get("country"); }
+
+    catch (e) { return null; }
+
+  }
+
+
+
+  function findTarget() {
+
+    var nodes = document.querySelectorAll(".product-block p");
+
+    for (var i = 0; i < nodes.length; i++) {
+
+      if ((nodes[i].textContent || "").indexOf("Filters renew at") !== -1) return nodes[i];
+
+    }
+
+    return null;
+
+  }
+
+
+
+  function formatMoney(cents, currencyCode) {
+
+    var amount = (cents / 100).toFixed(2);
+
+
+
+    if (currencyCode === "EUR") return "€" + amount;
+
+    if (currencyCode === "GBP") return "£" + amount;
+
+    if (currencyCode === "USD") return "$" + amount;
+
+
+
+    try {
+
+      return new Intl.NumberFormat(undefined, { style: "currency", currency: currencyCode }).format(cents / 100);
+
+    } catch (e) {
+
+      return amount;
+
+    }
+
+  }
+
+
+
+  function fetchProduct(country) {
+
+    var url = "/products/" + HANDLE + ".js";
+
+    if (country) url += "?country=" + encodeURIComponent(country);
+
+    return fetch(url, { credentials: "same-origin" })
+
+      .then(function (r) { return r.ok ? r.json() : Promise.reject(new Error("fetch_failed")); });
+
+  }
+
+
+
+  function getPrice(product) {
+
+    if (product && product.variants && product.variants[0] && typeof product.variants[0].price === "number") {
+
+      return product.variants[0].price;
+
+    }
+
+    if (product && typeof product.price === "number") return product.price;
+
+    return null;
+
+  }
+
+
+
+  function resolveCurrency(country, marketCurrency) {
+
+    var c = (country || "").toUpperCase().trim();
+
+
+
+    if (GBP_COUNTRIES[c]) return "GBP";
+
+    if (EUR_COUNTRIES[c]) return "EUR";
+
+
+
+    return (marketCurrency || "USD").toUpperCase();
+
+  }
+
+
+
+  function run() {
+
+    var el = findTarget();
+
+    if (!el) return;
+
+
+
+    var country = (getCountry() || "").toUpperCase().trim();
+
+
+
+    Promise.all([
+
+      fetchProduct("US"),
+
+      fetchProduct(country || null)
+
+    ])
+
+      .then(function (res) {
+
+        var usProduct = res[0];
+
+        var marketProduct = res[1];
+
+
+
+        var usCents = getPrice(usProduct);
+
+        var marketCents = getPrice(marketProduct);
+
+
+
+        if (!usCents || !marketCents || usCents <= 0) return;
+
+
+
+        var ratio = marketCents / usCents;
+
+
+
+        var filterCents = Math.round(BASE_FILTER_CENTS * ratio);
+
+        var protectionCents = Math.round(BASE_PROTECTION_CENTS * ratio);
+
+
+
+        var currencyCode = resolveCurrency(country, marketProduct && marketProduct.currency);
+
+
+
+        var filterText = formatMoney(filterCents, currencyCode);
+
+        var protectionText = formatMoney(protectionCents, currencyCode);
+
+
+
+        el.textContent =
+
+          "Filters renew at " +
+
+          filterText +
+
+          " + shipping & protection plan at " +
+
+          protectionText +
+
+          " every 30 days for fresh, filtered water at the lowest cost. Pause or cancel anytime.";
+
+      })
+
+      .catch(function () {});
+
+  }
+
+
+
+  if (document.readyState === "loading") {
+
+    document.addEventListener("DOMContentLoaded", run);
+
+  } else {
+
+    run();
+
+  }
+
+
+
+})();
+
+
+
+</script>
+
+
+
+
+
+
+
+
+
+
+
+  <style>
+
+    html body .cbb-frequently-bought-container {
+
+    padding-top: 120px !important;
+
+}
+
+  </style>
+
+  
+
+
+
+
+
+  
+
+    <script>
+  var defaultTextEl = document.querySelector(".acc-top-bar__center p")
+  var defaultText = defaultTextEl ? defaultTextEl.innerHTML : ''
+var threshold = 125
+
+function barUpdate(){
+    if(!document.querySelector(".acc-top-bar__center p")) return
+    if(!Rebuy.Cart){
+      return
+    }
+  
+	var subtotal = (Rebuy.Cart.subtotal() / 100).toFixed(2)
+	if(subtotal != 0){
+        if(document.querySelector(".acc-top-bar__right")){
+          document.querySelector(".acc-top-bar__right").classList.add("bar-hidden")
+        }
+		
+		if(document.querySelector(".acc-top-bar__left")){
+			document.querySelector(".acc-top-bar__left").classList.add("bar-hidden")
+		}
+		
+		if(subtotal < threshold){
+            
+			document.querySelector(".acc-top-bar__center p").innerHTML = ` 			
+			You are <b>$${(125 - formatMoney(Rebuy.Cart.subtotal(),"{{amount}}")).toFixed(2)}</b> away from <b>Free Shipping!</b>`
+            
+			document.querySelector(".acc-top-bar__center").classList.add("ship-icon")
+		} else {
+			document.querySelector(".acc-top-bar__center").classList.remove("ship-icon")
+			document.querySelector(".acc-top-bar__center p").innerHTML = `Congratulations! You've Unlocked Free Shipping`
+		}
+		
+	} else {
+		document.querySelector(".acc-top-bar__right").classList.remove("bar-hidden")
+		document.querySelector(".acc-top-bar__center").classList.remove("ship-icon")
+		if(document.querySelector(".acc-top-bar__left")){
+			document.querySelector(".acc-top-bar__left").classList.remove("bar-hidden")
+		}
+		document.querySelector(".acc-top-bar__center p").innerHTML = defaultText
+	}
+}
+
+
+setInterval(function(){
+	
+	if(window.Rebuy != undefined && Shopify.country == "US"){
+		barUpdate()
+	}
+},1000)
+</script>
+<style>
+  .bar-hidden {
+    display: none;
+}
+
+
+.acc-top-bar__center.ship-icon:before {
+    content: '';
+    background: url(/cdn/shop/files/shipping-icon.svg);
+    width: 24px !important;
+    height: 24px !important;
+    margin-right: 5px;
+}
+
+.acc-top-bar__center.ship-icon {
+    display: flex;
+    align-items:center;
+}
+</style>
+
+  
+
+  
+
+
+
+  <style>
+
+    .nvd-mini {
+
+        display: none !important;
+
+    }
+
+  </style>
+
+
+
+
+
+
+
+
+
+<script>
+
+  (function () {
+
+    var path = (window.location.pathname || '').toLowerCase();
+
+    if (path.indexOf('doggyspout') === -1) return;
+
+
+
+    document.documentElement.classList.add('is-doggy-desktop-clean');
+
+    document.addEventListener('DOMContentLoaded', function () {
+
+      document.body.classList.add('is-doggy-desktop-clean');
+
+    });
+
+  })();
+
+</script>
+
+<script>
+
+  if (location.pathname.toLowerCase().includes('doggyspout')) {
+
+    document.documentElement.classList.add('is-doggyspout');
+
+  }
+
+</script>
+
+<style>
+
+  @media (max-width: 768px) {
+
+  html.is-doggyspout .logo-middle-mobile.mobile-only{
+
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  }
+
+}
+
+</style>
+
+
+
+ <!-- Widget : Free Gifts -->
+
+<!-- End Widget : Free Gifts -->
+
+
+
+<script>
+
+  var forcelock = false
+
+</script>
+
+<style>
+
+  .rebuy-cart__flyout-discount-container {
+
+	display: none;
+
+}
+
+  li.rebuy-cart__flyout-item.product-stainless-steel-replacement-filters-renew .rebuy-cart__flyout-item-subscription {
+
+    display: none;
+
+}
+
+  .rebuy-cart__flyout-discount-form {
+
+	display: none;
+
+}
+
+</style><style>
+#dsUp{position:fixed;inset:0;z-index:2147483647;display:none;align-items:center;justify-content:center;padding:16px;background:rgba(20,20,20,.62);font-family:Poppins,sans-serif;color:#000}
+#dsUp.is-open{display:flex}
+#dsUp .dsup-box{position:relative;width:420px;max-width:100%;max-height:calc(100vh - 32px);overflow:auto;box-sizing:border-box;background:#fff;border-radius:22px;padding:22px 16px 20px;display:flex;flex-direction:column;gap:14px;box-shadow:0 24px 60px rgba(0,0,0,.28)}
+#dsUp .dsup-x{position:absolute;top:2px;right:4px;width:44px;height:44px;border:0;background:transparent;border-radius:22px;display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0;color:#000}
+#dsUp h2{margin:0;font-size:26px;line-height:1.2;font-weight:800;letter-spacing:.3px;text-align:center;padding:0 36px;text-transform:uppercase;font-family:Poppins,sans-serif;color:#000}
+#dsUp .dsup-media{width:100%;aspect-ratio:4/3;border-radius:14px;overflow:hidden;background:#eee;flex-shrink:0}
+#dsUp .dsup-media img,#dsUp .dsup-media video{width:100%;height:100%;object-fit:cover;display:block}
+#dsUp .dsup-info{display:flex;flex-direction:column;gap:8px}
+#dsUp .dsup-name{margin:0;font-size:16px;line-height:1.35;font-weight:600;color:#1a1a1a}
+#dsUp .dsup-name:empty{display:none}
+#dsUp .dsup-prices{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+#dsUp .dsup-was{margin:0;font-size:18px;line-height:1.2;font-weight:500;color:#6b6b6b;text-decoration:line-through}
+#dsUp .dsup-price{margin:0;font-size:26px;line-height:1.1;font-weight:800;color:#1c1d1d}
+#dsUp .dsup-prices.is-sale .dsup-price{color:#0b7a02}
+#dsUp .dsup-off{background:#0b7a02;color:#fff;font-size:14px;font-weight:700;padding:5px 12px;border-radius:50px}
+#dsUp .dsup-sub{margin:0;font-size:18px;line-height:1.5;font-weight:500;color:#5e5e5e}
+#dsUp ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px}
+#dsUp li{display:flex;align-items:center;gap:12px;font-size:17px;line-height:1.4;color:#1a1a1a}
+#dsUp li svg{flex-shrink:0}
+#dsUp .dsup-yes{width:100%;height:56px;margin-top:8px;border:0;border-radius:50px;background:#000;color:#fff;font-family:Poppins,sans-serif;font-size:17px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;cursor:pointer;flex-shrink:0}
+#dsUp .dsup-yes[disabled]{opacity:.6;cursor:wait}
+#dsUp .dsup-no{align-self:center;font-size:14px;font-weight:500;text-decoration:underline;text-underline-offset:3px;color:#5e5e5e;padding:6px 12px;background:none;border:0;cursor:pointer;font-family:Poppins,sans-serif}
+@media (max-width:480px){#dsUp .dsup-box{width:358px}#dsUp h2{font-size:24px}}
+@media (max-height:760px){#dsUp .dsup-box{gap:10px;padding:18px 16px 14px}#dsUp h2{font-size:22px}#dsUp .dsup-media{aspect-ratio:16/9}#dsUp .dsup-sub{font-size:15px;line-height:1.4}#dsUp li{font-size:15px;line-height:1.3}#dsUp .dsup-price{font-size:22px}#dsUp .dsup-yes{height:50px;margin-top:4px}}
+</style>
+<div id="dsUp" aria-hidden="true">
+  <div class="dsup-box" role="dialog" aria-modal="true" aria-labelledby="dsUpTitle">
+    <button type="button" class="dsup-x" aria-label="Close"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <h2 id="dsUpTitle"></h2>
+    <div class="dsup-media"></div>
+    <div class="dsup-info">
+      <p class="dsup-name"></p>
+      <div class="dsup-prices"></div>
+      <p class="dsup-sub"></p>
+    </div>
+    <ul></ul>
+    <button type="button" class="dsup-yes"></button>
+    <button type="button" class="dsup-no"></button>
+  </div>
+</div>
+<script>
+(function () {
+  var OFFERS = {
+    mat: {
+      handle: 'doggymat',
+      title: 'GOT A SPLASHER?',
+      sub: function () { return 'Our Anti Splash Mat protects your DoggySpout from good boys and good girls who make a mess when they drink.'; },
+      name: 'Anti-Splash Mat For The DoggySpout™',
+      bullets: ['100% made from silicone', 'Protects from spills, splashes, and scratches', '18.5" x 11.6"'],
+      cta: 'I’ll take it',
+      no: 'No thank you, continue to checkout'
+    },
+    filters: {
+      handle: '12-week-filter-pack', /* display only: image */
+      video: '/cdn/shop/files/ds-filter-layers-loop.mp4', /* 12-08: Juan's clip 45a5ff08 trimmed to the filter-layers part (first 1.5s was a hand) */
+      /* Dante 12-05: Yes does NOT sell another product. It adds the same kind of "12-week Filter Pack" line the post-purchase
+         upgrade adds (product 10360897634587); Loop flow 20979 sees it when the subscription is created and moves the
+         subscription to 3-month filters (plan + swap + shipping). */
+      addHandle: 'ds-filter-upgrade-12x', /* Rey 12-06: $9.99 FLT-F89-12-DS (product 10689813545243); Loop flow 30965 swaps the fountain to it at $99.99 every 12 wks, free shipping */
+      title: 'UPGRADE YOUR ORDER',
+      sub: function (price, off) { return 'For the purchase of a new fountain upgrade to a 3-month filter supply ' + (off ? 'at ' + off + '% off.' : 'for just ' + price + '.'); },
+      name: '',
+      bullets: ['FREE water pump replacements for life', 'FREE shipping on all orders', 'Filters delivered every 3 months, so you don’t have to worry'],
+      cta: 'Upgrade my order',
+      no: 'No thank you, continue to checkout'
+    }
+  };
+  var SEEN = 'dsUpSeen', PREVIEW = 'dsUpPreview';
+  try {
+    var q = new URLSearchParams(location.search).get('ds_upsell');
+    if (q === 'off') { sessionStorage.removeItem(PREVIEW); sessionStorage.removeItem(SEEN); }
+    else if (q && OFFERS[q]) { sessionStorage.setItem(PREVIEW, q); sessionStorage.removeItem(SEEN); }
+  } catch (e) {}
+
+  function arm() {
+    var v = window.dsCheckoutUpsell;
+    if (!OFFERS[v]) { try { v = sessionStorage.getItem(PREVIEW); } catch (e) { v = null; } }
+    return OFFERS[v] ? v : null;
+  }
+  var root = (window.Shopify && Shopify.routes && Shopify.routes.root) || '/';
+  var modal = document.getElementById('dsUp');
+  var check = '<svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#dd9933"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  var busy = false, pending = null, pendingPlan = null, flow = 'checkout';
+
+  function money(cents) {
+    var cur = (window.Shopify && Shopify.currency && Shopify.currency.active) || 'USD';
+    try { return new Intl.NumberFormat('en-US', { style: 'currency', currency: cur }).format(cents / 100); }
+    catch (e) { return '$' + (cents / 100).toFixed(2); }
+  }
+  function checkoutUrl() {
+    var code = '';
+    try { code = (sessionStorage.getItem('cd_discount') || '').trim(); } catch (e) {}
+    return code ? '/checkout?discount=' + encodeURIComponent(code) : '/checkout';
+  }
+  function go() { window.location.href = checkoutUrl(); }
+  function done() { close(); if (flow === 'checkout') go(); else letGo(); }
+  /* Keep the pop-up above other pop-ups (the email 'Try Your Luck' one opens late on mobile with the same max z-index):
+     while open, stay the last child of <body>, so a tie on z-index goes to us. */
+  var topObs = null;
+  function toTop() { if (document.body.lastElementChild !== modal) document.body.appendChild(modal); }
+  function keepOnTop(on) {
+    if (topObs) { topObs.disconnect(); topObs = null; }
+    if (!on) return;
+    toTop();
+    if (window.MutationObserver) { topObs = new MutationObserver(toTop); topObs.observe(document.body, { childList: true }); }
+  }
+  function close() { keepOnTop(false); var vv = modal.querySelector('video'); if (vv) vv.pause(); modal.classList.remove('is-open'); modal.setAttribute('aria-hidden', 'true'); document.documentElement.style.overflow = ''; }
+
+  function fill(o, p, ap) {
+    var pv = ap || p, vr = pv.variants.filter(function (x) { return x.available; })[0] || pv.variants[0];
+    var dv = p.variants[0];
+    var price = money(vr.price), was = vr.compare_at_price && vr.compare_at_price > vr.price ? vr.compare_at_price : 0;
+    var off = was ? Math.round((1 - vr.price / was) * 100) : 0;
+    modal.querySelector('h2').textContent = o.title;
+    modal.querySelector('.dsup-sub').textContent = o.sub(price, off);
+    var media = modal.querySelector('.dsup-media'); media.innerHTML = '';
+    var vid = (p.media || []).filter(function (m) { return m.media_type === 'video' && m.sources && m.sources.length; })[0];
+    if (o.video) {
+      var v0 = document.createElement('video');
+      v0.muted = true; v0.loop = true; v0.autoplay = true; v0.playsInline = true; v0.setAttribute('playsinline', ''); v0.setAttribute('muted', ''); v0.setAttribute('aria-label', o.title);
+      v0.src = o.video; media.appendChild(v0); try { v0.play(); } catch (e) {}
+    } else if (vid) {
+      var mp4 = vid.sources.filter(function (s) { return /mp4/.test(s.mime_type || s.format || ''); })[0] || vid.sources[0];
+      var v = document.createElement('video');
+      v.muted = true; v.loop = true; v.autoplay = true; v.playsInline = true; v.setAttribute('playsinline', ''); v.setAttribute('aria-label', o.title);
+      if (vid.preview_image && vid.preview_image.src) v.poster = vid.preview_image.src;
+      v.src = mp4.url; media.appendChild(v);
+    } else {
+      var src = (dv.featured_image && dv.featured_image.src) || p.featured_image || '';
+      if (src && src.indexOf('//') === 0) src = 'https:' + src;
+      var img = document.createElement('img');
+      img.src = src ? src + (src.indexOf('?') > -1 ? '&' : '?') + 'width=840' : ''; img.alt = o.name || p.title;
+      media.appendChild(img);
+    }
+    modal.querySelector('.dsup-name').textContent = o.name;
+    var pr = modal.querySelector('.dsup-prices');
+    var sr = '<span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">';
+    pr.className = 'dsup-prices' + (was || o.priceLabel ? ' is-sale' : '');
+    if (o.priceLabel) pr.innerHTML = '<p class="dsup-price"></p>', pr.firstChild.textContent = o.priceLabel; else
+    pr.innerHTML = (was ? '<p class="dsup-was">' + sr + 'Was </span>' + money(was) + '</p>' : '') +
+      '<p class="dsup-price">' + (was ? sr + 'Now </span>' : '') + price + '</p>' +
+      (was ? '<span class="dsup-off">' + off + '% OFF</span>' : '');
+    modal.querySelector('ul').innerHTML = o.bullets.map(function () { return '<li>' + check + '<span></span></li>'; }).join('');
+    [].forEach.call(modal.querySelectorAll('li span'), function (s, i) { s.textContent = o.bullets[i]; });
+    var yes = modal.querySelector('.dsup-yes'); yes.textContent = o.cta; yes.disabled = false;
+    modal.querySelector('.dsup-no').textContent = o.no;
+    pending = vr.id;
+    var g = (p.selling_plan_groups || [])[0]; pendingPlan = (g && g.selling_plans && g.selling_plans[0] && g.selling_plans[0].id) || null;
+  }
+
+  function open(key, mode) {
+    var o = OFFERS[key];
+    flow = mode || 'checkout';
+    busy = true;
+    Promise.all([
+      fetch(root + 'products/' + o.handle + '.js').then(function (r) { if (!r.ok) throw 0; return r.json(); }),
+      fetch(root + 'cart.js').then(function (r) { return r.json(); }),
+      o.addHandle ? fetch(root + 'products/' + o.addHandle + '.js').then(function (r) { if (!r.ok) throw 0; return r.json(); }) : null
+    ]).then(function (res) {
+      var p = res[0], cart = res[1], ap = res[2] || p;
+      var inCart = (cart.items || []).some(function (i) { return i.product_id === ap.id; });
+      if (inCart || !(cart.items || []).length) { busy = false; return flow === 'checkout' ? go() : letGo(); }
+      fill(o, p, ap);
+      if (res[2]) { pending = ap.variants[0].id; pendingPlan = null; }
+      try { sessionStorage.setItem(SEEN, '1'); } catch (e) {}
+      keepOnTop(true);
+      modal.classList.add('is-open'); modal.setAttribute('aria-hidden', 'false');
+      document.documentElement.style.overflow = 'hidden';
+      modal.querySelector('.dsup-yes').focus();
+      window.dispatchEvent(new CustomEvent('ds:checkout-upsell:shown', { detail: { offer: key, variant: pending } }));
+      busy = false;
+    }).catch(function () { busy = false; if (flow === 'checkout') go(); else letGo(); });
+  }
+
+  window.addEventListener('click', function (e) {
+    var key = arm();
+    if (!key) return;
+    var t = e.target.closest && e.target.closest('.cd-checkout, #CartDrawerForm [name="checkout"], .cart__checkout, form[action*="/cart"] [name="checkout"]');
+    if (!t) return;
+    try { if (sessionStorage.getItem(SEEN)) return; } catch (err) {}
+    e.preventDefault(); e.stopPropagation(); e.stopImmediatePropagation();
+    if (!busy) open(key);
+  }, true);
+
+
+  /* Add-to-cart trigger (Juan 12-05). The DS fountain PDPs go straight to /checkout as soon as /cart/add.js answers,
+     so the pop-up has to open BETWEEN the add and that redirect: our fetch wrapper does the real add, then holds the
+     page's promise until the shopper answers. Yes -> the offer is added, then the page carries on (checkout).
+     No thank you / X / backdrop / Esc -> the page carries on with the fountain only. Not for drawer adds or our own add. */
+  var lastDrawerClick = 0, release = null;
+  document.addEventListener('click', function (e) {
+    if (e.target.closest && e.target.closest('#CartDrawer, cart-drawer, .cart-drawer')) lastDrawerClick = Date.now();
+  }, true);
+  function wantsHold(body) {
+    if (String(body || '').indexOf('_upsell') > -1) return null;
+    var key = arm(); if (!key || busy || release) return null;
+    try { if (sessionStorage.getItem(SEEN)) return null; } catch (err) {}
+    if (Date.now() - lastDrawerClick < 3000) return null;
+    return key;
+  }
+  function isAddUrl(u) { return /\/cart\/add(\.js)?(\?|$)/.test(String(u || '')); }
+  if (window.fetch) {
+    var _f = window.fetch;
+    window.fetch = function (input, init) {
+      var url = typeof input === 'string' ? input : (input && input.url) || '', body = init && init.body;
+      var p = _f.apply(this, arguments);
+      if (!isAddUrl(url)) return p;
+      var key = wantsHold(typeof body === 'string' ? body : '');
+      if (!key) return p;
+      return p.then(function (r) {
+        if (!r || !r.ok) return r;
+        return new Promise(function (resolve) {
+          var t = setTimeout(function () { if (!modal.classList.contains('is-open')) finish(); }, 8000); /* never strand the shopper */
+          function finish() { clearTimeout(t); if (release === finish) release = null; resolve(r); }
+          release = finish;
+          open(key, 'hold');
+        });
+      });
+    };
+  }
+  function letGo() { var f = release; release = null; if (f) f(); }
+
+  function offerLine() {
+    var line = { id: pending, quantity: 1, properties: { _upsell: 'checkout-popup' } };
+    if (pendingPlan) line.selling_plan = pendingPlan;
+    return line;
+  }
+  modal.querySelector('.dsup-yes').addEventListener('click', function () {
+    var b = this; if (b.disabled || !pending) return; b.disabled = true;
+    fetch(root + 'cart/add.js', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify({ items: [offerLine()] }) })
+      .then(function (r) { if (r.ok) window.dispatchEvent(new CustomEvent('ds:checkout-upsell:added', { detail: { variant: pending } })); })
+      .catch(function () {})
+      .then(function () {
+        if (flow === 'checkout') return go();
+        close(); letGo();
+      });
+  });
+  modal.querySelector('.dsup-no').addEventListener('click', done);
+  modal.querySelector('.dsup-x').addEventListener('click', done);
+  modal.addEventListener('click', function (e) { if (e.target === modal) done(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && modal.classList.contains('is-open')) done(); });
+})();
+</script>
+<style> #ProductSection-template--17664041746652__main-8360186151132 .scm-reviews-rate,#ProductSection-template--17395781337308__main-8369671045340 .scm-reviews-rate {margin-bottom: -20px !important;} </style>
+<div id="shopify-block-AVElYbHJnemxjbVVrN__10840395464443086010" class="shopify-block shopify-app-block">
+
+
+<script>
+  console.log("[Alia app extension] v1.0.5");
+
+  const BACKEND_URL = "/alia";
+
+  window.ALIA_SHOPIFY_EXTENSION_INFO = {
+    customerID: "",
+    country: "US",
+    market: "united-states",
+    language: "en"
+  }
+
+  if (document.readyState !== "loading") {
+    initAlia();
+  } else {
+    document.addEventListener("DOMContentLoaded", () => initAlia(), { once: true });
+  }
+
+  async function initAlia() {
+    const url = BACKEND_URL + "/public/launcher/doggyspout.myshopify.com.js";
+    const script = document.createElement("script");
+    script.src = url;
+    script.async = true;
+    script.referrerPolicy = "strict-origin";
+    document.head.appendChild(script);
+  }
+</script>
+
+</div>

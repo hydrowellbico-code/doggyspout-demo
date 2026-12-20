@@ -1,0 +1,976 @@
+<div id="shopify-section-template--29119143149851__reason_five" class="shopify-section"><link href="/cdn/shop/t/17/assets/doggyspout-listicle.css" rel="stylesheet" type="text/css" media="all" />
+<section
+
+  class="ds-landing ds-proof"
+
+  data-ds-testimonials="template--29119143149851__reason_five"
+
+  data-per-desktop="3"
+
+  data-per-mobile="1"
+
+>
+
+  <style>
+
+    /* ---------- section shell ---------- */
+
+    #shopify-section-template--29119143149851__reason_five .ds-proof{
+
+      padding: 48px 0 50px;
+
+      background: #fffdf9;
+
+      color: #191919;
+
+    }
+
+    #shopify-section-template--29119143149851__reason_five .ds-proof .ds-section-heading{
+
+      color: #e7a329;
+
+      font-size: 28px;
+
+      line-height: 1.18;
+
+    }
+
+    #shopify-section-template--29119143149851__reason_five .ds-proof__body{
+
+      margin-top: 16px;
+
+      color: #191919;
+
+      font-size: 14px;
+
+      line-height: 1.62;
+
+    }
+
+
+
+    /* ---------- Trustpilot stars, shared by the top row and the cards ---------- */
+
+    #shopify-section-template--29119143149851__reason_five .ds-tp-stars{
+
+      display: flex;
+
+      align-items: center;
+
+      gap: 2px;
+
+      line-height: 1;
+
+    }
+
+    #shopify-section-template--29119143149851__reason_five .ds-tp-stars svg{
+
+      display: block;
+
+      border-radius: 0px;
+
+    }
+
+
+
+    /* ---------- top rating row ---------- */
+
+    #shopify-section-template--29119143149851__reason_five .ds-proof__rating{
+
+      display: flex;
+
+      align-items: center;
+
+      gap: 9px;
+
+      margin-top: 15px;
+
+      color: #191919;
+
+      font-size: 12px;
+
+      font-weight: 700;
+
+    }
+
+    #shopify-section-template--29119143149851__reason_five .ds-proof__rating .ds-tp-stars svg{
+
+      width: 17px;
+
+      height: 17px;
+
+    }
+
+    #shopify-section-template--29119143149851__reason_five .ds-proof__rating .ds-classic-stars{
+
+      color: #e7a329;
+
+      font-size: 17px;
+
+      letter-spacing: .08em;
+
+    }
+
+
+
+    /* ---------- carousel ---------- */
+
+    #shopify-section-template--29119143149851__reason_five .ds-testimonial-carousel{
+
+      max-width: 1040px;
+
+      margin: 30px auto 0;
+
+    }
+
+    #shopify-section-template--29119143149851__reason_five .ds-testimonial-grid{
+
+      display: grid;
+
+      grid-template-columns: repeat(1, minmax(0, 1fr));
+
+      gap: 16px;
+
+      align-items: stretch;
+
+    }
+
+
+
+    /* ---------- review card ---------- */
+
+    #shopify-section-template--29119143149851__reason_five .ds-testimonial-card{
+
+      position: relative;
+
+      display: none;
+
+      flex-direction: column;
+
+      align-items: center;
+
+      min-height: 278px;
+
+      margin-top: 60px;
+
+      padding: 70px 24px 22px;
+
+      border: 2px solid #dd9933;
+
+      border-radius: 12px;
+
+      background: #ffffff;
+
+      text-align: center;
+
+    }
+
+    #shopify-section-template--29119143149851__reason_five .ds-testimonial-card.is-visible{
+
+      display: flex;
+
+    }
+
+    #shopify-section-template--29119143149851__reason_five .ds-testimonial-card__photo{
+
+      position: absolute;
+
+      top: -52px;
+
+      left: 50%;
+
+      width: 118px;
+
+      height: 118px;
+
+      overflow: hidden;
+
+      border: 4px solid #fffdf9;
+
+      border-radius: 100px;
+
+      background: #eee5d9;
+
+      transform: translateX(-50%);
+
+    }
+
+    #shopify-section-template--29119143149851__reason_five .ds-testimonial-card__photo img{
+
+      width: 100%;
+
+      height: 100%;
+
+      object-fit: cover;
+
+    }
+
+    #shopify-section-template--29119143149851__reason_five .ds-testimonial-card__stars{
+
+      justify-content: center;
+
+      margin-bottom: 20px;
+
+    }
+
+    #shopify-section-template--29119143149851__reason_five .ds-testimonial-card__stars svg{
+
+      width: 20px;
+
+      height: 20px;
+
+    }
+
+    #shopify-section-template--29119143149851__reason_five .ds-testimonial-card__stars .ds-classic-stars{
+
+      color: #e7a329;
+
+      font-size: 20px;
+
+      letter-spacing: .18em;
+
+    }
+
+    #shopify-section-template--29119143149851__reason_five .ds-testimonial-card blockquote{
+
+      margin: 0;
+
+      color: #17443d;
+
+      font-size: 14px;
+
+      font-style: normal;
+
+      font-weight: 400;
+
+      line-height: 1.58;
+
+    }
+
+    /* The reviewer's name — smaller than the quote, sits above the verified line. */
+
+    #shopify-section-template--29119143149851__reason_five .ds-testimonial-card__reviewer{
+
+      margin: 16px 0 0;
+
+      color: #5c6a6a;
+
+      font-size: 12px;
+
+      font-weight: 600;
+
+      line-height: 1.3;
+
+    }
+
+    #shopify-section-template--29119143149851__reason_five .ds-testimonial-card__verified{
+
+      display: flex;
+
+      align-items: center;
+
+      justify-content: center;
+
+      gap: 7px;
+
+      margin: 4px 0 0;
+
+      color: #17443d;
+
+      font-size: 14px;
+
+      font-weight: 800;
+
+      line-height: 1.3;
+
+    }
+
+    #shopify-section-template--29119143149851__reason_five .ds-testimonial-card__check{
+
+      display: grid;
+
+      flex: 0 0 auto;
+
+      place-items: center;
+
+      width: 18px;
+
+      height: 18px;
+
+      border-radius: 50%;
+
+      background: #00b67a;
+
+      color: #ffffff;
+
+      font-size: 11px;
+
+      font-weight: 800;
+
+    }
+
+    #shopify-section-template--29119143149851__reason_five .ds-testimonial-card__logo{
+
+      display: block;
+
+      width: 88px;
+
+      height: auto;
+
+      margin: 12px auto 0;
+
+    }
+
+
+
+    /* ---------- arrows ---------- */
+
+    #shopify-section-template--29119143149851__reason_five .ds-testimonial-controls{
+
+      display: flex;
+
+      justify-content: center;
+
+      gap: 14px;
+
+      margin-top: 28px;
+
+    }
+
+    #shopify-section-template--29119143149851__reason_five .ds-testimonial-controls[hidden]{
+
+      display: none;
+
+    }
+
+    #shopify-section-template--29119143149851__reason_five .ds-testimonial-controls button{
+
+      display: grid;
+
+      place-items: center;
+
+      width: 44px;
+
+      height: 44px;
+
+      padding: 0;
+
+      
+
+      border: 0;
+
+      border-radius: 50%;
+
+      background: #e7a329;
+
+      
+
+      color: #ffffff;
+
+      font-size: 0;
+
+      line-height: 0;
+
+      cursor: pointer;
+
+      transition: filter .18s ease, transform .18s ease;
+
+    }
+
+    #shopify-section-template--29119143149851__reason_five .ds-testimonial-controls button:hover{
+
+      filter: brightness(.95);
+
+      transform: translateY(-1px);
+
+    }
+
+    #shopify-section-template--29119143149851__reason_five .ds-testimonial-controls svg{
+
+      display: block;
+
+      width: 20px;
+
+      height: 20px;
+
+    }
+
+
+
+    /* ================= DESKTOP ================= */
+
+    @media screen and (min-width: 750px){
+
+      #shopify-section-template--29119143149851__reason_five .ds-proof{
+
+        padding: 70px 0 72px;
+
+      }
+
+      #shopify-section-template--29119143149851__reason_five .ds-proof .ds-section-heading{
+
+        font-size: 34px;
+
+      }
+
+      #shopify-section-template--29119143149851__reason_five .ds-proof__body{
+
+        font-size: 15px;
+
+      }
+
+      #shopify-section-template--29119143149851__reason_five .ds-proof__rating{
+
+        font-size: 13px;
+
+      }
+
+      #shopify-section-template--29119143149851__reason_five .ds-proof__rating .ds-tp-stars svg{
+
+        width: 19px;
+
+        height: 19px;
+
+      }
+
+      #shopify-section-template--29119143149851__reason_five .ds-proof__rating .ds-classic-stars{
+
+        font-size: 19px;
+
+      }
+
+      #shopify-section-template--29119143149851__reason_five .ds-testimonial-carousel{
+
+        margin-top: 72px;
+
+      }
+
+      #shopify-section-template--29119143149851__reason_five .ds-testimonial-grid{
+
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+
+        gap: 24px;
+
+      }
+
+      #shopify-section-template--29119143149851__reason_five .ds-testimonial-card{
+
+        min-height: 306px;
+
+        margin-top: 65px;
+
+        padding: 76px 28px 23px;
+
+      }
+
+      #shopify-section-template--29119143149851__reason_five .ds-testimonial-card__photo{
+
+        top: -57px;
+
+        width: 132px;
+
+        height: 132px;
+
+      }
+
+      #shopify-section-template--29119143149851__reason_five .ds-testimonial-card__stars svg{
+
+        width: 22px;
+
+        height: 22px;
+
+      }
+
+      #shopify-section-template--29119143149851__reason_five .ds-testimonial-card__stars .ds-classic-stars{
+
+        font-size: 22px;
+
+      }
+
+      #shopify-section-template--29119143149851__reason_five .ds-testimonial-card blockquote{
+
+        font-size: 15px;
+
+      }
+
+      #shopify-section-template--29119143149851__reason_five .ds-testimonial-card__reviewer{
+
+        font-size: 13px;
+
+      }
+
+      #shopify-section-template--29119143149851__reason_five .ds-testimonial-card__verified{
+
+        font-size: 15px;
+
+      }
+
+    }
+
+  </style>
+
+
+
+  <div class="ds-wrap">
+
+    <div class="ds-proof__grid">
+
+      
+
+      <div class="ds-proof__media">
+
+        
+
+          <img src="/cdn/shop/files/listicle_images_3.svg" alt="5. Trusted By 1,100,000+ Dog Owners" srcset="/cdn/shop/files/listicle_images_3.svg 400w, /cdn/shop/files/listicle_images_3.svg 600w, /cdn/shop/files/listicle_images_3.svg 800w, /cdn/shop/files/listicle_images_3.svg 1000w, /cdn/shop/files/listicle_images_3.svg 1400w" width="1400" height="1400" loading="lazy">
+
+        
+
+      </div>
+
+      <div>
+
+        
+
+        <h2 class="ds-section-heading">5. Trusted By 1,100,000+ Dog Owners</h2>
+
+        <div class="ds-proof__body"><p>I recommend the DoggySpout to my own clients, not just because it is a well made fountain, but because of what I keep hearing back from my clients.</p><p>Dog parents tell me the same thing, over and over: their dog is drinking more, their coat looks healthier, and they are happier and more playful.</p><p>Not to mention, it's also the #1-rated fountain on Trustpilot. If you want your dog to live a long and healthy life, this is where I would start.</p></div>
+
+
+
+        
+
+      </div>
+
+    </div>
+
+
+
+    
+
+      <div class="ds-testimonial-carousel">
+
+        <div class="ds-testimonial-grid" data-ds-testimonial-grid>
+
+          
+
+            
+
+            <article class="ds-testimonial-card" data-ds-testimonial >
+
+              
+
+                <div class="ds-testimonial-card__photo">
+
+                  
+
+                    <img src="/cdn/shop/files/Labrador_retriever_Leo.jpg" alt="Cole Hall" srcset="/cdn/shop/files/Labrador_retriever_Leo.jpg 320w" width="320" height="427" loading="lazy">
+
+                  
+
+                </div>
+
+              
+
+
+
+              
+
+                <div class="ds-testimonial-card__stars ds-tp-stars" role="img" aria-label="5 out of 5 stars">
+
+                  
+
+                    
+
+                      
+
+                      
+
+                      <svg viewBox="0 0 21 21" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect width="21" height="21" fill="#00b67a"/><path d="M10.5 3.5L12.39 8.52L17.75 8.8L13.7 12.24L15.07 17.5L10.5 14.62L5.93 17.5L7.3 12.24L3.25 8.8L8.61 8.52L10.5 3.5Z" fill="#ffffff"/></svg>
+
+                    
+
+                      
+
+                      
+
+                      <svg viewBox="0 0 21 21" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect width="21" height="21" fill="#00b67a"/><path d="M10.5 3.5L12.39 8.52L17.75 8.8L13.7 12.24L15.07 17.5L10.5 14.62L5.93 17.5L7.3 12.24L3.25 8.8L8.61 8.52L10.5 3.5Z" fill="#ffffff"/></svg>
+
+                    
+
+                      
+
+                      
+
+                      <svg viewBox="0 0 21 21" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect width="21" height="21" fill="#00b67a"/><path d="M10.5 3.5L12.39 8.52L17.75 8.8L13.7 12.24L15.07 17.5L10.5 14.62L5.93 17.5L7.3 12.24L3.25 8.8L8.61 8.52L10.5 3.5Z" fill="#ffffff"/></svg>
+
+                    
+
+                      
+
+                      
+
+                      <svg viewBox="0 0 21 21" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect width="21" height="21" fill="#00b67a"/><path d="M10.5 3.5L12.39 8.52L17.75 8.8L13.7 12.24L15.07 17.5L10.5 14.62L5.93 17.5L7.3 12.24L3.25 8.8L8.61 8.52L10.5 3.5Z" fill="#ffffff"/></svg>
+
+                    
+
+                      
+
+                      
+
+                      <svg viewBox="0 0 21 21" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect width="21" height="21" fill="#00b67a"/><path d="M10.5 3.5L12.39 8.52L17.75 8.8L13.7 12.24L15.07 17.5L10.5 14.62L5.93 17.5L7.3 12.24L3.25 8.8L8.61 8.52L10.5 3.5Z" fill="#ffffff"/></svg>
+
+                    
+
+                  
+
+                </div>
+
+              
+
+
+
+              
+
+                <blockquote>“As soon as I set it up my dog was immediately drinking the fresh water. I also love how it is silent and has a light that let you see the water level easily.”</blockquote>
+
+              
+
+
+
+              
+
+                <p class="ds-testimonial-card__reviewer">Cole Hall</p>
+
+              
+
+
+
+              
+
+                <p class="ds-testimonial-card__verified">
+
+                  <span>Verified Trustpilot review</span>
+
+                  <span class="ds-testimonial-card__check" aria-hidden="true">✓</span>
+
+                </p>
+
+              
+
+
+
+              
+
+            </article>
+
+          
+
+            
+
+            <article class="ds-testimonial-card" data-ds-testimonial >
+
+              
+
+                <div class="ds-testimonial-card__photo">
+
+                  
+
+                    <img src="/cdn/shop/files/download_4.jpg" alt="Denise Higginbotham" srcset="/cdn/shop/files/download_4.jpg 320w" width="320" height="427" loading="lazy">
+
+                  
+
+                </div>
+
+              
+
+
+
+              
+
+                <div class="ds-testimonial-card__stars ds-tp-stars" role="img" aria-label="5 out of 5 stars">
+
+                  
+
+                    
+
+                      
+
+                      
+
+                      <svg viewBox="0 0 21 21" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect width="21" height="21" fill="#00b67a"/><path d="M10.5 3.5L12.39 8.52L17.75 8.8L13.7 12.24L15.07 17.5L10.5 14.62L5.93 17.5L7.3 12.24L3.25 8.8L8.61 8.52L10.5 3.5Z" fill="#ffffff"/></svg>
+
+                    
+
+                      
+
+                      
+
+                      <svg viewBox="0 0 21 21" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect width="21" height="21" fill="#00b67a"/><path d="M10.5 3.5L12.39 8.52L17.75 8.8L13.7 12.24L15.07 17.5L10.5 14.62L5.93 17.5L7.3 12.24L3.25 8.8L8.61 8.52L10.5 3.5Z" fill="#ffffff"/></svg>
+
+                    
+
+                      
+
+                      
+
+                      <svg viewBox="0 0 21 21" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect width="21" height="21" fill="#00b67a"/><path d="M10.5 3.5L12.39 8.52L17.75 8.8L13.7 12.24L15.07 17.5L10.5 14.62L5.93 17.5L7.3 12.24L3.25 8.8L8.61 8.52L10.5 3.5Z" fill="#ffffff"/></svg>
+
+                    
+
+                      
+
+                      
+
+                      <svg viewBox="0 0 21 21" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect width="21" height="21" fill="#00b67a"/><path d="M10.5 3.5L12.39 8.52L17.75 8.8L13.7 12.24L15.07 17.5L10.5 14.62L5.93 17.5L7.3 12.24L3.25 8.8L8.61 8.52L10.5 3.5Z" fill="#ffffff"/></svg>
+
+                    
+
+                      
+
+                      
+
+                      <svg viewBox="0 0 21 21" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect width="21" height="21" fill="#00b67a"/><path d="M10.5 3.5L12.39 8.52L17.75 8.8L13.7 12.24L15.07 17.5L10.5 14.62L5.93 17.5L7.3 12.24L3.25 8.8L8.61 8.52L10.5 3.5Z" fill="#ffffff"/></svg>
+
+                    
+
+                  
+
+                </div>
+
+              
+
+
+
+              
+
+                <blockquote>“My dog never drank enough water but now she drinks lots, I like the fact that the water stays fresher and she enjoys drinking for longer.”</blockquote>
+
+              
+
+
+
+              
+
+                <p class="ds-testimonial-card__reviewer">Denise Higginbotham</p>
+
+              
+
+
+
+              
+
+                <p class="ds-testimonial-card__verified">
+
+                  <span>Verified Trustpilot review</span>
+
+                  <span class="ds-testimonial-card__check" aria-hidden="true">✓</span>
+
+                </p>
+
+              
+
+
+
+              
+
+            </article>
+
+          
+
+            
+
+            <article class="ds-testimonial-card" data-ds-testimonial >
+
+              
+
+                <div class="ds-testimonial-card__photo">
+
+                  
+
+                    <img src="/cdn/shop/files/IMG_9184.heic" alt="Wendy Hurst" srcset="/cdn/shop/files/IMG_9184.heic 320w" width="320" height="427" loading="lazy">
+
+                  
+
+                </div>
+
+              
+
+
+
+              
+
+                <div class="ds-testimonial-card__stars ds-tp-stars" role="img" aria-label="5 out of 5 stars">
+
+                  
+
+                    
+
+                      
+
+                      
+
+                      <svg viewBox="0 0 21 21" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect width="21" height="21" fill="#00b67a"/><path d="M10.5 3.5L12.39 8.52L17.75 8.8L13.7 12.24L15.07 17.5L10.5 14.62L5.93 17.5L7.3 12.24L3.25 8.8L8.61 8.52L10.5 3.5Z" fill="#ffffff"/></svg>
+
+                    
+
+                      
+
+                      
+
+                      <svg viewBox="0 0 21 21" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect width="21" height="21" fill="#00b67a"/><path d="M10.5 3.5L12.39 8.52L17.75 8.8L13.7 12.24L15.07 17.5L10.5 14.62L5.93 17.5L7.3 12.24L3.25 8.8L8.61 8.52L10.5 3.5Z" fill="#ffffff"/></svg>
+
+                    
+
+                      
+
+                      
+
+                      <svg viewBox="0 0 21 21" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect width="21" height="21" fill="#00b67a"/><path d="M10.5 3.5L12.39 8.52L17.75 8.8L13.7 12.24L15.07 17.5L10.5 14.62L5.93 17.5L7.3 12.24L3.25 8.8L8.61 8.52L10.5 3.5Z" fill="#ffffff"/></svg>
+
+                    
+
+                      
+
+                      
+
+                      <svg viewBox="0 0 21 21" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect width="21" height="21" fill="#00b67a"/><path d="M10.5 3.5L12.39 8.52L17.75 8.8L13.7 12.24L15.07 17.5L10.5 14.62L5.93 17.5L7.3 12.24L3.25 8.8L8.61 8.52L10.5 3.5Z" fill="#ffffff"/></svg>
+
+                    
+
+                      
+
+                      
+
+                      <svg viewBox="0 0 21 21" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect width="21" height="21" fill="#00b67a"/><path d="M10.5 3.5L12.39 8.52L17.75 8.8L13.7 12.24L15.07 17.5L10.5 14.62L5.93 17.5L7.3 12.24L3.25 8.8L8.61 8.52L10.5 3.5Z" fill="#ffffff"/></svg>
+
+                    
+
+                  
+
+                </div>
+
+              
+
+
+
+              
+
+                <blockquote>“Delivery arrived very quickly. Easy to assemble. Absolutely NO NOISE, i am surprised but it is very welcome. My dog has taken to it easily enough so that helps. I love it and so does my dog.”</blockquote>
+
+              
+
+
+
+              
+
+                <p class="ds-testimonial-card__reviewer">Wendy Hurst</p>
+
+              
+
+
+
+              
+
+                <p class="ds-testimonial-card__verified">
+
+                  <span>Verified Trustpilot review</span>
+
+                  <span class="ds-testimonial-card__check" aria-hidden="true">✓</span>
+
+                </p>
+
+              
+
+
+
+              
+
+            </article>
+
+          
+
+        </div>
+
+
+
+        
+
+          <div class="ds-testimonial-controls" data-ds-testimonial-controls>
+
+            <button type="button" data-ds-testimonial-prev aria-label="Previous reviews"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M14.5 5.5L8 12l6.5 6.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+
+            <button type="button" data-ds-testimonial-next aria-label="Next reviews"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M9.5 5.5L16 12l-6.5 6.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+
+          </div>
+
+        
+
+      </div>
+
+    
+
+  </div>
+
+</section>
+
+
+
+<script>
+
+(() => {
+
+  const root = document.querySelector('[data-ds-testimonials="template--29119143149851__reason_five"]');
+
+  if (!root || root.dataset.ksReady) return;
+
+  root.dataset.ksReady = 'true';
+
+  const cards = [...root.querySelectorAll('[data-ds-testimonial]')];
+
+  if (!cards.length) return;
+
+  const controls = root.querySelector('[data-ds-testimonial-controls]');
+
+  const perDesktop = parseInt(root.dataset.perDesktop, 10) || 3;
+
+  const perMobile = parseInt(root.dataset.perMobile, 10) || 1;
+
+  let page = 0, perView = 0;
+
+  const draw = () => {
+
+    const nextPer = window.innerWidth < 750 ? perMobile : perDesktop;
+
+    if (nextPer !== perView) { perView = nextPer; page = 0; }
+
+    const pages = Math.max(1, Math.ceil(cards.length / perView));
+
+    page = ((page % pages) + pages) % pages;
+
+    const start = page * perView;
+
+    cards.forEach((card, i) => card.classList.toggle('is-visible', i >= start && i < start + perView));
+
+    /* nothing to page through -> hide the arrows rather than leave dead controls */
+
+    if (controls) controls.hidden = pages < 2;
+
+  };
+
+  root.querySelector('[data-ds-testimonial-prev]')?.addEventListener('click', () => { page--; draw(); });
+
+  root.querySelector('[data-ds-testimonial-next]')?.addEventListener('click', () => { page++; draw(); });
+
+  window.addEventListener('resize', draw, { passive: true });
+
+  draw();
+
+})();
+
+</script>
+
+
+
+
+
+</div>

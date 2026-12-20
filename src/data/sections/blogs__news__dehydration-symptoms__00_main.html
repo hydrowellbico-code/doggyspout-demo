@@ -1,0 +1,559 @@
+<section id="shopify-section-template--29796995891483__main" class="shopify-section ks-article-section"><style>
+
+  .ks-article{--ks-accent:#dd9933;--ks-ink:#1c1d1d;--ks-muted:#6b6b66;--ks-line:#e8e8e1;--ks-soft:#faf9f6;--ks-max:760px;--ks-side:308px;
+
+    max-width:1140px;margin:0 auto;padding:24px 20px 64px;color:var(--ks-ink);
+
+    font-family:'Poppins',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;}
+
+  .ks-article *{box-sizing:border-box;}
+
+  .ks-a__breadcrumb ol{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0 0 18px;padding:0;font-size:13px;color:var(--ks-muted);}
+
+  .ks-a__breadcrumb li+li::before{content:'›';margin-right:6px;color:var(--ks-line);}
+
+  .ks-a__breadcrumb a{color:var(--ks-muted);text-decoration:none;}
+
+  .ks-a__breadcrumb a:hover{color:var(--ks-accent);}
+
+  .ks-a__breadcrumb [aria-current]{color:var(--ks-ink);}
+
+  .ks-a__header{max-width:var(--ks-max);}
+
+  .ks-a__eyebrow{margin:0 0 10px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ks-accent);}
+
+  .ks-a__title{margin:0 0 22px;font-size:clamp(28px,4.4vw,46px);line-height:1.12;font-weight:700;letter-spacing:-.01em;}
+
+  .ks-a__meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0;padding:14px 0;border-top:1px solid var(--ks-line);border-bottom:1px solid var(--ks-line);font-size:13px;color:var(--ks-muted);}
+
+  .ks-a__meta>span{white-space:nowrap;}
+
+  .ks-a__dot{color:var(--ks-line);margin-right:8px;}
+
+  .ks-a__grid{display:grid;grid-template-columns:minmax(0,1fr) var(--ks-side);gap:56px;margin-top:34px;}
+
+  .ks-a__grid--single{grid-template-columns:minmax(0,1fr);}
+
+  .ks-a__main{min-width:0;max-width:var(--ks-max);}
+
+  .ks-a__hero{margin:0 0 30px;border-radius:16px;overflow:hidden;}
+
+  .ks-a__hero img{width:100%;height:auto;display:block;}
+
+  .ks-a__body{font-size:17px;line-height:1.72;color:#232323;}
+
+  .ks-a__body h2{scroll-margin-top:96px;font-size:26px;line-height:1.2;font-weight:700;margin:2.2em 0 .6em;letter-spacing:-.01em;}
+
+  .ks-a__body h3{scroll-margin-top:96px;font-size:20px;font-weight:600;margin:1.6em 0 .5em;color:var(--ks-accent);}
+
+  .ks-a__body p{margin:0 0 1.15em;}
+
+  .ks-a__body a{color:var(--ks-accent);text-underline-offset:2px;}
+
+  .ks-a__body img{max-width:100%;height:auto;border-radius:12px;margin:1.4em 0;}
+
+  .ks-a__body ul,.ks-a__body ol{margin:0 0 1.2em;padding-left:1.3em;}
+
+  .ks-a__body li{margin:.4em 0;}
+
+  .ks-a__body blockquote{margin:1.6em 0;padding:4px 0 4px 20px;border-left:3px solid var(--ks-accent);font-size:19px;font-style:italic;color:#333;}
+
+  .ks-a__toc-mobile{margin:0 0 26px;border:1px solid var(--ks-line);border-radius:12px;background:var(--ks-soft);}
+
+  .ks-a__toc-mobile summary{cursor:pointer;padding:13px 16px;font-weight:600;font-size:14px;list-style:none;}
+
+  .ks-a__toc-mobile summary::-webkit-details-marker{display:none;}
+
+  .ks-a__toc-mobile summary::after{content:'+';float:right;color:var(--ks-accent);font-weight:700;}
+
+  .ks-a__toc-mobile[open] summary::after{content:'–';}
+
+  .ks-a__toc-mobile ol{margin:0;padding:0 16px 14px 32px;font-size:14px;}
+
+  .ks-a__toc-mobile a{color:var(--ks-muted);text-decoration:none;}
+
+  .ks-a__sidebar-inner{position:sticky;top:96px;display:flex;flex-direction:column;gap:22px;}
+
+  .ks-a__toc{border-left:2px solid var(--ks-line);padding-left:16px;}
+
+  .ks-a__toc-title{margin:0 0 10px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ks-muted);}
+
+  .ks-a__toc ol{list-style:none;margin:0;padding:0;font-size:13.5px;line-height:1.35;}
+
+  .ks-a__toc li{margin:0 0 9px;}
+
+  .ks-a__toc a{color:var(--ks-muted);text-decoration:none;display:block;transition:color .15s;}
+
+  .ks-a__toc a:hover{color:var(--ks-ink);}
+
+  .ks-a__toc a.is-active{color:var(--ks-accent);font-weight:600;}
+
+  .ks-a__cta{border:1px solid var(--ks-line);border-radius:14px;padding:18px 16px;text-align:center;background:var(--ks-soft);}
+
+  .ks-a__cta img{width:104px;height:104px;object-fit:contain;margin:0 auto 8px;display:block;}
+
+  .ks-a__cta-title{margin:0 0 4px;font-weight:700;font-size:15px;}
+
+  .ks-a__cta-text{margin:0 0 12px;font-size:13px;color:var(--ks-muted);line-height:1.4;}
+
+  .ks-a__cta-btn{display:block;background:var(--ks-accent);color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:11px 16px;border-radius:999px;}
+
+  .ks-a__cta-btn:hover{filter:brightness(.95);}
+
+  .ks-a__byline{color:var(--ks-ink);font-weight:600;text-decoration:none;}
+
+  .ks-a__byline:hover{color:var(--ks-accent);}
+
+  .ks-a__authorbox{display:flex;gap:28px;align-items:center;margin:56px 0 0;padding:28px;border:1px solid var(--ks-line);border-radius:18px;background:var(--ks-soft);scroll-margin-top:96px;}
+
+  .ks-a__ab-media{flex:0 0 220px;display:grid;place-items:center;align-self:stretch;padding:24px 20px;background:#fff;border:1px solid var(--ks-line);border-radius:14px;}
+
+  .ks-a__ab-media img{width:100%;max-width:180px;height:auto;display:block;}
+
+  .ks-a__ab-kicker{margin:0 0 6px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ks-accent);}
+
+  .ks-a__ab-name{margin:0 0 10px;font-size:20px;font-weight:700;}
+
+  .ks-a__ab-bio{font-size:14.5px;line-height:1.6;color:#333;}
+
+  .ks-a__ab-bio p{margin:0 0 10px;}
+
+  .ks-a__ab-bio a{color:var(--ks-accent);}
+
+  .ks-a__ab-facts{list-style:none;margin:4px 0 16px;padding:0;display:flex;flex-wrap:wrap;gap:8px;}
+
+  .ks-a__ab-facts li{font-size:12.5px;font-weight:600;color:var(--ks-ink);background:#fff;border:1px solid var(--ks-line);border-radius:999px;padding:5px 12px;}
+
+  .ks-a__ab-facts li::before{content:'';display:inline-block;width:6px;height:6px;margin-right:7px;border-radius:50%;background:var(--ks-accent);vertical-align:middle;}
+
+  .ks-a__ab-link{display:inline-block;margin-top:4px;font-size:13.5px;font-weight:600;color:var(--ks-ink);text-decoration:none;border-bottom:2px solid var(--ks-accent);}
+
+  .ks-a__ab-link:hover{color:var(--ks-accent);}
+
+  @media (max-width:989px){
+
+    .ks-a__grid{grid-template-columns:1fr;gap:0;}
+
+    .ks-a__sidebar{display:none;}
+
+    .ks-a__body{font-size:16px;}
+
+    .ks-a__meta{row-gap:4px;}
+
+    .ks-a__meta>span:first-child{flex-basis:100%;}
+
+    .ks-a__meta>span:nth-child(2) .ks-a__dot{display:none;}
+
+    .ks-a__authorbox{flex-direction:column;align-items:stretch;gap:18px;padding:22px;}
+
+    .ks-a__ab-media{flex:none;}
+
+  }
+
+  @media (min-width:990px){ .ks-a__toc-mobile{display:none;} }
+
+</style>
+
+
+
+<article class="ks-article">
+
+
+
+  <nav class="ks-a__breadcrumb" aria-label="Breadcrumb">
+
+    <ol>
+
+      <li><a href="/">Home</a></li>
+
+      <li><a href="/blogs/news">News</a></li>
+
+      <li aria-current="page">Dog Dehydration Symptoms and What to Do at Each Stage</li>
+
+    </ol>
+
+  </nav>
+
+
+
+  <header class="ks-a__header"><p class="ks-a__eyebrow">News</p><h1 class="ks-a__title">Dog Dehydration Symptoms and What to Do at Each Stage</h1>
+
+    <p class="ks-a__meta">
+
+      <span>By <a class="ks-a__byline" href="#ksAuthor">DoggySpout Team</a></span><span><span class="ks-a__dot" aria-hidden="true">·</span>Published <time datetime="2026-10-22">22 Oct 2026</time></span><span><span class="ks-a__dot" aria-hidden="true">·</span>12 min read</span>
+
+    </p>
+
+  </header>
+
+
+
+  <div class="ks-a__grid">
+
+
+
+    <div class="ks-a__main"><figure class="ks-a__hero">
+
+          <img src="/cdn/shop/articles/kittyspout_website_-_Earn_18_commission._Give_your_audience_15_off._25.png"
+
+               srcset="/cdn/shop/articles/kittyspout_website_-_Earn_18_commission._Give_your_audience_15_off._25.png 700w, /cdn/shop/articles/kittyspout_website_-_Earn_18_commission._Give_your_audience_15_off._25.png 1100w, /cdn/shop/articles/kittyspout_website_-_Earn_18_commission._Give_your_audience_15_off._25.png 1400w"
+
+               sizes="(min-width: 990px) 760px, 100vw"
+
+               alt="Dog Dehydration Symptoms and What to Do at Each Stage"
+
+               width="1400" height="1365" fetchpriority="high">
+
+        </figure><details class="ks-a__toc-mobile">
+
+          <summary>On this page</summary>
+
+          <nav aria-label="On this page (mobile)"><ol><li><a href="#sec-some-dehydration-signs-can-wait-overnight-and-others-cannot-1">Some Dehydration Signs Can Wait Overnight and Others Cannot</a></li><li><a href="#sec-skin-that-stays-up-past-two-seconds-means-your-dog-is-low-on-fluid-2">Skin That Stays Up Past Two Seconds Means Your Dog Is Low on Fluid</a></li><li><a href="#sec-mild-dehydration-can-be-treated-at-home-and-moderate-cannot-3">Mild Dehydration Can Be Treated at Home and Moderate Cannot</a></li><li><a href="#sec-skipping-the-bowl-with-no-other-dehydration-signs-can-usually-wait-4">Skipping the Bowl With No Other Dehydration Signs Can Usually Wait</a></li><li><a href="#sec-heat-and-upset-stomachs-dry-some-dogs-out-much-faster-5">Heat and Upset Stomachs Dry Some Dogs Out Much Faster</a></li><li><a href="#sec-cold-water-by-the-back-door-for-a-dog-coming-in-from-a-walk-6">Cold Water by the Back Door for a Dog Coming in From a Walk</a></li></ol></nav>
+
+        </details><div class="ks-a__body rte" id="ksArticleBody">
+
+        <p dir="ltr"><span>Dehydration can creep up on your dog quietly, after a day of barely touching the water bowl or a hot walk. It means your dog has lost more water than it has taken in, and it can get worse within hours.</span></p>
+<p dir="ltr"><span>Heat and exercise are common causes, and so is a bout of vomiting or diarrhea. Caught early, mild dehydration usually settles at home with small, regular sips of water. More serious cases need a vet, sometimes that night.</span></p>
+<p dir="ltr"><span>You can check your dog yourself in a couple of minutes, without any equipment. We do these checks on our own dogs whenever they've gone off their water. Each one is explained step by step below, along with what the result means for whether your dog can wait for a normal appointment.</span></p>
+<p dir="ltr"><span>Collapse or labored breathing calls for an emergency vet straight away, before any checks.</span></p>
+<h2 id="sec-some-dehydration-signs-can-wait-overnight-and-others-cannot-1" dir="ltr"><span>Some Dehydration Signs Can Wait Overnight and Others Cannot</span></h2>
+<p dir="ltr"><span>The signs of dehydration in dogs move from the mouth and bladder to the eyes and the pulse as more fluid is lost. Grading them honestly matters, because owners tend to underrate urgency. In a </span><a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0339723"><span>large survey of UK dog owners</span></a><span>, people rated a condition less urgent than vets did in 28.4% of answers, and heatstroke was one of the conditions they underrated.</span></p>
+<p dir="ltr"><span>The grading scale in the </span><a href="https://www.msdvetmanual.com/therapeutics/fluid-therapy/the-fluid-resuscitation-plan-in-animals"><span>MSD Veterinary Manual</span></a><span> turns dog dehydration symptoms into a rough percentage of body weight lost as water. We've laid it out in the table below with the move we'd make at each level.</span></p>
+<style>
+  .ks-dehydr-wrap {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin: 32px 0;
+    padding: 4px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  .ks-dehydr {
+    width: 100%;
+    min-width: 680px;
+    border-collapse: separate;
+    border-spacing: 0;
+    background: #fff;
+    color: #2A2118;
+    font-size: 16px;
+    line-height: 1.55;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px -12px rgba(217, 154, 62, 0.25), 0 4px 12px -6px rgba(0,0,0,0.06);
+  }
+  .ks-dehydr thead th {
+    background: linear-gradient(135deg, #E3A648 0%, #D08A2C 100%);
+    color: #fff;
+    font-weight: 700;
+    text-align: left;
+    padding: 18px 20px;
+    font-size: 14px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    vertical-align: middle;
+    border: 0;
+  }
+  .ks-dehydr thead th:not(:last-child) {
+    border-right: 1px solid rgba(255,255,255,0.18);
+  }
+  .ks-dehydr tbody td {
+    padding: 18px 20px;
+    border-bottom: 1px solid #F2E6D1;
+    vertical-align: middle;
+  }
+  .ks-dehydr tbody td:not(:last-child) {
+    border-right: 1px solid #F7EEDC;
+  }
+  .ks-dehydr tbody tr:last-child td {
+    border-bottom: 0;
+  }
+  .ks-dehydr tbody tr:nth-child(even) td {
+    background: #FDF8EE;
+  }
+  .ks-dehydr tbody tr:hover td {
+    background: #FBF0D9;
+    transition: background 0.2s ease;
+  }
+  .ks-dehydr tbody td:first-child {
+    font-weight: 600;
+    color: #1A1410;
+  }
+  .ks-dehydr__fluid {
+    font-style: italic;
+    color: #6B5B47;
+  }
+  .ks-dehydr__action {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.3;
+  }
+  .ks-dehydr__action::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: currentColor;
+    flex-shrink: 0;
+  }
+  .ks-dehydr__action--watch { background: #FBF0D9; color: #8A5A14; }
+  .ks-dehydr__action--vet-today { background: #F2C97A; color: #5C3A00; }
+  .ks-dehydr__action--vet-now { background: #D99A3E; color: #fff; }
+  .ks-dehydr__action--emergency { background: #B85C2E; color: #fff; }
+  @media (max-width: 560px) {
+    .ks-dehydr { font-size: 15px; }
+    .ks-dehydr thead th { padding: 14px 16px; font-size: 12px; }
+    .ks-dehydr tbody td { padding: 14px 16px; }
+    .ks-dehydr__action { font-size: 12px; padding: 5px 12px; }
+  }
+</style>
+<div class="ks-dehydr-wrap">
+<table class="ks-dehydr">
+<thead>
+<tr>
+<th>What you see</th>
+<th>Fluid lost, roughly</th>
+<th>What we'd do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tacky gums and fewer pees, skin and eyes normal</td>
+<td class="ks-dehydr__fluid">4 to 5% of body weight</td>
+<td><span class="ks-dehydr__action ks-dehydr__action--watch">Offer small amounts of water and watch</span></td>
+</tr>
+<tr>
+<td>Dry gums, skin slow to settle, eyes still moist</td>
+<td class="ks-dehydr__fluid">6 to 7%</td>
+<td><span class="ks-dehydr__action ks-dehydr__action--vet-today">Call your vet today</span></td>
+</tr>
+<tr>
+<td>Sunken eyes, skin that stays up, fast weak pulse</td>
+<td class="ks-dehydr__fluid">8 to 10%</td>
+<td><span class="ks-dehydr__action ks-dehydr__action--vet-now">Go to the vet now</span></td>
+</tr>
+<tr>
+<td>Dull eyes, confusion or collapse</td>
+<td class="ks-dehydr__fluid">12% or more</td>
+<td><span class="ks-dehydr__action ks-dehydr__action--emergency">Emergency, call ahead from the car</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 dir="ltr"><span>Tacky Gums and Fewer Pees Mean Offer Water and Watch</span></h3>
+<p dir="ltr"><span>At the mildest stage you can spot, the mouth and the bladder are the only places the shortfall shows. Run a clean finger along your dog's gums. They should feel slick, and at this stage they feel faintly sticky. You'll also count fewer or smaller pees on walks than your dog usually manages.</span></p>
+<p dir="ltr"><span>Skin and eyes still look normal at this level because the body is holding on to its blood volume and the tissues haven't yet given up enough water to change them, so this stage is easy to miss.</span></p>
+<p dir="ltr"><span>Set a phone reminder for two hours from now and repeat the gum check and the pee count then, because this stage can move in either direction. Small amounts of water and a cool room are all this stage needs. Drier gums at the second look, or even fewer pees, move your dog down a row in the table.</span></p>
+<h3 dir="ltr"><span>A Slow Skin Tent With Dry Gums Means Call Your Vet Today</span></h3>
+<p dir="ltr"><span>We'd phone the vet the same day once the gums feel dry and a lifted fold of skin is slow to settle, a test the next section walks through, even while the eyes still look moist. Water is now being drawn out of the tissues themselves, so a lifted fold loses its spring. Ongoing vomiting or diarrhea keeps that loss going, and a dog left for a later appointment can reach the next row within hours.</span></p>
+<p dir="ltr"><span>We work closely with our in-house vets, and the thing they'd want from you on that call is what you checked and when. Telling the clinic the gums are dry, the skin is slow to drop and the last pee was this morning gets a dehydrated dog seen faster than saying your dog seems off.</span></p>
+<h3 dir="ltr"><span>Sunken Eyes or a Fast Weak Pulse Mean Go Straight to the Vet</span></h3>
+<p dir="ltr"><span>Sunken eyes mean the body is pulling fluid from the tissue around them.</span></p>
+<p dir="ltr"><span>The pulse is the next thing to check, so put two fingers flat on the inside of a back thigh, high up near the groin. A pulse that feels fast and thin there means blood volume has dropped as well. Skin that stays tented after you let go belongs in this group, and so does confusion or being unable to get up.</span></p>
+<p dir="ltr"><span>Any one of these is an emergency. Call ahead from the car so the clinic can have fluids ready when you arrive, and keep the air conditioning on your dog if heat played a part.</span></p>
+<h2 id="sec-skin-that-stays-up-past-two-seconds-means-your-dog-is-low-on-fluid-2" dir="ltr"><span>Skin That Stays Up Past Two Seconds Means Your Dog Is Low on Fluid</span></h2>
+<p dir="ltr"><span>The skin test is the check we lean on most at home, and the gum and pee checks below back it up in the dogs where it can mislead.</span></p>
+<p dir="ltr"><span>All it needs is a phone stopwatch. Lift a fold over your dog's back, let go and time how long it takes to lie flat again. In most adult dogs, a fold that takes longer than about two seconds to settle means your dog is short of water.</span></p>
+<h3 dir="ltr"><span>The Skin Test Reads Best on the Back and Not the Scruff</span></h3>
+<p dir="ltr"><span>Pinching the scruff is the obvious move, and it gives the least reliable answer. Neck skin is thick and loose, so it can fall back slowly in a well-hydrated dog. Lift the skin over the middle of the back or the side of the chest instead, hold it for a second and release.</span></p>
+<p dir="ltr"><span>Age and body shape change the result too. Skin elasticity fades with age, so an old or very thin dog can have slack skin and sunken-looking eyes while fully hydrated. A young puppy's stretchy skin can spring back even when it's short of water. For those dogs, lean on the gums and the pee count, and try the test on a good day so you know your own dog's normal.</span></p>
+<h3 dir="ltr"><span>A Normal Gum Refill Does Not Rule Dehydration Out</span></h3>
+<p dir="ltr"><span>Press a fingertip on your dog's gum until the spot goes pale, then count how long the pink takes to return. Under two seconds is normal.</span></p>
+<p dir="ltr"><span>Vets call this capillary refill time, and it measures blood flow, which the body protects until dehydration is well advanced.</span></p>
+<p dir="ltr"><span>In a </span><a href="https://agris.fao.org/search/en/records/65dfeeb60f3e94b9e5ddb463"><span>study of working dogs tested before and after exercise</span></a><span>, refill time stayed normal as the dogs lost water, while the skin test picked up the change. A quick pink-up means circulation is holding, so carry on to the skin test and the pee count before you decide your dog is fine.</span></p>
+<p dir="ltr"><span>Nausea can fool the gum check too. A dog that feels sick tends to drool, and the extra saliva can make a dry mouth feel wet, so after vomiting we'd trust the skin timing and the pee count instead.</span></p>
+<h3 dir="ltr"><span>A Day of Fewer Pees Tells You More Than One Dark One</span></h3>
+<p dir="ltr"><span>Short of water, the body makes less urine and concentrates what it does make. One dark pee is a poor guide, because concentration swings from sample to sample in healthy dogs and the first pee of the morning is often dark anyway. Counting across a whole day tells you more, and it's a hydration check you can do without touching your dog.</span></p>
+<p dir="ltr"><span>Think back over today's walks and yard trips. Four or five pees on a normal day down to two small ones suggests your dog is holding on to water. Straining and passing little or nothing is a different problem, a possible blockage, and needs a vet the same day.</span></p>
+<p dir="ltr"><span>Kidney disease and diabetes make the pee count unreliable, because a dog with either can keep peeing plenty while it dehydrates, so in those dogs we'd go by the gums and the skin instead.</span></p>
+<h2 id="sec-mild-dehydration-can-be-treated-at-home-and-moderate-cannot-3" dir="ltr"><span>Mild Dehydration Can Be Treated at Home and Moderate Cannot</span></h2>
+<p dir="ltr"><span>Home care is for the tacky-gums stage only, because sips only help while a dog takes in water faster than it loses it. Repeated vomiting rules out home care too, since a dog that can't keep water down needs fluids from a veterinarian.</span></p>
+<h3 dir="ltr"><span>Offer a Few Spoonfuls Every Few Hours Instead of a Full Bowl</span></h3>
+<p dir="ltr"><span>For the amounts, we go by the </span><a href="https://veterinarypartner.vin.com/doc/?id=4951322"><span>Veterinary Partner first-aid guide</span></a><span> from emergency vets, which allows "1 tbsp to 1/4 cup for a medium to large dog every few hours" and starts toy breeds at about a teaspoon. That only applies while your dog isn't vomiting.</span></p>
+<p dir="ltr"><span>A full bowl invites gulping, and a stomach filled that fast often brings it all back.</span></p>
+<p dir="ltr"><span>A measuring spoon and a phone timer make the schedule easy to keep through the night. Keep going while your dog keeps each amount down and starts to perk up. If even those small sips come back, stop and call your vet, since your dog then needs fluids it can't take by mouth.</span></p>
+<h3 dir="ltr"><span>Give Pedialyte Only When Your Vet Says So</span></h3>
+<p dir="ltr"><span>Pedialyte and other rehydration drinks are made for people, with sugar and salt balanced for a human body. We'd only give one when your vet has said yes for your dog that day. That matters for a dog that is vomiting or more than mildly dehydrated. It matters just as much for one living with diabetes, heart disease or kidney disease, where the wrong mix of electrolytes can do harm.</span></p>
+<p dir="ltr"><span>Vets do use an oral electrolyte solution in some dogs, and they choose the product and the amount. A dog sick enough to need one usually needs to be seen anyway. For the mild stage, plain fresh water in small amounts is the right drink.</span></p>
+<h3 dir="ltr"><span>Cool an Overheated Dog Before You Worry About Drinking</span></h3>
+<p dir="ltr"><span>In a </span><a href="https://europepmc.org/article/MED/38518416"><span>study that tracked dogs after canicross races</span></a><span>, about a quarter of them got hotter in the five minutes after they stopped, so body heat can keep climbing after a run ends. That's why we'd cool a hot, heavily panting dog first and think about water second.</span></p>
+<p dir="ltr"><span>Standing your dog in cool water up to the chest in a tub or kiddie pool brings its temperature down quickest, and the canicross team saw no ill effects from cooling dogs that way. Otherwise, wet your dog all over and keep air moving across the coat with a fan or the car's air conditioning.</span></p>
+<p dir="ltr"><span>Draped wet towels are the usual reflex, and they hold heat against the skin, so leave them off. Once your dog is cooling, head to your vet, since heatstroke is an emergency even in a dog that seems to recover.</span></p>
+<h3 dir="ltr"><span>Your Vet Replaces the Lost Fluid by Drip or Under the Skin</span></h3>
+<p dir="ltr"><span>Your vet estimates what share of your dog's weight has been lost as water, from the same signs you've been checking, and multiplies it by body weight to get the shortfall in milliliters. A forty-pound dog at the sunken-eyes stage can be short well over a liter, before counting whatever it's still losing.</span></p>
+<p dir="ltr"><span>Mild cases can get fluid injected under the skin, where it sits as a soft lump the body soaks up slowly. That's too slow once circulation is struggling, so moderate and severe cases go on a drip instead.</span></p>
+<p dir="ltr"><span>If your vet gives fluid under the skin and sends you home, we'd keep the two-hourly gum and pee checks going overnight, because that's how you'll know it's working.</span></p>
+<p dir="ltr"><span>Blood tests often come next, so your vet can check the kidney values and electrolytes and find out why your dog dried out in the first place.</span></p>
+<h2 id="sec-skipping-the-bowl-with-no-other-dehydration-signs-can-usually-wait-4" dir="ltr"><span>Skipping the Bowl With No Other Dehydration Signs Can Usually Wait</span></h2>
+<p dir="ltr"><span>A bright dog that's eating and peeing normally can go a day barely touching its bowl without being dehydrated.</span></p>
+<p dir="ltr"><span>Food often explains it, because wet food is mostly water. A dog on canned meals can lap very little and stay level, and so can one that dozed through a cool day.</span></p>
+<p dir="ltr"><span>Give it a couple of days with fresh water down in two rooms, and book an ordinary appointment if the low drinking carries on past that.</span></p>
+<p dir="ltr"><span>Lethargy, pain or a full day off food alongside the empty bowl means calling your vet today. Loss of appetite and low water intake together worry us far more than either alone.</span></p>
+<p dir="ltr"><span>A dog that has drunk nothing at all in a full day needs the same call.</span></p>
+<p dir="ltr"><span>A dry nose isn't one of the signs vets grade, because plenty of healthy dogs wake from a nap with one, so we'd leave the nose out of this decision.</span></p>
+<h2 id="sec-heat-and-upset-stomachs-dry-some-dogs-out-much-faster-5" dir="ltr"><span>Heat and Upset Stomachs Dry Some Dogs Out Much Faster</span></h2>
+<p dir="ltr"><span>Dehydration in dogs means losing water faster than it's drunk back, and heat and a stomach bug are two of the quickest ways to get there. Either can take a dog from tacky gums to sunken eyes in one afternoon, so with either one we'd repeat the gum, skin and pee checks every hour or two instead of waiting for morning.</span></p>
+<h3 dir="ltr"><span>Fluid Loss Outruns Drinking Long Before a Dog Looks Ill</span></h3>
+<p dir="ltr"><span>Daily water scales with body weight. The everyday rule of thumb from </span><a href="https://www.vets-now.com/pet-care-advice/dehydration-in-dogs/"><span>Vets Now</span></a><span> is 50 to 60 ml per kilogram.</span></p>
+<p dir="ltr"><span>That works out at roughly a liter a day for a 44-lb (20-kg) dog.</span></p>
+<p dir="ltr"><span>Exercise and heat push the day's need toward the top of that range, which is why a busy or warm day worries us more than a quiet one: an untouched bowl turns into a shortfall faster.</span></p>
+<p dir="ltr"><span>A stomach bug can strip out more than a day's water while the dog drinks less. The early signs are only slightly tacky gums and fewer pees, which means it can be a day's water behind and still look like itself.</span></p>
+<h3 dir="ltr"><span>Most Heat Cases Start With Exercise on a Mild Day</span></h3>
+<p dir="ltr"><span>Walks cause more heatstroke in dogs than hot cars do. In UK vet records on heat-related illness, </span><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7459873/"><span>exercise set off 74% of cases</span></a><span>, against about 5% from being shut in a car.</span></p>
+<p dir="ltr"><span>Many of those cases came on days few owners would call hot. A </span><a href="https://www.mdpi.com/2306-7381/9/5/231"><span>follow-up on the same records</span></a><span> found the median temperature on the day was about 62 °F (16.9 °C).</span></p>
+<p dir="ltr"><span>Watch any long or hard walk on a day your dog is unfit, overweight or still in its winter coat, and take more care again in hot weather. Flat-faced breeds such as bulldogs and pugs struggle most, because a short airway makes panting less effective. Turn for home at the first sign of heavy panting or lagging behind, and let your dog drink in sips once you're back.</span></p>
+<h3 dir="ltr"><span>Vomiting and Diarrhea Drain a Puppy Fastest</span></h3>
+<p dir="ltr"><span>Puppies start with a small fluid reserve, and vomiting and diarrhea together can empty it within hours. A fever on top speeds the loss further. Parvovirus is the classic cause in puppies that haven't finished their vaccinations. In a </span><a href="https://link.springer.com/article/10.1186/s12917-026-05732-0"><span>study of dogs treated for parvovirus</span></a><span> published in July 2026, more than a quarter of the puppies under six months died, against about one in seventeen older dogs.</span></p>
+<p dir="ltr"><span>For a puppy with both vomiting and diarrhea, we'd skip the watch-and-wait row entirely. Call the vet the same day, whatever the gums look like. We'd do the same for a small or elderly dog with both.</span></p>
+<h2 id="sec-cold-water-by-the-back-door-for-a-dog-coming-in-from-a-walk-6" dir="ltr">
+<span>Cold Water by the Back Door for a Dog Coming in From a Walk<br><br><img loading="lazy" decoding="async" src="/cdn/shop/files/70_14.png" alt="" width="512" height="512" style="display: block; margin-left: auto; margin-right: auto;"></span><span></span>
+</h2>
+<p dir="ltr"><span>The DoggySpout Wireless Fountain can sit on the mat by the back door because its battery lasts up to 30 days per charge.</span></p>
+<p dir="ltr"><span>Its 4L stainless steel bowl holds up to two weeks of water per fill for a dog that drinks little and a few days' worth for a big one, and the water keeps flowing through its filter. Top it up with cold water from the tap before you head out.</span></p>
+<p dir="ltr"><span>Water waiting at the door means those post-walk sips happen without you having to remember them, and a dog that drinks little and often stays better hydrated through a hot spell.</span></p>
+<p dir="ltr"><span>So pick up a DoggySpout Wireless Fountain from our range of </span><a href="/"><span>water fountains made for dogs</span></a><span> and set it by your back door.</span></p>
+
+      </div>
+
+
+
+    </div><aside class="ks-a__sidebar" aria-label="Article resources">
+
+        <div class="ks-a__sidebar-inner"><nav class="ks-a__toc" id="ksTocDesktop" aria-labelledby="ksTocTitle">
+
+              <p class="ks-a__toc-title" id="ksTocTitle">On this page</p>
+
+              <ol><li><a href="#sec-some-dehydration-signs-can-wait-overnight-and-others-cannot-1">Some Dehydration Signs Can Wait Overnight and Others Cannot</a></li><li><a href="#sec-skin-that-stays-up-past-two-seconds-means-your-dog-is-low-on-fluid-2">Skin That Stays Up Past Two Seconds Means Your Dog Is Low on Fluid</a></li><li><a href="#sec-mild-dehydration-can-be-treated-at-home-and-moderate-cannot-3">Mild Dehydration Can Be Treated at Home and Moderate Cannot</a></li><li><a href="#sec-skipping-the-bowl-with-no-other-dehydration-signs-can-usually-wait-4">Skipping the Bowl With No Other Dehydration Signs Can Usually Wait</a></li><li><a href="#sec-heat-and-upset-stomachs-dry-some-dogs-out-much-faster-5">Heat and Upset Stomachs Dry Some Dogs Out Much Faster</a></li><li><a href="#sec-cold-water-by-the-back-door-for-a-dog-coming-in-from-a-walk-6">Cold Water by the Back Door for a Dog Coming in From a Walk</a></li></ol>
+
+            </nav></div>
+
+      </aside></div>
+
+
+
+  <aside class="ks-a__authorbox" id="ksAuthor" aria-labelledby="ksAuthorName">
+
+    <div class="ks-a__ab-media">
+
+      <img src="/cdn/shop/files/Doggy_Spout_Logo_3_-_SEO.webp" alt="DoggySpout logo" width="240" height="67" loading="lazy" decoding="async">
+
+    </div>
+
+    <div class="ks-a__ab-body">
+
+      <p class="ks-a__ab-kicker">About the author</p>
+
+      <h2 class="ks-a__ab-name" id="ksAuthorName">DoggySpout Team</h2>
+
+      <div class="ks-a__ab-bio"><p>We're a team of dog owners, and we write from first-hand experience of caring for dogs every day. We research every guide using veterinary and scientific sources, and we work with our veterinary partner on the health topics we cover, so our advice is grounded in evidence as well as experience.</p></div><a class="ks-a__ab-link" href="/pages/about">Read our story</a>
+
+    </div>
+
+  </aside>
+
+</article><script type="application/ld+json">
+
+{
+
+  "@context": "https://schema.org",
+
+  "@type": "BlogPosting",
+
+  "headline": "Dog Dehydration Symptoms and What to Do at Each Stage",
+
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https:\/\/www.doggyspout.com\/blogs\/news\/dehydration-symptoms" },
+
+  "inLanguage": "en",
+
+  "description": "Dog dehydration symptoms sorted into watch, call the vet today or go now, with timed skin and gum checks and what is safe to give at home tonight.",
+
+  "image": [ "\/cdn\/shop\/articles\/kittyspout_website_-_Earn_18_commission._Give_your_audience_15_off._25.png" ],
+
+  "datePublished": "2026-10-22T08:47:57-06:00",
+
+  "dateModified": "2026-10-22T08:47:57-06:00",
+
+  "isPartOf": { "@type": "Blog", "@id": "https:\/\/www.doggyspout.com\/blogs\/news", "name": "News" },
+
+  "author": {
+
+    "@type": "Organization",
+
+    "name": "DoggySpout Team",
+
+    "url": "https:\/\/www.doggyspout.com\/pages\/about",
+
+    "description": "We're a team of dog owners, and we write from first-hand experience of caring for dogs every day. We research every guide using veterinary and scientific sources, and we work with our veterinary partner on the health topics we cover, so our advice is grounded in evidence as well as experience.",
+
+    "logo": "\/cdn\/shop\/files\/Doggy_Spout_Logo_3_-_SEO.webp",
+
+    "knowsAbout": ["Dog hydration","Dog water fountains","Dog care","Dog nutrition","Dog health and wellbeing"],
+
+    "parentOrganization": { "@id": "https:\/\/www.doggyspout.com\/#organization" }
+
+  },
+
+  "publisher": {
+
+  "@type": "Organization",
+
+  "@id": "https:\/\/www.doggyspout.com\/#organization",
+
+  "name": "DoggySpout",
+
+  "url": "https:\/\/www.doggyspout.com",
+
+  "logo": { "@type": "ImageObject", "url": "\/cdn\/shop\/files\/Doggy_Spout_Logo_3_-_SEO.webp" },
+
+  "sameAs": []
+
+}
+
+}
+
+</script><script>
+
+(function(){
+
+  var nav = document.getElementById('ksTocDesktop');
+
+  if(!nav || !('IntersectionObserver' in window)) return;
+
+  var links = nav.querySelectorAll('a'), map = {}, heads = [];
+
+  links.forEach(function(a){
+
+    var id = decodeURIComponent(a.getAttribute('href').slice(1)), h = document.getElementById(id);
+
+    if(h){ map[id] = a; heads.push(h); }
+
+  });
+
+  var io = new IntersectionObserver(function(entries){
+
+    entries.forEach(function(e){
+
+      if(e.isIntersecting && map[e.target.id]){
+
+        links.forEach(function(a){ a.classList.remove('is-active'); });
+
+        map[e.target.id].classList.add('is-active');
+
+      }
+
+    });
+
+  }, {rootMargin:'-88px 0px -70% 0px', threshold:0});
+
+  heads.forEach(function(h){ io.observe(h); });
+
+})();
+
+</script>
+
+</section>

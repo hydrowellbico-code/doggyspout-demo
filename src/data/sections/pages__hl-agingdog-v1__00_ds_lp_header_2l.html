@@ -1,0 +1,281 @@
+<section id="shopify-section-template--29122393604379__ds_lp_header_2l" class="shopify-section ds-lp-header-section">
+<style>
+  .shopify-section-group-header-group { display: none !important; }
+</style><style>
+  html {
+    scroll-behavior: smooth;
+  }
+  #ds-lp-header-eader_2l {
+    position: relative;
+    width: 100%;
+  }
+  
+  /* Only the ANNOUNCEMENT BAR is sticky — the menu bar scrolls away.
+     position:sticky needs every ancestor to be non-overflow-hidden and,
+     crucially, the sticky element must be able to travel within a tall
+     ancestor. Shopify wraps each section in a .shopify-section div whose
+     height equals the section itself, so sticking INSIDE it would stop
+     working as soon as the header scrolls past. Fix: make the announce
+     bar position:fixed once the page scrolls past it, with a same-height
+     spacer to prevent content jump. Handled by JS below. */
+  .ds-lph-announce-eader_2l.is-stuck {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 999;
+  }
+  .ds-lph-spacer-eader_2l { display: none; }
+  .ds-lph-spacer-eader_2l.is-stuck { display: block; }
+  
+  /* ---------- Announcement bar ---------- */
+  .ds-lph-announce-eader_2l {
+    background: #dd9933;
+    color: #ffffff;
+    text-align: center;
+    padding: 9px 16px;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    line-height: 1.35;
+  }
+  .ds-lph-announce-eader_2l a { color: inherit; text-decoration: underline; }
+  .ds-lph-announce-eader_2l p { margin: 0; }
+  /* ---------- Menu bar ---------- */
+  .ds-lph-bar-eader_2l {
+    background: #ffffff;
+    box-shadow: 0 2px 12px rgba(0,0,0,.08);
+    
+  }
+  .ds-lph-inner-eader_2l {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 44px;
+    padding: 10px 15px;
+  }
+  .ds-lph-logo-eader_2l { display: flex; align-items: center; flex: 0 0 auto; }
+  .ds-lph-logo-eader_2l img {
+    width: 140px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+  }
+  .ds-lph-nav-eader_2l {
+    display: flex;
+    align-items: center;
+    
+    flex: 1 1 auto;
+    justify-content: space-around;
+    gap: 0;
+    
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .ds-lph-nav-eader_2l::-webkit-scrollbar { display: none; }
+  
+  .ds-lph-nav-eader_2l .ds-lph-link-eader_2l { flex: 1 1 0; text-align: center; }
+  
+  .ds-lph-link-eader_2l {
+    color: #4d4d4d;
+    font-size: 18px;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+    cursor: pointer;
+    padding: 6px 2px;
+    border-bottom: 2px solid transparent;
+    transition: color .18s cubic-bezier(0.23,1,0.32,1), border-color .18s cubic-bezier(0.23,1,0.32,1);
+    background: none; border-top: none; border-left: none; border-right: none;
+    font-family: inherit;
+  }
+  .ds-lph-link-eader_2l:hover { color: #dd9933; }
+  .ds-lph-link-eader_2l.is-active {
+    color: #dd9933;
+    border-bottom-color: #dd9933;
+  }
+  /* ---------- Mobile ---------- */
+  @media (max-width: 767px) {
+    .ds-lph-announce-eader_2l { font-size: 12px; padding: 7px 12px; }
+    .ds-lph-inner-eader_2l {
+      padding: 8px 10px;
+      gap: 10px;
+      
+    }
+    .ds-lph-logo-eader_2l img { width: 110px; }
+    .ds-lph-link-eader_2l { font-size: 14px; padding: 6px 0; }
+    
+    /* Selene-style: show only the first N links on mobile */
+    .ds-lph-nav-eader_2l .ds-lph-link-eader_2l:nth-child(n+4) { display: none; }
+    
+    
+  }
+</style><div id="ds-lp-header-eader_2l"><div class="ds-lph-announce-eader_2l" data-ds-lph-announce><p>🎄 HAPPY HOWLIDAYS SALE — $70 OFF + 5 FREE GIFTS · FREE SHIPPING TODAY</p>
+</div><div class="ds-lph-spacer-eader_2l" data-ds-lph-spacer aria-hidden="true"></div><div class="ds-lph-bar-eader_2l">
+    <div class="ds-lph-inner-eader_2l">
+      <a class="ds-lph-logo-eader_2l" href="/" aria-label="DoggySpout"><img src="/cdn/shop/files/Doggy_Spout_Logo_3_-_SEO.webp" alt="DoggySpout logo" width="140" loading="eager"></a><nav class="ds-lph-nav-eader_2l" aria-label="Page sections"><button
+            type="button"
+            class="ds-lph-link-eader_2l"
+            data-ds-lph-link
+            data-mode="selector"
+            data-selector="[id^=&quot;shopify-section-&quot;][id$=&quot;__hero_2l_problem&quot;]"
+            data-percent="50"
+            data-extra-offset="0"
+            
+          >Benefits</button><button
+            type="button"
+            class="ds-lph-link-eader_2l"
+            data-ds-lph-link
+            data-mode="selector"
+            data-selector="[id^=&quot;shopify-section-&quot;][id$=&quot;__premium_features_2l&quot;]"
+            data-percent="50"
+            data-extra-offset="0"
+            
+          >Features</button><button
+            type="button"
+            class="ds-lph-link-eader_2l"
+            data-ds-lph-link
+            data-mode="selector"
+            data-selector="[id^=&quot;shopify-section-&quot;][id$=&quot;__testimonial_grid_2l&quot;]"
+            data-percent="50"
+            data-extra-offset="0"
+            
+          >Reviews</button><button
+            type="button"
+            class="ds-lph-link-eader_2l"
+            data-ds-lph-link
+            data-mode="selector"
+            data-selector="[id^=&quot;shopify-section-&quot;][id$=&quot;__trust_badges_grid_2l&quot;]"
+            data-percent="50"
+            data-extra-offset="0"
+            
+          >Guarantee</button><button
+            type="button"
+            class="ds-lph-link-eader_2l"
+            data-ds-lph-link
+            data-mode="selector"
+            data-selector="[id^=&quot;shopify-section-&quot;][id$=&quot;__faq_v2_2l&quot;]"
+            data-percent="50"
+            data-extra-offset="0"
+            
+          >FAQ</button></nav></div>
+  </div>
+</div>
+
+<script>
+(function () {
+  var root = document.getElementById('ds-lp-header-eader_2l');
+  if (!root) return;
+
+  
+  // ---------- Sticky announcement bar (menu bar scrolls away) ----------
+  var announce = root.querySelector('[data-ds-lph-announce]');
+  var spacer = root.querySelector('[data-ds-lph-spacer]');
+  var stuck = false;
+  function stickyCheck() {
+    if (!announce) return;
+    // The announcement bar sits at the very top of the header section.
+    // Once the page has scrolled past the header's top edge, pin the bar.
+    var shouldStick = root.getBoundingClientRect().top <= 0 - 1;
+    if (shouldStick === stuck) return;
+    stuck = shouldStick;
+    if (spacer) {
+      spacer.style.height = stuck ? announce.getBoundingClientRect().height + 'px' : '0px';
+      spacer.classList.toggle('is-stuck', stuck);
+    }
+    announce.classList.toggle('is-stuck', stuck);
+  }
+  window.addEventListener('scroll', stickyCheck, { passive: true });
+  window.addEventListener('resize', stickyCheck, { passive: true });
+  stickyCheck();
+  
+
+  function headerOffset() {
+    // Only the announcement bar stays pinned, so offset by its height only
+    
+    var a = root.querySelector('[data-ds-lph-announce]');
+    return a ? a.getBoundingClientRect().height : 0;
+    
+  }
+
+  function resolveTargetY(btn) {
+    var mode = btn.getAttribute('data-mode');
+    var extra = parseInt(btn.getAttribute('data-extra-offset') || '0', 10) || 0;
+    if (mode === 'percent') {
+      var pct = parseFloat(btn.getAttribute('data-percent') || '0') / 100;
+      var docH = document.documentElement.scrollHeight - window.innerHeight;
+      return Math.max(0, docH * pct + extra);
+    }
+    var sel = (btn.getAttribute('data-selector') || '').trim();
+    if (!sel) return null;
+    var el = null;
+    try { el = document.querySelector(sel); } catch (e) { el = null; }
+    if (!el && sel.charAt(0) !== '#' && sel.charAt(0) !== '.') {
+      // allow plain anchor names like "reviews"
+      el = document.getElementById(sel);
+    }
+    if (!el) return null;
+    var y = el.getBoundingClientRect().top + window.pageYOffset;
+    return Math.max(0, y - headerOffset() - 28 + extra);
+  }
+
+  var links = root.querySelectorAll('[data-ds-lph-link]');
+  links.forEach(function (btn) {
+    btn.addEventListener('click', function (e) {
+      e.preventDefault();
+      var y = resolveTargetY(btn);
+      if (y == null) return;
+      window.scrollTo({ top: y, behavior: 'smooth' });
+    });
+  });
+
+  // ---------- Give the same header-aware offset to any other on-page CTA that links to a section anchor (e.g. "UPGRADE MY DOG'S HEALTH" buttons) ----------
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a[href^="#"]');
+    if (!a || a.hasAttribute('data-ds-lph-link')) return;
+    var href = a.getAttribute('href');
+    if (!href || href.length < 2) return;
+    var el = null;
+    try { el = document.querySelector(href); } catch (err) { el = null; }
+    if (!el) el = document.getElementById(href.slice(1));
+    if (!el) return;
+    e.preventDefault();
+    var y = el.getBoundingClientRect().top + window.pageYOffset;
+    window.scrollTo({ top: Math.max(0, y - headerOffset() - 28), behavior: 'smooth' });
+  });
+
+  // ---------- Scroll-spy (selector-mode links only) ----------
+  var spyPairs = [];
+  links.forEach(function (btn) {
+    if (btn.getAttribute('data-mode') !== 'percent') {
+      var sel = (btn.getAttribute('data-selector') || '').trim();
+      var el = null;
+      try { el = sel ? document.querySelector(sel) : null; } catch (e) {}
+      if (!el && sel && sel.charAt(0) !== '#' && sel.charAt(0) !== '.') el = document.getElementById(sel);
+      if (el) spyPairs.push({ btn: btn, el: el });
+    }
+  });
+  if (spyPairs.length) {
+    var ticking = false;
+    function spy() {
+      ticking = false;
+      var line = headerOffset() + Math.min(140, window.innerHeight * 0.25);
+      var active = null;
+      for (var i = 0; i < spyPairs.length; i++) {
+        var top = spyPairs[i].el.getBoundingClientRect().top;
+        if (top <= line) active = spyPairs[i];
+      }
+      spyPairs.forEach(function (p) { p.btn.classList.toggle('is-active', p === active); });
+    }
+    window.addEventListener('scroll', function () {
+      if (!ticking) { ticking = true; window.requestAnimationFrame(spy); }
+    }, { passive: true });
+    spy();
+  }
+})();
+</script>
+</section>

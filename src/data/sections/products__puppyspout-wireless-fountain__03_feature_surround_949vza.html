@@ -1,0 +1,696 @@
+<div id="shopify-section-template--30567718519067__feature_surround_949VzA" class="shopify-section"><style>
+
+  /* --- Scoped Variables --- */
+
+  #shopify-section-template--30567718519067__feature_surround_949VzA .feature-surround {
+
+    --fs-bg-color: #ffffff;
+
+    --fs-text-color: #000000;
+
+    --fs-highlight-color: #dd9933;
+
+
+
+    background-color: var(--fs-bg-color);
+
+    padding-top: 60px;
+
+    padding-bottom: 0px;
+
+    font-family: var(--font-body-family, sans-serif);
+
+    overflow: hidden;
+
+  }
+
+
+
+  .feature-surround__container {
+
+    max-width: 1500px;
+
+    margin: 0 auto;
+
+    padding: 0 20px;
+
+  }
+
+
+
+  /* --- HEADER --- */
+
+  .feature-surround__header {
+
+    text-align: center;
+
+    margin-bottom: 28px;
+
+    max-width: 600px;
+
+    margin-left: auto;
+
+    margin-right: auto;
+
+  }
+
+
+
+  .feature-surround__heading {
+
+    color: var(--fs-text-color);
+
+    text-align: center;
+
+    font-family: Poppins;
+
+    font-size: 42px;
+
+    font-weight: 700;
+
+    line-height: 54px;
+
+    text-transform: capitalize;
+
+    margin-bottom: 7px;
+
+  }
+
+
+
+  .feature-surround__subheading {
+
+    color: var(--fs-text-color);
+
+    text-align: center;
+
+    font-family: Poppins;
+
+    font-size: 16px;
+
+    font-weight: 400;
+
+    line-height: 26px;
+
+    margin: 0;
+
+  }
+
+
+
+  /* --- MAIN GRID SYSTEM --- */
+
+  .feature-surround__content {
+
+    /* Mobile: Grid Padrão de 2 Colunas */
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 30px 15px;
+
+    /* Vertical 30px, Horizontal 15px */
+
+    width: 100%;
+
+    align-items: start;
+
+  }
+
+
+
+  /* --- ITEM BLOCK --- */
+
+  .feature-surround__item {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    text-align: center;
+
+    gap: 8px;
+
+    width: 100%;
+
+  }
+
+
+
+  /* --- DESKTOP LOGIC (CSS MAGIC) --- */
+
+  @media (min-width: 990px) {
+
+    .feature-surround__content {
+
+      /* Grid de 3 Colunas: Esquerda | Imagem (vazio) | Direita */
+
+      grid-template-columns: 1fr 1.5fr 1fr;
+
+      grid-template-rows: auto auto auto;
+
+      /* 3 Linhas para alinhar topo/meio/baixo */
+
+      gap: 30px;
+
+
+
+      /* Background Image Logic */
+
+      background: url('/cdn/shop/files/puppyspout-2-2l-feature-surround.png') white 50% 0/50% 100% no-repeat;
+
+      background-position: center center;
+
+      background-size: contain;
+
+
+
+      padding-bottom: 80px;
+
+      /* Espaço extra embaixo */
+
+      min-height: 600px;
+
+      /* Altura mínima para o background aparecer bem */
+
+    }
+
+
+
+    /* POSICIONAMENTO MANUAL DOS ITENS (Sem usar divs separadas) */
+
+
+
+    /* Itens 1, 2, 3 -> Coluna da ESQUERDA (1) */
+
+    .feature-surround__item:nth-child(1),
+
+    .feature-surround__item:nth-child(2),
+
+    .feature-surround__item:nth-child(3) {
+
+      grid-column: 1;
+
+    }
+
+
+
+    /* Itens 4, 5, 6 -> Coluna da DIREITA (3) */
+
+    .feature-surround__item:nth-child(4),
+
+    .feature-surround__item:nth-child(5),
+
+    .feature-surround__item:nth-child(6) {
+
+      grid-column: 3;
+
+    }
+
+
+
+    /* ALINHAMENTO DE LINHAS (Rows) */
+
+    /* Linha 1 (Topo) */
+
+    .feature-surround__item:nth-child(1),
+
+    .feature-surround__item:nth-child(4) {
+
+      grid-row: 1;
+
+    }
+
+
+
+    /* Linha 2 (Meio) */
+
+    .feature-surround__item:nth-child(2),
+
+    .feature-surround__item:nth-child(5) {
+
+      grid-row: 2;
+
+      align-self: center;
+
+      /* Centraliza verticalmente na linha do meio */
+
+    }
+
+
+
+    /* Linha 3 (Baixo) */
+
+    .feature-surround__item:nth-child(3),
+
+    .feature-surround__item:nth-child(6) {
+
+      grid-row: 3;
+
+      align-self: end;
+
+      /* Alinha ao fundo da linha */
+
+    }
+
+  }
+
+
+
+  /* --- STYLES COMUNS --- */
+
+  .feature-surround__icon-box {
+
+    width: 100px;
+
+    height: 100px;
+
+    background-color: var(--fs-highlight-color);
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    transition: transform 0.3s ease;
+
+  }
+
+
+
+  .feature-surround__icon-box svg {
+
+    width: 40px;
+
+    height: 40px;
+
+    fill: currentColor;
+
+    color: var(--fs-text-color);
+
+  }
+
+
+
+  .feature-surround__item-text {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+
+    align-items: center;
+
+    width: 100%;
+
+  }
+
+
+
+  .feature-surround__item-title {
+
+    color: #000;
+
+    text-align: center;
+
+    font-family: Poppins;
+
+    font-size: 20px;
+
+    font-weight: 600;
+
+    line-height: 26px;
+
+    text-transform: capitalize;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    white-space: normal;
+
+  }
+
+
+
+  .feature-surround__item-desc {
+
+    color: #000;
+
+    text-align: center;
+
+    font-family: Poppins;
+
+    font-size: 16px;
+
+    font-weight: 400;
+
+    line-height: 26px;
+
+    max-width: 260px;
+
+  }
+
+
+
+  /* Imagem Mobile (Tag IMG) */
+
+  .feature-surround__mobile-image {
+
+    grid-column: 1 / -1;
+
+    /* Ocupa largura total */
+
+    display: block;
+
+    width: 100%;
+
+    height: auto;
+
+    margin-top: 20px;
+
+  }
+
+
+
+  @media (min-width: 990px) {
+
+    .feature-surround__mobile-image {
+
+      display: none;
+
+      /* Esconde no desktop pois usamos background */
+
+    }
+
+  }
+
+
+
+  /* Media Queries Mobile Específicas */
+
+  @media screen and (max-width: 989px) {
+
+    .feature-surround {
+
+      padding-top: 32px !important;
+
+    }
+
+    .feature-surround__container {
+
+      padding: 0 22px;
+
+    }
+
+    .feature-surround__heading {
+
+      font-size: 32px;
+
+      line-height: 44.2px;
+
+    }
+
+    .feature-surround__subheading {
+
+      font-size: 14px;
+
+      line-height: 22px;
+
+    }
+
+    .feature-surround__mobile-image {
+
+      margin-top: -10px;
+
+    }
+
+
+
+    .feature-surround__item:nth-child(4){
+
+      grid-column: 2;
+
+      grid-row: 1;
+
+    }
+
+    .feature-surround__item:nth-child(5){
+
+      grid-column: 2;
+
+      grid-row: 2;
+
+    }
+
+  }
+
+</style>
+
+
+
+<div class="feature-surround">
+
+  <div class="feature-surround__container">
+
+
+
+    <div class="feature-surround__header">
+
+      
+
+        <h2 class="feature-surround__heading">Why 1.1M+ Pet Parents Switched to PuppySpout</h2>
+
+      
+
+      
+
+        <p class="feature-surround__subheading"><p>No noise, no plastic slime,<br/> no daily maintenance headaches.</p></p>
+
+      
+
+    </div>
+
+
+
+    <div class="feature-surround__content">
+
+
+
+      
+
+      
+
+        <div class="feature-surround__item" >
+
+          <div class="feature-surround__icon-box">
+
+            
+
+              <svg xmlns="http://www.w3.org/2000/svg" width="38" height="38" viewbox="0 0 38 38" fill="none">
+  <path d="M19 38C15.9037 38 12.9394 37.4194 10.1069 36.2583C7.27454 35.0972 4.76759 33.4083 2.58611 31.1917L5.59444 28.1833C7.38889 29.9778 9.44722 31.3588 11.7694 32.3264C14.0917 33.294 16.5194 33.7778 19.0528 33.7778C21.5861 33.7778 24.0051 33.3028 26.3097 32.3528C28.6144 31.4028 30.6639 30.0306 32.4583 28.2361L35.4139 31.1917C33.1972 33.4083 30.6815 35.0972 27.8667 36.2583C25.0519 37.4194 22.0963 38 19 38ZM19 29.5556C17.0296 29.5556 15.1472 29.1861 13.3528 28.4472C11.5583 27.7083 9.95741 26.6352 8.55 25.2278L11.5056 22.2722C12.5259 23.2926 13.6782 24.0579 14.9625 24.5681C16.2468 25.0782 17.5926 25.3333 19 25.3333C20.4074 25.3333 21.7532 25.0782 23.0375 24.5681C24.3218 24.0579 25.4741 23.2926 26.4944 22.2722L29.45 25.2278C28.0426 26.6352 26.4417 27.7083 24.6472 28.4472C22.8528 29.1861 20.9704 29.5556 19 29.5556ZM10.7667 10.5556L11.4 12.6667H26.6L27.2333 10.5556H10.7667ZM11.4 16.8889C10.4852 16.8889 9.65833 16.6162 8.91944 16.0708C8.18056 15.5255 7.67037 14.813 7.38889 13.9333L6.33333 10.5556H4.22222C3.06111 10.5556 2.06713 10.1421 1.24028 9.31528C0.413426 8.48843 0 7.49444 0 6.33333V0H38V6.33333C38 7.49444 37.5866 8.48843 36.7597 9.31528C35.9329 10.1421 34.9389 10.5556 33.7778 10.5556H31.6667L30.2944 14.1444C29.9778 14.9537 29.4676 15.6134 28.7639 16.1236C28.0602 16.6338 27.2685 16.8889 26.3889 16.8889H11.4Z" fill="black"></path>
+</svg>
+
+            
+
+          </div>
+
+          <div class="feature-surround__item-text">
+
+            <div class="feature-surround__item-title">Faucet-Style Flow</div>
+
+            <div class="feature-surround__item-desc">Triggers natural drinking instincts dogs already trust.</div>
+
+          </div>
+
+        </div>
+
+      
+
+        <div class="feature-surround__item" >
+
+          <div class="feature-surround__icon-box">
+
+            
+
+              <svg xmlns="http://www.w3.org/2000/svg" width="58" height="58" viewbox="0 0 58 58" fill="none">
+  <g clip-path="url(#clip0_2302_5303)">
+    <path d="M8.41459 49.4846C10.3268 50.9471 12.4519 52.0266 14.7312 52.6927C16.4881 53.207 18.3176 53.4676 20.1698 53.4676C21.995 53.4939 23.9806 53.1353 25.6594 52.7143C26.8987 52.4231 27.9692 52.1716 29.0001 52.1716C30.0309 52.1716 31.1014 52.4231 32.3407 52.7143C34.0196 53.1353 36.0051 53.4939 37.8303 53.4676C39.6825 53.4676 41.512 53.207 43.269 52.6927C45.5482 52.0266 47.6733 50.9471 49.5855 49.4846C51.0446 48.3677 52.3235 47.0717 53.402 45.6183C51.7685 52.7018 45.41 58 37.836 58C36.2716 58 34.723 57.7734 33.2334 57.3271C31.8479 56.9102 30.424 56.7029 29.0001 56.7029C27.575 56.7029 26.151 56.9102 24.7656 57.3271C23.2771 57.7734 21.7285 58 20.1641 58C12.5901 58 6.23053 52.7018 4.59814 45.6172C5.67658 47.0717 6.95553 48.3677 8.41459 49.4846Z" fill="black"></path>
+    <path d="M7.32477 24.6625C5.2993 27.3971 4.2152 30.62 4.19141 33.9833C4.1982 36.9739 4.98437 39.9056 6.55785 42.4579C8.61957 45.8031 11.9115 48.327 15.6849 49.4315C17.6832 50.016 19.7925 50.1984 21.8621 49.9809C24.292 49.726 26.5271 48.7733 29 48.7733C31.4729 48.7733 33.708 49.726 36.1379 49.9809C38.2075 50.1984 40.3168 50.016 42.3151 49.4315C46.0885 48.327 49.3804 45.8031 51.4421 42.4579C53.0156 39.9056 53.8018 36.9739 53.8086 33.9833C53.7848 30.62 52.7007 27.3971 50.6752 24.6625C49.1097 22.5487 47.0955 20.8733 44.7778 19.7427C41.4405 18.116 37.8099 17.6425 33.8065 18.6394C32.2398 19.114 30.6233 19.438 29 19.421C28.2829 19.421 27.5659 19.3678 26.8545 19.2624C26.4999 20.7894 25.7216 22.1941 24.5798 23.336C22.97 24.9457 20.8392 25.8327 18.5781 25.8327C16.317 25.8327 14.1862 24.9457 12.5765 23.336C11.9081 22.6676 11.3644 21.9098 10.9577 21.0896C9.5802 22.0695 8.35563 23.2714 7.32477 24.6625ZM42.0273 38.9688C42.0273 38.0308 42.7886 37.2696 43.7266 37.2696C44.6645 37.2696 45.4258 38.0308 45.4258 38.9688C45.4258 39.9068 44.6645 40.668 43.7266 40.668C42.7886 40.668 42.0273 39.9068 42.0273 38.9688ZM42.0273 32.1719C42.0273 31.234 42.7886 30.4727 43.7266 30.4727C44.6645 30.4727 45.4258 31.234 45.4258 32.1719C45.4258 33.1099 44.6645 33.8712 43.7266 33.8712C42.7886 33.8712 42.0273 33.1099 42.0273 32.1719ZM35.2305 42.3672C35.2305 41.4293 35.9917 40.668 36.9297 40.668C37.8677 40.668 38.6289 41.4293 38.6289 42.3672C38.6289 43.3052 37.8677 44.0665 36.9297 44.0665C35.9917 44.0665 35.2305 43.3052 35.2305 42.3672ZM35.2305 35.5704C35.2305 34.6313 35.9917 33.8712 36.9297 33.8712C37.8677 33.8712 38.6289 34.6313 38.6289 35.5704C38.6289 36.5083 37.8677 37.2696 36.9297 37.2696C35.9917 37.2696 35.2305 36.5083 35.2305 35.5704ZM35.2305 28.7735C35.2305 27.8355 35.9917 27.0743 36.9297 27.0743C37.8677 27.0743 38.6289 27.8355 38.6289 28.7735C38.6289 29.7115 37.8677 30.4727 36.9297 30.4727C35.9917 30.4727 35.2305 29.7115 35.2305 28.7735ZM27.3008 38.9688C27.3008 38.0365 28.0677 37.2696 29 37.2696C29.938 37.2696 30.6992 38.0308 30.6992 38.9688C30.6992 39.9011 29.9323 40.668 29 40.668C28.0677 40.668 27.3008 39.9011 27.3008 38.9688ZM27.3008 32.1719C27.3008 31.2396 28.0677 30.4727 29 30.4727C29.9323 30.4727 30.6992 31.2396 30.6992 32.1719C30.6992 33.1042 29.9323 33.8712 29 33.8712C28.0677 33.8712 27.3008 33.1042 27.3008 32.1719ZM19.3711 42.3672C19.3711 41.4293 20.1323 40.668 21.0703 40.668C22.0083 40.668 22.7695 41.4293 22.7695 42.3672C22.7695 43.3052 22.0083 44.0665 21.0703 44.0665C20.1323 44.0665 19.3711 43.3052 19.3711 42.3672ZM19.3711 35.5704C19.3711 34.6313 20.1323 33.8712 21.0703 33.8712C22.0083 33.8712 22.7695 34.6313 22.7695 35.5704C22.7695 36.5083 22.0083 37.2696 21.0703 37.2696C20.1323 37.2696 19.3711 36.5083 19.3711 35.5704ZM19.3711 28.7735C19.3711 27.8355 20.1323 27.0743 21.0703 27.0743C22.0083 27.0743 22.7695 27.8355 22.7695 28.7735C22.7695 29.7115 22.0083 30.4727 21.0703 30.4727C20.1323 30.4727 19.3711 29.7115 19.3711 28.7735ZM12.5742 38.9688C12.5742 38.0308 13.3355 37.2696 14.2734 37.2696C15.2114 37.2696 15.9727 38.0308 15.9727 38.9688C15.9727 39.9068 15.2114 40.668 14.2734 40.668C13.3355 40.668 12.5742 39.9068 12.5742 38.9688ZM12.5742 32.1719C12.5742 31.234 13.3355 30.4727 14.2734 30.4727C15.2114 30.4727 15.9727 31.234 15.9727 32.1719C15.9727 33.1099 15.2114 33.8712 14.2734 33.8712C13.3355 33.8712 12.5742 33.1099 12.5742 32.1719Z" fill="black"></path>
+    <path d="M18.5781 22.4338C21.3946 22.4338 23.6778 20.1506 23.6778 17.3341C23.6778 14.5176 21.3946 12.2344 18.5781 12.2344C15.7616 12.2344 13.4784 14.5176 13.4784 17.3341C13.4784 20.1506 15.7616 22.4338 18.5781 22.4338Z" fill="black"></path>
+    <path d="M29 10.1953C31.8154 10.1953 34.0977 7.91301 34.0977 5.09766C34.0977 2.2823 31.8154 0 29 0C26.1846 0 23.9023 2.2823 23.9023 5.09766C23.9023 7.91301 26.1846 10.1953 29 10.1953Z" fill="black"></path>
+    <path d="M58 9.14406C58 8.20609 57.2388 7.44484 56.3008 7.44484C52.8106 7.44484 50.5552 5.18941 50.5552 1.69922C50.5552 0.76125 49.7951 0 48.856 0C47.918 0 47.1568 0.76125 47.1568 1.69922C47.1568 5.18941 44.9013 7.44484 41.4111 7.44484C40.4732 7.44484 39.7119 8.20609 39.7119 9.14406C39.7119 10.082 40.4732 10.8433 41.4111 10.8433C44.9013 10.8433 47.1568 13.0987 47.1568 16.5888C47.1568 17.5279 47.918 18.288 48.856 18.288C49.7951 18.288 50.5552 17.5279 50.5552 16.5888C50.5552 13.0986 52.8106 10.8433 56.3008 10.8433C57.2388 10.8433 58 10.082 58 9.14406Z" fill="black"></path>
+    <path d="M56.3008 21.9199C57.2392 21.9199 58 21.1592 58 20.2207C58 19.2823 57.2392 18.5215 56.3008 18.5215C55.3623 18.5215 54.6016 19.2823 54.6016 20.2207C54.6016 21.1592 55.3623 21.9199 56.3008 21.9199Z" fill="black"></path>
+    <path d="M15.7461 8.66602C16.6845 8.66602 17.4453 7.90525 17.4453 6.9668C17.4453 6.02834 16.6845 5.26758 15.7461 5.26758C14.8076 5.26758 14.0469 6.02834 14.0469 6.9668C14.0469 7.90525 14.8076 8.66602 15.7461 8.66602Z" fill="black"></path>
+    <path d="M5.21094 7.08008C4.27252 7.08008 3.51172 7.84087 3.51172 8.7793C3.51172 9.71772 4.27252 10.4785 5.21094 10.4785C6.14936 10.4785 6.91016 9.71772 6.91016 8.7793C6.91016 7.84076 6.14936 7.08008 5.21094 7.08008Z" fill="black"></path>
+    <path d="M1.69922 21.9199C2.63767 21.9199 3.39844 21.1592 3.39844 20.2207C3.39844 19.2823 2.63767 18.5215 1.69922 18.5215C0.760766 18.5215 0 19.2823 0 20.2207C0 21.1592 0.760766 21.9199 1.69922 21.9199Z" fill="black"></path>
+  </g>
+  <defs>
+    <clippath id="clip0_2302_5303">
+      <rect width="58" height="58" fill="white"></rect>
+    </clippath>
+  </defs>
+</svg>
+
+            
+
+          </div>
+
+          <div class="feature-surround__item-text">
+
+            <div class="feature-surround__item-title">Cleans in Under 5 Minutes</div>
+
+            <div class="feature-surround__item-desc">Rinse fast or place in the dishwasher.</div>
+
+          </div>
+
+        </div>
+
+      
+
+        <div class="feature-surround__item" >
+
+          <div class="feature-surround__icon-box">
+
+            
+
+              <svg xmlns="http://www.w3.org/2000/svg" width="43" height="38" viewbox="0 0 43 38" fill="none">
+  <path d="M24.6953 0.0078125C24.9676 -0.0206093 25.2423 0.0283229 25.4883 0.148438C25.734 0.268817 25.9413 0.455303 26.0859 0.6875C26.2306 0.91972 26.3068 1.1883 26.3066 1.46191V36.5381C26.3066 36.9256 26.1528 37.2972 25.8789 37.5713C25.6049 37.8453 25.2332 37.9999 24.8457 38C24.5206 38.0005 24.2042 37.8919 23.9482 37.6914L11.1895 27.7695H2.92383C2.14862 27.7695 1.4046 27.4613 0.856445 26.9131C0.308307 26.3649 0 25.6209 0 24.8457V13.1543C0 12.3791 0.30833 11.6351 0.856445 11.0869C1.4046 10.5387 2.14862 10.2305 2.92383 10.2305H11.1895L23.9482 0.308594C24.1641 0.14028 24.4231 0.0362619 24.6953 0.0078125ZM40.9219 13.1523C41.3097 13.1523 41.6818 13.3068 41.9561 13.5811C42.23 13.8552 42.3837 14.2267 42.3838 14.6143C42.3838 15.002 42.2302 15.3742 41.9561 15.6484L38.6035 18.999L41.9561 22.3496C42.2303 22.6238 42.3838 22.996 42.3838 23.3838C42.3838 23.7716 42.2303 24.1437 41.9561 24.418C41.6818 24.6922 41.3097 24.8457 40.9219 24.8457C40.5341 24.8457 40.1619 24.6922 39.8877 24.418L36.5371 21.0654L33.1875 24.418C32.9133 24.6921 32.541 24.8456 32.1533 24.8457C31.7656 24.8457 31.3934 24.6921 31.1191 24.418C30.8449 24.1437 30.6904 23.7716 30.6904 23.3838C30.6904 22.996 30.8449 22.6238 31.1191 22.3496L34.4717 18.999L31.1191 15.6484C30.8449 15.3742 30.6904 15.0021 30.6904 14.6143C30.6905 14.2266 30.8451 13.8552 31.1191 13.5811C31.3934 13.3068 31.7655 13.1523 32.1533 13.1523C32.541 13.1524 32.9133 13.3069 33.1875 13.5811L36.5371 16.9326L39.8877 13.5811C40.1619 13.3068 40.5341 13.1523 40.9219 13.1523Z" fill="black"></path>
+</svg>
+
+            
+
+          </div>
+
+          <div class="feature-surround__item-text">
+
+            <div class="feature-surround__item-title">Completely Silent</div>
+
+            <div class="feature-surround__item-desc">No humming or buzzing to scare dogs away.</div>
+
+          </div>
+
+        </div>
+
+      
+
+        <div class="feature-surround__item" >
+
+          <div class="feature-surround__icon-box">
+
+            
+
+              <svg xmlns="http://www.w3.org/2000/svg" width="38" height="30" viewbox="0 0 38 30" fill="none">
+  <path d="M28.2314 13.1163L26.1521 14.6509L24.4645 12.16L29.6929 8.30125L34.9213 12.16L33.2337 14.6509L31.1544 13.1163V30H38V1.69383C37.6113 1.90698 37.1968 2.0339 36.5381 2.0339C35.5189 2.0339 35.0839 1.73115 34.4255 1.27322C33.6102 0.705966 32.5956 0 30.6915 0C28.7874 0 27.7728 0.705864 26.9577 1.27322C26.2993 1.73125 25.8643 2.0339 24.8453 2.0339C23.8263 2.0339 23.3912 1.73115 22.7329 1.27322C21.9177 0.705966 20.9032 0 18.9992 0C17.0952 0 16.0807 0.705864 15.2655 1.27322C14.6072 1.73125 14.1722 2.0339 13.1534 2.0339C12.1344 2.0339 11.6994 1.73115 11.041 1.27322C10.2259 0.705966 9.2114 0 7.3073 0C5.40331 0 4.38881 0.705864 3.57366 1.27322C2.91518 1.73125 2.48023 2.0339 1.46125 2.0339C0.802872 2.0339 0.388477 1.90698 0 1.69403V30H28.2314V13.1163Z" fill="black"></path>
+</svg>
+
+            
+
+          </div>
+
+          <div class="feature-surround__item-text">
+
+            <div class="feature-surround__item-title">Up to 2 Weeks Per Fill</div>
+
+            <div class="feature-surround__item-desc">Less refilling, less monitoring.</div>
+
+          </div>
+
+        </div>
+
+      
+
+        <div class="feature-surround__item" >
+
+          <div class="feature-surround__icon-box">
+
+            
+
+              <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewbox="0 0 48 48" fill="none">
+  <path d="M28.8008 21.6006C29.6137 21.6006 30.4149 21.6511 31.2012 21.749V28.9199C28.4626 29.476 26.4015 31.8971 26.4014 34.7998V43.2002H31.2012V40.7998H28.8008V34.7998C28.8009 32.8118 30.4133 31.2002 32.4014 31.2002C34.3894 31.2003 36.0008 32.8118 36.001 34.7998V40.7998H33.6016V43.2002H38.4014V34.7998C38.4012 31.8972 36.34 29.4761 33.6016 28.9199V22.2051C41.8827 24.3366 48.0018 31.8536 48.002 40.7998V43.6006C48.0017 46.0303 46.0314 48 43.6016 48H4.40039C1.97053 47.9999 0.000253361 46.0303 0 43.6006V40.7998C9.94767e-05 32.7422 4.9645 25.8444 12.001 22.9961V31.4053C10.6028 31.8994 9.6007 33.2325 9.60059 34.7998C9.60059 36.788 11.2129 38.4004 13.2012 38.4004C15.1893 38.4002 16.8008 36.7878 16.8008 34.7998C16.8007 33.2325 15.7986 31.8994 14.4004 31.4053V22.2051C15.9346 21.8103 17.5437 21.6006 19.2012 21.6006L24.001 25.2002L28.8008 21.6006ZM24.001 0C29.3029 0 33.6016 4.29867 33.6016 9.60059C33.6014 14.9024 29.3029 19.2002 24.001 19.2002C18.699 19.2002 14.4005 14.9024 14.4004 9.60059C14.4004 4.29869 18.699 3.34989e-05 24.001 0Z" fill="black"></path>
+</svg>
+
+            
+
+          </div>
+
+          <div class="feature-surround__item-text">
+
+            <div class="feature-surround__item-title">Recommended by Vets</div>
+
+            <div class="feature-surround__item-desc">Chosen to support healthy hydration and kidney function.</div>
+
+          </div>
+
+        </div>
+
+      
+
+        <div class="feature-surround__item" >
+
+          <div class="feature-surround__icon-box">
+
+            
+
+              <svg xmlns="http://www.w3.org/2000/svg" width="58" height="58" viewbox="0 0 58 58" fill="none">
+  <g clip-path="url(#clip0_2302_5345)">
+    <path d="M35.6876 7.64307C32.5711 7.64307 29.5764 8.63065 27.0996 10.4209C32.1438 11.3657 36.7849 13.7997 40.4927 17.5075C44.2005 21.2153 46.6345 25.8563 47.5793 30.9006C49.3696 28.4239 50.357 25.4292 50.357 22.3127C50.357 14.2238 43.7763 7.64307 35.6876 7.64307Z" fill="black"></path>
+    <path d="M58 22.3124C58 10.0093 47.9907 0 35.6875 0C27.812 0 20.7045 4.0549 16.6912 10.59C18.5158 10.1851 20.3981 9.97668 22.3123 9.97668C22.3707 9.97668 22.429 9.97838 22.4873 9.97883C25.9016 6.32528 30.6659 4.24454 35.6874 4.24454C45.65 4.24454 53.7553 12.3498 53.7553 22.3124C53.7553 27.3341 51.6746 32.0985 48.021 35.5125C48.0214 35.571 48.0232 35.6291 48.0232 35.6876C48.0232 37.6019 47.8148 39.4841 47.4099 41.3087C53.9451 37.2955 58 30.188 58 22.3124Z" fill="black"></path>
+    <path d="M22.3123 44.6246C27.2483 44.6246 31.2496 40.6233 31.2496 35.6873C31.2496 30.7514 27.2483 26.75 22.3123 26.75C17.3764 26.75 13.375 30.7514 13.375 35.6873C13.375 40.6233 17.3764 44.6246 22.3123 44.6246Z" fill="black"></path>
+    <path d="M44.6249 35.6874C44.6249 23.3844 34.6156 13.375 22.3124 13.375C10.0093 13.375 0 23.3844 0 35.6874C0 47.9905 10.0093 57.9999 22.3124 57.9999C34.6156 57.9999 44.6249 47.9906 44.6249 35.6874ZM22.3124 48.0232C15.5105 48.0232 9.97668 42.4894 9.97668 35.6874C9.97668 28.8855 15.5105 23.3517 22.3124 23.3517C29.1144 23.3517 34.6482 28.8855 34.6482 35.6874C34.6482 42.4894 29.1144 48.0232 22.3124 48.0232Z" fill="black"></path>
+  </g>
+  <defs>
+    <clippath id="clip0_2302_5345">
+      <rect width="58" height="58" fill="white"></rect>
+    </clippath>
+  </defs>
+</svg>
+
+            
+
+          </div>
+
+          <div class="feature-surround__item-text">
+
+            <div class="feature-surround__item-title">Stainless Steel Build</div>
+
+            <div class="feature-surround__item-desc">Prevents slime, mold, and dog acne.</div>
+
+          </div>
+
+        </div>
+
+      
+
+
+
+      
+
+      
+
+        <img src="/cdn/shop/files/puppyspout-2-2l-feature-surround.png" alt="PuppySpout 2.2L" srcset="/cdn/shop/files/puppyspout-2-2l-feature-surround.png 352w, /cdn/shop/files/puppyspout-2-2l-feature-surround.png 800w" width="800" height="800" loading="lazy" class="feature-surround__mobile-image">
+
+      
+
+
+
+    </div>
+
+  </div>
+
+</div>
+
+
+
+</div>

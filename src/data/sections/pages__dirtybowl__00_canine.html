@@ -1,0 +1,559 @@
+<section id="shopify-section-template--30102334865691__canine" class="shopify-section ds-canine-adv"><link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;600;700;800&family=Merriweather:ital,wght@0,700;1,400&family=Source+Sans+3:wght@400;700&display=swap" rel="stylesheet"><style>
+
+  
+
+    #shopify-section-announcement-bar, .announcement-bar, .announcement-bar-section,
+
+    #shopify-section-announcement, .header-promo, .announcement_bar,
+
+    .shopify-section-group-header-group .announcement-bar { display: none !important; }
+
+  
+
+  
+
+    header.site-header, .site-header, .header-wrapper, .section-header,
+
+    .shopify-section-group-header-group .section-header,
+
+    .shopify-section-group-header-group sticky-header,
+
+    .shopify-section-group-header-group .header-wrapper,
+
+    [id*="shopify-section"][id*="__header"] { display: none !important; }
+
+    .main-content { padding-top: 0 !important; margin-top: 0 !important; }
+
+  
+
+  
+
+    footer.site-footer, .site-footer, .footer-wrapper,
+
+    body > .shopify-section-group-footer-group,
+
+    .shopify-section-group-footer-group { display: none !important; }
+
+  
+
+  /* A hidden store popup can still lock scrolling (SOP §17.6). */
+
+  html, body { overflow: visible !important; position: static !important; inset: auto !important; }
+
+  /* The DoggySpout theme sets overflow-x: hidden on these wrappers (layout/theme.liquid), which kills
+
+     position: sticky on the offer card. clip still stops sideways scroll without making a scroll box. 2026-11-08. */
+
+  #PageContainer, .page-container, .transition-body { overflow: visible !important; overflow-x: clip !important; }
+
+
+
+  #ch-template--30102334865691__canine {
+
+    --ch-page: #ffffff; --ch-mast-bg: #1b2f4e; --ch-mast-text: #ffffff;
+
+    --ch-heading: #141b26; --ch-body: #232a35; --ch-muted: #56606e; --ch-link: #1f5fae;
+
+    --ch-pull-bg: #edf2f9; --ch-pull-rule: #1b2f4e; --ch-pull-text: #33435a;
+
+    --ch-cta-bg: #1f5fae; --ch-cta-text: #ffffff;
+
+    --ch-rev-bg: #f2f4f7; --ch-rev-border: #26303d; --ch-rev-text: #4d4d4d; --ch-star: #00b67a;
+
+    --ch-card-border: #141b26; --ch-card-bg: #ffffff; --ch-guar-bg: #141b26; --ch-guar-text: #ffffff;
+
+    --ch-card-btn-bg: #1b2f4e; --ch-card-btn-text: #ffffff;
+
+    --ch-bar-bg: #1f5fae; --ch-bar-text: #ffffff; --ch-bar-band: #ffffff;
+
+
+
+    --ch-container: 1200px; --ch-article: 748px; --ch-card: 388px;
+
+    --ch-gutter: 20px; --ch-pt: 31px; --ch-pb: 48px;
+
+    --ch-sticky-top: 32px;
+
+    --ch-para: 25px; --ch-block: 30px; --ch-img-r: 25px;
+
+    --ch-lh: 1.3;
+
+    --ch-card-r: 25px; --ch-card-bw: 1px;
+
+    --ch-logo-h: 46px; --ch-tp-scale: 0.84;
+
+    --ch-card-btn-h: 70px;
+
+    --ch-bar-w: 1000px; --ch-bar-off: 20px; --ch-bar-band-pt: 20px; --ch-bar-h: 54px; --ch-bar-r: 5px;
+
+    --ch-mast-pad: 13px;
+
+
+
+    --fs-mast: 27px; --fs-h1: 33px; --fs-date: 16px; --fs-pull: 16px;
+
+    --fs-sub: 26px; --fs-subsm: 20px; --fs-body: 19px;
+
+    --fs-card-h: 23px; --fs-card-p: 16px; --fs-card-btn: 23px;
+
+    --fs-bar: 16px; --fs-footer: 14px;
+
+
+
+    --f-head: "Work Sans", Arial, Helvetica, sans-serif;
+
+    --f-serif: "Merriweather", Georgia, "Times New Roman", serif;
+
+    --f-body: "Source Sans 3", "Segoe UI", Arial, sans-serif;
+
+    background: var(--ch-page); color: var(--ch-body); font-family: var(--f-body);
+
+  }
+
+  @media screen and (max-width: 767px) {
+
+    #ch-template--30102334865691__canine {
+
+      --ch-gutter: 20px; --ch-pt: 25px; --ch-pb: 30px;
+
+      --ch-para: 23px; --ch-block: 20px; --ch-img-r: 16px;
+
+      --ch-tp-scale: 0.76; --ch-card-btn-h: 58px;
+
+      --ch-bar-h: 67px; --ch-mast-pad: 12px;
+
+      --fs-mast: 22px; --fs-h1: 23px; --fs-date: 14px; --fs-pull: 14px;
+
+      --fs-sub: 20px; --fs-subsm: 20px; --fs-body: 18px;
+
+      --fs-card-h: 20px; --fs-card-p: 14px; --fs-card-btn: 20px;
+
+      --fs-bar: 14px; --fs-footer: 13px;
+
+    }
+
+  }
+
+
+
+  #ch-template--30102334865691__canine, #ch-template--30102334865691__canine * { box-sizing: border-box; }
+
+  #ch-template--30102334865691__canine img { max-width: 100%; display: block; }
+
+  #ch-template--30102334865691__canine a { color: inherit; }
+
+
+
+  #ch-template--30102334865691__canine .ch-mast { background: var(--ch-mast-bg); color: var(--ch-mast-text); }
+
+  #ch-template--30102334865691__canine .ch-mast-in { max-width: calc(var(--ch-container) + var(--ch-gutter) * 2); margin: 0 auto; padding: var(--ch-mast-pad) var(--ch-gutter); display: flex; align-items: baseline; gap: 14px; }
+
+  #ch-template--30102334865691__canine .ch-mast-name { font-family: var(--f-serif); font-weight: 700; font-size: var(--fs-mast); line-height: 1.33; letter-spacing: .2px; }
+
+  #ch-template--30102334865691__canine .ch-mast-name i { font-style: italic; font-weight: 400; }
+
+  #ch-template--30102334865691__canine .ch-mast-sec { font-family: var(--f-head); font-size: 12px; letter-spacing: 1.6px; text-transform: uppercase; opacity: .82; border-left: 1px solid currentColor; padding-left: 14px; }
+
+
+
+  #ch-template--30102334865691__canine .ch-wrap { max-width: calc(var(--ch-container) + var(--ch-gutter) * 2); margin: 0 auto; padding: var(--ch-pt) var(--ch-gutter) var(--ch-pb);
+
+    display: grid; grid-template-columns: minmax(0, var(--ch-article)) var(--ch-card); justify-content: space-between; align-items: start; }
+
+  #ch-template--30102334865691__canine .ch-article { min-width: 0; }
+
+  #ch-template--30102334865691__canine .ch-h1 { font-family: var(--f-head); font-weight: 700; font-size: var(--fs-h1); line-height: 1.3; color: var(--ch-heading); margin: 0; text-wrap: balance; }
+
+  #ch-template--30102334865691__canine .ch-date { font-family: var(--f-head); font-size: var(--fs-date); line-height: 1.8; color: var(--ch-heading); margin: 0; }
+
+  #ch-template--30102334865691__canine .ch-share { display: flex; gap: 6px; height: 33px; align-items: center; margin: 0 0 22px; }
+
+  #ch-template--30102334865691__canine .ch-share span { width: 22px; height: 22px; border-radius: 3px; display: grid; place-items: center; font: 700 10px/1 var(--f-head); color: #fff; }
+
+  #ch-template--30102334865691__canine .ch-share .s0 { background: #fff; color: #444; border: 1px solid #ddd; }
+
+  #ch-template--30102334865691__canine .ch-share .s1 { background: #3b5998; } #ch-template--30102334865691__canine .ch-share .s2 { background: #1d9bf0; }
+
+  #ch-template--30102334865691__canine .ch-share .s3 { background: #c8232c; } #ch-template--30102334865691__canine .ch-share .s4, #ch-template--30102334865691__canine .ch-share .s5 { background: #222; }
+
+  #ch-template--30102334865691__canine .ch-pull { background: var(--ch-pull-bg); border-left: 4px solid var(--ch-pull-rule); padding: 10px 14px 10px 12px; margin: 0 0 var(--ch-block);
+
+    font-family: var(--f-serif); font-style: italic; font-weight: 400; font-size: var(--fs-pull); line-height: 1.8; color: var(--ch-pull-text); }
+
+
+
+  #ch-template--30102334865691__canine .ch-blk { margin: 0 0 var(--ch-block); }
+
+  #ch-template--30102334865691__canine .ch-sub { font-family: var(--f-serif); font-weight: 700; font-size: var(--fs-sub); line-height: 1.3; color: var(--ch-heading); text-wrap: balance; }
+
+  #ch-template--30102334865691__canine .ch-sub.is-small { font-size: var(--fs-subsm); }
+
+  #ch-template--30102334865691__canine .ch-media { border-radius: var(--ch-img-r); overflow: hidden; }
+
+  #ch-template--30102334865691__canine .ch-media img { width: 100%; height: auto; }
+
+  #ch-template--30102334865691__canine .ch-media.is-contain { background: #fff; }
+
+  #ch-template--30102334865691__canine .ch-copy { margin-bottom: calc(var(--ch-block) - var(--ch-para)); }
+
+  #ch-template--30102334865691__canine .ch-copy p, #ch-template--30102334865691__canine .ch-copy ul, #ch-template--30102334865691__canine .ch-copy ol {
+
+    font-family: var(--f-body); font-size: var(--fs-body); line-height: var(--ch-lh); color: var(--ch-body); margin: 0 0 var(--ch-para); }
+
+  #ch-template--30102334865691__canine .ch-copy ul, #ch-template--30102334865691__canine .ch-copy ol { padding-left: 1.1em; }
+
+  #ch-template--30102334865691__canine .ch-copy li + li { margin-top: calc(var(--ch-para) * 0.4); }
+
+  #ch-template--30102334865691__canine .ch-copy a { color: var(--ch-link); font-weight: 700; }
+
+
+
+  #ch-template--30102334865691__canine .ch-cta { display: flex; align-items: center; justify-content: center; width: 100%; min-height: var(--cta-h); padding: 8px 16px; background: var(--ch-cta-bg); color: var(--ch-cta-text);
+
+    text-align: center; text-decoration: none; font: 700 var(--cta-fs)/1.6 var(--f-head); letter-spacing: .4px; text-transform: uppercase; }
+
+  #ch-template--30102334865691__canine .ch-cta-note { font-family: var(--f-head); font-weight: 600; font-size: 15px; line-height: 1.6; color: var(--ch-muted); text-align: center; margin: 10px 0 var(--ch-block); }
+
+
+
+  #ch-template--30102334865691__canine .ch-reviews { display: flex; flex-direction: column; gap: 21px; }
+
+  #ch-template--30102334865691__canine .ch-rev { border: 1px solid var(--ch-rev-border); border-radius: 8px; }
+
+  #ch-template--30102334865691__canine .ch-rev-in { background: var(--ch-rev-bg); border-radius: 8px; padding: 12px; }
+
+  #ch-template--30102334865691__canine .ch-rev p { font-family: var(--f-body); font-size: var(--rev-fs); line-height: 1.8; color: var(--ch-rev-text); margin: 0; }
+
+  #ch-template--30102334865691__canine .ch-rev .who { display: flex; align-items: center; gap: 8px; margin-top: 6px; font: 700 14px/1.2 var(--f-head); color: var(--ch-heading); }
+
+  #ch-template--30102334865691__canine .ch-rev .src { font-weight: 400; color: var(--ch-muted); }
+
+  #ch-template--30102334865691__canine .ch-stars { display: inline-flex; gap: 2px; }
+
+  #ch-template--30102334865691__canine .ch-stars i { width: 14px; height: 14px; background: var(--ch-star); display: inline-grid; place-items: center; }
+
+  #ch-template--30102334865691__canine .ch-stars i::after { content: "\2605"; color: #fff; font-size: 10px; font-style: normal; line-height: 1; }
+
+
+
+  #ch-template--30102334865691__canine .ch-card-col { position: sticky; top: var(--ch-sticky-top); }
+
+  #ch-template--30102334865691__canine .ch-card { border: var(--ch-card-bw) solid var(--ch-card-border); border-radius: var(--ch-card-r); overflow: hidden; background: var(--ch-card-bg); }
+
+  #ch-template--30102334865691__canine .ch-card-top { min-height: 168px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; padding: 14px 12px 10px; }
+
+  #ch-template--30102334865691__canine .ch-logo { height: var(--ch-logo-h); width: auto; max-width: 80%; object-fit: contain; }
+
+  #ch-template--30102334865691__canine .ch-tp { width: 420px; display: flex; justify-content: center; transform: scale(var(--ch-tp-scale)); transform-origin: center center;
+
+    margin: calc(-12px * (1 - var(--ch-tp-scale))) calc(-210px * (1 - var(--ch-tp-scale))); }
+
+  #ch-template--30102334865691__canine .ch-tp .tp-reviews-bar { justify-content: center !important; margin: 0 !important; width: auto !important; }
+
+  #ch-template--30102334865691__canine .ch-guar { background: var(--ch-guar-bg); color: var(--ch-guar-text); border-radius: 4px; padding: 5px 10px; font: 800 12px/1 var(--f-head); letter-spacing: .6px; text-transform: uppercase; }
+
+  #ch-template--30102334865691__canine .ch-card-h { font-family: var(--f-head); font-weight: 700; font-size: var(--fs-card-h); line-height: 1.3; color: var(--ch-heading); text-align: center; margin: 22px 22px 22px; text-wrap: balance; }
+
+  #ch-template--30102334865691__canine .ch-card-img { aspect-ratio: 1 / 1; background: #fff; }
+
+  #ch-template--30102334865691__canine .ch-card-img img { width: 100%; height: 100%; object-fit: cover; }
+
+  #ch-template--30102334865691__canine .ch-card-p { font-family: var(--f-head); font-weight: 700; font-size: var(--fs-card-p); line-height: 1.8; color: var(--ch-body); text-align: center; margin: 22px 26px 24px; }
+
+  #ch-template--30102334865691__canine .ch-card-btn { display: flex; align-items: center; justify-content: center; min-height: var(--ch-card-btn-h); padding: 12px 20px; background: var(--ch-card-btn-bg); color: var(--ch-card-btn-text);
+
+    text-decoration: none; font: 700 var(--fs-card-btn)/1.3 var(--f-head); border-radius: 0 0 calc(var(--ch-card-r) - var(--ch-card-bw)) calc(var(--ch-card-r) - var(--ch-card-bw)); }
+
+  #ch-template--30102334865691__canine .ch-card-btn:hover, #ch-template--30102334865691__canine .ch-cta:hover, #ch-template--30102334865691__canine .ch-bar a:hover { filter: brightness(1.08); }
+
+
+
+  #ch-template--30102334865691__canine .ch-foot { text-align: center; font-family: var(--f-head); font-size: var(--fs-footer); line-height: 2; color: var(--ch-muted); padding: 0 var(--ch-gutter) 90px; }
+
+  #ch-template--30102334865691__canine .ch-foot a { text-decoration: underline; margin-left: 4px; }
+
+
+
+  #ch-template--30102334865691__canine .ch-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; display: flex; justify-content: center; padding: var(--ch-bar-band-pt) var(--ch-gutter) var(--ch-bar-off); background: var(--ch-bar-band);
+
+    pointer-events: none; opacity: 0; transform: translateY(12px); transition: opacity .25s, transform .25s; }
+
+  #ch-template--30102334865691__canine .ch-bar.is-on { opacity: 1; transform: none; pointer-events: auto; }
+
+  #ch-template--30102334865691__canine .ch-bar a { display: flex; align-items: center; justify-content: center; width: var(--ch-bar-w); max-width: 100%; min-height: var(--ch-bar-h); padding: 10px;
+
+    border-radius: var(--ch-bar-r); background: var(--ch-bar-bg); color: var(--ch-bar-text); text-decoration: none; font: 800 var(--fs-bar)/1.6 var(--f-head); letter-spacing: .6px; }
+
+  @media (prefers-reduced-motion: reduce) { #ch-template--30102334865691__canine .ch-bar { transition: none; } }
+
+
+
+  @media screen and (max-width: 767px) {
+
+    #ch-template--30102334865691__canine .ch-mast-sec { display: none; }
+
+    #ch-template--30102334865691__canine .ch-wrap { grid-template-columns: minmax(0, 1fr); row-gap: 42px; }
+
+    #ch-template--30102334865691__canine .ch-h1 { margin-bottom: 6px; }
+
+    #ch-template--30102334865691__canine .ch-pull { margin-bottom: 30px; }
+
+    #ch-template--30102334865691__canine .ch-reviews { padding: 0 13px; gap: 46px; }
+
+    #ch-template--30102334865691__canine .ch-card-col { position: static; }
+
+    #ch-template--30102334865691__canine .ch-card-top { min-height: 0; padding: 16px 12px 12px; }
+
+    #ch-template--30102334865691__canine .ch-card-h { margin: 20px 16px; }
+
+    #ch-template--30102334865691__canine .ch-card-p { margin: 20px 22px; }
+
+    #ch-template--30102334865691__canine .ch-bar { padding: 0; }
+
+    #ch-template--30102334865691__canine .ch-bar a { width: 100%; border-radius: 0; }
+
+  }
+
+</style>
+
+
+
+<div id="ch-template--30102334865691__canine" class="ch-root">
+
+  <header class="ch-mast"><div class="ch-mast-in">
+
+    <div class="ch-mast-name">The Canine Health <i>Journal</i></div><div class="ch-mast-sec">Dog Health & Wellness</div></div></header>
+
+
+
+  <div class="ch-wrap">
+
+    <article class="ch-article">
+
+      <h1 class="ch-h1">Vet Warns: "Scrubbing Your Dog's Water Bowl Every Day Is Quietly Pushing Them Toward Kidney Disease"</h1>
+
+      <p class="ch-date" data-ch-date data-auto="true" data-time="at 9:17 am EST">Nov 7, 2026 at 9:17 am EST</p><div class="ch-share" aria-hidden="true"><span class="s0">&lt;</span><span class="s1">f</span><span class="s2">x</span><span class="s3">p</span><span class="s4">@</span><span class="s5">&#9113;</span></div><p class="ch-pull">“Every dog owner who scrubs the bowl every day thinks they’re keeping it clean. They’re actually making the invisible problem worse.” —Dr. Katie, DVM</p><div class="ch-media ch-blk" ><img src="/cdn/shop/files/chj26-bowl-scrub-hero.jpg" alt="Hands scrubbing a dog&#39;s water bowl at the sink while a dog watches, with a magnified view of biofilm bacteria" srcset="/cdn/shop/files/chj26-bowl-scrub-hero.jpg 375w, /cdn/shop/files/chj26-bowl-scrub-hero.jpg 750w, /cdn/shop/files/chj26-bowl-scrub-hero.jpg 1100w, /cdn/shop/files/chj26-bowl-scrub-hero.jpg 1500w" width="1500" height="1006" loading="lazy" sizes="(max-width: 767px) 100vw, 748px">
+</div><h2 class="ch-sub ch-blk" >You scrub your dog's water bowl every day. That's the problem.</h2><div class="ch-copy" ><p>If you wash your dog's water bowl every single day...</p><p>Then you're already doing more than most dog owners. And it's still not working.</p><p>Because scrubbing doesn't clean a dog's bowl.</p><p>The slime you can't fully see is called biofilm, and it rebuilds itself within hours of every wash.</p><p>Worse, scrubbing is part of what keeps it coming back.</p><p>So your dog walks up, takes a few laps and walks away. You think they're picky. They're actually avoiding it.</p><p>They can smell what's living on the inside of that bowl, even when it looks spotless to you.</p><p>Lazy owners aren't the ones I see this in. The cleanest homes I see have it too.</p><p>It comes down to what scrubbing does to a bowl, and why dogs with a full, freshly washed water bowl still don't drink enough.</p><p>Low water intake is tied to kidney disease, bladder stones and UTIs.</p><p>And by the time it shows up at a checkup, the damage to their kidneys is often already done.</p><p>Here's what's really going on inside that bowl, and the one test that proves it in five seconds.</p></div><div class="ch-media ch-blk" ><img src="/cdn/shop/files/chj26-vet-exam-table.jpg" alt="A tired dog lying on a vet&#39;s exam table while the vet rests a hand on its side" srcset="/cdn/shop/files/chj26-vet-exam-table.jpg 375w, /cdn/shop/files/chj26-vet-exam-table.jpg 750w, /cdn/shop/files/chj26-vet-exam-table.jpg 1100w, /cdn/shop/files/chj26-vet-exam-table.jpg 1500w" width="1500" height="1006" loading="lazy" sizes="(max-width: 767px) 100vw, 748px">
+</div><h2 class="ch-sub ch-blk" >Why Scrubbing Your Dog's Bowl Doesn't Clean It</h2><div class="ch-copy" ><p>I'm Dr. Katie. I'm a veterinarian, and dog hydration is the conversation I have more than any other.</p><p>It always starts the same way. An owner brings in a dog with urine that's too concentrated, or kidney values that are starting to creep.</p><p>"I don't understand," they tell me. "I scrub her bowl every single night. Hot water, soap, the works!"</p><p>Then I ask them to go home and run a finger around the inside of that bowl the next morning.</p><p>They always call me back. A slippery coating on the walls. A pink or orange ring right at the waterline. Less than a day after they scrubbed it.</p></div><div class="ch-media ch-blk" ><img src="/cdn/shop/files/chj26-bowl-finger-test.jpg" alt="A fingertip with a faint pink smudge over a washed plastic dog bowl with a thin pink line at the waterline" srcset="/cdn/shop/files/chj26-bowl-finger-test.jpg 375w, /cdn/shop/files/chj26-bowl-finger-test.jpg 750w, /cdn/shop/files/chj26-bowl-finger-test.jpg 1100w, /cdn/shop/files/chj26-bowl-finger-test.jpg 1500w" width="1500" height="1006" loading="lazy" sizes="(max-width: 767px) 100vw, 748px">
+</div><div class="ch-copy" ><p>Here's why.</p><p>Every time you scrub a plastic bowl, your sponge leaves tiny scratches.</p><p>Every scratch is a place for bacteria to anchor where your sponge can't reach.</p><p>Scrubbing knocks off the top layer. The bacteria sitting in the scratches survive, and the film rebuilds itself within hours of every wash.</p><p>Ceramic bowls look smoother, but the film still builds up on the glaze, and a chipped glaze holds it even better.</p><p>Stainless steel bowls don't scratch like plastic, but their water sits still all day.</p><p>The sponge you scrub any bowl with is worse. In the NSF germ study I'll show you below, the dish sponge was the germiest thing they swabbed.</p><p>So the harder you scrub, the more places you give it to hide.</p></div><div class="ch-media ch-blk" ><img src="/cdn/shop/files/chj26-bowl-sponge-scratches.jpg" alt="A just-scrubbed plastic dog bowl covered in sponge scratches with pink film left in them, with a magnified view of bacteria inside a scratch" srcset="/cdn/shop/files/chj26-bowl-sponge-scratches.jpg 375w, /cdn/shop/files/chj26-bowl-sponge-scratches.jpg 750w, /cdn/shop/files/chj26-bowl-sponge-scratches.jpg 1100w, /cdn/shop/files/chj26-bowl-sponge-scratches.jpg 1500w" width="1500" height="1006" loading="lazy" sizes="(max-width: 767px) 100vw, 748px">
+</div><h2 class="ch-sub ch-blk" >What's Actually Growing In Your Dog's "Clean" Bowl</h2><div class="ch-copy" ><p>Let me walk you through it.</p><p>Bacteria are everywhere. They ride in on your dog's slobber, on food stuck to their face, and on hair and dust in the air.</p><p>In open water they drift around on their own. Scientists call these planktonic bacteria, and on their own they're easy to rinse away.</p><p>But once they settle on the wall of a bowl, they change.</p><p>Here's what happens:</p><ul><li>They anchor themselves to the surface, and in a plastic bowl, deep in the scratches, and stop drifting</li><li>They start making a sticky slime called extracellular polymeric substance, or EPS</li><li>They signal each other with chemical messages, a process called quorum sensing, and build the colony together</li><li>The slime grows into a layered film that shields the bacteria inside it from water and soap</li></ul></div><div class="ch-media ch-blk" ><img src="/cdn/shop/files/chj26-bowl-biofilm-closeup.jpg" alt="A dog drinking from a ceramic water bowl with a faint pink film ring, with a magnified view of biofilm bacteria" srcset="/cdn/shop/files/chj26-bowl-biofilm-closeup.jpg 375w, /cdn/shop/files/chj26-bowl-biofilm-closeup.jpg 750w, /cdn/shop/files/chj26-bowl-biofilm-closeup.jpg 1100w, /cdn/shop/files/chj26-bowl-biofilm-closeup.jpg 1500w" width="1500" height="1006" loading="lazy" sizes="(max-width: 767px) 100vw, 748px">
+</div><div class="ch-copy" ><p>That film is called a biofilm. It's the slippery coating you feel the morning after you scrub.</p><p>The pink ring at the waterline is a bacterium called Serratia marcescens. It shows up wherever water sits still and the chlorine from your tap has faded. On its own it won't hurt your dog. It's the part of the biofilm you can actually see.</p><p>Soap and a sponge wipe off the surface. The EPS keeps the colony underneath holding on. That's why it comes back no matter how hard you scrub.</p></div><div class="ch-media ch-blk" ><img src="/cdn/shop/files/chj26-bowl-lab-swab.jpg" alt="A gloved hand swabbing a dog water bowl next to petri dishes growing bacteria and mold" srcset="/cdn/shop/files/chj26-bowl-lab-swab.jpg 375w, /cdn/shop/files/chj26-bowl-lab-swab.jpg 750w, /cdn/shop/files/chj26-bowl-lab-swab.jpg 1100w, /cdn/shop/files/chj26-bowl-lab-swab.jpg 1500w" width="1500" height="1006" loading="lazy" sizes="(max-width: 767px) 100vw, 748px">
+</div><h2 class="ch-sub ch-blk" >What Researchers Found In Pet Bowls</h2><div class="ch-copy" ><p>You don't have to take my word for it.</p><p>In 2011, NSF International, the public health and safety organization, swabbed 30 everyday items in 22 volunteer households to see where germs were hiding.</p><p>Pet bowls came in fourth. Only the dish sponge, the kitchen sink and the toothbrush holder had more.</p><p>The average pet bowl carried 1,476,612 microorganisms per 10 square centimeters.</p><p>And in those homes, the pet bowls had:</p><ul><li>E. coli in 9% of homes</li><li>Staphylococcus in 14%</li><li>Coliform bacteria, the group that includes bacteria from the gut, in 18%</li><li>Yeast and mold in 45%</li></ul><p>These are bowls people wash. That's the kind of thing building up in a bowl your dog drinks from every day.</p><p>Most dogs are chronically dehydrated, which is why so many of them don't drink enough on their own. Put a dog on dry kibble and the gap gets bigger.</p><p>Over time, chronic low water intake is tied to kidney disease, bladder stones and UTIs, three of the most common problems I treat.</p><p>So when the one water source in the house smells off, your dog doesn't complain. They just drink less.</p></div><div class="ch-media ch-blk" ><img src="/cdn/shop/files/chj26-bowl-still-water.jpg" alt="A day-old dog water bowl with floating hair, kibble crumbs and a slobber film while a dog walks away" srcset="/cdn/shop/files/chj26-bowl-still-water.jpg 375w, /cdn/shop/files/chj26-bowl-still-water.jpg 750w, /cdn/shop/files/chj26-bowl-still-water.jpg 1100w, /cdn/shop/files/chj26-bowl-still-water.jpg 1500w" width="1500" height="1006" loading="lazy" sizes="(max-width: 767px) 100vw, 748px">
+</div><h2 class="ch-sub ch-blk" >Why Still Water Makes It Worse</h2><div class="ch-copy" ><p>Even a perfectly scrubbed bowl has a second problem: the water just sits there.</p><p>Every hour it sits, your dog's slobber, food bits and hair settle into it, and the bacteria left on the bowl have everything they need.</p><p>Tap water carries chlorine, sediment and minerals, and in some homes, traces of heavy metals. Dogs can smell what we don't notice. And trust me, they can smell it.</p><p>Topping it up doesn't help. Dumping and refilling doesn't help. The bowl itself is the problem.</p><p>So quit scrubbing harder. Stop giving your dog water in a bowl.</p></div><div class="ch-media ch-blk" ><img src="/cdn/shop/files/chj26-bowl-plastic-vs-steel.jpg" alt="A scratched, slimy plastic dog bowl on the floor next to a dog drinking from the stainless steel dish of a DoggySpout fountain" srcset="/cdn/shop/files/chj26-bowl-plastic-vs-steel.jpg 375w, /cdn/shop/files/chj26-bowl-plastic-vs-steel.jpg 750w, /cdn/shop/files/chj26-bowl-plastic-vs-steel.jpg 1100w, /cdn/shop/files/chj26-bowl-plastic-vs-steel.jpg 1500w" width="1500" height="1006" loading="lazy" sizes="(max-width: 767px) 100vw, 748px">
+</div><h2 class="ch-sub ch-blk" >What A Safe Water Setup Actually Needs</h2><div class="ch-copy" ><p>A dog's water setup needs three things working together: a surface with no scratches for biofilm to anchor in, a filter that takes out what dogs don't like, and moving water that tempts them to come back.</p><p>Stainless steel checks the first box. It's non-porous, so the slime has nowhere to grip. A steel bowl stops there, because its water never moves.</p><p>After years of recommending stainless steel, there's one fountain I point every owner to: <a href="/products/doggyspout-v1" title="DoggySpout">DoggySpout</a>.</p></div><div class="ch-media ch-blk" ><a href="/products/doggyspout-v1"><img src="/cdn/shop/files/chj26-7l-4l-dogs-drinking.jpg" alt="A chocolate Labrador drinking from the DoggySpout 7L next to a Jack Russell terrier drinking from the 4L" srcset="/cdn/shop/files/chj26-7l-4l-dogs-drinking.jpg 375w, /cdn/shop/files/chj26-7l-4l-dogs-drinking.jpg 750w, /cdn/shop/files/chj26-7l-4l-dogs-drinking.jpg 1100w, /cdn/shop/files/chj26-7l-4l-dogs-drinking.jpg 1500w" width="1500" height="1006" loading="lazy" sizes="(max-width: 767px) 100vw, 748px">
+</a></div><h2 class="ch-sub ch-blk" >The Fountain I Recommend To Dog Owners</h2><div class="ch-copy" ><p>The DoggySpout is built with stainless steel where the water sits, so there's no scratched plastic bowl for biofilm to anchor in. The water keeps moving and runs through a two-part filter that catches hair, slobber and food bits.</p><p>It's quiet enough to sit in a bedroom, and it comes apart into three parts that go in the dishwasher. No more scrubbing a bowl every night.</p><p>The thing owners tell me first is always the same: their dog walked straight up to it and started drinking. Dogs who took a few laps from their bowl and walked away start coming back to it all day.</p></div><div class="ch-media ch-blk" ><img src="/cdn/shop/files/chj26-4l-dog-living-room.jpg" alt="A dog drinking from the DoggySpout fountain in a living room" srcset="/cdn/shop/files/chj26-4l-dog-living-room.jpg 375w, /cdn/shop/files/chj26-4l-dog-living-room.jpg 750w, /cdn/shop/files/chj26-4l-dog-living-room.jpg 1100w, /cdn/shop/files/chj26-4l-dog-living-room.jpg 1500w" width="1500" height="1006" loading="lazy" sizes="(max-width: 767px) 100vw, 748px">
+</div><h2 class="ch-sub ch-blk" >What Dog Owners Noticed After Switching</h2><div class="ch-copy" ><p>I'm not the only one who's seen it. These are real DoggySpout reviews from dog owners who swapped the water bowl for a fountain.</p><p>"We absolutely love this dog water fountain. My dogs took to it right away and now it's so much easier to fill one large bowl a day for my three retrievers who drink more now than they ever have. You can see how much cleaner this bowl is verse regular water bowls that were constantly dirty with bacteria and saliva." —James B., Trustpilot</p><p>"I got this water dispenser for my dog and he loves it. I think he is drinking more water and it seems better for him then the water that stays stagnant all day in his old bowl." —David M., Trustpilot</p><p>"My dog drinks twice as much water as he used to with Doggy Spout.  He loves the fountain and Cleanup is easy.  " —Sharron F., Trustpilot</p></div><div class="ch-media ch-blk" ><img src="/cdn/shop/files/chj26-4l-dog-beside.jpg" alt="A dog sitting beside the DoggySpout fountain" srcset="/cdn/shop/files/chj26-4l-dog-beside.jpg 375w, /cdn/shop/files/chj26-4l-dog-beside.jpg 750w, /cdn/shop/files/chj26-4l-dog-beside.jpg 1100w, /cdn/shop/files/chj26-4l-dog-beside.jpg 1500w" width="1500" height="1006" loading="lazy" sizes="(max-width: 767px) 100vw, 748px">
+</div><h2 class="ch-sub ch-blk is-small" >What Makes The DoggySpout Different?</h2><div class="ch-copy" ><p>After recommending it and hearing back from owners, here's what sets DoggySpout apart:</p><ul><li><strong>Stainless Steel Where The Water Sits</strong> that's non-porous, so the slime has nowhere to grip</li><li><strong>Two-Part Filter</strong> that catches hair, slobber and food bits</li><li><strong>Quiet</strong>, so it won't spook a nervous dog</li><li><strong>Dishwasher Safe</strong>, so cleaning takes minutes, not a nightly scrubbing session</li><li><strong>Lifetime Warranty</strong> for as long as you own it</li><li><strong>365-Day Satisfaction Guarantee</strong> if your dog doesn't love it, and you keep the fountain</li></ul></div><div class="ch-media ch-blk" ><a href="/products/doggyspout-v1"><img src="/cdn/shop/files/chj26-cta-offer.jpg" alt="The DoggySpout at 50% off with free shipping, a cleaning kit, a dog toy and a mystery gift" srcset="/cdn/shop/files/chj26-cta-offer.jpg 375w, /cdn/shop/files/chj26-cta-offer.jpg 750w, /cdn/shop/files/chj26-cta-offer.jpg 1100w, /cdn/shop/files/chj26-cta-offer.jpg 1500w" width="1500" height="1500" loading="lazy" sizes="(max-width: 767px) 100vw, 748px">
+</a></div><h2 class="ch-sub ch-blk" >Where Can I Get The DoggySpout?</h2><div class="ch-copy" ><p>If you want to help your dog drink more, and lower their risk of kidney disease, bladder stones and UTIs... without scrubbing a water bowl every single night... then you'll want to check the offer below.</p><p>Right now, DoggySpout is running 50% off, with free gifts and free shipping on every order.</p><p>Offers like this don't last, and the most popular fountains sell out fast.</p><p>If you leave this page without checking, there's no guarantee the discount will still be there when you come back.</p></div><h2 class="ch-sub ch-blk" >Covered By A 365-Day Satisfaction Guarantee</h2><div class="ch-copy" ><p>DoggySpout backs every fountain with a 365-day satisfaction guarantee. If your dog doesn't love it, we’ll fix it, swap it, or refund it within 45 days.</p><p>It's the #1-rated dog fountain on Trustpilot, so the odds are good your dog will love it. But if they don't, you have a full year to decide.</p></div><div class="ch-media ch-blk" ><img src="/cdn/shop/files/chj26-xray-bladder-stones.jpg" alt="A dog X-ray with bladder stones circled in red" srcset="/cdn/shop/files/chj26-xray-bladder-stones.jpg 375w, /cdn/shop/files/chj26-xray-bladder-stones.jpg 750w, /cdn/shop/files/chj26-xray-bladder-stones.jpg 1100w, /cdn/shop/files/chj26-xray-bladder-stones.jpg 1500w" width="1500" height="1006" loading="lazy" sizes="(max-width: 767px) 100vw, 748px">
+</div><h2 class="ch-sub ch-blk" >How Much Longer Will You Keep Scrubbing That Bowl?</h2><div class="ch-copy" ><p>Dogs that don't drink enough, day after day, face a higher risk of:</p><ul><li>Kidney disease</li><li>Bladder stones and urinary blockages</li><li>UTIs</li></ul><p>That's a lot of discomfort for your dog... and a lot of vet bills.</p><p>Tonight, run your finger around the inside of your dog's bowl. Feel what's been growing in there since you last washed it.</p><p>Don't wait for the signs to show up first.</p><p>Don't wait for that late-night emergency visit.</p><p>Clean, moving water in a stainless steel fountain is one of the simplest things you can do to help your dog drink more, every single day.</p><p>For a fraction of what a single emergency visit costs, you can give your dog water they actually want to drink.</p><p>The choice is yours: keep scrubbing the bowl and hope for the best, or stop giving your dog water in a bowl.</p><p><a href="/products/doggyspout-v1" title="DoggySpout">Click the button below to check if the DoggySpout is still available at 50% off!</a></p><p>I wish every dog owner knew this before they scrubbed their first water bowl.</p><p><strong>Don't wait for a vet visit to make the switch. Your dog's health, and your peace of mind, depend on the choice you make right now.</strong></p></div><div  style="--cta-h: 46px; --cta-fs: 16px;" class="ch-cta-wrap" data-cta-m-h="68" data-cta-m-fs="14">
+
+              <a class="ch-cta" href="/products/doggyspout-v1">Apply discount and check availability</a><p class="ch-cta-note">Click the button above to see if DoggySpout is still offering 50% off and free shipping</p></div>
+
+            <style>@media screen and (max-width: 767px) { #ch-template--30102334865691__canine [data-cta-m-h="68"][data-cta-m-fs="14"] { --cta-h: 68px; --cta-fs: 14px; } }</style><div class="ch-reviews"><div class="ch-rev"  style="--rev-fs: 16px;" data-rev-m="14"><div class="ch-rev-in">
+
+              <p>"I have 4 dogs and they all love this water bowl. I got the largest one and when they first started using it I had to fill it twice a day. I never realized how little they drank before. After changing the filters is when I realized how nasty the water could get. I’m so glad that I decided to invest in this water bowl and my dogs overall health."</p>
+
+              <div class="who">Lisa F. <span class="ch-stars"><i></i><i></i><i></i><i></i><i></i></span> <span class="src">Trustpilot</span></div>
+
+            </div></div>
+
+            <style>@media screen and (max-width: 767px) { #ch-template--30102334865691__canine [data-rev-m="14"] { --rev-fs: 14px; } }</style><div class="ch-rev"  style="--rev-fs: 16px;" data-rev-m="14"><div class="ch-rev-in">
+
+              <p>"Our two big dogs love the moving water!  There is almost no “slime” thanks to the filters. The bowl is easy to clean snd the water is cleaner without me changing and cleaning the dish a dozen times a day.  There is much, much less water on the floor.  A winner all around!"</p>
+
+              <div class="who">Cindy <span class="ch-stars"><i></i><i></i><i></i><i></i><i></i></span> <span class="src">Trustpilot</span></div>
+
+            </div></div>
+
+            <style>@media screen and (max-width: 767px) { #ch-template--30102334865691__canine [data-rev-m="14"] { --rev-fs: 14px; } }</style><div class="ch-rev"  style="--rev-fs: 16px;" data-rev-m="14"><div class="ch-rev-in">
+
+              <p>"Love our doggy spout!  I have 2 large and 1 medium dog and I was constantly filling and cleaning 2-3 bowls every couple hours.   Now, I clean and refill just once a day.  Love knowing my dogs are getting fresh water through out the day."</p>
+
+              <div class="who">Patti H. <span class="ch-stars"><i></i><i></i><i></i><i></i><i></i></span> <span class="src">Trustpilot</span></div>
+
+            </div></div>
+
+            <style>@media screen and (max-width: 767px) { #ch-template--30102334865691__canine [data-rev-m="14"] { --rev-fs: 14px; } }</style></div></article>
+
+
+
+    <aside class="ch-card-col">
+
+      <div class="ch-card">
+
+        <div class="ch-card-top"><img src="/cdn/shop/files/Doggy_Spout_Logo_3_-_SEO.webp" alt="DoggySpout" srcset="/cdn/shop/files/Doggy_Spout_Logo_3_-_SEO.webp 352w, /cdn/shop/files/Doggy_Spout_Logo_3_-_SEO.webp 600w" width="600" height="167" class="ch-logo">
+<div class="ch-tp"><div class="tp-reviews-bar tpb-dynamic-center-24-24-0-0" data-tp-style="dynamic"><div
+        class="trustpilot-widget"
+        data-locale="en-US"
+        data-template-id="5419b6ffb0d04a076446a9af"
+        data-businessunit-id="612696f3a34a67001d2748e7"
+        data-style-height="24px"
+        data-style-width="420px"
+        data-theme="light"
+        data-text-color="#191919"
+      >
+        <a href="https://www.trustpilot.com/review/kittyspout.com?utm_medium=trustbox&utm_source=MicroCombo" target="_blank" rel="noopener noreferrer">Trustpilot</a>
+      </div>
+      <script>
+        /* Load the TrustBox bootstrap once per page, then init any widgets rendered after load */
+        (function () {
+          function initAll() {
+            if (!window.Trustpilot) return;
+            document.querySelectorAll('.tp-reviews-bar .trustpilot-widget').forEach(function (el) {
+              if (!el.dataset.tpLoaded) {
+                el.dataset.tpLoaded = '1';
+                window.Trustpilot.loadFromElement(el, true);
+              }
+            });
+          }
+          if (window.__tpBootstrapRequested) { initAll(); return; }
+          window.__tpBootstrapRequested = true;
+          var s = document.createElement('script');
+          s.src = '/tp/bootstrap.js';
+          s.async = true;
+          s.onload = initAll;
+          document.head.appendChild(s );
+        })();
+      </script></div>
+
+<style>
+  .tp-reviews-bar.tpb-dynamic-center-24-24-0-0 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: center;
+    
+    margin-top: 0px;
+    margin-bottom: 0px;
+    /* Crop-proofing: never let a parent clip or shrink the widget */
+    overflow: visible !important;
+    flex-shrink: 0;
+  }
+  
+  /* Snug mode: sections wrap this snippet in their own spacer divs
+     (e.g. the hero's .review-row has margin-bottom:15px). Collapse those
+     so the "Space below" slider is the ONLY gap between the bar and the
+     headline — same tight look in every section. */
+  .review-row:has(> .tp-reviews-bar.tpb-dynamic-center-24-24-0-0),
+  .review-row:has(.tp-reviews-bar.tpb-dynamic-center-24-24-0-0) {
+    margin-bottom: 0 !important;
+    margin-top: 0 !important;
+  }
+  .tp-reviews-bar.tpb-dynamic-center-24-24-0-0 .trustpilot-widget {
+    width: 420px;
+    max-width: 100%;
+    height: 24px;
+    flex-shrink: 0;
+  }
+  .tp-reviews-bar.tpb-dynamic-center-24-24-0-0 .trustpilot-widget iframe {
+    /* The TrustBox sets its own inline size; guard against theme CSS
+       that squeezes iframes (e.g. iframe { max-width:100% } on a
+       narrower parent would crop/center the widget content) */
+    min-width: 100%;
+  }
+  .tp-reviews-bar.tpb-dynamic-center-24-24-0-0 .tp-static-link {
+    display: inline-flex;
+    align-items: center;
+  }
+  .tp-reviews-bar.tpb-dynamic-center-24-24-0-0 .tp-static-img {
+    display: block;
+    height: 24px;
+    width: auto;
+    max-width: none;
+    mix-blend-mode: multiply;
+  }
+  .tp-reviews-bar.tpb-dynamic-center-24-24-0-0 .tp-gold-stars { display: flex; }
+  .tp-reviews-bar.tpb-dynamic-center-24-24-0-0 .tp-gold-stars svg {
+    width: 16px;
+    height: 16px;
+    fill: #f5a623;
+  }
+  .tp-reviews-bar.tpb-dynamic-center-24-24-0-0 .tp-gold-text p {
+    margin: 0;
+    font-size: 16px;
+    line-height: normal;
+    font-family: inherit;
+  }
+  @media screen and (max-width: 768px) {
+    .tp-reviews-bar.tpb-dynamic-center-24-24-0-0 .tp-static-img {
+      height: 24px;
+    }
+    /* MOBILE FIX — keep the full desktop widget (stars + "4,562 reviews
+       on Trustpilot") and scale it down proportionally, anchored LEFT.
+       Shrinking the iframe width instead (old behavior) makes the widget
+       drop the review count and center itself. */
+    .tp-reviews-bar.tpb-dynamic-center-24-24-0-0 .trustpilot-widget {
+      width: 420px;
+      max-width: none;
+      height: 24px;
+      transform: scale(calc(24 / 24));
+      transform-origin: left center;
+      /* remove the layout gap left behind by the scale-down */
+      margin-right: calc(-420px * (1 - (24 / 24)));
+      margin-top: calc(-24px * (1 - (24 / 24)) / 2);
+      margin-bottom: calc(-24px * (1 - (24 / 24)) / 2);
+    }
+    
+    .tp-reviews-bar.tpb-dynamic-center-24-24-0-0 .trustpilot-widget { transform-origin: center center; margin-right: 0; }
+    
+  }
+</style>
+</div><div class="ch-guar">365-Day Satisfaction Guarantee</div></div><h2 class="ch-card-h">Help Your Dog Drink More Every Day With DoggySpout</h2><div class="ch-card-img"><img src="/cdn/shop/files/chj26-cta-offer.jpg" alt="The DoggySpout at 50% off with its free gifts" srcset="/cdn/shop/files/chj26-cta-offer.jpg 352w, /cdn/shop/files/chj26-cta-offer.jpg 800w" width="800" height="800" loading="lazy"></div><p class="ch-card-p">Get the #1 vet-recommended dog fountain in America for cleaner water and better hydration</p><a class="ch-card-btn" href="/products/doggyspout-v1">Check Availability ›</a>
+
+      </div>
+
+    </aside>
+
+  </div>
+
+
+
+  <footer class="ch-foot">
+
+    <div>© 2026 The Canine Health Journal. All Rights Reserved. <a href="/policies/privacy-policy">Privacy Policy</a> <a href="/policies/terms-of-service">Terms of Use</a></div><div>THIS IS AN ADVERTISEMENT AND NOT AN ACTUAL NEWS ARTICLE, BLOG, OR CONSUMER PROTECTION UPDATE</div></footer><div class="ch-bar" data-ch-bar data-reveal="60"><a href="/products/doggyspout-v1">GET 50% OFF NOW!</a></div></div>
+
+
+
+<script>
+
+  (function () {
+
+    var root = document.getElementById('ch-template--30102334865691__canine');
+
+    if (!root) return;
+
+    var d = root.querySelector('[data-ch-date]');
+
+    if (d && d.getAttribute('data-auto') === 'true') {
+
+      var m = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'], n = new Date();
+
+      d.textContent = m[n.getMonth()] + ' ' + n.getDate() + ', ' + n.getFullYear() + ' ' + (d.getAttribute('data-time') || '');
+
+    }
+
+    var bar = root.querySelector('[data-ch-bar]');
+
+    if (bar) {
+
+      var pct = parseFloat(bar.getAttribute('data-reveal')) || 0;
+
+      var t = function () { bar.classList.toggle('is-on', window.scrollY > window.innerHeight * pct / 100); };
+
+      window.addEventListener('scroll', t, { passive: true }); t();
+
+    }
+
+  })();
+
+</script>
+
+
+
+
+
+</section>

@@ -1,0 +1,555 @@
+<div id="shopify-section-template--27852626264347__cw_hp_product_collection_Eanwxt" class="shopify-section"><style>
+section.cw-hp-best-seller-sec {
+  background: #F8FAFC;
+  padding: 68px 0px;
+}
+
+.cw-hp-collection-tittle {
+  font-family: Poppins, sans-serif;
+  font-weight: 700;
+  font-size: 42px;
+  line-height: 54px;
+  text-align: center;
+  vertical-align: middle;
+  text-transform: capitalize;
+  margin-bottom: 44px;
+}
+
+.swiper-slide.cw-hp-product {
+  border: 1px solid #F2E9D7;
+  border-radius: 20px;
+  box-shadow: 0px 10px 12px -4px #0000001A;
+}
+
+a.cw-hp-product-img img {
+  border-top-left-radius: 21px;
+  border-top-right-radius: 21px;
+  /* 11-25 PuppySpout on DS home: same-size photos */
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+/* 11-25: with 2-3 products, center the cards on desktop instead of leaving empty slots on the right */
+@media (min-width: 1024px) {
+  .cw-hp-products-swiper .swiper-wrapper { justify-content: center; }
+}
+
+a.cw-hp-product-tittle {
+  font-family: Poppins, sans-serif;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 24px;
+  color: #000;
+}
+
+.cw-product-description {
+  font-family: Poppins, sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+  color: #000000;
+}
+
+.cw-product-price-box {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.cw-hp-price {
+  font-family: Poppins, sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 20px;
+  text-align: center;
+  vertical-align: middle;
+  color: #219653;
+  opacity: 1 !important;
+  text-decoration: none !important;
+}
+
+.cw-hp-compare-price {
+  font-family: Poppins, sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 20px;
+  text-align: center;
+  vertical-align: middle;
+  text-decoration: line-through;
+  color: #000000;
+}
+
+.cw-hp-save-price {
+  font-family: Poppins;
+  font-weight: 600;
+  font-size: 9px;
+  line-height: 14px;
+  text-align: center;
+  padding: 4px 8px;
+  vertical-align: middle;
+  color: #FFFFFF;
+  background: #219653;
+  border-radius: 20px;
+}
+
+button.cw-hp-product-atc-btn {
+  font-family: Poppins, sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 18px;
+  letter-spacing: 1.5px;
+  text-align: center;
+  vertical-align: middle;
+  text-transform: uppercase;
+  color: #FFFFFF;
+  background: #DD9933;
+  height: 55px;
+  box-shadow: 0px 12px 16px -4px #0000001A;
+  border-radius: 50px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+.cw-product-detail {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 15px;
+}
+
+.cw-hp-products-swiper {
+  padding: 12px 0px !important;
+}
+
+.scm-reviews-total {
+  display: flex;
+  align-items: center;
+}
+
+.scm-reviews-total img {
+  max-width: 80px;
+  object-fit: contain;
+}
+
+.scm-reviews-total span {
+  font-family: Poppins, sans-serif;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 16px;
+  color: #000000;
+  padding-left: 6px;
+}
+
+.grid-product__tag.grid-product__tag--sale.cw-hp-product-sale {
+  border-radius: 10px;
+  padding: 7px 16px;
+}
+
+@media screen and (max-width: 1500px) {
+  .cw-product-price-box span {
+    width: 100%;
+    white-space: nowrap;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  section.cw-hp-best-seller-sec {
+    padding: 25px 0px;
+  }
+
+  .cw-hp-collection-tittle {
+    font-size: 32px;
+    line-height: 54px;
+    margin-bottom: 24px;
+    padding: 0 17px;
+  }
+
+  .swiper.cw-hp-products-swiper {
+    padding: 12px 16px !important;
+  }
+
+  .cw-product-swiper-arrows img {
+    max-width: 44px;
+    object-fit: contain;
+  }
+
+  section.cw-hp-best-seller-sec .page-width {
+    padding: 0;
+  }
+
+  .swiper-button-prev.cw-product-swiper-arrows {
+    position: absolute;
+    left: 15px;
+  }
+
+  .swiper-button-next.cw-product-swiper-arrows {
+    position: absolute;
+    right: 15px;
+  }
+
+  .cw-product-price-box {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+  }
+
+  .cw-product-detail {
+    gap: 15px;
+  }
+
+  .grid-product__tag.grid-product__tag--sale.cw-hp-product-sale {
+    border-radius: 9px;
+    padding: 5px 12px;
+    line-height: 15px;
+    font-size: 12px;
+  }
+}
+
+@media screen and (max-width: 400px) {
+  a.cw-hp-product-tittle {
+    height: 71px;
+  }
+
+  .cw-product-description {
+    font-size: 13px;
+  }
+}
+</style>
+
+<section class="cw-hp-best-seller-sec" data-section-id="template--27852626264347__cw_hp_product_collection_Eanwxt">
+  <div class="page-width">
+    <div class="cw-hp-best-collection-wrapepr">
+      <div class="cw-hp-collection-tittle">
+        Shop Our Fountains
+      </div><div class="swiper cw-hp-collection-swiper-template--27852626264347__cw_hp_product_collection_Eanwxt swiper-container cw-hp-products-swiper">
+        <div class="swiper-wrapper">
+          
+            
+<div
+              class="swiper-slide cw-hp-product"
+              data-product-id="10166629007643"
+              data-product-handle="doggyspout-v1"
+              data-product-title="The DoggySpout™ - Wireless Fountain"
+              data-product-url="/products/doggyspout-v1"
+              data-image="/cdn/shop/files/DoggySpout_7L_vet_badge.png"
+            ><div class="grid-product__tag grid-product__tag--sale cw-hp-product-sale">
+                  Sale
+                </div><a href="/products/doggyspout-v1" class="cw-hp-product-img">
+                <img
+                  src="/cdn/shop/files/DoggySpout_7L_vet_badge_400x400_crop_center.png"
+                  alt="The DoggySpout™ - Wireless Fountain"
+                  loading="lazy"
+                >
+              </a>
+
+              <div class="cw-product-detail">
+                <div class="scm-reviews-total">
+                  <img src="/cdn/shop/files/pdp_stars.png" alt="stars">
+                  <span> reviews</span>
+                </div>
+
+                <a href="/products/doggyspout-v1" class="cw-hp-product-tittle">The DoggySpout™ - Wireless Fountain</a>
+
+                <div class="cw-product-description">
+                  Keep your dog happy &amp; healthy
+                </div>
+
+                <div class="cw-product-price-box">
+                  
+                    <div class="cw-hp-compare-price igComparePrice" data-product-id="10166629007643" data-variant-id="51876170268955">
+                      $149.95 USD
+                    </div>
+
+                    <div class="cw-hp-price igPrice" data-product-id="10166629007643" data-variant-id="51876170268955">
+                      $74.95 USD
+                    </div>
+
+                    
+
+                    <div class="cw-hp-save-price">
+                      SAVE <span class="igSavingsPrice" data-product-id="10166629007643" data-variant-id="51876170268955">$75.00 USD</span>
+                    </div>
+                  
+                </div>
+
+                <button
+                  type="button"
+                  class="cw-hp-product-atc-btn"
+                  data-product-id="10166629007643"
+                  data-product-handle="doggyspout-v1"
+                  data-product-title="The DoggySpout™ - Wireless Fountain"
+                  data-product-url="/products/doggyspout-v1"
+                  data-image="/cdn/shop/files/DoggySpout_7L_vet_badge.png"
+                  data-variant-id="51876170268955"
+                  data-selling-plan-id="697611288859"
+                  data-price="7495"
+                  data-compare-at-price="14995"
+                  data-gift-rule="{
+                &quot;triggerIds&quot;: [10166629007643, 51876170268955],
+                &quot;gifts&quot;: [{
+                        &quot;productId&quot;: 10655349932315,
+                        &quot;variantId&quot;: 54852819157275,
+                        &quot;handle&quot;: &quot;free-1-year-warranty&quot;,
+                        &quot;title&quot;: &quot;1-Year Warranty&quot;,
+                        &quot;url&quot;: &quot;\/products\/free-1-year-warranty&quot;,
+                        &quot;image&quot;: &quot;\/cdn\/shop\/files\/Santa_Paws_2026_DS_gift_warranty.png&quot;,
+                        &quot;compareAtPrice&quot;: 2200
+                      },{
+                        &quot;productId&quot;: 10166629171483,
+                        &quot;variantId&quot;: 51876170858779,
+                        &quot;handle&quot;: &quot;doggyspout-wellness-tracker&quot;,
+                        &quot;title&quot;: &quot;DoggySpout™ Wellness Tracker&quot;,
+                        &quot;url&quot;: &quot;\/products\/doggyspout-wellness-tracker&quot;,
+                        &quot;image&quot;: &quot;\/cdn\/shop\/files\/1_9ae3c8e4-fdfe-435d-9ff3-94142aa90d0d.png&quot;,
+                        &quot;compareAtPrice&quot;: 0
+                      },{
+                        &quot;productId&quot;: 10178427978011,
+                        &quot;variantId&quot;: 51926674899227,
+                        &quot;handle&quot;: &quot;free-dog-toy&quot;,
+                        &quot;title&quot;: &quot;Free Dog Toy&quot;,
+                        &quot;url&quot;: &quot;\/products\/free-dog-toy&quot;,
+                        &quot;image&quot;: &quot;\/\/www.doggyspout.com\/cdn\/shop\/files\/Screenshot_2026-02-20_at_11.05.18_a.m..png?v=1774353463\u0026width=160&quot;,
+                        &quot;compareAtPrice&quot;: 0
+                      },{
+                        &quot;productId&quot;: 10608509518107,
+                        &quot;variantId&quot;: 54629716590875,
+                        &quot;handle&quot;: &quot;cat-paw-ornament&quot;,
+                        &quot;title&quot;: &quot;Dog Paw Ornament&quot;,
+                        &quot;url&quot;: &quot;\/products\/cat-paw-ornament&quot;,
+                        &quot;image&quot;: &quot;\/cdn\/shop\/files\/Dog_Paw_Ornament.png&quot;,
+                        &quot;compareAtPrice&quot;: 0
+                      },{
+                        &quot;productId&quot;: 10175994888475,
+                        &quot;variantId&quot;: 51910455034139,
+                        &quot;handle&quot;: &quot;cleaning-brush&quot;,
+                        &quot;title&quot;: &quot;Cleaning Brush&quot;,
+                        &quot;url&quot;: &quot;\/products\/cleaning-brush&quot;,
+                        &quot;image&quot;: &quot;\/cdn\/shop\/files\/Valentines_day_sale_2026_bundles_2.png&quot;,
+                        &quot;compareAtPrice&quot;: 0
+                      }]
+              }"
+                >
+                  ADD TO CART
+                </button>
+              </div>
+            </div>
+          
+            
+<div
+              class="swiper-slide cw-hp-product"
+              data-product-id="10460083814683"
+              data-product-handle="the-puppyspout"
+              data-product-title="The PuppySpout"
+              data-product-url="/products/the-puppyspout"
+              data-image="/cdn/shop/files/PuppySpout_vet_badge.png"
+            ><div class="grid-product__tag grid-product__tag--sale cw-hp-product-sale">
+                  Sale
+                </div><a href="/products/the-puppyspout" class="cw-hp-product-img">
+                <img
+                  src="/cdn/shop/files/PuppySpout_vet_badge_400x400_crop_center.png"
+                  alt="The PuppySpout"
+                  loading="lazy"
+                >
+              </a>
+
+              <div class="cw-product-detail">
+                <div class="scm-reviews-total">
+                  <img src="/cdn/shop/files/pdp_stars.png" alt="stars">
+                  <span> reviews</span>
+                </div>
+
+                <a href="/products/the-puppyspout" class="cw-hp-product-tittle">The PuppySpout</a>
+
+                <div class="cw-product-description">
+                  Our most compact fountain
+                </div>
+
+                <div class="cw-product-price-box">
+                  
+                    <div class="cw-hp-compare-price igComparePrice" data-product-id="10460083814683" data-variant-id="53950326145307">
+                      $99.95 USD
+                    </div>
+
+                    <div class="cw-hp-price igPrice" data-product-id="10460083814683" data-variant-id="53950326145307">
+                      $49.95 USD
+                    </div>
+
+                    
+
+                    <div class="cw-hp-save-price">
+                      SAVE <span class="igSavingsPrice" data-product-id="10460083814683" data-variant-id="53950326145307">$50.00 USD</span>
+                    </div>
+                  
+                </div>
+
+                <button
+                  type="button"
+                  class="cw-hp-product-atc-btn"
+                  data-product-id="10460083814683"
+                  data-product-handle="the-puppyspout"
+                  data-product-title="The PuppySpout"
+                  data-product-url="/products/the-puppyspout"
+                  data-image="/cdn/shop/files/PuppySpout_vet_badge.png"
+                  data-variant-id="53950326145307"
+                  data-selling-plan-id="697611288859"
+                  data-price="4995"
+                  data-compare-at-price="9995"
+                  data-gift-rule="{
+                &quot;triggerIds&quot;: [10460083814683, 53950326145307],
+                &quot;gifts&quot;: [{
+                        &quot;productId&quot;: 10655349932315,
+                        &quot;variantId&quot;: 54852819157275,
+                        &quot;handle&quot;: &quot;free-1-year-warranty&quot;,
+                        &quot;title&quot;: &quot;1-Year Warranty&quot;,
+                        &quot;url&quot;: &quot;\/products\/free-1-year-warranty&quot;,
+                        &quot;image&quot;: &quot;\/cdn\/shop\/files\/Santa_Paws_2026_DS_gift_warranty.png&quot;,
+                        &quot;compareAtPrice&quot;: 2200
+                      },{
+                        &quot;productId&quot;: 10166629171483,
+                        &quot;variantId&quot;: 51876170858779,
+                        &quot;handle&quot;: &quot;doggyspout-wellness-tracker&quot;,
+                        &quot;title&quot;: &quot;DoggySpout™ Wellness Tracker&quot;,
+                        &quot;url&quot;: &quot;\/products\/doggyspout-wellness-tracker&quot;,
+                        &quot;image&quot;: &quot;\/cdn\/shop\/files\/1_9ae3c8e4-fdfe-435d-9ff3-94142aa90d0d.png&quot;,
+                        &quot;compareAtPrice&quot;: 0
+                      },{
+                        &quot;productId&quot;: 10178427978011,
+                        &quot;variantId&quot;: 51926674899227,
+                        &quot;handle&quot;: &quot;free-dog-toy&quot;,
+                        &quot;title&quot;: &quot;Free Dog Toy&quot;,
+                        &quot;url&quot;: &quot;\/products\/free-dog-toy&quot;,
+                        &quot;image&quot;: &quot;\/\/www.doggyspout.com\/cdn\/shop\/files\/Screenshot_2026-02-20_at_11.05.18_a.m..png?v=1774353463\u0026width=160&quot;,
+                        &quot;compareAtPrice&quot;: 0
+                      },{
+                        &quot;productId&quot;: 10608509518107,
+                        &quot;variantId&quot;: 54629716590875,
+                        &quot;handle&quot;: &quot;cat-paw-ornament&quot;,
+                        &quot;title&quot;: &quot;Dog Paw Ornament&quot;,
+                        &quot;url&quot;: &quot;\/products\/cat-paw-ornament&quot;,
+                        &quot;image&quot;: &quot;\/cdn\/shop\/files\/Dog_Paw_Ornament.png&quot;,
+                        &quot;compareAtPrice&quot;: 0
+                      },{
+                        &quot;productId&quot;: 10175994888475,
+                        &quot;variantId&quot;: 51910455034139,
+                        &quot;handle&quot;: &quot;cleaning-brush&quot;,
+                        &quot;title&quot;: &quot;Cleaning Brush&quot;,
+                        &quot;url&quot;: &quot;\/products\/cleaning-brush&quot;,
+                        &quot;image&quot;: &quot;\/cdn\/shop\/files\/Valentines_day_sale_2026_bundles_2.png&quot;,
+                        &quot;compareAtPrice&quot;: 0
+                      }]
+              }"
+                >
+                  ADD TO CART
+                </button>
+              </div>
+            </div>
+          
+        </div>
+
+        <div class="swiper-button-next cw-product-swiper-arrows">
+          
+            <img src="/cdn/shop/files/prev_btn.png" alt="Next">
+          
+        </div>
+
+        <div class="swiper-button-prev cw-product-swiper-arrows">
+          
+            <img src="/cdn/shop/files/next_btn.png" alt="Prev">
+          
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script src="/cdn/shop/t/17/assets/product-form-atc.js" defer="defer"></script>
+
+<script>
+(function() {
+  var sectionSelector = '.cw-hp-best-seller-sec[data-section-id="template--27852626264347__cw_hp_product_collection_Eanwxt"]';
+
+  function parseJson(value) {
+    if (!value) return null;
+
+    try {
+      return JSON.parse(value);
+    } catch (error) {
+      return null;
+    }
+  }
+
+  function normalizeIds(ids) {
+    return (ids || [])
+      .map(function(id) { return Number(id); })
+      .filter(function(id) { return !!id; });
+  }
+
+  function rulesShareTrigger(ruleA, ruleB) {
+    var idsA = normalizeIds(ruleA && ruleA.triggerIds);
+    var idsB = normalizeIds(ruleB && ruleB.triggerIds);
+
+    return idsB.some(function(id) {
+      return idsA.indexOf(id) !== -1;
+    });
+  }
+
+  function updateCartDrawerConfig(rule) {
+    var configEl = document.getElementById('cd-config');
+    if (!configEl) return;
+
+    var config = parseJson(configEl.textContent || '{}');
+    if (!config) return;
+
+    config.giftRules = Array.isArray(config.giftRules) ? config.giftRules : [];
+    config.giftRules = config.giftRules.filter(function(existingRule) {
+      return !rulesShareTrigger(existingRule, rule);
+    });
+    config.giftRules.push(rule);
+
+    configEl.textContent = JSON.stringify(config);
+  }
+
+  function registerCollectionGiftRule(rule) {
+    if (!rule || !Array.isArray(rule.triggerIds) || !Array.isArray(rule.gifts) || !rule.gifts.length) return;
+
+    updateCartDrawerConfig(rule);
+
+    if (window.GiftSync && typeof window.GiftSync.registerRule === 'function') {
+      window.GiftSync.registerRule(rule);
+    } else {
+      window._pendingGiftRule = rule;
+    }
+  }
+
+  document.addEventListener('click', function(event) {
+    var button = event.target.closest('.cw-hp-product-atc-btn');
+    if (!button || !button.closest(sectionSelector)) return;
+
+    var rule = parseJson(button.getAttribute('data-gift-rule'));
+    registerCollectionGiftRule(rule);
+  }, true);
+})();
+</script>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  new Swiper(".cw-hp-collection-swiper-template--27852626264347__cw_hp_product_collection_Eanwxt", {
+    slidesPerView: 1.3,
+    spaceBetween: 25,
+    navigation: {
+      nextEl: ".cw-hp-collection-swiper-template--27852626264347__cw_hp_product_collection_Eanwxt .swiper-button-next",
+      prevEl: ".cw-hp-collection-swiper-template--27852626264347__cw_hp_product_collection_Eanwxt .swiper-button-prev"
+    },
+    breakpoints: {
+      1024: {
+        slidesPerView: 4,
+        spaceBetween: 20
+      }
+    }
+  });
+});
+</script>
+
+</div>

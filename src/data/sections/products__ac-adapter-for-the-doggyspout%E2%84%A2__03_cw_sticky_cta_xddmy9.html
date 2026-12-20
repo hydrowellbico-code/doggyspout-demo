@@ -1,0 +1,853 @@
+<div id="shopify-section-template--29911323803931__cw_sticky_cta_xddMy9" class="shopify-section">
+
+
+
+
+
+<style data-shopify>
+
+  :root  {
+
+    --cw-sticky-bg: #ffffff;
+
+    --cw-sticky-btn-bg: #E09935;
+
+    --cw-sticky-btn-text: #000000;
+
+  }
+
+
+
+  .cw-sticky-wrapper {
+
+    position: fixed;
+
+    bottom: 0;
+
+    left: 0;
+
+    width: 100%;
+
+    background: var(--cw-sticky-bg);
+
+    box-shadow: 0 -5px 7.8px 0 rgba(0, 0, 0, 0.12);
+
+    z-index: 9999;
+
+    padding: 16px;
+
+    transform: translateY(100%);
+
+    transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+
+    border-top: 1px solid #eee;
+
+  }
+
+
+
+  .cw-sticky-wrapper.is-visible {
+
+    transform: translateY(0);
+
+  }
+
+
+
+  /* --- DESKTOP STRUCTURE --- */
+
+  .cw-sticky-container-desktop {
+
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+  }
+
+
+
+  .cw-sticky-info {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+  }
+
+
+
+  .cw-sticky-img {
+
+    width: 79px;
+
+    height: 87px;
+
+    border-radius: 12px;
+
+    object-fit: cover;
+
+  }
+
+
+
+  .cw-sticky-details {
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+  }
+
+
+
+  .cw-sticky-title {
+
+    color: #000;
+
+
+
+    font-family: Poppins;
+
+    font-size: 24px;
+
+    font-style: normal;
+
+    font-weight: 600;
+
+    line-height: 33.4px;
+
+    text-transform: capitalize;
+
+  }
+
+
+
+  .cw-sticky-pricing {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    font-family: Poppins
+
+    , sans-serif;
+
+    font-size: 14px;
+
+  }
+
+
+
+  .cw-price-compare {
+
+    color: #000;
+
+    text-align: center;
+
+
+
+    font-family: Poppins;
+
+    font-size: 20px;
+
+    font-style: normal;
+
+    font-weight: 400;
+
+    line-height: 32px;
+
+    text-decoration-line: line-through;
+
+  }
+
+
+
+  .cw-price-current {
+
+    color: var(--RED, #FD0B0B);
+
+    text-align: center;
+
+
+
+    font-family: Poppins;
+
+    font-size: 20px;
+
+    font-style: normal;
+
+    font-weight: 700;
+
+    line-height: 30px;
+
+  }
+
+
+
+  .cw-gifts-badge {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+
+
+  }
+
+
+
+  .cw-gifts-badge {
+
+    font-weight: 700;
+
+  }
+
+
+
+  .cw-gifts-badge p {
+
+    color: #000;
+
+    text-align: center;
+
+
+
+    font-family: Poppins;
+
+    font-size: 20px;
+
+    font-style: normal;
+
+    font-weight: 400;
+
+    line-height: 20px;
+
+    margin: 0;
+
+  }
+
+
+
+  .cw-sticky-action {
+
+    flex-shrink: 0;
+
+  }
+
+
+
+  .cw-sticky-btn {
+
+    background-color: #D93;
+
+    padding: 14px 40px;
+
+    border-radius: 50px;
+
+    cursor: pointer;
+
+
+
+    color: var(--Black, #000);
+
+    text-align: center;
+
+
+
+    font-family: Poppins;
+
+    font-size: 18px;
+
+    font-weight: 700;
+
+    letter-spacing: 1.5px;
+
+    text-transform: uppercase;
+
+  }
+
+
+
+  .cw-sticky-container-mobile {
+
+    display: none;
+
+  }
+
+  @media screen and (max-width: 768px) {
+
+    /* Esconde Desktop */
+
+    .cw-sticky-container-desktop {
+
+      display: none;
+
+    }
+
+
+
+    /* Mostra Mobile */
+
+    .cw-sticky-container-mobile {
+
+      display: flex;
+
+      flex-direction: column;
+
+      gap: 12px;
+
+      width: 100%;
+
+    }
+
+
+
+    .cw-sticky-wrapper {
+
+      padding: 12px 18px;
+
+    }
+
+
+
+    .cw-mobile-top-row {
+
+      display: flex;
+
+      align-items: center;
+
+      gap: 12px;
+
+    }
+
+
+
+    .cw-sticky-img-mobile {
+
+      width: 90px;
+
+      height: 98px;
+
+      border-radius: 12px;
+
+      object-fit: cover;
+
+    }
+
+
+
+    .cw-mobile-details {
+
+      display: flex;
+
+      flex-direction: column;
+
+      justify-content: center;
+
+      gap: 2px;
+
+    }
+
+
+
+    .cw-mobile-title {
+
+      color: #000;
+
+      font-family: Poppins;
+
+      font-size: 18px;
+
+      font-style: normal;
+
+      font-weight: 600;
+
+      line-height: 29.76px;
+
+      /* 165.335% */
+
+      text-transform: capitalize;
+
+    }
+
+
+
+    .cw-mobile-price-row {
+
+      display: flex;
+
+      align-items: center;
+
+      gap: 6px;
+
+      font-family: Poppins
+
+      , sans-serif;
+
+      margin-bottom: 6px;
+
+    }
+
+
+
+    .cw-mobile-compare {
+
+      color: rgba(0, 0, 0, 0.60);
+
+      text-align: center;
+
+      leading-trim: both;
+
+      text-edge: cap;
+
+      font-family: Poppins;
+
+      font-size: 14px;
+
+      font-style: normal;
+
+      font-weight: 400;
+
+      line-height: normal;
+
+      text-decoration-line: line-through;
+
+      opacity: 0.6;
+
+    }
+
+
+
+    .cw-mobile-price {
+
+      color: var(--RED, #FD0B0B);
+
+      text-align: center;
+
+      leading-trim: both;
+
+      text-edge: cap;
+
+      font-family: Poppins;
+
+      font-size: 14px;
+
+      font-style: normal;
+
+      font-weight: 700;
+
+      line-height: normal;
+
+    }
+
+
+
+    .cw-mobile-gifts {
+
+      display: flex;
+
+      align-items: center;
+
+      gap: 4px;
+
+    }
+
+
+
+    .cw-mobile-gifts p {
+
+      margin: 0;
+
+      color: #000;
+
+      text-align: center;
+
+      leading-trim: both;
+
+      text-edge: cap;
+
+      font-family: Poppins;
+
+      font-size: 14px;
+
+      font-style: normal;
+
+      font-weight: 400;
+
+      line-height: normal;
+
+    }
+
+
+
+    .cw-mobile-gifts svg {
+
+      width: 14px;
+
+      height: 14px;
+
+    }
+
+
+
+    /* Botão Mobile Full Width */
+
+    .cw-sticky-btn-mobile {
+
+      width: 100%;
+
+      background-color: var(--cw-sticky-btn-bg);
+
+      border: none;
+
+      padding: 9px;
+
+      border-radius: 50px;
+
+      /* Pill shape */
+
+      font-family: Poppins
+
+      , sans-serif;
+
+      font-weight: 700;
+
+      font-size: 20px;
+
+      /* Um pouco menor que desktop */
+
+      text-transform: uppercase;
+
+      color: #000;
+
+      letter-spacing: 1px;
+
+      cursor: pointer;
+
+    }
+
+  }
+
+</style>
+
+
+
+<div id="cw-sticky-atc" class="cw-sticky-wrapper">
+
+
+
+  <div class="cw-sticky-container-desktop">
+
+    <div class="cw-sticky-info"><img
+
+          src="/cdn/shop/files/WhatsAppImage2021-07-20at00.01.12_100x.jpg"
+
+          class="cw-sticky-img"
+
+          alt="AC Adapter for The DoggySpout™"><div class="cw-sticky-details">
+
+        <div class="cw-sticky-title">
+
+          AC Adapter for The DoggySpout™
+
+        </div>
+
+
+
+        <div class="cw-sticky-pricing">
+
+          
+
+
+
+          <span class="cw-price-current">
+
+            $12.99
+
+          </span>
+
+
+
+          
+
+        </div>
+
+      </div>
+
+    </div>
+
+
+
+    <div class="cw-sticky-action">
+
+      <button class="cw-sticky-btn cw-trigger-js">
+
+        ADD TO CART
+
+      </button>
+
+    </div>
+
+  </div>
+
+
+
+  <div class="cw-sticky-container-mobile">
+
+
+
+    <div class="cw-mobile-top-row"><img
+
+          src="/cdn/shop/files/WhatsAppImage2021-07-20at00.01.12_100x.jpg"
+
+          class="cw-sticky-img-mobile"
+
+          alt="AC Adapter for The DoggySpout™"><div class="cw-mobile-details">
+
+        <div class="cw-mobile-title">
+
+          AC Adapter for The DoggySpout™
+
+        </div>
+
+
+
+        <div class="cw-mobile-price-row">
+
+          
+
+
+
+          <span class="cw-mobile-price">
+
+            $12.99
+
+          </span>
+
+
+
+          
+
+
+
+        </div>
+
+        <button class="cw-sticky-btn-mobile cw-trigger-js">
+
+          ADD TO CART
+
+        </button>
+
+      </div>
+
+
+
+    </div>
+
+
+
+
+
+  </div>
+
+
+
+</div>
+
+
+
+<script>
+
+  document.addEventListener("DOMContentLoaded", function() {
+
+    const stickyBar = document.getElementById('cw-sticky-atc');
+
+    
+
+    // Selecionamos AMBOS os botões (Desktop e Mobile) pela classe comum
+
+    const stickyBtns = document.querySelectorAll('.cw-trigger-js');
+
+    const mainAtcButton = document.querySelector('.btn.btn--full.add-to-cart');
+
+    
+
+    // Trigger Logic
+
+    let triggerElement = null;
+
+    
+
+       triggerElement = document.getElementById('[id*=["feature_surround"]');
+
+    
+
+    
+
+    if (!triggerElement && mainAtcButton) {
+
+        triggerElement = mainAtcButton;
+
+    }
+
+  
+
+    if (triggerElement) {
+
+      const observer = new IntersectionObserver((entries) => {
+
+        entries.forEach(entry => {
+
+          if (!entry.isIntersecting && entry.boundingClientRect.top < 0) {
+
+            stickyBar.classList.add('is-visible');
+
+          } else {
+
+            stickyBar.classList.remove('is-visible');
+
+          }
+
+        });
+
+      }, { rootMargin: "0px", threshold: 0 });
+
+      observer.observe(triggerElement);
+
+    } else {
+
+      window.addEventListener('scroll', () => {
+
+         if (window.scrollY > 800) {
+
+            stickyBar.classList.add('is-visible');
+
+         } else {
+
+            stickyBar.classList.remove('is-visible');
+
+         }
+
+      });
+
+    }
+
+  
+
+    // Click Logic (Para ambos os botões)
+
+    stickyBtns.forEach(btn => {
+
+        btn.addEventListener('click', function(e) {
+
+            e.preventDefault();
+
+            if (mainAtcButton) {
+
+                mainAtcButton.click();
+
+                const originalText = btn.innerText;
+
+                btn.innerText = "ADDING...";
+
+                setTimeout(() => {
+
+                    btn.innerText = originalText;
+
+                }, 1000);
+
+            } else {
+
+                console.error("Botão original Add to Cart não encontrado");
+
+            }
+
+        });
+
+    });
+
+  });
+
+</script>
+
+<script>
+
+  // The sticky bar's prices follow the buy box (2026-10-07). The typed compare price (e.g. "$231.95") showed in every
+
+  // currency and differed from the buy box total; the price followed the first variant, not the 4L/7L choice.
+
+  (function () {
+
+    function mirror() {
+
+      var root = document.querySelector('[id^="dp-root-"]');
+
+      if (!root) return;
+
+      var pairs = [
+
+        ['[id^="dp-total-old-"]', '.cw-price-compare, .cw-mobile-compare'],
+
+        ['[id^="dp-total-new-"]', '.cw-price-current, .cw-mobile-price']
+
+      ];
+
+      pairs.forEach(function (p) {
+
+        var src = root.querySelector(p[0]);
+
+        var text = src && src.textContent.replace(/\s+/g, ' ').trim();
+
+        if (!text) return;
+
+        var scope = document.getElementById('shopify-section-template--29911323803931__cw_sticky_cta_xddMy9') || document;
+
+        scope.querySelectorAll(p[1]).forEach(function (el) {
+
+          if (el.closest('.bundle-box')) return;
+
+          if (el.textContent.trim() !== text) el.textContent = text;
+
+        });
+
+      });
+
+    }
+
+    function start() {
+
+      mirror();
+
+      var root = document.querySelector('[id^="dp-root-"]');
+
+      if (root && window.MutationObserver) new MutationObserver(mirror).observe(root, { childList: true, characterData: true, subtree: true });
+
+      setInterval(mirror, 1500);
+
+    }
+
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+
+  })();
+
+</script>
+
+
+
+</div>

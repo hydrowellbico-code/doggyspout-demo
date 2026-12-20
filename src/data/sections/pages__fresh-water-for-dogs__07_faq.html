@@ -1,0 +1,261 @@
+<section id="shopify-section-template--29585853546779__faq" class="shopify-section dsf-section"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@600;700&family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+
+.dsf{--ink:#18181b;--paper:#fdf7ee;--attn:#f7dca8;--soft:#fbecd0;--cta:#dd9933;--cta-h:#c9852a;--cta-fg:#000000;--wall:#ffffff;--risk-bg:#ffffff;--risk-c1:#fffcf7;--sky:#fbecd0;--accent:#dd9933;--accent-fg:#000000;--accent-text:#18181b;--badge:#fbecd0;--popup-hl:#fbecd0;--star-hero:#dd9933;--star-card:#dd9933;--star-buy:#dd9933;--usp:#219653;--assure:#18181b;--close:#18181b;--save:#9a5f14;--orange:#f47c23;--f-display:"Josefin Sans",system-ui,sans-serif;--dw:700;--dscale:.8;--h1lh:1.2;--dls:-.01em;--f-body:"Poppins",system-ui,sans-serif;--f-title:"Josefin Sans",system-ui,sans-serif;--tw:700;--tls:-.02em;--tscale:.9;--f-quote:"Josefin Sans",system-ui,sans-serif;--qscale:.8;--qls:.01em;--f-faq:"Poppins",system-ui,sans-serif}
+
+.dsf{width:100%;margin:0 auto;background:#fff;color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:normal;letter-spacing:normal;text-transform:none;text-align:start;overflow-x:clip;position:relative;
+
+  --gut:clamp(20px,4.4vw,56px)}
+
+.dsf *{box-sizing:border-box}
+
+.dsf :where(img,video){display:block;max-width:100%;height:auto}
+
+.dsf :where(h1,h2,h3,h4,h5,h6,p,ul,ol,li,figure,blockquote){margin:0;font:inherit;letter-spacing:inherit;text-transform:none;color:inherit}
+
+.dsf :where(h1,h2,h3,h4,p,ul,ol,figure,blockquote){margin:0}
+
+.dsf :where(a){color:inherit}
+
+.dsf :where(mark){color:inherit}
+
+.dsf :where(ul,ol){padding:0;list-style:none}
+
+.dsf :where(button){font:inherit;color:inherit;letter-spacing:inherit;text-transform:none;min-height:0;min-width:0}
+
+.dsf-wrap{max-width:1372px;margin:0 auto;padding:0 var(--gut)}
+
+.dsf-disp{font-family:var(--f-display);font-weight:var(--dw);letter-spacing:var(--dls)}
+
+.dsf-btn{display:inline-flex;align-items:center;justify-content:center;border:0;cursor:pointer;background:var(--cta);color:var(--cta-fg);font-family:var(--f-body);font-weight:800;text-transform:uppercase;border-radius:4px;text-decoration:none;transition:background .2s ease}
+
+.dsf-btn:hover{background:var(--cta-h)}
+
+.dsf-btn--glow{box-shadow:0 0 0 3px color-mix(in srgb,var(--cta) 10%,transparent),0 2px 10px color-mix(in srgb,var(--cta) 32%,transparent),0 0 24px 4px color-mix(in srgb,var(--cta) 18%,transparent)}
+
+.dsf-btn--ring{box-shadow:0 0 0 3px color-mix(in srgb,var(--cta) 10%,transparent),0 2px 10px color-mix(in srgb,var(--cta) 32%,transparent)}
+
+.dsf-eyebrow{display:inline-block;padding:9px 20px;border-radius:100px;font:700 12px/14.4px var(--f-body);letter-spacing:.06em;text-transform:uppercase;box-shadow:0 1px 0 color-mix(in srgb,var(--ink) 8%,transparent);color:var(--ink)}
+
+.dsf-eyebrow--soft{background:var(--soft)}
+
+.dsf-eyebrow--attn{background:var(--attn);font-family:var(--f-faq)}
+
+.dsf-center{text-align:center}
+
+.dsf h1,.dsf h2,.dsf h3{text-wrap:balance}
+
+.dsf-h2-42{font-size:calc(clamp(26px,3.4vw,42px) * var(--dscale));line-height:1.2;max-width:900px;margin:0 auto}
+
+
+
+
+
+.dsf-stars{font-size:18px;letter-spacing:2px;line-height:1;color:var(--star-hero);font-family:var(--f-body)}
+
+.dsf-stars,.dsf-st{display:inline-flex;align-items:center}.dsf-stsvg{display:block}
+
+.dsf-arw{all:unset;cursor:pointer;width:36px;height:36px;border-radius:50%;background:var(--accent);color:var(--accent-fg);display:grid;place-items:center;transition:background .25s}
+
+.dsf-arw svg{width:16px;height:16px}
+
+.dsf-arw[disabled]{background:#b3b3b314;color:#c4c4c494;cursor:default}
+
+.dsf-pacc{border-top:1px solid #dedede}
+
+.dsf-pacc__i{border-bottom:1px solid #dedede}
+
+.dsf-pacc__h{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:flex;justify-content:space-between;align-items:center;padding:24px 0;font:700 18px/23.4px var(--f-body);color:var(--accent-text)}
+
+.dsf-pacc__h svg{width:23px;height:24px}
+
+.dsf-pacc__h .dsf-v{transition:opacity .3s}
+
+.dsf-pacc__i.dsf-open .dsf-pacc__h .dsf-v{opacity:0}
+
+.dsf-pacc__b{max-height:0;overflow:hidden;opacity:0;transition:max-height .3s,margin .3s,opacity .3s}
+
+.dsf-pacc__i.dsf-open .dsf-pacc__b{opacity:1}
+
+.dsf-pacc__in{font:500 18px/23.4px var(--f-body);color:var(--accent-text);padding-bottom:30px}
+
+.dsf-pacc__in p+p,.dsf-pacc__in p+ol,.dsf-pacc__in ol+p{margin-top:12px}
+
+.dsf-pacc__in ol{list-style:decimal;padding-left:22px}
+
+.dsf-pacc--desk{display:block}.dsf-pacc--mob{display:none}
+
+@media (max-width:991px){.dsf-pacc--desk{display:none}.dsf-pacc--mob{display:block;padding:0 20px 24px}.dsf-pacc--mob .dsf-pacc__h{font-size:14px;line-height:18px;padding:16px 0}.dsf-pacc--mob .dsf-pacc__in{font-size:14px;line-height:20px;padding-bottom:16px}}
+
+
+
+.dsf-acc{position:relative;z-index:0;white-space:nowrap}.dsf-acc::before{content:"";position:absolute;inset:.06em -.08em -.02em -.08em;background:var(--attn);border-radius:.3em .2em .28em .22em;z-index:-1;transform:rotate(-1.1deg)}
+
+</style>
+
+<div id="dsf-template--29585853546779__faq" class="dsf dsf-root-faq">
+
+<style>
+
+#dsf-template--29585853546779__faq .dsf-faq{background:var(--paper);padding:72px 0 28px;text-align:center}
+
+#dsf-template--29585853546779__faq .dsf-faq .dsf-eyebrow{margin:0 0 16px}
+
+#dsf-template--29585853546779__faq .dsf-faq__h{margin-bottom:28px}
+
+#dsf-template--29585853546779__faq .dsf-flist{max-width:900px;margin:0 auto;display:flex;flex-direction:column;gap:12px;text-align:left}
+
+#dsf-template--29585853546779__faq .dsf-fi{background:#fff;border:1.5px solid color-mix(in srgb,var(--ink) 22%,transparent);border-radius:8px;overflow:hidden;transition:border-color .25s,box-shadow .25s}
+
+#dsf-template--29585853546779__faq .dsf-fi.dsf-open{border-color:var(--ink);box-shadow:0 2px 12px color-mix(in srgb,var(--ink) 8%,transparent)}
+
+#dsf-template--29585853546779__faq .dsf-fi__q{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 20px;font:700 clamp(16px,1.8vw,19px)/1.35 var(--f-faq);color:var(--ink)}
+
+#dsf-template--29585853546779__faq .dsf-fi__ic{position:relative;flex:0 0 18px;width:18px;height:18px}
+
+#dsf-template--29585853546779__faq .dsf-fi__ic::before,#dsf-template--29585853546779__faq .dsf-fi__ic::after{content:"";position:absolute;left:0;top:8px;width:18px;height:2px;background:var(--ink);transition:transform .3s}
+
+#dsf-template--29585853546779__faq .dsf-fi__ic::after{transform:rotate(90deg)}
+
+#dsf-template--29585853546779__faq .dsf-fi.dsf-open .dsf-fi__ic::after{transform:rotate(0)}
+
+#dsf-template--29585853546779__faq .dsf-fi__a{max-height:0;overflow:hidden;transition:max-height .45s ease}
+
+#dsf-template--29585853546779__faq .dsf-fi__in{font:400 15px/23.25px var(--f-body);color:color-mix(in srgb,var(--ink) 88%,transparent);padding:0 20px 18px}
+
+#dsf-template--29585853546779__faq .dsf-fi__in p+p{margin-top:10px}
+
+#dsf-template--29585853546779__faq .dsf-faq__cta{padding:8px 4px 28px}
+
+#dsf-template--29585853546779__faq .dsf-faq__cta .dsf-btn{width:min(100%,420px);min-height:52px;padding:14px 22px;font-size:16px;line-height:24.8px;letter-spacing:.48px}
+
+@media (max-width:767px){#dsf-template--29585853546779__faq .dsf-fi__q{font-size:15px;padding:16px 14px}
+
+#dsf-template--29585853546779__faq .dsf-fi__in{font-size:14px;line-height:21.7px;padding:0 14px 16px}
+
+#dsf-template--29585853546779__faq .dsf-faq__cta .dsf-btn{width:100%;font-size:14px;min-height:48px}}
+
+@media (prefers-reduced-motion:reduce){#dsf-template--29585853546779__faq .dsf-promo__track,#dsf-template--29585853546779__faq .dsf-rm__track,#dsf-template--29585853546779__faq .dsf-wcol{animation:none}
+
+#dsf-template--29585853546779__faq .dsf-hl,#dsf-template--29585853546779__faq .dsf-hl::before{animation:none;transform:none}
+
+#dsf-template--29585853546779__faq .dsf-hl::before{transform:rotate(-1.2deg)}
+
+#dsf-template--29585853546779__faq .dsf-pbreak{opacity:1;transform:none}
+
+#dsf-template--29585853546779__faq .dsf-pbreak::before,#dsf-template--29585853546779__faq .dsf-upg::before{transform:none;transition:none}}
+
+#dsf-template--29585853546779__faq .dsf-h1{text-wrap:pretty}
+
+@media (max-width:559px){#dsf-template--29585853546779__faq .dsf-rline__txt{font-weight:600;letter-spacing:.6px}
+
+#dsf-template--29585853546779__faq .dsf-rline .dsf-stars{font-size:16px}
+
+#dsf-template--29585853546779__faq .dsf-rline__txt{letter-spacing:.1px;font-size:11.5px}}
+
+@media (max-width:767px){#dsf-template--29585853546779__faq .dsf-pbreak{font-size:17px;line-height:24.65px;letter-spacing:-.255px}
+
+#dsf-template--29585853546779__faq .dsf-rating{font-size:13px;gap:8px}
+
+#dsf-template--29585853546779__faq .dsf-assure{font-size:12px;line-height:16px;gap:6px;flex-wrap:nowrap}
+
+#dsf-template--29585853546779__faq .dsf-assure svg{width:12px;height:12px}
+
+#dsf-template--29585853546779__faq .dsf-cmp__hint{text-align:left}}
+
+#dsf-template--29585853546779__faq .dsf-foldcta{display:flex;flex-direction:column;gap:10px;margin:4px 0 6px}
+
+#dsf-template--29585853546779__faq .dsf-foldcta .dsf-btn{min-height:52px;width:100%;font-size:16px;letter-spacing:.48px}
+
+#dsf-template--29585853546779__faq .dsf-foldcta__t{display:flex;justify-content:center;flex-wrap:wrap;gap:4px 14px;font:600 12px/1.3 var(--f-body)}
+
+#dsf-template--29585853546779__faq .dsf-foldcta__t span{display:inline-flex;align-items:center;gap:5px}
+
+#dsf-template--29585853546779__faq .dsf-foldcta__t svg{width:13px;height:13px;color:var(--usp)}
+
+#dsf-template--29585853546779__faq{--paper:#fdf7ee;--ink:#18181b;--attn:#f7dca8;--cta:#dd9933;--cta-h:#c9852a;--cta-fg:#000000}
+
+</style>
+
+<section class="dsf-faq">
+
+ <div class="dsf-wrap"><span class="dsf-eyebrow dsf-eyebrow--attn">Common questions</span><h2 class="dsf-faq__h dsf-h2-42 dsf-disp">Everything You Need Before You Switch</h2>
+
+  <div class="dsf-flist"><div class="dsf-fi" ><button type="button" class="dsf-fi__q" aria-expanded="false">What if my dog doesn't use it?<span class="dsf-fi__ic"></span></button><div class="dsf-fi__a"><div class="dsf-fi__in"><p>Don’t worry! Dogs are naturally curious and love flowing water, so chances are they’ll start drinking from it right away.</p><p>From customer surveys, 95% of dog owners notice their dog drinking 3 times more water within the first day of setting up the DoggySpout.</p><p>And if not, you’re covered with our 1-year satisfaction guarantee.</p></div></div></div><div class="dsf-fi" ><button type="button" class="dsf-fi__q" aria-expanded="false">How long does the battery last?<span class="dsf-fi__ic"></span></button><div class="dsf-fi__a"><div class="dsf-fi__in"><p>On a full charge, the battery can last up to 30 days, depending on the selected mode and how often your pet uses the fountain.</p><p>For extra convenience, the fountain can also be used while plugged in at all times, so you never have to worry about running out of power.</p></div></div></div><div class="dsf-fi" ><button type="button" class="dsf-fi__q" aria-expanded="false">Which size does my dog need?<span class="dsf-fi__ic"></span></button><div class="dsf-fi__a"><div class="dsf-fi__in"><p>The 4L fountain is designed for small dogs. This size will be more than enough for daily use.</p><p>The 7L fountain is better suited for medium or large dogs, or households with multiple dogs. It holds more water, so you won’t have to refill it as often, especially if your dog drinks more throughout the day.</p></div></div></div><div class="dsf-fi" ><button type="button" class="dsf-fi__q" aria-expanded="false">How often do I need to change the filters?<span class="dsf-fi__ic"></span></button><div class="dsf-fi__a"><div class="dsf-fi__in"><p>At least 45% of U.S. tap water is estimated to contain detectable levels of PFAS "forever chemicals". For that reason, we recommend changing the filter every 2 weeks to keep your dog’s water clean, fresh, and properly filtered 24/7.</p></div></div></div><div class="dsf-fi" ><button type="button" class="dsf-fi__q" aria-expanded="false">Is it easy to set up?<span class="dsf-fi__ic"></span></button><div class="dsf-fi__a"><div class="dsf-fi__in"><p>Yes! Because we designed it with just 3 main parts, setting it up takes less than 2 minutes.</p><p>Step 1: Insert the filter into the designated slot. Step 2: Fill the stainless steel bowl with fresh, clean water. Step 3: Turn it on, and that’s it! Your dog now has constant access to clean, filtered water.</p></div></div></div><div class="dsf-fi" ><button type="button" class="dsf-fi__q" aria-expanded="false">How do I clean it?<span class="dsf-fi__ic"></span></button><div class="dsf-fi__a"><div class="dsf-fi__in"><p>Simply unplug the pump, empty the water, and wash the fountain with warm soapy water once a week. No hard to reach corners and since it's stainless steel, it's extremely easy.</p><p>It takes less than 5 minutes to clean by hand or you can simply toss it into the dishwasher.</p></div></div></div><div class="dsf-fi" ><button type="button" class="dsf-fi__q" aria-expanded="false">Does it get slimy like plastic fountains and bowls?<span class="dsf-fi__ic"></span></button><div class="dsf-fi__a"><div class="dsf-fi__in"><p>No! Unlike plastic, stainless steel resists bacterial buildup and slime. The included carbon filters keep the water fresh and clean for longer periods.</p></div></div></div><div class="dsf-fi" ><button type="button" class="dsf-fi__q" aria-expanded="false">How do the filters work?<span class="dsf-fi__ic"></span></button><div class="dsf-fi__a"><div class="dsf-fi__in"><p>The DoggySpout™ uses a 3-layer active carbon filtration system to keep your dog’s water clean and fresh. The filter layers work together to catch fur and debris, remove odors and impurities for better tasting water, reduce heavy metals and contaminants, and increase oxygen in the water to keep it fresher.</p><p>This filtration process helps remove up to 99.9% of impurities, giving your dog clean, healthy water every time they drink.</p></div></div></div><div class="dsf-fi" ><button type="button" class="dsf-fi__q" aria-expanded="false">Can I use tap water in this fountain?<span class="dsf-fi__ic"></span></button><div class="dsf-fi__a"><div class="dsf-fi__in"><p>Yes, tap water is perfectly fine to use in your DoggySpout. However, for optimal performance and to reduce mineral deposits, filtered or purified water is recommended when available.</p><p>The fountain's built-in filtration system will help remove impurities from tap water, but using pre-filtered water can extend the life of your filters and reduce maintenance.</p></div></div></div><div class="dsf-fi" ><button type="button" class="dsf-fi__q" aria-expanded="false">Can my dog tip it over and make a mess?<span class="dsf-fi__ic"></span></button><div class="dsf-fi__a"><div class="dsf-fi__in"><p>No, the DoggySpout™ is built with a sturdy, non-slip base and solid stainless steel body. It stays in place even for big, playful dogs.</p></div></div></div><div class="dsf-fi" ><button type="button" class="dsf-fi__q" aria-expanded="false">Can I use it with multiple dogs?<span class="dsf-fi__ic"></span></button><div class="dsf-fi__a"><div class="dsf-fi__in"><p>Yes! The DoggySpout™ is perfect for homes with multiple dogs. Its large capacity provides plenty of fresh, flowing water so several dogs can drink throughout the day without constant refills.</p><p>For households with more than one dog, the larger capacity option helps ensure everyone stays hydrated with clean, filtered water.</p></div></div></div><div class="dsf-fi" ><button type="button" class="dsf-fi__q" aria-expanded="false">What's included in the box?<span class="dsf-fi__ic"></span></button><div class="dsf-fi__a"><div class="dsf-fi__in"><p>The DoggySpout™ stainless-steel wireless smart water fountain, an ultra-quiet and energy-efficient water pump, 2 replacement filters, a free dog toy, a free surprise gift, a cleaning brush, and a user manual with quick setup and care instructions.</p></div></div></div></div><div class="dsf-faq__cta"><a class="dsf-btn dsf-btn--glow" href="#dsf-buy" data-dsf-scroll>Get the DoggySpout</a></div></div>
+
+</section>
+
+</div>
+
+<script>
+
+(function(){
+
+  var SID = "template--29585853546779__faq";
+
+  function init(){
+
+    var root = document.getElementById('dsf-' + SID);
+
+    if(!root || root.dataset.dsfInit) return;
+
+    root.dataset.dsfInit = '1';
+
+    var $ = function(s, r){ return (r || root).querySelector(s); };
+
+    var $$ = function(s, r){ return Array.prototype.slice.call((r || root).querySelectorAll(s)); };
+
+
+
+    root.addEventListener('click', function(e){
+
+      var a = e.target.closest('[data-dsf-scroll]'); if(!a) return;
+
+      var href = a.getAttribute('href') || '';
+
+      if(href && href !== '#dsf-buy' && href.charAt(0) !== '#') return;
+
+      var t = href && href !== '#dsf-buy' ? document.querySelector(href) : null;
+
+      t = t || document.querySelector('[data-dsf-buy]') || document.querySelector('form[action*="/cart/add"]');
+
+      if(!t) return;
+
+      e.preventDefault(); t.scrollIntoView({behavior: 'smooth', block: 'start'});
+
+    });
+
+
+
+    var fl = $('.dsf-flist');
+
+    fl.addEventListener('click', function(e){
+
+      var q = e.target.closest('.dsf-fi__q'); if(!q) return; var it = q.parentElement, open = !it.classList.contains('dsf-open');
+
+      $$('.dsf-fi', fl).forEach(function(i){ i.classList.remove('dsf-open'); i.querySelector('.dsf-fi__q').setAttribute('aria-expanded', 'false'); i.querySelector('.dsf-fi__a').style.maxHeight = '0px'; });
+
+      if(open){ it.classList.add('dsf-open'); q.setAttribute('aria-expanded', 'true'); var a = it.querySelector('.dsf-fi__a'); a.style.maxHeight = a.scrollHeight + 'px'; }
+
+    });
+
+
+
+  }
+
+  if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+
+  document.addEventListener('shopify:section:load', function(e){ if(e.detail && e.detail.sectionId === SID) init(); });
+
+})();
+
+</script>
+
+
+
+
+
+</section>

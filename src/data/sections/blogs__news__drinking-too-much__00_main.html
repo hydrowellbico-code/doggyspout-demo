@@ -1,0 +1,591 @@
+<section id="shopify-section-template--29796995891483__main" class="shopify-section ks-article-section"><style>
+
+  .ks-article{--ks-accent:#dd9933;--ks-ink:#1c1d1d;--ks-muted:#6b6b66;--ks-line:#e8e8e1;--ks-soft:#faf9f6;--ks-max:760px;--ks-side:308px;
+
+    max-width:1140px;margin:0 auto;padding:24px 20px 64px;color:var(--ks-ink);
+
+    font-family:'Poppins',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;}
+
+  .ks-article *{box-sizing:border-box;}
+
+  .ks-a__breadcrumb ol{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0 0 18px;padding:0;font-size:13px;color:var(--ks-muted);}
+
+  .ks-a__breadcrumb li+li::before{content:'›';margin-right:6px;color:var(--ks-line);}
+
+  .ks-a__breadcrumb a{color:var(--ks-muted);text-decoration:none;}
+
+  .ks-a__breadcrumb a:hover{color:var(--ks-accent);}
+
+  .ks-a__breadcrumb [aria-current]{color:var(--ks-ink);}
+
+  .ks-a__header{max-width:var(--ks-max);}
+
+  .ks-a__eyebrow{margin:0 0 10px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ks-accent);}
+
+  .ks-a__title{margin:0 0 22px;font-size:clamp(28px,4.4vw,46px);line-height:1.12;font-weight:700;letter-spacing:-.01em;}
+
+  .ks-a__meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0;padding:14px 0;border-top:1px solid var(--ks-line);border-bottom:1px solid var(--ks-line);font-size:13px;color:var(--ks-muted);}
+
+  .ks-a__meta>span{white-space:nowrap;}
+
+  .ks-a__dot{color:var(--ks-line);margin-right:8px;}
+
+  .ks-a__grid{display:grid;grid-template-columns:minmax(0,1fr) var(--ks-side);gap:56px;margin-top:34px;}
+
+  .ks-a__grid--single{grid-template-columns:minmax(0,1fr);}
+
+  .ks-a__main{min-width:0;max-width:var(--ks-max);}
+
+  .ks-a__hero{margin:0 0 30px;border-radius:16px;overflow:hidden;}
+
+  .ks-a__hero img{width:100%;height:auto;display:block;}
+
+  .ks-a__body{font-size:17px;line-height:1.72;color:#232323;}
+
+  .ks-a__body h2{scroll-margin-top:96px;font-size:26px;line-height:1.2;font-weight:700;margin:2.2em 0 .6em;letter-spacing:-.01em;}
+
+  .ks-a__body h3{scroll-margin-top:96px;font-size:20px;font-weight:600;margin:1.6em 0 .5em;color:var(--ks-accent);}
+
+  .ks-a__body p{margin:0 0 1.15em;}
+
+  .ks-a__body a{color:var(--ks-accent);text-underline-offset:2px;}
+
+  .ks-a__body img{max-width:100%;height:auto;border-radius:12px;margin:1.4em 0;}
+
+  .ks-a__body ul,.ks-a__body ol{margin:0 0 1.2em;padding-left:1.3em;}
+
+  .ks-a__body li{margin:.4em 0;}
+
+  .ks-a__body blockquote{margin:1.6em 0;padding:4px 0 4px 20px;border-left:3px solid var(--ks-accent);font-size:19px;font-style:italic;color:#333;}
+
+  .ks-a__toc-mobile{margin:0 0 26px;border:1px solid var(--ks-line);border-radius:12px;background:var(--ks-soft);}
+
+  .ks-a__toc-mobile summary{cursor:pointer;padding:13px 16px;font-weight:600;font-size:14px;list-style:none;}
+
+  .ks-a__toc-mobile summary::-webkit-details-marker{display:none;}
+
+  .ks-a__toc-mobile summary::after{content:'+';float:right;color:var(--ks-accent);font-weight:700;}
+
+  .ks-a__toc-mobile[open] summary::after{content:'–';}
+
+  .ks-a__toc-mobile ol{margin:0;padding:0 16px 14px 32px;font-size:14px;}
+
+  .ks-a__toc-mobile a{color:var(--ks-muted);text-decoration:none;}
+
+  .ks-a__sidebar-inner{position:sticky;top:96px;display:flex;flex-direction:column;gap:22px;}
+
+  .ks-a__toc{border-left:2px solid var(--ks-line);padding-left:16px;}
+
+  .ks-a__toc-title{margin:0 0 10px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ks-muted);}
+
+  .ks-a__toc ol{list-style:none;margin:0;padding:0;font-size:13.5px;line-height:1.35;}
+
+  .ks-a__toc li{margin:0 0 9px;}
+
+  .ks-a__toc a{color:var(--ks-muted);text-decoration:none;display:block;transition:color .15s;}
+
+  .ks-a__toc a:hover{color:var(--ks-ink);}
+
+  .ks-a__toc a.is-active{color:var(--ks-accent);font-weight:600;}
+
+  .ks-a__cta{border:1px solid var(--ks-line);border-radius:14px;padding:18px 16px;text-align:center;background:var(--ks-soft);}
+
+  .ks-a__cta img{width:104px;height:104px;object-fit:contain;margin:0 auto 8px;display:block;}
+
+  .ks-a__cta-title{margin:0 0 4px;font-weight:700;font-size:15px;}
+
+  .ks-a__cta-text{margin:0 0 12px;font-size:13px;color:var(--ks-muted);line-height:1.4;}
+
+  .ks-a__cta-btn{display:block;background:var(--ks-accent);color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:11px 16px;border-radius:999px;}
+
+  .ks-a__cta-btn:hover{filter:brightness(.95);}
+
+  .ks-a__byline{color:var(--ks-ink);font-weight:600;text-decoration:none;}
+
+  .ks-a__byline:hover{color:var(--ks-accent);}
+
+  .ks-a__authorbox{display:flex;gap:28px;align-items:center;margin:56px 0 0;padding:28px;border:1px solid var(--ks-line);border-radius:18px;background:var(--ks-soft);scroll-margin-top:96px;}
+
+  .ks-a__ab-media{flex:0 0 220px;display:grid;place-items:center;align-self:stretch;padding:24px 20px;background:#fff;border:1px solid var(--ks-line);border-radius:14px;}
+
+  .ks-a__ab-media img{width:100%;max-width:180px;height:auto;display:block;}
+
+  .ks-a__ab-kicker{margin:0 0 6px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ks-accent);}
+
+  .ks-a__ab-name{margin:0 0 10px;font-size:20px;font-weight:700;}
+
+  .ks-a__ab-bio{font-size:14.5px;line-height:1.6;color:#333;}
+
+  .ks-a__ab-bio p{margin:0 0 10px;}
+
+  .ks-a__ab-bio a{color:var(--ks-accent);}
+
+  .ks-a__ab-facts{list-style:none;margin:4px 0 16px;padding:0;display:flex;flex-wrap:wrap;gap:8px;}
+
+  .ks-a__ab-facts li{font-size:12.5px;font-weight:600;color:var(--ks-ink);background:#fff;border:1px solid var(--ks-line);border-radius:999px;padding:5px 12px;}
+
+  .ks-a__ab-facts li::before{content:'';display:inline-block;width:6px;height:6px;margin-right:7px;border-radius:50%;background:var(--ks-accent);vertical-align:middle;}
+
+  .ks-a__ab-link{display:inline-block;margin-top:4px;font-size:13.5px;font-weight:600;color:var(--ks-ink);text-decoration:none;border-bottom:2px solid var(--ks-accent);}
+
+  .ks-a__ab-link:hover{color:var(--ks-accent);}
+
+  @media (max-width:989px){
+
+    .ks-a__grid{grid-template-columns:1fr;gap:0;}
+
+    .ks-a__sidebar{display:none;}
+
+    .ks-a__body{font-size:16px;}
+
+    .ks-a__meta{row-gap:4px;}
+
+    .ks-a__meta>span:first-child{flex-basis:100%;}
+
+    .ks-a__meta>span:nth-child(2) .ks-a__dot{display:none;}
+
+    .ks-a__authorbox{flex-direction:column;align-items:stretch;gap:18px;padding:22px;}
+
+    .ks-a__ab-media{flex:none;}
+
+  }
+
+  @media (min-width:990px){ .ks-a__toc-mobile{display:none;} }
+
+</style>
+
+
+
+<article class="ks-article">
+
+
+
+  <nav class="ks-a__breadcrumb" aria-label="Breadcrumb">
+
+    <ol>
+
+      <li><a href="/">Home</a></li>
+
+      <li><a href="/blogs/news">News</a></li>
+
+      <li aria-current="page">Water Levels That Indicate Your Dog Is Drinking Too Much</li>
+
+    </ol>
+
+  </nav>
+
+
+
+  <header class="ks-a__header"><p class="ks-a__eyebrow">News</p><h1 class="ks-a__title">Water Levels That Indicate Your Dog Is Drinking Too Much</h1>
+
+    <p class="ks-a__meta">
+
+      <span>By <a class="ks-a__byline" href="#ksAuthor">DoggySpout Team</a></span><span><span class="ks-a__dot" aria-hidden="true">·</span>Published <time datetime="2026-10-22">22 Oct 2026</time></span><span><span class="ks-a__dot" aria-hidden="true">·</span>8 min read</span>
+
+    </p>
+
+  </header>
+
+
+
+  <div class="ks-a__grid">
+
+
+
+    <div class="ks-a__main"><figure class="ks-a__hero">
+
+          <img src="/cdn/shop/articles/Labrador_retriever_Leo.jpg"
+
+               srcset="/cdn/shop/articles/Labrador_retriever_Leo.jpg 700w, /cdn/shop/articles/Labrador_retriever_Leo.jpg 1100w, /cdn/shop/articles/Labrador_retriever_Leo.jpg 1400w"
+
+               sizes="(min-width: 990px) 760px, 100vw"
+
+               alt="Water Levels That Indicate Your Dog Is Drinking Too Much"
+
+               width="1400" height="1866" fetchpriority="high">
+
+        </figure><details class="ks-a__toc-mobile">
+
+          <summary>On this page</summary>
+
+          <nav aria-label="On this page (mobile)"><ol><li><a href="#sec-the-normal-amount-and-the-too-much-line-1">The Normal Amount And The Too-Much Line</a></li><li><a href="#sec-rule-out-food-and-medicine-first-2">Rule Out Food And Medicine First</a></li><li><a href="#sec-a-water-bowl-that-shows-how-much-your-dog-drank-3">A Water Bowl That Shows How Much Your Dog Drank</a></li><li><a href="#sec-thirst-that-lasts-needs-a-vet-4">Thirst That Lasts Needs A Vet</a></li></ol></nav>
+
+        </details><div class="ks-a__body rte" id="ksArticleBody">
+
+        <p dir="ltr"><span>Extra refills of your dog's water bowl are rarely a worry on their own. Dogs drink more in hot weather, for example, and after a switch from wet food to dry.</span></p>
+<p dir="ltr"><span>Drinking that stays high for several days is different. It can be an early sign of a health problem such as kidney disease, and it helps to know how much your dog is really drinking before you call your vet.</span></p>
+<p dir="ltr"><span>That figure is simple to get. Measure what your dog drinks over two ordinary days, then compare it with the amount vets treat as too much for a dog of that weight. With our own dogs, a run of extra refills has usually turned out to be a hot week. We measure before we worry.</span></p>
+<p dir="ltr"><span>The sections that follow show you how to measure and what to rule out first. The last part of the guide explains when a high figure means calling your vet the same day.</span></p>
+<h2 id="sec-the-normal-amount-and-the-too-much-line-1" dir="ltr"><span>The Normal Amount And The Too-Much Line</span></h2>
+<p dir="ltr"><span>The line we use comes from </span><a href="https://riney.vet.cornell.edu/member-benefits-health-tips/polyuria-polydipsia-april-2024"><span>Cornell's Riney Canine Health Center</span></a><span>, which treats anything over 100 ml for each kilo as excessive thirst, or polydipsia, against a normal 40 to 60 ml. Both figures scale with body weight, so a Labrador lapping up many times what a Chihuahua does can still be well inside normal.</span></p>
+<style>
+  .ks-water-wrap {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin: 32px 0;
+    padding: 4px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  .ks-water {
+    width: 100%;
+    min-width: 680px;
+    border-collapse: separate;
+    border-spacing: 0;
+    background: #fff;
+    color: #2A2118;
+    font-size: 16px;
+    line-height: 1.55;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px -12px rgba(217, 154, 62, 0.25), 0 4px 12px -6px rgba(0,0,0,0.06);
+  }
+  .ks-water thead th {
+    background: linear-gradient(135deg, #E3A648 0%, #D08A2C 100%);
+    color: #fff;
+    font-weight: 700;
+    text-align: left;
+    padding: 18px 20px;
+    font-size: 14px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    vertical-align: middle;
+    border: 0;
+  }
+  .ks-water thead th:not(:last-child) {
+    border-right: 1px solid rgba(255,255,255,0.18);
+  }
+  .ks-water tbody td {
+    padding: 18px 20px;
+    border-bottom: 1px solid #F2E6D1;
+    vertical-align: middle;
+  }
+  .ks-water tbody td:not(:last-child) {
+    border-right: 1px solid #F7EEDC;
+  }
+  .ks-water tbody tr:last-child td {
+    border-bottom: 0;
+  }
+  .ks-water tbody tr:nth-child(even) td {
+    background: #FDF8EE;
+  }
+  .ks-water tbody tr:hover td {
+    background: #FBF0D9;
+    transition: background 0.2s ease;
+  }
+  .ks-water tbody td:first-child {
+    font-weight: 600;
+    color: #1A1410;
+  }
+  .ks-water__primary {
+    display: block;
+    font-weight: 600;
+    color: #1A1410;
+  }
+  .ks-water__secondary {
+    display: block;
+    font-size: 13px;
+    color: #8A7B64;
+    margin-top: 2px;
+  }
+  .ks-water__pill {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.3;
+    white-space: nowrap;
+    background: #B85C2E;
+    color: #fff;
+  }
+  @media (max-width: 560px) {
+    .ks-water { font-size: 15px; }
+    .ks-water thead th { padding: 14px 16px; font-size: 12px; }
+    .ks-water tbody td { padding: 14px 16px; }
+    .ks-water__secondary { font-size: 12px; }
+    .ks-water__pill { font-size: 12px; padding: 4px 10px; }
+  }
+</style>
+<div class="ks-water-wrap">
+<table class="ks-water">
+<thead>
+<tr>
+<th>Your dog's body weight</th>
+<th>Normal water a day</th>
+<th>Drinking too much</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>10 lb <span class="ks-water__secondary">(4.5 kg)</span>
+</td>
+<td>
+<span class="ks-water__primary">180 to 270 ml</span> <span class="ks-water__secondary">6 to 9 fl oz</span>
+</td>
+<td>
+<span class="ks-water__pill">Over 450 ml</span> <span class="ks-water__secondary">15 fl oz</span>
+</td>
+</tr>
+<tr>
+<td>20 lb <span class="ks-water__secondary">(9 kg)</span>
+</td>
+<td>
+<span class="ks-water__primary">360 to 540 ml</span> <span class="ks-water__secondary">12 to 18 fl oz</span>
+</td>
+<td>
+<span class="ks-water__pill">Over 900 ml</span> <span class="ks-water__secondary">31 fl oz</span>
+</td>
+</tr>
+<tr>
+<td>40 lb <span class="ks-water__secondary">(18 kg)</span>
+</td>
+<td>
+<span class="ks-water__primary">730 to 1,090 ml</span> <span class="ks-water__secondary">25 to 37 fl oz</span>
+</td>
+<td>
+<span class="ks-water__pill">Over 1,800 ml</span> <span class="ks-water__secondary">61 fl oz</span>
+</td>
+</tr>
+<tr>
+<td>60 lb <span class="ks-water__secondary">(27 kg)</span>
+</td>
+<td>
+<span class="ks-water__primary">1,090 to 1,630 ml</span> <span class="ks-water__secondary">37 to 55 fl oz</span>
+</td>
+<td>
+<span class="ks-water__pill">Over 2,700 ml</span> <span class="ks-water__secondary">92 fl oz</span>
+</td>
+</tr>
+<tr>
+<td>80 lb <span class="ks-water__secondary">(36 kg)</span>
+</td>
+<td>
+<span class="ks-water__primary">1,450 to 2,180 ml</span> <span class="ks-water__secondary">49 to 74 fl oz</span>
+</td>
+<td>
+<span class="ks-water__pill">Over 3,600 ml</span> <span class="ks-water__secondary">123 fl oz</span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p> <meta charset="utf-8"><span>If you think in ounces, the too-much line works out at a little over 1.5 fl oz per pound each day, about 77 fl oz at 50 lb. That's the Riney Center's 100 ml a kilo spread across 24 hours, or more than 4 ml per kilo every hour.</span></p>
+<h3 dir="ltr"><span>Your Dog's Own Normal Matters Most</span></h3>
+<p dir="ltr"><span>The normal ranges for how much a dog drinks were worked out on laboratory-reared dogs kept under controlled conditions. Your dog's life looks nothing like that, so its drinking won't either. A dog on wet food can drink near the bottom of the range for years, while a busy kibble-fed dog with a high activity level lives near the top.</span></p>
+<p dir="ltr"><span>So the comparison that tells you most is how much your dog drinks now against its own usual amount. Drinking that has doubled in two weeks deserves a closer look even if it is still under the line. A steady figure just above it, in a dog that has always drunk that way, worries us far less than a sudden jump in how much it drinks.</span></p>
+<h3 dir="ltr"><span>Measure Your Dog's Intake Over Two Days</span></h3>
+<p dir="ltr"><span>To see how much water your dog really drinks, pick two ordinary days at home with the usual food and walks. It's the </span><a href="https://www.mvtimes.com/2019/01/30/visiting-vet-complicated/"><span>quiet-day setup vets suggest</span></a><span> for this check, because a hot spell or a long hike would inflate the total for reasons that have nothing to do with health.</span></p>
+<ol>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Fill your dog's only bowl from a measuring jug, more than it can finish, and mark the level.</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Close the toilet lid, keep your dog away from puddles in the yard and move other pets' bowls out of reach.</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>At the same time the next day, top the bowl back up to that level and write down the amount you added as your dog's intake for the day.</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Repeat on day two, add the two top-ups together and halve the total to get what your dog drinks in a day.</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Check that daily water intake against the table, or divide it by your dog's kilos to compare with 100 ml.</span></p>
+</li>
+</ol>
+<p dir="ltr"><span>Say those two days add up to 3,300 ml of top-ups, all drunk by your 33 lb (15 kg) dog. Halved and divided by 15, that comes to 110 ml a kilo, which is past the line, so rule out the everyday causes below before you call your vet.</span></p>
+<p dir="ltr"><span>That works for one dog. If two dogs share a bowl, you'll only ever measure how much water they drink between them. For the two days, give the dog you're worried about its own water bowl in its own room, which also tells you whether the extra drinking is coming from that dog.</span></p>
+<h2 id="sec-rule-out-food-and-medicine-first-2" dir="ltr"><span>Rule Out Food And Medicine First</span></h2>
+<p dir="ltr"><span>Check what has changed in your dog's food and medicine before you treat a high figure as too much. In our experience a new diet and a new prescription are the two everyday reasons that catch owners out most, because a switch made two weeks ago rarely gets connected with this week's refills. Exercise or hot weather pushes intake up too, but that rise fades once your dog has cooled down.</span></p>
+<h3 dir="ltr"><span>Dry Food Means More From The Bowl</span></h3>
+<p dir="ltr"><span>When a dog moves from wet food to dry food, its total water for the day barely changes, but the share it used to get from its meals now has to come from the bowl.</span></p>
+<p dir="ltr"><span>In a study that weighed dogs' bowls at home, the dry-fed dogs took </span><a href="https://www.frontiersin.org/journals/veterinary-science/articles/10.3389/fvets.2025.1688084/full"><span>44.5 ml a kilo each day</span></a><span> from them, against 23 ml for those on a wet and dry mix. Those dogs drank most in the evening, so an empty bowl at bedtime is no warning sign on its own.</span></p>
+<p dir="ltr"><span>A food change explains a jump of that size by itself, so if you've just switched to kibble, run the two-day check again once your dog has been on it for a couple of weeks.</span></p>
+<h3 dir="ltr"><span>Steroids Raise Thirst</span></h3>
+<p dir="ltr"><span>Prednisone and prednisolone are the steroids vets prescribe for itching and inflammation. They make a dog pass more urine, and thirst follows. Even a short course commonly shows up as more refills, and sometimes as accidents from a dog that has been reliably house-trained for years.</span></p>
+<p dir="ltr"><span>Some seizure medication and diuretics raise thirst too, so if the drinking started within days of any new medication, call the vet who prescribed it. Keep giving the medicine under your vet's guidance until they say otherwise.</span></p>
+<h3 dir="ltr"><span>Boredom Is Rarely The Reason</span></h3>
+<p dir="ltr"><span>We'd rarely put a young dog drinking a lot of water down to boredom, however much energy it has to spare. Psychogenic polydipsia, the behavioral form, is uncommon in dogs and only comes up once every physical cause has been ruled out. Any dog given that diagnosis is treated with its vet's help, never by rationing the bowl at home.</span></p>
+<h2 id="sec-a-water-bowl-that-shows-how-much-your-dog-drank-3" dir="ltr"><span>A Water Bowl That Shows How Much Your Dog Drank</span></h2>
+<p><span><img loading="lazy" decoding="async" src="/cdn/shop/files/listicle_images_23.png" alt=""></span></p>
+<p dir="ltr"><span>Two days with a measuring jug is fine for a one-off check. A bowl with a known capacity and a visible level makes later changes easier to spot. The DoggySpout Wireless Fountain holds 4 liters (135 oz) and shows its water level, so you can see at a glance how fast the tank is going down. Once you know how many days a full tank usually lasts your dog, a tank that runs dry days sooner stands out. Run a proper two-day check when that happens.</span></p>
+<p dir="ltr"><span>It runs on a rechargeable battery, so it can sit wherever your dog actually drinks and become the one bowl you're measuring. Bigger dogs are better suited to the 7-liter (236 oz) size. Jot down the date each time you refill it, and you'll have weeks of ordinary refills to compare against when the gap starts shrinking. See the </span><a href="/"><span>dog fountain that shows its water level</span></a><span> and pick the size that fits your dog.</span></p>
+<h2 id="sec-thirst-that-lasts-needs-a-vet-4" dir="ltr"><span>Thirst That Lasts Needs A Vet</span></h2>
+<p dir="ltr"><span>Once food, heat and medicine are ruled out, a dog drinking a lot of water for days needs your veterinarian. In most of these dogs the body is losing extra water in the urine first, which vets call polyuria, and the increased thirst is the dog keeping up.</span></p>
+<h3 dir="ltr"><span>Same Day For Vomiting Or A Recent Season</span></h3>
+<p dir="ltr"><span>Skip the two-day check and call your vet today if the extra drinking comes with any of these:</span></p>
+<ul>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Vomiting, diarrhea or sudden lethargy, where your dog is listless and uninterested in walks.</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>An unspayed female in the weeks after her season. Pyometra, a womb infection that can turn serious quickly, affects </span><a href="https://pubmed.ncbi.nlm.nih.gov/23279535"><span>about one in five unspayed females</span></a><span> by the age of ten.</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>A dog that drinks from puddles or ponds and has gone off its food. Leptospirosis, an infection caught from contaminated water, can show up early as increased thirst.</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>A swollen belly or wobbliness straight after a long swim, which can be water intoxication and is an emergency.</span></p>
+</li>
+</ul>
+<h3 dir="ltr"><span>Book In If The Number Stays High For Days</span></h3>
+<p dir="ltr"><span>If your dog is otherwise bright but the figure stays high for several days, book an appointment for this week. A rise that holds steady day after day is a different picture from one bad afternoon, and it's the pattern kidney disease often starts with: extra urination first, weight loss and appetite changes later.</span></p>
+<p dir="ltr"><span>Your dog's age matters too, and in an older dog we'd book the earliest slot we could get. A first-time rise in a dog past middle age is less likely to be food or heat and more likely to be hormonal. Diabetes and Cushing's disease both fall in that group, and a raised blood calcium level or liver disease can drive thirst too.</span></p>
+<p dir="ltr"><span>When thirst comes with weight loss, bad breath or new accidents in the house, kidney disease moves up the list. Mention every one of those when you call, along with any change in appetite.</span></p>
+<h3 dir="ltr"><span>Keep The Bowl Full Until Then</span></h3>
+<p dir="ltr"><span>Taking the bowl away to stop the accidents is an understandable urge, but a dog losing extra water in its urine drinks to stay level, so cutting it back turns your home into an unsupervised water deprivation test. Vets only run that test under close supervision, because some dogs slide into dangerous dehydration within hours. Handle the wet rug with more trips outside, including a late one before bed. Leave the bowl full.</span></p>
+<h3 dir="ltr"><span>Bring Your Numbers And A Urine Sample</span></h3>
+<p dir="ltr"><span>Your vet's first questions will be about timing and routine, so write these down before the appointment:</span></p>
+<ul>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>When the drinking started, and your two-day figure.</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Any change in peeing or accidents.</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>What your dog eats, and every medicine it takes.</span></p>
+</li>
+</ul>
+<p dir="ltr"><span>Then collect a urine sample in a clean container first thing in the morning, before breakfast or a drink. That sample tells the vet most about how well the kidneys concentrate.</span></p>
+<p dir="ltr"><span>A single reading can swing quite a bit from one morning to the next in a perfectly healthy dog, so your vet may ask for a second one. The first tests are usually a urinalysis, a complete blood count and a chemistry panel. If you're told it's just age before any of those have been run, it's fair to ask for them. Your vet has examined your dog and we haven't, so their call on what comes next is the one to follow.</span></p>
+
+      </div>
+
+
+
+    </div><aside class="ks-a__sidebar" aria-label="Article resources">
+
+        <div class="ks-a__sidebar-inner"><nav class="ks-a__toc" id="ksTocDesktop" aria-labelledby="ksTocTitle">
+
+              <p class="ks-a__toc-title" id="ksTocTitle">On this page</p>
+
+              <ol><li><a href="#sec-the-normal-amount-and-the-too-much-line-1">The Normal Amount And The Too-Much Line</a></li><li><a href="#sec-rule-out-food-and-medicine-first-2">Rule Out Food And Medicine First</a></li><li><a href="#sec-a-water-bowl-that-shows-how-much-your-dog-drank-3">A Water Bowl That Shows How Much Your Dog Drank</a></li><li><a href="#sec-thirst-that-lasts-needs-a-vet-4">Thirst That Lasts Needs A Vet</a></li></ol>
+
+            </nav></div>
+
+      </aside></div>
+
+
+
+  <aside class="ks-a__authorbox" id="ksAuthor" aria-labelledby="ksAuthorName">
+
+    <div class="ks-a__ab-media">
+
+      <img src="/cdn/shop/files/Doggy_Spout_Logo_3_-_SEO.webp" alt="DoggySpout logo" width="240" height="67" loading="lazy" decoding="async">
+
+    </div>
+
+    <div class="ks-a__ab-body">
+
+      <p class="ks-a__ab-kicker">About the author</p>
+
+      <h2 class="ks-a__ab-name" id="ksAuthorName">DoggySpout Team</h2>
+
+      <div class="ks-a__ab-bio"><p>We're a team of dog owners, and we write from first-hand experience of caring for dogs every day. We research every guide using veterinary and scientific sources, and we work with our veterinary partner on the health topics we cover, so our advice is grounded in evidence as well as experience.</p></div><a class="ks-a__ab-link" href="/pages/about">Read our story</a>
+
+    </div>
+
+  </aside>
+
+</article><script type="application/ld+json">
+
+{
+
+  "@context": "https://schema.org",
+
+  "@type": "BlogPosting",
+
+  "headline": "Water Levels That Indicate Your Dog Is Drinking Too Much",
+
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https:\/\/www.doggyspout.com\/blogs\/news\/drinking-too-much" },
+
+  "inLanguage": "en",
+
+  "description": "Dog drinking a lot of water? See the normal daily amount by weight, where vets draw the too-much line, how to measure yours and when to call the vet.",
+
+  "image": [ "\/cdn\/shop\/articles\/Labrador_retriever_Leo.jpg" ],
+
+  "datePublished": "2026-10-22T08:47:08-06:00",
+
+  "dateModified": "2026-10-22T08:47:08-06:00",
+
+  "isPartOf": { "@type": "Blog", "@id": "https:\/\/www.doggyspout.com\/blogs\/news", "name": "News" },
+
+  "author": {
+
+    "@type": "Organization",
+
+    "name": "DoggySpout Team",
+
+    "url": "https:\/\/www.doggyspout.com\/pages\/about",
+
+    "description": "We're a team of dog owners, and we write from first-hand experience of caring for dogs every day. We research every guide using veterinary and scientific sources, and we work with our veterinary partner on the health topics we cover, so our advice is grounded in evidence as well as experience.",
+
+    "logo": "\/cdn\/shop\/files\/Doggy_Spout_Logo_3_-_SEO.webp",
+
+    "knowsAbout": ["Dog hydration","Dog water fountains","Dog care","Dog nutrition","Dog health and wellbeing"],
+
+    "parentOrganization": { "@id": "https:\/\/www.doggyspout.com\/#organization" }
+
+  },
+
+  "publisher": {
+
+  "@type": "Organization",
+
+  "@id": "https:\/\/www.doggyspout.com\/#organization",
+
+  "name": "DoggySpout",
+
+  "url": "https:\/\/www.doggyspout.com",
+
+  "logo": { "@type": "ImageObject", "url": "\/cdn\/shop\/files\/Doggy_Spout_Logo_3_-_SEO.webp" },
+
+  "sameAs": []
+
+}
+
+}
+
+</script><script>
+
+(function(){
+
+  var nav = document.getElementById('ksTocDesktop');
+
+  if(!nav || !('IntersectionObserver' in window)) return;
+
+  var links = nav.querySelectorAll('a'), map = {}, heads = [];
+
+  links.forEach(function(a){
+
+    var id = decodeURIComponent(a.getAttribute('href').slice(1)), h = document.getElementById(id);
+
+    if(h){ map[id] = a; heads.push(h); }
+
+  });
+
+  var io = new IntersectionObserver(function(entries){
+
+    entries.forEach(function(e){
+
+      if(e.isIntersecting && map[e.target.id]){
+
+        links.forEach(function(a){ a.classList.remove('is-active'); });
+
+        map[e.target.id].classList.add('is-active');
+
+      }
+
+    });
+
+  }, {rootMargin:'-88px 0px -70% 0px', threshold:0});
+
+  heads.forEach(function(h){ io.observe(h); });
+
+})();
+
+</script>
+
+</section>

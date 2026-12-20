@@ -1,0 +1,553 @@
+<section id="shopify-section-template--29796995891483__main" class="shopify-section ks-article-section"><style>
+
+  .ks-article{--ks-accent:#dd9933;--ks-ink:#1c1d1d;--ks-muted:#6b6b66;--ks-line:#e8e8e1;--ks-soft:#faf9f6;--ks-max:760px;--ks-side:308px;
+
+    max-width:1140px;margin:0 auto;padding:24px 20px 64px;color:var(--ks-ink);
+
+    font-family:'Poppins',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;}
+
+  .ks-article *{box-sizing:border-box;}
+
+  .ks-a__breadcrumb ol{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0 0 18px;padding:0;font-size:13px;color:var(--ks-muted);}
+
+  .ks-a__breadcrumb li+li::before{content:'›';margin-right:6px;color:var(--ks-line);}
+
+  .ks-a__breadcrumb a{color:var(--ks-muted);text-decoration:none;}
+
+  .ks-a__breadcrumb a:hover{color:var(--ks-accent);}
+
+  .ks-a__breadcrumb [aria-current]{color:var(--ks-ink);}
+
+  .ks-a__header{max-width:var(--ks-max);}
+
+  .ks-a__eyebrow{margin:0 0 10px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ks-accent);}
+
+  .ks-a__title{margin:0 0 22px;font-size:clamp(28px,4.4vw,46px);line-height:1.12;font-weight:700;letter-spacing:-.01em;}
+
+  .ks-a__meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0;padding:14px 0;border-top:1px solid var(--ks-line);border-bottom:1px solid var(--ks-line);font-size:13px;color:var(--ks-muted);}
+
+  .ks-a__meta>span{white-space:nowrap;}
+
+  .ks-a__dot{color:var(--ks-line);margin-right:8px;}
+
+  .ks-a__grid{display:grid;grid-template-columns:minmax(0,1fr) var(--ks-side);gap:56px;margin-top:34px;}
+
+  .ks-a__grid--single{grid-template-columns:minmax(0,1fr);}
+
+  .ks-a__main{min-width:0;max-width:var(--ks-max);}
+
+  .ks-a__hero{margin:0 0 30px;border-radius:16px;overflow:hidden;}
+
+  .ks-a__hero img{width:100%;height:auto;display:block;}
+
+  .ks-a__body{font-size:17px;line-height:1.72;color:#232323;}
+
+  .ks-a__body h2{scroll-margin-top:96px;font-size:26px;line-height:1.2;font-weight:700;margin:2.2em 0 .6em;letter-spacing:-.01em;}
+
+  .ks-a__body h3{scroll-margin-top:96px;font-size:20px;font-weight:600;margin:1.6em 0 .5em;color:var(--ks-accent);}
+
+  .ks-a__body p{margin:0 0 1.15em;}
+
+  .ks-a__body a{color:var(--ks-accent);text-underline-offset:2px;}
+
+  .ks-a__body img{max-width:100%;height:auto;border-radius:12px;margin:1.4em 0;}
+
+  .ks-a__body ul,.ks-a__body ol{margin:0 0 1.2em;padding-left:1.3em;}
+
+  .ks-a__body li{margin:.4em 0;}
+
+  .ks-a__body blockquote{margin:1.6em 0;padding:4px 0 4px 20px;border-left:3px solid var(--ks-accent);font-size:19px;font-style:italic;color:#333;}
+
+  .ks-a__toc-mobile{margin:0 0 26px;border:1px solid var(--ks-line);border-radius:12px;background:var(--ks-soft);}
+
+  .ks-a__toc-mobile summary{cursor:pointer;padding:13px 16px;font-weight:600;font-size:14px;list-style:none;}
+
+  .ks-a__toc-mobile summary::-webkit-details-marker{display:none;}
+
+  .ks-a__toc-mobile summary::after{content:'+';float:right;color:var(--ks-accent);font-weight:700;}
+
+  .ks-a__toc-mobile[open] summary::after{content:'–';}
+
+  .ks-a__toc-mobile ol{margin:0;padding:0 16px 14px 32px;font-size:14px;}
+
+  .ks-a__toc-mobile a{color:var(--ks-muted);text-decoration:none;}
+
+  .ks-a__sidebar-inner{position:sticky;top:96px;display:flex;flex-direction:column;gap:22px;}
+
+  .ks-a__toc{border-left:2px solid var(--ks-line);padding-left:16px;}
+
+  .ks-a__toc-title{margin:0 0 10px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ks-muted);}
+
+  .ks-a__toc ol{list-style:none;margin:0;padding:0;font-size:13.5px;line-height:1.35;}
+
+  .ks-a__toc li{margin:0 0 9px;}
+
+  .ks-a__toc a{color:var(--ks-muted);text-decoration:none;display:block;transition:color .15s;}
+
+  .ks-a__toc a:hover{color:var(--ks-ink);}
+
+  .ks-a__toc a.is-active{color:var(--ks-accent);font-weight:600;}
+
+  .ks-a__cta{border:1px solid var(--ks-line);border-radius:14px;padding:18px 16px;text-align:center;background:var(--ks-soft);}
+
+  .ks-a__cta img{width:104px;height:104px;object-fit:contain;margin:0 auto 8px;display:block;}
+
+  .ks-a__cta-title{margin:0 0 4px;font-weight:700;font-size:15px;}
+
+  .ks-a__cta-text{margin:0 0 12px;font-size:13px;color:var(--ks-muted);line-height:1.4;}
+
+  .ks-a__cta-btn{display:block;background:var(--ks-accent);color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:11px 16px;border-radius:999px;}
+
+  .ks-a__cta-btn:hover{filter:brightness(.95);}
+
+  .ks-a__byline{color:var(--ks-ink);font-weight:600;text-decoration:none;}
+
+  .ks-a__byline:hover{color:var(--ks-accent);}
+
+  .ks-a__authorbox{display:flex;gap:28px;align-items:center;margin:56px 0 0;padding:28px;border:1px solid var(--ks-line);border-radius:18px;background:var(--ks-soft);scroll-margin-top:96px;}
+
+  .ks-a__ab-media{flex:0 0 220px;display:grid;place-items:center;align-self:stretch;padding:24px 20px;background:#fff;border:1px solid var(--ks-line);border-radius:14px;}
+
+  .ks-a__ab-media img{width:100%;max-width:180px;height:auto;display:block;}
+
+  .ks-a__ab-kicker{margin:0 0 6px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ks-accent);}
+
+  .ks-a__ab-name{margin:0 0 10px;font-size:20px;font-weight:700;}
+
+  .ks-a__ab-bio{font-size:14.5px;line-height:1.6;color:#333;}
+
+  .ks-a__ab-bio p{margin:0 0 10px;}
+
+  .ks-a__ab-bio a{color:var(--ks-accent);}
+
+  .ks-a__ab-facts{list-style:none;margin:4px 0 16px;padding:0;display:flex;flex-wrap:wrap;gap:8px;}
+
+  .ks-a__ab-facts li{font-size:12.5px;font-weight:600;color:var(--ks-ink);background:#fff;border:1px solid var(--ks-line);border-radius:999px;padding:5px 12px;}
+
+  .ks-a__ab-facts li::before{content:'';display:inline-block;width:6px;height:6px;margin-right:7px;border-radius:50%;background:var(--ks-accent);vertical-align:middle;}
+
+  .ks-a__ab-link{display:inline-block;margin-top:4px;font-size:13.5px;font-weight:600;color:var(--ks-ink);text-decoration:none;border-bottom:2px solid var(--ks-accent);}
+
+  .ks-a__ab-link:hover{color:var(--ks-accent);}
+
+  @media (max-width:989px){
+
+    .ks-a__grid{grid-template-columns:1fr;gap:0;}
+
+    .ks-a__sidebar{display:none;}
+
+    .ks-a__body{font-size:16px;}
+
+    .ks-a__meta{row-gap:4px;}
+
+    .ks-a__meta>span:first-child{flex-basis:100%;}
+
+    .ks-a__meta>span:nth-child(2) .ks-a__dot{display:none;}
+
+    .ks-a__authorbox{flex-direction:column;align-items:stretch;gap:18px;padding:22px;}
+
+    .ks-a__ab-media{flex:none;}
+
+  }
+
+  @media (min-width:990px){ .ks-a__toc-mobile{display:none;} }
+
+</style>
+
+
+
+<article class="ks-article">
+
+
+
+  <nav class="ks-a__breadcrumb" aria-label="Breadcrumb">
+
+    <ol>
+
+      <li><a href="/">Home</a></li>
+
+      <li><a href="/blogs/news">News</a></li>
+
+      <li aria-current="page">Dog Heat Stroke Symptoms in the Order They Appear</li>
+
+    </ol>
+
+  </nav>
+
+
+
+  <header class="ks-a__header"><p class="ks-a__eyebrow">News</p><h1 class="ks-a__title">Dog Heat Stroke Symptoms in the Order They Appear</h1>
+
+    <p class="ks-a__meta">
+
+      <span>By <a class="ks-a__byline" href="#ksAuthor">DoggySpout Team</a></span><span><span class="ks-a__dot" aria-hidden="true">·</span>Published <time datetime="2026-12-08">8 Dec 2026</time></span><span><span class="ks-a__dot" aria-hidden="true">·</span>11 min read</span>
+
+    </p>
+
+  </header>
+
+
+
+  <div class="ks-a__grid">
+
+
+
+    <div class="ks-a__main"><figure class="ks-a__hero">
+
+          <img src="/cdn/shop/articles/chjfr-warning-signs.jpg"
+
+               srcset="/cdn/shop/articles/chjfr-warning-signs.jpg 700w, /cdn/shop/articles/chjfr-warning-signs.jpg 1100w, /cdn/shop/articles/chjfr-warning-signs.jpg 1400w"
+
+               sizes="(min-width: 990px) 760px, 100vw"
+
+               alt="Dog Heat Stroke Symptoms in the Order They Appear"
+
+               width="1400" height="939" fetchpriority="high">
+
+        </figure><details class="ks-a__toc-mobile">
+
+          <summary>On this page</summary>
+
+          <nav aria-label="On this page (mobile)"><ol><li><a href="#sec-heat-stroke-signs-in-dogs-from-first-to-worst-1">Heat Stroke Signs in Dogs From First to Worst</a></li><li><a href="#sec-when-heat-stroke-signs-need-emergency-vet-care-2">When Heat Stroke Signs Need Emergency Vet Care</a></li><li><a href="#sec-how-to-cool-a-dog-with-heat-stroke-on-the-way-to-the-vet-3">How to Cool a Dog With Heat Stroke on the Way to the Vet</a></li><li><a href="#sec-why-a-dog-that-seems-fine-after-cooling-still-needs-a-vet-4">Why a Dog That Seems Fine After Cooling Still Needs a Vet</a></li><li><a href="#sec-how-a-dog-sheds-heat-5">How a Dog Sheds Heat</a></li><li><a href="#sec-dogs-most-at-risk-of-heat-stroke-6">Dogs Most at Risk of Heat Stroke</a></li><li><a href="#sec-preventing-heat-stroke-in-your-dog-7">Preventing Heat Stroke in Your Dog</a></li></ol></nav>
+
+        </details><div class="ks-a__body rte" id="ksArticleBody">
+
+        <p><meta charset="utf-8"></p>
+<p dir="ltr"><span>Your dog is still panting hard after time in the heat, and you need to know fast whether rest and water will settle it or whether this is heat stroke. </span></p>
+<p dir="ltr"><span>The symptoms of heat stroke in dogs usually build in a recognizable order, so you can tell how far along your dog is and whether to drive to a vet now.</span></p>
+<p dir="ltr"><span>Everyone who writes for the DoggySpout blog shares a home with dogs, so watching a dog that won't stop panting is a worry we know well. Further down, you'll find how to cool your dog safely in the car, and why a dog that seems fine afterwards still needs a vet check.</span></p>
+<h2 id="sec-heat-stroke-signs-in-dogs-from-first-to-worst-1" dir="ltr"><span>Heat Stroke Signs in Dogs From First to Worst</span></h2>
+<p dir="ltr"><span>The signs below appear in roughly this order, and each row down the table is more dangerous than the one above it. Find the lowest row that matches what you see. Only the top row may settle with cooling at home, and even then you should call your vet; any row below it means getting to a vet now.</span></p>
+<!-- KittySpout branded table: Stage / What you see / What to do -->
+<style>
+  .ks-tbl-scroll {
+    font-family: 'Poppins', 'Helvetica Neue', Arial, sans-serif;
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    border-radius: 14px;
+    border: 1px solid #ece3d2;
+    box-shadow: 0 6px 24px rgba(221, 153, 51, 0.12);
+    margin: 24px 0;
+    background: #ffffff;
+  }
+  .ks-tbl {
+    border-collapse: separate;
+    border-spacing: 0;
+    width: 100%;
+    min-width: 640px;
+  }
+  .ks-tbl thead th {
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 15px;
+    text-align: left;
+    padding: 16px 22px;
+    vertical-align: top;
+    line-height: 1.35;
+  }
+  .ks-tbl thead th.ks-spec-head { background: #c9b89a; color: #4a3a1d; width: 26%; }
+  .ks-tbl thead th.ks-rival-head { background: #9b9387; width: 37%; }
+  .ks-tbl thead th.ks-brand-head { background: #dd9933; width: 37%; }
+  .ks-tbl tbody td {
+    padding: 15px 22px;
+    font-size: 14px;
+    color: #3f3a32;
+    border-bottom: 1px solid #f1ece1;
+    vertical-align: top;
+    line-height: 1.5;
+  }
+  .ks-tbl tbody td.ks-spec { font-weight: 600; color: #6b5733; }
+  .ks-tbl tbody td.ks-brand-cell { font-weight: 500; color: #4a3a1d; }
+  .ks-tbl tbody tr:nth-child(odd) td { background: #ffffff; }
+  .ks-tbl tbody tr:nth-child(even) td { background: #fdf7ec; }
+  .ks-tbl tbody tr:hover td { background: #f7ecd5; transition: background .18s ease; }
+  .ks-tbl tbody tr:last-child td { border-bottom: none; }
+  @media (max-width: 600px) {
+    .ks-tbl thead th, .ks-tbl tbody td { padding: 12px 16px; font-size: 13px; }
+  }
+</style>
+<div class="ks-tbl-scroll">
+<table class="ks-tbl">
+<thead>
+<tr>
+<th class="ks-spec-head">Stage</th>
+<th class="ks-rival-head">What you see</th>
+<th class="ks-brand-head">What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="ks-spec">Early: heat exhaustion</td>
+<td>Heavy panting that won't settle in the shade, bright red gums, tiring and lagging behind</td>
+<td class="ks-brand-cell">Stop, get into shade, start cooling and call your vet</td>
+</tr>
+<tr>
+<td class="ks-spec">Moderate</td>
+<td>Dull or slow to respond, vomiting or diarrhea, heavy drooling, a single seizure or a brief collapse</td>
+<td class="ks-brand-cell">Soak your dog and drive to a vet now</td>
+</tr>
+<tr>
+<td class="ks-spec">Severe</td>
+<td>A dog you can't rouse, confusion or staggering, tiny red spots on the gums or belly</td>
+<td class="ks-brand-cell">Soak your dog, then cool in the car and call the clinic from the road</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><meta charset="utf-8"></p>
+<h3 dir="ltr"><span>Heavy Panting That Does Not Settle in the Shade</span></h3>
+<p dir="ltr"><span>Ordinary panting after a game of fetch slows to a gentle pant within a few minutes of lying down somewhere cool.</span></p>
+<p dir="ltr"><span>Heat panting looks different: your dog's mouth stays wide open and the breaths stay fast and loud. Its tongue hangs long and flat, often wider at the tip than usual.</span></p>
+<p dir="ltr"><span>When this panting won't ease in the shade or comes with weak legs, treat it as the start of heat stroke and begin cooling.</span></p>
+<p dir="ltr"><span>If your dog's breathing slows while you cool and it stays alert, you've likely caught heat exhaustion early.</span></p>
+<p dir="ltr"><span>Ring your vet now anyway, because heat damage inside the body can take a day or two to show.</span></p>
+<h3 dir="ltr"><span>Bright Red Gums and Thick Sticky Drool</span></h3>
+<p dir="ltr"><span>Lift your dog's lip in good light and check the gums against the pink you'd normally see, since a change matters more than any one shade. Bright red on a hot day is your cue to start cooling.</span></p>
+<p dir="ltr"><span>Pale gums are different: they can mean heat stroke has pushed your dog into shock, and your dog needs the vet now.</span></p>
+<p dir="ltr"><span>Run a finger along the gums too: dry or sticky ones mean your dog is losing fluid to the heat, so keep cooling and watch for the other </span><a href="/blogs/news/dehydration-symptoms"><span>dog dehydration symptoms</span></a><span>.</span></p>
+<p dir="ltr"><span>Heavy, thick or sticky drooling means heat stroke has moved past the early stage, so soak your dog and drive to the vet now.</span></p>
+<h3 dir="ltr"><span>Slow Responses Are the Danger Sign Owners Miss</span></h3>
+<p dir="ltr"><span>Dullness is one of the heat stroke signs owners miss most, because a quiet dog lying still looks as if it's resting.</span></p>
+<p dir="ltr"><span>To check for dullness, say your dog's name. A dog that doesn't turn its head or stares ahead with glazed eyes is past the early stage: soak it and drive to a vet now, even if it looks calm.</span></p>
+<h3 dir="ltr"><span>Vomiting or a Brief Collapse Means Moderate Heat Stroke</span></h3>
+<p dir="ltr"><span>Throwing up or loose stools on a hot day put your dog past the early stage, because the heat is now injuring its gut, and home cooling alone is no longer enough. Count a brief collapse the same way even if your dog gets straight back up, because its body has already stopped coping with the heat.</span></p>
+<h3 dir="ltr"><span>Confusion and Clotting Signs Mean Heat Stroke Is Severe</span></h3>
+<p dir="ltr"><span>A dog that won't wake when you call, staggers or seems confused has reached the severe stage of heat stroke. Tiny red spots or bruises on the gums or belly can mean the blood has stopped clotting properly, and blood in vomit or stool can mean the gut is bleeding.</span></p>
+<p dir="ltr"><span>Any of these means soaking your dog where it lies, then cooling in the car on the way to the nearest emergency vet. If a seizure starts, keep your hands clear of its head until it ends, because the jaw can clamp down without warning.</span></p>
+<h2 id="sec-when-heat-stroke-signs-need-emergency-vet-care-2" dir="ltr"><span>When Heat Stroke Signs Need Emergency Vet Care</span></h2>
+<p><span><img loading="lazy" decoding="async" src="/cdn/shop/files/vet-board-v3-olga-lynn.jpg" alt="Dr. Olga Lynn" width="518" height="518" style="display: block; margin-left: auto; margin-right: auto;"></span></p>
+<h3 dir="ltr"><span>Call the Clinic From the Car So the Team Is Ready</span></h3>
+<p dir="ltr"><span>Ring the clinic as you set off, from the passenger seat or hands-free, so the team can have cooling and fluids ready the moment you walk in. When you get through, say three things in your first breath: that your dog has heat stroke signs, which ones and how soon you'll arrive. If home cooling hasn't settled your dog, tell them that as well, because it means your dog isn't responding to first aid.</span></p>
+<p dir="ltr"><span>If your own vet is closed, its after-hours message usually names the nearest emergency hospital, and the call tells you that before you've driven the wrong way.</span></p>
+<h3 dir="ltr"><span>Tell the Vet When the Overheating Started</span></h3>
+<p dir="ltr"><span>How long your dog has stayed overheated weighs more heavily with the vet than the single highest reading. A dog that was hot for ten minutes and one that was hot all afternoon can show the same temperature at the door and need very different care.</span></p>
+<p dir="ltr"><span>Jot these down for the vet on your phone as soon as you can, or ask your passenger to.</span></p>
+<ul>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Roughly when you first noticed the signs.</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>What your dog was doing beforehand.</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>When cooling started, and each thermometer reading.</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>How long any seizure lasted.</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Any vomiting or collapse, and when.</span></p>
+</li>
+</ul>
+<h2 id="sec-how-to-cool-a-dog-with-heat-stroke-on-the-way-to-the-vet-3" dir="ltr"><span>How to Cool a Dog With Heat Stroke on the Way to the Vet</span></h2>
+<p dir="ltr"><span>Work through this list in order, from the spot where your dog overheated to the car:</span></p>
+<ul>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Move your dog out of the hot sun and into the shade.</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Soak your dog's whole body with cool water, starting with the belly, where the fur is thinnest.</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Put a fan on the wet fur.</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Switch to an air-conditioned car.</span></p>
+</li>
+</ul>
+<h3 dir="ltr"><span>Cool Water and Moving Air Shed Heat Fastest</span></h3>
+<p dir="ltr"><span>Water plus moving air cools a dog with heat stroke faster than either one alone, because the air carries off the water as it evaporates and the heat goes with it. In the car, open windows can stand in for a fan.</span></p>
+<p dir="ltr"><span>Leave out ice, ice water and ice packs, because cooling that hard can drop your dog's temperature too far.</span></p>
+<h3 dir="ltr"><span>Wet Towels Left Lying On a Dog Trap the Heat</span></h3>
+<p dir="ltr"><span>A soaked towel left lying on a dog with heat stroke soon warms up and traps the heat you're trying to remove. Dunk it and wring it over the neck and back instead, then dunk it again.</span></p>
+<h3 dir="ltr"><span>Stop Cooling Once the Thermometer Reads 103°F</span></h3>
+<p dir="ltr"><span>Check your dog's temperature as you go and ease off at about 103°F (39.4°C), </span><a href="https://vcahospitals.com/know-your-pet/heat-stroke-in-dogs"><span>where vets stop too</span></a><span>. A wet coat goes on losing heat, so pushing on can tip a dog into a chill.</span></p>
+<p dir="ltr"><span>A reading of 106°F (41.1°C) or more is in heat stroke range, so go to the clinic now, however calm your dog looks. That is only a few degrees short of the point where organs start to fail.</span></p>
+<p dir="ltr"><span>Keep a cheap digital rectal thermometer for pets in your dog's first-aid kit so you can see when to stop. Put a little petroleum jelly on the tip and slide it gently into the rectum, about an inch for most dogs. If you don't have one, keep cooling on the drive and let the clinic take the reading.</span></p>
+<h3 dir="ltr"><span>Soak the Dog to the Skin Before the Car Ride</span></h3>
+<p dir="ltr"><span>The water needs to be colder than your dog, so let a hose that has sat in the sun run until cool water comes out, but don't hunt for anything colder: every minute spent hot adds damage. On a husky or a doodle, push the water through the coat with your fingers, because thick fur lets the water run off before it reaches the skin.</span></p>
+<h2 id="sec-why-a-dog-that-seems-fine-after-cooling-still-needs-a-vet-4" dir="ltr"><span>Why a Dog That Seems Fine After Cooling Still Needs a Vet</span></h2>
+<h3 dir="ltr"><span>Kidney Injury From Heat Stroke Can Appear Two Days Later</span></h3>
+<p dir="ltr"><span>Kidney injury from heat stroke can take up to </span><a href="https://www.dvmstat.com/blog/when-minutes-matter-a-criticalists-approach-to-canine-heat-stroke"><span>48 hours to show</span></a><span> after a dog reaches the clinic. By then your dog may be home, eating and wagging, with nothing looking wrong.</span></p>
+<p dir="ltr"><span>So if the clinic suggests keeping your dog in overnight, say yes: the first day after heat stroke is when things most often go wrong.</span></p>
+<p dir="ltr"><span>After that first day, notice each pee on your walks. A dog that passes only a trickle or nothing at all needs your vet straight away, since heat stroke can damage the kidneys.</span></p>
+<p dir="ltr"><span>Call too if your dog vomits or goes off its food, since heat can injure the gut. New bruises on the skin or a </span><a href="/blogs/news/drinking-too-much"><span>dog drinking a lot of water</span></a><span> for days afterwards also need a call, as they can mean clotting or kidney trouble.</span></p>
+<h3 dir="ltr"><span>Ask Whether a Repeat Blood Test Makes Sense</span></h3>
+<p dir="ltr"><span>At discharge, ask whether a second set of kidney values in a day or two would help, especially if your dog already seems back to itself. A recheck can pick up kidney damage that the first blood sample, taken so soon after the overheating, may have been too early to show.</span></p>
+<h2 id="sec-how-a-dog-sheds-heat-5" dir="ltr"><span>How a Dog Sheds Heat</span></h2>
+<p dir="ltr"><span>Each pant drags air over the wet tongue and carries heat away as the moisture dries, while blood flowing through the skin of the belly and ears sheds a little more. Heat stroke is what happens when heat builds faster than panting and the skin can shed it. Your dog's temperature then keeps climbing above its </span><a href="https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-information/heatstroke-medical-emergency"><span>normal 100.5 to 102.5°F</span></a><span> (38 to 39.2°C) until it starts to injure the organs.</span></p>
+<h3 dir="ltr"><span>Humidity Slows the Evaporation a Dog Relies On</span></h3>
+<p dir="ltr"><span>Humid air slows the drying on the tongue. On a muggy day each pant carries away less heat, so your dog's temperature climbs sooner. That's why we look at the forecast's heat index, the feels-like figure that blends heat and humidity, rather than the temperature alone.</span></p>
+<h3 dir="ltr"><span>Exercise Can Overheat a Dog Even on a Mild Morning</span></h3>
+<p dir="ltr"><span>A hard run makes heat in your dog's working muscles, so a morning that feels cool to you can still overheat a running dog.</span></p>
+<p dir="ltr"><span>On warm mornings we keep runs short and the pace easy, and we head home the moment our dog starts to lag.</span></p>
+<h2 id="sec-dogs-most-at-risk-of-heat-stroke-6" dir="ltr"><span>Dogs Most at Risk of Heat Stroke</span></h2>
+<h3 dir="ltr"><span>Chows and Flat-Faced or Heavy Dogs Run the Highest Risk</span></h3>
+<p dir="ltr"><span>If your dog is a Chow, we'd plan every warm day around the heat, with walks at dawn and the hot hours spent in a cool room. Across more than 900,000 dogs in </span><a href="https://www.nature.com/articles/s41598-020-66015-8"><span>UK vet records</span></a><span>, Chow Chows had the highest rate of heat illness, with Bulldogs close behind.</span></p>
+<p><img loading="lazy" decoding="async" src="/cdn/shop/files/Dog_breeds_which_struggle_with_heat.png" alt="" width="583" height="337" style="display: block; margin-left: auto; margin-right: auto;"></p>
+<p><meta charset="utf-8"></p>
+<p dir="ltr"><span>The lean, long-nosed Greyhound also made the top six, so we'd stay just as watchful with that build: a long muzzle alone won't protect a dog from heat stroke.</span></p>
+<p dir="ltr"><span>We'd plan the same way for any flat-faced (brachycephalic), very large or overweight dog, since a short muzzle and extra body mass both make heat harder to shed and heat stroke more likely. A heavy, thick coat raises the risk too, because it holds heat against the body.</span></p>
+<p dir="ltr"><span>Older dogs are at higher risk too, often because age brings heart or breathing problems that make panting less effective, so we'd watch them closely on any warm day.</span></p>
+<h3 dir="ltr"><span>Ball-Mad Dogs Will Not Stop Running on Their Own</span></h3>
+<p dir="ltr"><span>With our own dogs, we decide when fetch ends on warm days. We give a few short throws in the shade, then put the ball away while the dog still wants more. On hot days, a slow sniffing walk gives a keen dog its exercise without the sprinting that pushes it toward heat stroke.</span></p>
+<h3 dir="ltr"><span>Survivors Stay Prone to a Second Episode</span></h3>
+<p dir="ltr"><span>A dog that has had heat stroke once is more likely to get it again, so from the first warm spell of every summer after, we'd walk a survivor earlier and watch it more closely.</span></p>
+<p dir="ltr"><span>Tell anyone who walks or cares for your dog about that first episode and which signs your dog showed first, so they can spot a repeat early.</span></p>
+<h2 id="sec-preventing-heat-stroke-in-your-dog-7" dir="ltr"><span>Preventing Heat Stroke in Your Dog</span></h2>
+<h3 dir="ltr"><span>Check the Heat Risk Map Before You Plan a Walk</span></h3>
+<p dir="ltr"><span>Before summer walks we check the </span><a href="https://www.wpc.ncep.noaa.gov/heatrisk/"><span>National Weather Service</span></a><span> HeatRisk map. It rates each day's heat danger to people by color up to seven days ahead.</span></p>
+<p><img loading="lazy" decoding="async" src="/cdn/shop/files/National_Weather_service_heat_map.png" alt="" width="599" height="375" style="display: block; margin-left: auto; margin-right: auto;"></p>
+<p><meta charset="utf-8"></p>
+<p dir="ltr"><span><br>On orange days we shorten walks and keep them out of the afternoon, when the air and the ground are at their hottest. Red warns anyone without cooling or water, which includes a dog left in a hot yard, so on red days we walk only at dawn or skip the walk. On magenta days we play indoors, because even dawn may not be cool enough for a safe walk.</span></p>
+<p dir="ltr"><span>A flat-faced dog sheds heat poorly, so we treat the map's yellow days (one step below orange) like orange ones.</span></p>
+<h3 dir="ltr"><span>Test the Pavement With the Back of Your Hand</span></h3>
+<p dir="ltr"><span>Dark blacktop that has baked in the sun all afternoon can run far hotter than the air, hot enough to burn paw pads on a sunny summer day. Your dog's pads and belly are only inches from it, so every step adds heat to a body already struggling to shed it.</span></p>
+<p dir="ltr"><span>Before you set off, press the back of your hand flat on the path. If the heat makes you pull it away quickly, that path will burn your dog's paw pads too, so switch to grass or walk at dawn.</span></p>
+<h3 dir="ltr"><span>A Parked Car Is Never Safe in Summer</span></h3>
+<p dir="ltr"><span>In summer, leave your dog at home whenever the alternative is a parked car, as a running engine and air conditioning can both fail while the dog is inside. The air in a closed car heats quickly and barely moves, so panting has nothing cool to work with and heat stroke can follow.</span></p>
+<h3 dir="ltr"><span>Fresh Water in the Shady Spot Your Dog Picks</span></h3>
+<p dir="ltr"><span>A hot dog settles in the shadiest spot it can find, and water placed there is the water it reaches first.</span></p>
+<p dir="ltr"><span>With no cord at all, the DoggySpout™ Wireless Fountain works under the patio table as well as in the kitchen. Order the 4L, or the 7L for larger breeds and multi-pet households, from our range of </span><a href="/"><span>cordless dog water fountains</span></a><span>.</span></p>
+<p dir="ltr"><span><img loading="lazy" decoding="async" src="/cdn/shop/files/Luna_PDP_image_5.png" alt="Dog drinking from the PuppySpout wireless fountain"></span></p>
+
+      </div>
+
+
+
+    </div><aside class="ks-a__sidebar" aria-label="Article resources">
+
+        <div class="ks-a__sidebar-inner"><nav class="ks-a__toc" id="ksTocDesktop" aria-labelledby="ksTocTitle">
+
+              <p class="ks-a__toc-title" id="ksTocTitle">On this page</p>
+
+              <ol><li><a href="#sec-heat-stroke-signs-in-dogs-from-first-to-worst-1">Heat Stroke Signs in Dogs From First to Worst</a></li><li><a href="#sec-when-heat-stroke-signs-need-emergency-vet-care-2">When Heat Stroke Signs Need Emergency Vet Care</a></li><li><a href="#sec-how-to-cool-a-dog-with-heat-stroke-on-the-way-to-the-vet-3">How to Cool a Dog With Heat Stroke on the Way to the Vet</a></li><li><a href="#sec-why-a-dog-that-seems-fine-after-cooling-still-needs-a-vet-4">Why a Dog That Seems Fine After Cooling Still Needs a Vet</a></li><li><a href="#sec-how-a-dog-sheds-heat-5">How a Dog Sheds Heat</a></li><li><a href="#sec-dogs-most-at-risk-of-heat-stroke-6">Dogs Most at Risk of Heat Stroke</a></li><li><a href="#sec-preventing-heat-stroke-in-your-dog-7">Preventing Heat Stroke in Your Dog</a></li></ol>
+
+            </nav></div>
+
+      </aside></div>
+
+
+
+  <aside class="ks-a__authorbox" id="ksAuthor" aria-labelledby="ksAuthorName">
+
+    <div class="ks-a__ab-media">
+
+      <img src="/cdn/shop/files/Doggy_Spout_Logo_3_-_SEO.webp" alt="DoggySpout logo" width="240" height="67" loading="lazy" decoding="async">
+
+    </div>
+
+    <div class="ks-a__ab-body">
+
+      <p class="ks-a__ab-kicker">About the author</p>
+
+      <h2 class="ks-a__ab-name" id="ksAuthorName">DoggySpout Team</h2>
+
+      <div class="ks-a__ab-bio"><p>We're a team of dog owners, and we write from first-hand experience of caring for dogs every day. We research every guide using veterinary and scientific sources, and we work with our veterinary partner on the health topics we cover, so our advice is grounded in evidence as well as experience.</p></div><a class="ks-a__ab-link" href="/pages/about">Read our story</a>
+
+    </div>
+
+  </aside>
+
+</article><script type="application/ld+json">
+
+{
+
+  "@context": "https://schema.org",
+
+  "@type": "BlogPosting",
+
+  "headline": "Dog Heat Stroke Symptoms in the Order They Appear",
+
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https:\/\/www.doggyspout.com\/blogs\/news\/dog-heat-stroke-symptoms" },
+
+  "inLanguage": "en",
+
+  "description": "See the dog heat stroke symptoms from heavy panting to collapse, which signs mean emergency vet care, and how to cool your dog safely on the way.",
+
+  "image": [ "\/cdn\/shop\/articles\/chjfr-warning-signs.jpg" ],
+
+  "datePublished": "2026-12-08T09:43:22-06:00",
+
+  "dateModified": "2026-12-08T09:43:22-06:00",
+
+  "isPartOf": { "@type": "Blog", "@id": "https:\/\/www.doggyspout.com\/blogs\/news", "name": "News" },
+
+  "author": {
+
+    "@type": "Organization",
+
+    "name": "DoggySpout Team",
+
+    "url": "https:\/\/www.doggyspout.com\/pages\/about",
+
+    "description": "We're a team of dog owners, and we write from first-hand experience of caring for dogs every day. We research every guide using veterinary and scientific sources, and we work with our veterinary partner on the health topics we cover, so our advice is grounded in evidence as well as experience.",
+
+    "logo": "\/cdn\/shop\/files\/Doggy_Spout_Logo_3_-_SEO.webp",
+
+    "knowsAbout": ["Dog hydration","Dog water fountains","Dog care","Dog nutrition","Dog health and wellbeing"],
+
+    "parentOrganization": { "@id": "https:\/\/www.doggyspout.com\/#organization" }
+
+  },
+
+  "publisher": {
+
+  "@type": "Organization",
+
+  "@id": "https:\/\/www.doggyspout.com\/#organization",
+
+  "name": "DoggySpout",
+
+  "url": "https:\/\/www.doggyspout.com",
+
+  "logo": { "@type": "ImageObject", "url": "\/cdn\/shop\/files\/Doggy_Spout_Logo_3_-_SEO.webp" },
+
+  "sameAs": []
+
+}
+
+}
+
+</script><script>
+
+(function(){
+
+  var nav = document.getElementById('ksTocDesktop');
+
+  if(!nav || !('IntersectionObserver' in window)) return;
+
+  var links = nav.querySelectorAll('a'), map = {}, heads = [];
+
+  links.forEach(function(a){
+
+    var id = decodeURIComponent(a.getAttribute('href').slice(1)), h = document.getElementById(id);
+
+    if(h){ map[id] = a; heads.push(h); }
+
+  });
+
+  var io = new IntersectionObserver(function(entries){
+
+    entries.forEach(function(e){
+
+      if(e.isIntersecting && map[e.target.id]){
+
+        links.forEach(function(a){ a.classList.remove('is-active'); });
+
+        map[e.target.id].classList.add('is-active');
+
+      }
+
+    });
+
+  }, {rootMargin:'-88px 0px -70% 0px', threshold:0});
+
+  heads.forEach(function(h){ io.observe(h); });
+
+})();
+
+</script>
+
+</section>

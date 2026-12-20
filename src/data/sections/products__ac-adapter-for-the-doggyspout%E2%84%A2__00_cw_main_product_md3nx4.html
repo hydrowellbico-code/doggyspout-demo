@@ -1,0 +1,5541 @@
+<div id="shopify-section-template--29911323803931__cw_main_product_mD3nX4" class="shopify-section"><style data-shopify>
+.cw-filters-bundle-picker { width: 100%; max-width: 555px; margin-bottom: 20px; }
+.cw-filters-bundle-picker__choose { margin: 0px 0px 28px; color: rgb(0, 0, 0); font-family: Poppins; font-size: 20px; font-weight: 700; line-height: 30px; }
+.cw-filters-bundle-picker__title { display: none; }
+.cw-filters-bundle-picker__bundles { display: flex; flex-direction: column; gap: 10px; margin-bottom: 28px; }
+.cw-filters-bundle-picker__bundle { position: relative; width: 100%; min-height: 70px; padding: 46px 24px 44px; border: 0px; height: 70px; border-radius: 12px; background: rgb(255, 255, 255); display: flex; align-items: center; justify-content: space-between; gap: 20px; text-align: left; cursor: pointer; outline: none; box-shadow: none; overflow: hidden; }
+.cw-filters-bundle-picker__bundle.is-active { box-shadow: rgb(221, 153, 51) 0px 0px 0px 4px inset; }
+.cw-filters-bundle-picker__bundle-left { display: flex; align-items: center; gap: 10px; min-width: 0px; flex: 1 1 auto; }
+.cw-filters-bundle-picker__radio { width: 26px; height: 26px; padding: 4px; border-radius: 15px; border: 2px solid rgb(43, 35, 25); position: relative; flex-shrink: 0; box-sizing: border-box; }
+.cw-filters-bundle-picker__radio.is-active { border-color: rgb(221, 153, 51); }
+.cw-filters-bundle-picker__radio.is-active::after { content: ""; position: absolute; inset: 4px; border-radius: 999px; background: rgb(221, 153, 51); }
+.cw-filters-bundle-picker__bundle-copy { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; min-width: 0px; flex: 1 1 auto; }
+.cw-filters-bundle-picker__bundle-top { display: flex; align-items: center; gap: 12px; flex-wrap: nowrap; width: 100%; min-height: 24px; }
+.cw-filters-bundle-picker__bundle-title { margin: 0px; color: rgb(0, 0, 0); font-family: Poppins; font-size: 16px; font-weight: 600; line-height: 15px; white-space: nowrap; }
+.cw-filters-bundle-picker__save { display: inline-flex; align-items: center; justify-content: center; padding: 9px 15px; border-radius: 200px; background: rgb(33, 150, 83); color: rgb(255, 255, 255); font-family: Poppins; font-size: 14px; font-weight: 700; line-height: 1; white-space: nowrap; }
+.cw-filters-bundle-picker__bundle-subtitle { margin: 10px 0px 0px; color: rgb(0, 0, 0); font-family: Poppins; font-size: 12px; font-weight: 400; line-height: 100%; }
+.cw-filters-bundle-picker__bundle-right { display: flex; flex-direction: column; justify-content: center; align-items: flex-end; flex: 0 0 auto; min-width: 120px; text-align: right; margin-top: 25px; }
+.cw-filters-bundle-picker.cw-subscription-disabled .cw-filters-bundle-picker__bundle-right.first_option { margin-top: 0px; }
+.cw-filters-bundle-picker.cw-subscription-disabled [data-bundle-card][data-bundle="1"] .cw-filters-bundle-picker__save { display: none !important; }
+.cw-filters-bundle-picker__price { display: block; color: rgb(0, 0, 0); font-family: Poppins; font-size: 20px; font-weight: 700; line-height: 10px; white-space: nowrap; }
+.cw-filters-bundle-picker__compare { display: block; opacity: 0.64; color: rgb(0, 0, 0); font-family: Poppins; font-size: 16px; font-weight: 400; line-height: 30px; text-decoration: line-through; white-space: nowrap; }
+.cw-filters-bundle-picker__tag { position: absolute; top: 0px; right: 0px; display: inline-flex; align-items: stretch; }
+.cw-filters-bundle-picker__tag-center { padding: 5px 14px; border-radius: 0px 0px 0px 8px; display: flex; align-items: center; justify-content: center; font-family: Poppins; font-size: 12px; font-weight: 700; line-height: 1.4; text-align: center; white-space: nowrap; }
+.cw-filters-bundle-picker__tag-left, .cw-filters-bundle-picker__tag-right { display: none; }
+.cw-filters-bundle-picker__tag--best .cw-filters-bundle-picker__tag-center { background: rgb(248, 173, 60); color: rgb(0, 0, 0); }
+.cw-filters-bundle-picker__tag--popular .cw-filters-bundle-picker__tag-center { background: rgb(0, 116, 50); color: rgb(255, 255, 255); }
+.cw-filters-bundle-picker__purchase-options { display: flex; flex-direction: column; gap: 0px; }
+.cw-filters-bundle-picker__purchase { width: 100%; padding: 14px 20px; background: rgb(255, 255, 255); border: 2px dashed rgb(221, 153, 51); border-radius: 12px; text-align: left; cursor: default; color: inherit; outline: none; box-shadow: none; }
+.cw-filters-bundle-picker__purchase-main { display: flex; align-items: center; gap: 10px; width: 100%; }
+.cw-filters-bundle-picker__purchase-icon { width: 35px; height: 35px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; }
+.cw-filters-bundle-picker__purchase-icon svg { width: 25px; height: 25px; display: block; }
+.cw-filters-bundle-picker__purchase-copy { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; min-width: 0px; }
+.cw-filters-bundle-picker__purchase-title { margin: 0px; color: rgb(0, 0, 0); font-family: Poppins; font-size: 16px; font-weight: 700; line-height: 22.4px; }
+.cw-filters-bundle-picker__purchase-subtitle { margin: 0px; color: rgb(0, 0, 0); font-family: Poppins; font-size: 12px; font-weight: 400; line-height: 1.2; }
+@media (max-width: 767px) { .cw-filters-bundle-picker { max-width: 100%; } }
+@media (max-width: 767px) { .cw-filters-bundle-picker__bundle-title { margin-top: 6px; } }
+@media (max-width: 767px) { .cw-filters-bundle-picker__bundle-top { gap: 6px !important; } }
+@media (max-width: 767px) { .cw-filters-bundle-picker__bundle-subtitle { margin-top: 4px; } }
+@media (max-width: 767px) { .cw-filters-bundle-picker__choose { margin-bottom: 24px; font-size: 18px; line-height: 27px; } }
+@media (max-width: 767px) { .cw-filters-bundle-picker__bundles { gap: 8px; margin-bottom: 24px; } }
+@media (max-width: 767px) { .cw-filters-bundle-picker__bundle { min-height: 80px; padding: 42px 24px 50px; gap: 16px; } }
+@media (max-width: 767px) { .cw-filters-bundle-picker__bundle-left { gap: 10px; align-items: center; min-width: 0px; } }
+@media (max-width: 767px) { .cw-filters-bundle-picker__bundle-top { flex-direction: row; align-items: flex-start; } }
+@media (max-width: 767px) { .cw-filters-bundle-picker__bundle-title { font-size: 14px; line-height: 15px; } }
+@media (max-width: 767px) { .cw-filters-bundle-picker__save { padding: 6px 8px; font-size: 12px; } }
+@media (max-width: 767px) { .cw-filters-bundle-picker__bundle-subtitle { font-size: 10px; text-wrap: wrap; width: 92%; } }
+@media (max-width: 767px) { .cw-filters-bundle-picker__bundle-right { min-width: 90px; gap: 0px; margin-top: 20px; } }
+@media (max-width: 767px) { .cw-filters-bundle-picker.cw-subscription-disabled .cw-filters-bundle-picker__bundle-right.first_option { margin-top: 5px; } }
+@media (max-width: 767px) { .cw-filters-bundle-picker__price { font-size: 18px; line-height: 10px; } }
+@media (max-width: 767px) { .cw-filters-bundle-picker__compare { font-size: 16px; line-height: 30px; } }
+@media (max-width: 767px) { .cw-filters-bundle-picker__tag-center { font-size: 11px; padding: 4px 10px; } }
+@media (max-width: 767px) { .cw-filters-bundle-picker__purchase { padding: 12px 20px; } }
+@media (max-width: 767px) { .cw-filters-bundle-picker__purchase-icon { width: 16px; height: 16px; } }
+@media (max-width: 767px) { .cw-filters-bundle-picker__purchase-icon svg { width: 16px; height: 16px; } }
+@media (max-width: 767px) { .cw-filters-bundle-picker__purchase-title { font-size: 9px; line-height: 15.4px; } }
+@media (max-width: 767px) { .cw-filters-bundle-picker__purchase-subtitle { font-size: 8px; } }
+</style>
+
+
+
+
+
+
+
+
+
+
+<style>
+
+
+
+  .cbb-frequently-bought-container {
+
+    display: none;
+
+  }
+
+  #shopify-section-template--29911323803931__cw_main_product_mD3nX4 {
+
+    --v-bg: #F3EFE7;
+
+    --v-white: #FFFFFF;
+
+    --v-orange: #E69634;
+
+    --v-orange-hover: #d3852a;
+
+    --v-green: #2A9D57;
+
+    --v-text: #1a1a1a;
+
+    --v-border: #e1e1e1;
+
+    --v-radius: 12px;
+
+  }
+
+
+
+  .main-product {
+
+    background-color: #F2E9D7;
+
+    padding: 40px 0;
+
+    font-family: -apple-system
+
+    , BlinkMacSystemFont
+
+    , "Segoe UI"
+
+    , Roboto
+
+    , Helvetica
+
+    , Arial
+
+    , sans-serif;
+
+    color: var(--v-text);
+
+
+
+  }
+
+
+
+  .main-product__container {
+
+    max-width: 1300px;
+
+    width: 100%;
+
+    box-sizing: border-box;
+
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns: minmax(0, 1.1877fr) minmax(0, 1fr);
+
+    gap: 80px;
+
+  }
+
+
+
+  .main-product__container * {
+
+    box-sizing: border-box;
+
+  }
+
+
+
+
+
+  .main-product__gallery-column {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 30px;
+
+    min-width: 0;
+
+  }
+
+
+
+  .main-product__gallery {
+
+    width: 100%;
+
+    max-width: 100%;
+
+  }
+
+
+
+  .main-product__gallery-main {
+
+    border-radius: var(--v-radius);
+
+    overflow: hidden;
+
+    margin-bottom: 12px;
+
+    background: white;
+
+    aspect-ratio: 1 / 1;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    position: relative;
+
+    touch-action: pan-y pinch-zoom;
+
+
+
+    -webkit-user-select: none;
+
+    user-select: none;
+
+    -webkit-touch-callout: none;
+
+
+
+    transform: translateZ(0);
+
+
+
+  }
+
+
+
+  #mainImage {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+
+  }
+
+
+
+
+
+  .main-product__gallery-badge {
+
+    position: absolute;
+
+    top: 16px;
+
+    left: 16px;
+
+    background-color: var(--v-orange);
+
+
+
+    color: #fff;
+
+    padding: 6px 14px;
+
+    border-radius: 20px;
+
+    font-family: Poppins
+
+    , sans-serif;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    text-transform: uppercase;
+
+    z-index: 2;
+
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+
+  }
+
+
+
+
+
+  .main-product__arrow-btn {
+
+    position: absolute;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    width: 40px;
+
+    height: 40px;
+
+    background: rgba(255, 255, 255, 0.9);
+
+    border: 1px solid rgba(0, 0, 0, 0.05);
+
+    border-radius: 50%;
+
+    cursor: pointer;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    z-index: 2;
+
+    transition: all 0.2s ease;
+
+    color: #333;
+
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+
+  }
+
+
+
+  .main-product__arrow-btn:hover {
+
+    background: #fff;
+
+    transform: translateY(-50%) scale(1.05);
+
+  }
+
+
+
+  .main-product__arrow-btn--prev {
+
+    left: 16px;
+
+  }
+
+
+
+  .main-product__arrow-btn--next {
+
+    right: 16px;
+
+  }
+
+
+
+
+
+  .main-product__gallery-thumbs {
+
+    display: flex;
+
+    gap: 12px;
+
+    overflow-x: auto;
+
+    scroll-behavior: smooth;
+
+    padding-bottom: 5px;
+
+    -ms-overflow-style: none;
+
+    scrollbar-width: none;
+
+    -ms-overflow-style: none;
+
+    scrollbar-width: none;
+
+  }
+
+
+
+  /* Esconde as bolinhas por padrão (desktop) */
+
+  .main-product__gallery-pagination-dots {
+
+    display: none;
+
+    justify-content: center;
+
+    gap: 8px;
+
+    margin-top: 15px;
+
+  }
+
+
+
+  .gallery-dot {
+
+    width: 8px;
+
+    height: 8px;
+
+    border-radius: 50%;
+
+    border: 1px solid #000;
+
+    background: transparent;
+
+    transition: all 0.3s ease;
+
+  }
+
+
+
+  .gallery-dot.is-active {
+
+    background: #000;
+
+  }
+
+
+
+  @media (max-width: 768px) {
+
+    
+
+      .main-product__gallery-thumbs {
+
+        display: none !important;
+
+      }
+
+      .main-product__gallery-pagination-dots.mobile-only {
+
+        display: flex !important;
+
+      }
+
+    
+
+  }
+
+
+
+  .gallery-badge-icon {
+
+
+
+    position: absolute;
+
+    top: 15px;
+
+    
+
+      right: 15px;
+
+      left: auto;
+
+    
+
+    z-index: 5;
+
+    /* pointer-events: none; */
+
+    /* object-fit: contain; */
+
+    width: 200px;
+
+    height: 200px;
+
+    background: #D93;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+
+
+  }
+
+
+
+  .gallery-badge-icon p {
+
+    margin: 0;
+
+    color: var(--Black, #000);
+
+    font-family: Poppins;
+
+    font-size: 21.453px;
+
+    font-style: normal;
+
+    font-weight: 800;
+
+    line-height: 25.743px;
+
+    letter-spacing: 0.536px;
+
+    text-align: center;
+
+  }
+
+
+
+  .gallery-badge-icon strong {
+
+    font-weight: 800;
+
+    font-size: 32.179px;
+
+  }
+
+
+
+  .gallery-badge {
+
+    display: block;
+
+    width: 200px;
+
+    height: auto;
+
+  }
+
+
+
+
+
+  @media(max-width: 768px) {
+
+
+
+    .gallery-badge-icon {
+
+      width: 114px;
+
+      height: 114px;
+
+
+
+    }
+
+
+
+    .gallery-badge-icon p {
+
+      margin: 0;
+
+      color: var(--Black, #000);
+
+      font-family: Poppins;
+
+      font-size: 12.181px;
+
+      font-style: normal;
+
+      font-weight: 800;
+
+      line-height: 14.617px;
+
+      letter-spacing: 0.305px;
+
+      text-align: center;
+
+    }
+
+
+
+    .gallery-badge-icon strong {
+
+      font-weight: 800;
+
+      font-size: 18.272px;
+
+    }
+
+
+
+  }
+
+
+
+  .main-product__gallery-thumbs::-webkit-scrollbar {
+
+    display: none;
+
+  }
+
+
+
+  .main-product__gallery-thumb {
+
+    border-radius: 12px;
+
+    cursor: pointer;
+
+    opacity: 0.5;
+
+    transition: 0.3s;
+
+    border: 2px solid transparent;
+
+    aspect-ratio: 1 / 1;
+
+    overflow: hidden;
+
+    position: relative;
+
+    flex: 0 0 calc(25% - 9px);
+
+    max-width: calc(25% - 9px);
+
+  }
+
+
+
+  .main-product__gallery-thumb::after {
+
+    content: '';
+
+    position: absolute;
+
+    inset: 0;
+
+    background: rgba(0, 0, 0, 0.05);
+
+  }
+
+
+
+  .main-product__gallery-thumb.is-active {
+
+    opacity: 1;
+
+    border-color: var(--v-orange);
+
+  }
+
+
+
+  .main-product__gallery-thumb.is-active::after {
+
+    display: none;
+
+  }
+
+
+
+  .main-product__gallery-thumb img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+
+
+
+  }
+
+
+
+
+
+  .main-product__trust-section {
+
+    margin-top: 10px;
+
+  }
+
+
+
+  .main-product__trust-title {
+
+    color: #000;
+
+    font-family: Poppins;
+
+    font-size: 32px;
+
+    font-style: normal;
+
+    font-weight: 700;
+
+    line-height: 44.2px;
+
+
+
+    margin-bottom: 24px;
+
+  }
+
+
+
+  .main-product__trust-carousel {
+
+    display: flex;
+
+    gap: 20px;
+
+    overflow-x: auto;
+
+    scroll-snap-type: x mandatory;
+
+    scroll-behavior: smooth;
+
+
+
+
+
+    -ms-overflow-style: none;
+
+
+
+    scrollbar-width: none;
+
+  }
+
+
+
+  .main-product__trust-carousel::-webkit-scrollbar {
+
+    display: none;
+
+
+
+  }
+
+
+
+  .main-product__vet-card {
+
+    border-radius: 24px;
+
+    border-bottom: 1px solid #E8E8E1;
+
+    background: var(--White, #FFF);
+
+    padding: 25px;
+
+    flex: 0 0 300px;
+
+    scroll-snap-align: start;
+
+  }
+
+
+
+
+
+  .main-product__trust-indicators {
+
+    display: flex;
+
+    gap: 12px;
+
+    margin-top: 24px;
+
+    justify-content: flex-start;
+
+
+
+    padding-bottom: 10px;
+
+  }
+
+
+
+  .main-product__trust-indicator {
+
+    height: 5px;
+
+    width: 72px;
+
+    border-radius: 12px;
+
+    background: rgba(221, 153, 51, 0.45);
+
+    cursor: pointer;
+
+    transition: background-color 0.3s ease;
+
+  }
+
+
+
+
+
+  .main-product__trust-indicator.is-active {
+
+    background-color: #DD9933;
+
+    width: 132px;
+
+  }
+
+
+
+  .main-product__quote-icon {
+
+    color: var(--v-orange);
+
+    font-size: 24px;
+
+    margin-bottom: 10px;
+
+  }
+
+
+
+  .main-product__vet-text {
+
+    color: var(--Base-02, #090914);
+
+    font-family: Poppins;
+
+    font-size: 15px;
+
+    font-style: normal;
+
+    font-weight: 400;
+
+    line-height: 24.5px;
+
+
+
+    margin-bottom: 36px;
+
+
+
+    display: -webkit-box;
+
+    -webkit-line-clamp: 6;
+
+    -webkit-box-orient: vertical;
+
+    overflow: hidden;
+
+    text-overflow: ellipsis;
+
+  }
+
+
+
+  .main-product__vet-profile {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+  }
+
+
+
+  .main-product__vet-img {
+
+    width: 48px;
+
+    height: 48px;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+
+  }
+
+
+
+  .main-product__vet-info {
+
+    font-size: 13px;
+
+  }
+
+
+
+  .main-product__vet-name {
+
+    color: #18181B;
+
+    font-family: Poppins;
+
+    font-size: 18px;
+
+    font-style: normal;
+
+    font-weight: 600;
+
+    line-height: 30.299px;
+
+
+
+    text-transform: capitalize;
+
+  }
+
+
+
+  .main-product__vet-ocuppation {
+
+    color: #52525B;
+
+    font-family: Poppins;
+
+    font-size: 12px;
+
+    font-style: normal;
+
+    font-weight: 400;
+
+    line-height: normal;
+
+  }
+
+
+
+
+
+  .main-product__info-column {
+
+    display: flex;
+
+    flex-direction: column;
+
+    min-width: 0;
+
+    width: 100%;
+
+    max-width: 100%;
+
+  }
+
+
+
+  .main-product__info-column > * {
+
+    width: 100% !important;
+
+    max-width: 100% !important;
+
+    box-sizing: border-box !important;
+
+    flex-shrink: 0;
+
+    min-width: 0;
+
+  }
+
+
+
+  .main-product__info-column * {
+
+    max-width: 100%;
+
+    box-sizing: border-box;
+
+  }
+
+
+
+
+
+  .main-product__badge-row {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    margin-bottom: 5px;
+
+  }
+
+
+
+  .main-product__stars--green {
+
+    color: #00b67a;
+
+  }
+
+
+
+
+
+  .main-product__title {
+
+    color: #000;
+
+    font-family: Poppins;
+
+    font-size: 20px;
+
+    font-style: normal;
+
+    font-weight: 400;
+
+    line-height: 26px;
+
+
+
+    letter-spacing: 1.4px;
+
+    text-transform: uppercase;
+
+    margin-bottom: 4px;
+
+  }
+
+
+
+  .main-product__pre-title {
+
+    color: #000;
+
+    leading-trim: both;
+
+    text-edge: cap;
+
+    font-family: Poppins;
+
+    font-size: 39px;
+
+    font-style: normal;
+
+    font-weight: 700;
+
+    line-height: 53px;
+
+
+
+    text-transform: capitalize;
+
+    margin-bottom: 19px;
+
+  }
+
+
+
+
+
+  .main-product__benefits {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 0px;
+
+    list-style: none;
+
+    padding: 0;
+
+    margin: 0 0 10px;
+
+  }
+
+
+
+  .main-product__benefit-item {
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 10px;
+
+    margin: 0;
+
+  }
+
+  .main-product__benefit-item p {
+
+    color: #000;
+
+    font-family: Poppins;
+
+    font-size: 20px;
+
+    font-style: normal;
+
+    font-weight: 400;
+
+    line-height: 30px;
+
+    margin: 0;
+
+  }
+
+
+
+  .main-product__check-icon svg {
+
+    flex-shrink: 0;
+
+  }
+
+
+
+
+
+  
+
+
+
+  .main-product__stock {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    margin-bottom: 15px;
+
+    align-items: center;
+
+  }
+
+
+
+  .main-product__availability {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 3px;
+
+
+
+    color: #000;
+
+
+
+
+
+    font-family: Poppins;
+
+    font-size: 14px;
+
+    font-style: normal;
+
+    font-weight: 700;
+
+    line-height: 22px;
+
+
+
+  }
+
+
+
+  .main-product__dot {
+
+    width: 18px;
+
+    height: 18px;
+
+    border-radius: 50%;
+
+    display: inline-block;
+
+    margin-right: 5px;
+
+    animation: pulse 2s infinite;
+
+  }
+
+
+
+  .main-product__dot--red {
+
+    background: #C53030;
+
+    border: 3px solid #FEB2B2;
+
+  }
+
+
+
+  .main-product__dot--green {
+
+    background: #137333;
+
+    border: 3px solid #89b999;
+
+  }
+
+
+
+  .main-product__delivrey-time {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 6px;
+
+  }
+
+
+
+  .main-product__delivrey-time p {
+
+    margin: 0;
+
+
+
+    color: #000;
+
+    font-family: Poppins;
+
+    font-size: 14px;
+
+    font-style: normal;
+
+    font-weight: 400;
+
+    line-height: 22px;
+
+
+
+  }
+
+
+
+  .main-product__delivrey-time strong {
+
+    font-weight: 700;
+
+  }
+
+
+
+  /* Circular flag modifier */
+
+  .main-product__country-flag-large--circle {
+
+    width: 22px;
+
+    height: 22px;
+
+    border-radius: 50%;
+
+    object-position: center;
+
+  }
+
+
+
+  .main-product .btn.btn--full.add-to-cart {
+
+    width: 100%;
+
+    box-sizing: border-box;
+
+    display: block;
+
+
+
+    padding: 14px 40px;
+
+
+
+    color: #000 !important;
+
+    text-align: center;
+
+
+
+
+
+    font-family: Poppins;
+
+    font-size: 18px;
+
+    font-style: normal;
+
+    font-weight: 700;
+
+    line-height: normal;
+
+    letter-spacing: 1.5px;
+
+    text-transform: uppercase;
+
+  }
+
+
+
+  .main-product .product-block {
+
+    margin: 0;
+
+    width: 100%;
+
+    box-sizing: border-box;
+
+  }
+
+
+
+  .main-product .product-block form {
+
+    width: 100%;
+
+  }
+
+
+
+
+
+  .main-product__secure-block {
+
+    margin-bottom: 14px;
+
+  }
+
+
+
+  .main-product__guarantee-grid {
+
+    display: none;
+
+    justify-content: center;
+
+    margin-bottom: 14px;
+
+    gap: 5px;
+
+  }
+
+  .main-product__guarantee-grid span {
+
+    width: 62%;
+
+  }
+
+
+
+  .main-product__guarantee-item {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+
+
+    color: #000;
+
+    font-family: Poppins;
+
+    font-size: 12px;
+
+    font-style: normal;
+
+    font-weight: 600;
+
+
+
+    text-transform: capitalize;
+
+
+
+    max-width: 185px;
+
+  }
+
+
+
+  .main-product__icon-svg {
+
+    width: 36px;
+
+    height: 36px;
+
+    flex-shrink: 0;
+
+  }
+
+
+
+  .main-product__icon-img {
+
+    width: 36px;
+
+    height: 36px;
+
+    object-fit: contain;
+
+  }
+
+
+
+  .main-product__secure-header {
+
+    color: #000;
+
+    font-family: Poppins;
+
+    font-size: 14px;
+
+    font-style: normal;
+
+    font-weight: 700;
+
+    line-height: 19.6px;
+
+
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 4px;
+
+    margin-bottom: 12px;
+
+  }
+
+
+
+  .main-product__lock-icon {
+
+    width: 14px;
+
+    height: 14px;
+
+  }
+
+
+
+
+
+  .main-product__flags-container {
+
+    text-align: center;
+
+    display: flex;
+
+    gap: 4px;
+
+    justify-content: center;
+
+    margin-top: 0;
+
+    margin-bottom: 12px;
+
+  }
+
+
+
+
+
+  .main-product__flags-container .icon--payment:nth-child(3),
+
+  .main-product__flags-container .icon--payment:nth-child(4),
+
+  .main-product__flags-container .icon--payment:nth-child(7) {
+
+    display: none;
+
+  }
+
+
+
+  .main-product__secure-block .payment-icons li {
+
+    margin: 0;
+
+  }
+
+
+
+  .main-product__flags-row {
+
+    display: flex;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    gap: 6px;
+
+  }
+
+
+
+  .main-product__pay-card {
+
+    width: 38px;
+
+    height: 24px;
+
+    background-color: #ffffff;
+
+    border: 1px solid #e0e0e0;
+
+    border-radius: 3px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 2px;
+
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+
+  }
+
+
+
+  .main-product__pay-card svg {
+
+    width: 100%;
+
+    height: 100%;
+
+    display: block;
+
+  }
+
+
+
+  .main-product__flags-custom-img {
+
+    max-width: 100%;
+
+    height: 28px;
+
+    object-fit: contain;
+
+    display: inline-block;
+
+  }
+
+
+
+  .main-product__disclaimer {
+
+    display: flex;
+
+    justify-content: center;
+
+  }
+
+
+
+  .main-product__disclaimer-text {
+
+    color: #000;
+
+    text-align: center;
+
+    font-family: Poppins;
+
+    font-size: 11px;
+
+    font-style: normal;
+
+    font-weight: 400;
+
+    line-height: 22px;
+
+
+
+    margin-bottom: 12px;
+
+    width: 100%;
+
+  }
+
+
+
+
+
+  .main-product__accordion {
+
+    background: var(--v-white);
+
+    border-radius: 24px;
+
+
+
+    width: 100%;
+
+    box-sizing: border-box;
+
+
+
+    margin-bottom: 16px;
+
+
+
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.02);
+
+
+
+    border: 1px solid transparent;
+
+
+
+    overflow: hidden;
+
+    transition: all 0.3s ease;
+
+  }
+
+
+
+  .main-product__accordion-summary {
+
+    padding: 16px 24px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    cursor: pointer;
+
+    list-style: none;
+
+
+
+    color: #000;
+
+    font-family: Poppins;
+
+    font-size: 18px;
+
+    font-style: normal;
+
+    font-weight: 600;
+
+    line-height: 26px;
+
+
+
+    text-transform: capitalize;
+
+
+
+  }
+
+
+
+
+
+  .main-product__accordion-summary::-webkit-details-marker {
+
+    display: none;
+
+  }
+
+
+
+  .main-product__accordion-header-group {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+  }
+
+
+
+
+
+  .main-product__accordion-icon {
+
+    width: 24px;
+
+    height: 24px;
+
+    color: var(--v-orange);
+
+
+
+    fill: currentColor;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+  }
+
+
+
+  .main-product__accordion-icon svg {
+
+    width: 100%;
+
+    height: 100%;
+
+  }
+
+
+
+
+
+  .main-product__arrow {
+
+    width: 20px;
+
+    height: 20px;
+
+    color: #000;
+
+    transition: transform 0.3s ease;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+  }
+
+
+
+
+
+  .main-product__accordion[open] .main-product__arrow {
+
+    transform: rotate(180deg);
+
+  }
+
+
+
+
+
+  .main-product__accordion-content {
+
+    padding: 0 24px 24px;
+
+
+
+    font-size: 14px;
+
+    line-height: 1.6;
+
+    color: #4a4a4a;
+
+    border-top: none;
+
+  }
+
+
+
+
+
+  .main-product__accordion-content ul {
+
+    margin: 0;
+
+    padding-left: 18px;
+
+    list-style-type: disc;
+
+  }
+
+
+
+  .main-product__accordion-content li,
+
+  .main-product__accordion-content p {
+
+    color: #000;
+
+    font-family: Poppins;
+
+    font-size: 14px;
+
+    font-style: normal;
+
+    font-weight: 400;
+
+    line-height: 22px;
+
+  }
+
+
+
+  .main-product__accordion-content strong {
+
+    font-weight: 700;
+
+  }
+
+  @media(max-width: 768px) {
+
+
+
+    .main-product__gallery-column {
+
+      min-width: 0;
+
+      display: contents;
+
+      gap: 15px;
+
+    }
+
+
+
+    .main-product__guarantee-grid {
+
+    box-sizing: border-box;
+
+    }
+
+
+
+
+
+    .main-product__gallery-main {
+
+      margin-bottom: 10px;
+
+      border-radius: 0;
+
+    }
+
+
+
+    .main-product__gallery-badge {
+
+      left: auto;
+
+      right: 15px;
+
+      top: 15px;
+
+      font-size: 11px;
+
+      padding: 5px 12px;
+
+    }
+
+
+
+    .main-product__arrow-btn {
+
+      width: 32px;
+
+      height: 32px;
+
+    }
+
+    .main-product__arrow-btn--prev {
+
+      left: 10px;
+
+    }
+
+    .main-product__arrow-btn--next {
+
+      right: 10px;
+
+    }
+
+
+
+    .main-product__gallery-thumbs {
+
+      gap: 8px;
+
+      padding: 0 22px;
+
+    }
+
+
+
+    .main-product__trust-section {
+
+      padding: 0 22px;
+
+    }
+
+
+
+    .main-product__gallery-thumb {
+
+      border-radius: 8px;
+
+
+
+      flex: 0 0 calc(20% - 7px);
+
+      min-width: 64px;
+
+      height: 65px;
+
+    }
+
+
+
+    .main-product__bundle-grid {
+
+      gap: 5px;
+
+    }
+
+
+
+    .main-product__trust-carousel {
+
+      padding-bottom: 20px;
+
+
+
+    }
+
+
+
+    .main-product__vet-card {
+
+      flex: 0 0 280px;
+
+      padding: 20px;
+
+    }
+
+
+
+    .main-product__vet-name {
+
+      font-size: 17px;
+
+    }
+
+  }
+
+
+
+  @media(max-width: 768px) {
+
+
+
+    .main-product {
+
+      padding-top: 0;
+
+      
+
+      overflow-x: hidden;
+
+    }
+
+
+
+    .main-product__container {
+
+      display: flex;
+
+      flex-direction: column;
+
+      gap: 0;
+
+      width: 100%;
+
+      padding: 0;
+
+      box-sizing: border-box;
+
+      overflow-anchor: none;
+
+    }
+
+    .main-product__gallery-column {
+
+      display: contents;
+
+    }
+
+
+
+    .main-product__gallery {
+
+      order: 1;
+
+      width: 100%;
+
+    }
+
+
+
+    .main-product__info-column {
+
+      order: 2;
+
+      display: flex;
+
+      flex-direction: column;
+
+      padding: 0 15px;
+
+    }
+
+
+
+    .main-product__trust-section {
+
+      order: 3;
+
+      margin-top: 10px;
+
+      width: 100%;
+
+    }
+
+
+
+    .main-product__gallery-main {
+
+      margin-bottom: 10px;
+
+    }
+
+
+
+    .main-product__gallery-badge {
+
+      left: auto;
+
+      right: 15px;
+
+      top: 15px;
+
+      font-size: 11px;
+
+      padding: 5px 12px;
+
+    }
+
+
+
+    .main-product__arrow-btn {
+
+      width: 32px;
+
+      height: 32px;
+
+    }
+
+    .main-product__arrow-btn--prev {
+
+      left: 10px;
+
+    }
+
+    .main-product__arrow-btn--next {
+
+      right: 10px;
+
+    }
+
+
+
+    .main-product__gallery-thumbs {
+
+      gap: 8px;
+
+    }
+
+
+
+    .main-product__gallery-thumb {
+
+      border-radius: 8px;
+
+      flex: 0 0 calc(20% - 7px);
+
+
+
+      max-width: calc(20% - 7px);
+
+    }
+
+
+
+    .main-product__pre-title {
+
+      font-size: 25px;
+
+      line-height: 26px;
+
+      margin-bottom: 15px;
+
+    }
+
+
+
+    .main-product__title {
+
+      font-size: 15px;
+
+      letter-spacing: 1.12px;
+
+    }
+
+
+
+      .main-product__benefits {
+
+        gap: 0px;
+
+
+
+      }
+
+
+
+    .main-product__benefit-item {
+
+      align-items: center;
+
+      gap: 6px;
+
+    }
+
+
+
+    .main-product__benefit-item p {
+
+      font-size: 16px;
+
+      line-height: 22.4px;
+
+    }
+
+
+
+    .bundle-img--desktop {
+
+      display: none !important;
+
+    }
+
+
+
+    .bundle-img--mobile {
+
+      display: block !important;
+
+    }
+
+
+
+    .bundle-box {
+
+      margin-top: 30px;
+
+    }
+
+
+
+    .main-product__availability,
+
+    .main-product__delivrey-time p {
+
+      font-size: 11px;
+
+      line-height: 15px;
+
+    }
+
+
+
+    .main-product .btn.btn--full.add-to-cart {
+
+      font-size: 16px;
+
+      letter-spacing: normal;
+
+    }
+
+
+
+    .main-product__guarantee-item {
+
+      color: #000;
+
+      font-family: Poppins;
+
+      font-size: 9px;
+
+      font-style: normal;
+
+      font-weight: 600;
+
+      line-height: 13px;
+
+      flex: 1;
+
+      text-transform: capitalize;
+
+    }
+
+
+
+    .main-product__icon-img {
+
+      width: 30px;
+
+      height: 30px;
+
+    }
+
+
+
+    .main-product__accordion-summary {
+
+  
+
+      font-size: 16px;
+
+      line-height: 22px;
+
+    }
+
+
+
+    .main-product__accordion-content li,
+
+    .main-product__accordion-content p {
+
+      font-size: 12px;
+
+    }
+
+
+
+    .main-product__trust-title {
+
+      font-size: 24px;
+
+      line-height: 1.3;
+
+    }
+
+
+
+    .main-product__bundle-grid {
+
+      gap: 5px;
+
+    }
+
+
+
+    .main-product__trust-carousel {
+
+      padding-bottom: 20px;
+
+    }
+
+
+
+    .main-product__vet-card {
+
+      flex: 0 0 280px;
+
+      padding: 20px;
+
+    }
+
+
+
+    .main-product__trust-indicator {
+
+      width: 21px;
+
+    }
+
+  }
+
+
+
+
+
+  /* --- Product Price Block (Mobile First) --- */
+
+  .main-product__price-block {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 6px;
+
+    margin-bottom: 16px;
+
+    font-family: Poppins, sans-serif;
+
+  }
+
+
+
+  .main-product__price-compare {
+
+    color: #000;
+
+    text-align: center;
+
+    font-family: Poppins;
+
+    font-size: 14px;
+
+    font-style: normal;
+
+    font-weight: 400;
+
+    line-height: normal;
+
+    text-decoration-line: line-through;
+
+  }
+
+
+
+  .main-product__price-current {
+
+    color: var(--Green, #219653);
+
+    text-align: center;
+
+    font-family: Poppins;
+
+    font-size: 16px;
+
+    font-style: normal;
+
+    font-weight: 700;
+
+    line-height: normal;
+
+  }
+
+
+
+  .main-product__price-badge {
+
+    background-color: var(--v-green, #2A9D57);
+
+
+
+    color: var(--White, #FFF);
+
+    text-align: center;
+
+    font-family: Poppins;
+
+    font-size: 13px;
+
+    font-style: normal;
+
+    font-weight: 700;
+
+    
+
+    letter-spacing: -0.88px;
+
+
+
+    padding: 4px 8px; /* Mobile base padding */
+
+    border-radius: 200px;
+
+    text-transform: uppercase;
+
+    letter-spacing: normal;
+
+  }
+
+
+
+  /* Desktop Styles */
+
+  @media (min-width: 769px) {
+
+    .main-product__price-compare { 
+
+      font-size: 20px;
+
+      line-height: 43.934px; 
+
+    }
+
+    
+
+    .main-product__price-current { 
+
+      font-size: 26px;
+
+      line-height: 41.188px; 
+
+    }
+
+
+
+    .main-product__price-badge {
+
+      font-size: 20px;
+
+    }
+
+    
+
+  }
+
+</style>
+
+
+
+
+
+<div
+
+  id="ProductSection-template--29911323803931__cw_main_product_mD3nX4-10178325479707"
+
+  class="main-product ks-section product-section"
+
+  data-section-id="template--29911323803931__cw_main_product_mD3nX4"
+
+  data-product-id="10178325479707"
+
+  data-section-type="product"
+
+  data-product-handle="ac-adapter-for-the-doggyspout™"
+
+  data-product-title="AC Adapter for The DoggySpout™"
+
+  data-product-url="/products/ac-adapter-for-the-doggyspout%E2%84%A2"
+
+  data-aspect-ratio="85.09687034277198"
+
+  data-history="true"
+
+  data-modal="false">
+
+  <div id="main-product" class="main-product__container">
+
+
+
+    <div class="main-product__gallery-column">
+
+      <div class="main-product__gallery">
+
+        <div class="main-product__gallery-main">
+
+
+
+          
+
+
+
+          
+
+
+
+          <button class="main-product__arrow-btn main-product__arrow-btn--prev" onclick="changeGallerySlide(-1)">
+
+            <svg
+
+              width="24"
+
+              height="24"
+
+              viewBox="0 0 24 24"
+
+              fill="none"
+
+              xmlns="http://www.w3.org/2000/svg">
+
+              <path
+
+                d="M15 18L9 12L15 6"
+
+                stroke="currentColor"
+
+                stroke-width="2"
+
+                stroke-linecap="round"
+
+                stroke-linejoin="round" />
+
+            </svg>
+
+          </button>
+
+
+
+          <img
+
+            id="mainImage"
+
+            src="/cdn/shop/files/WhatsAppImage2021-07-20at00.01.12_800x.jpg"
+
+            alt="AC Adapter for The DoggySpout™"
+
+            data-index="0"
+
+            draggable="false"
+
+            onmousedown="return false"
+
+            style="user-select: none;">
+
+
+
+          <button class="main-product__arrow-btn main-product__arrow-btn--next" onclick="changeGallerySlide(1)">
+
+            <svg
+
+              width="24"
+
+              height="24"
+
+              viewBox="0 0 24 24"
+
+              fill="none"
+
+              xmlns="http://www.w3.org/2000/svg">
+
+              <path
+
+                d="M9 18L15 12L9 6"
+
+                stroke="currentColor"
+
+                stroke-width="2"
+
+                stroke-linecap="round"
+
+                stroke-linejoin="round" />
+
+            </svg>
+
+          </button>
+
+        </div>
+
+
+
+        <div class="main-product__gallery-thumbs">
+
+          
+
+            <div class="main-product__gallery-thumb is-active" onclick="selectGalleryImage(0)">
+
+              <img src="/cdn/shop/files/WhatsAppImage2021-07-20at00.01.12_200x.jpg" alt="Thumbnail 1">
+
+            </div>
+
+          
+
+            <div class="main-product__gallery-thumb " onclick="selectGalleryImage(1)">
+
+              <img src="/cdn/shop/files/AC_Adapter_ACC-ADT-TA-2_200x.png" alt="Thumbnail 2">
+
+            </div>
+
+          
+
+            <div class="main-product__gallery-thumb " onclick="selectGalleryImage(2)">
+
+              <img src="/cdn/shop/files/AC_Adapter_ACC-ADT-TA-3_200x.png" alt="Thumbnail 3">
+
+            </div>
+
+          
+
+            <div class="main-product__gallery-thumb " onclick="selectGalleryImage(3)">
+
+              <img src="/cdn/shop/files/AC_Adapter_ACC-ADT-TA-4_200x.jpg" alt="Thumbnail 4">
+
+            </div>
+
+          
+
+        </div>
+
+        <div class="main-product__gallery-pagination-dots mobile-only">
+
+          
+
+            <div class="gallery-dot is-active" data-index="0"></div>
+
+          
+
+            <div class="gallery-dot " data-index="1"></div>
+
+          
+
+            <div class="gallery-dot " data-index="2"></div>
+
+          
+
+            <div class="gallery-dot " data-index="3"></div>
+
+          
+
+        </div>
+
+      </div>
+
+
+
+      <div class="main-product__trust-section">
+
+        <h2 class="main-product__trust-title">Vets Trust, Dogs Love</h2>
+
+
+
+        <div class="main-product__trust-carousel" id="vetCarousel">
+
+          
+
+            
+
+          
+
+            
+
+          
+
+            
+
+          
+
+            
+
+          
+
+            
+
+          
+
+            
+
+          
+
+            
+
+          
+
+            
+
+          
+
+            
+
+              <div class="main-product__vet-card" >
+
+                <div class="main-product__quote-icon">
+
+                  <svg
+
+                    xmlns="http://www.w3.org/2000/svg"
+
+                    width="40"
+
+                    height="40"
+
+                    viewBox="0 0 40 40"
+
+                    fill="none"><circle
+
+                      cx="20"
+
+                      cy="20"
+
+                      r="20"
+
+                      fill="#DD9933" /><path d="M28.6567 27.4626H22.0065C21.3568 25.3183 21.0319 23.0959 21.0319 20.7956C21.0319 18.4562 21.6243 16.6043 22.8091 15.2397C24.0321 13.8361 25.8284 13.1343 28.1981 13.1343V16.4093C26.2871 16.4093 25.3316 17.5985 25.3316 19.9768V21.088H28.6567V27.4626ZM18.9681 27.4626H12.3179C11.6681 25.3183 11.3433 23.0959 11.3433 20.7956C11.3433 18.4562 11.9357 16.6043 13.1205 15.2397C14.3435 13.8361 16.1398 13.1343 18.5094 13.1343V16.4093C16.5984 16.4093 15.643 17.5985 15.643 19.9768V21.088H18.9681V27.4626Z" fill="black" /></svg>
+
+                </div>
+
+                <div class="main-product__vet-text">“I highly recommend the DoggySpout water fountain for its ease of use, my dogs started using it right away, the quietness of the unit and how easy it was to put together and clean compared to other water fountains.”</div>
+
+                <div class="main-product__vet-profile">
+
+                  
+
+                    <img
+
+                      src="/cdn/shop/files/rv-slide-img1_e23f0c4c-0a93-4a34-9e66-ba279b01279d_100x.png"
+
+                      alt="Dr. Katie"
+
+                      class="main-product__vet-img">
+
+                  
+
+                  <div class="main-product__vet-info">
+
+                    <div class="main-product__vet-name">Dr. Katie</div>
+
+                    <div class="main-product__vet-ocuppation">DVM and Vet Consultant to DoggySpout</div>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+            
+
+          
+
+            
+
+              <div class="main-product__vet-card" >
+
+                <div class="main-product__quote-icon">
+
+                  <svg
+
+                    xmlns="http://www.w3.org/2000/svg"
+
+                    width="40"
+
+                    height="40"
+
+                    viewBox="0 0 40 40"
+
+                    fill="none"><circle
+
+                      cx="20"
+
+                      cy="20"
+
+                      r="20"
+
+                      fill="#DD9933" /><path d="M28.6567 27.4626H22.0065C21.3568 25.3183 21.0319 23.0959 21.0319 20.7956C21.0319 18.4562 21.6243 16.6043 22.8091 15.2397C24.0321 13.8361 25.8284 13.1343 28.1981 13.1343V16.4093C26.2871 16.4093 25.3316 17.5985 25.3316 19.9768V21.088H28.6567V27.4626ZM18.9681 27.4626H12.3179C11.6681 25.3183 11.3433 23.0959 11.3433 20.7956C11.3433 18.4562 11.9357 16.6043 13.1205 15.2397C14.3435 13.8361 16.1398 13.1343 18.5094 13.1343V16.4093C16.5984 16.4093 15.643 17.5985 15.643 19.9768V21.088H18.9681V27.4626Z" fill="black" /></svg>
+
+                </div>
+
+                <div class="main-product__vet-text">“In my 6 years of being a vet, I’ve seen the difference that quality products can make in a dog’s long-term health. These stand out not just for their thoughtful design, but for how well they align with what we recommend in clinical care — from hydration to enrichment. It’s refreshing to find a brand that truly understands canine needs. I recommend them wholeheartedly to my clients.”</div>
+
+                <div class="main-product__vet-profile">
+
+                  
+
+                    <img
+
+                      src="/cdn/shop/files/rv-slide-img3_ad8bb727-dbd0-4481-bcb2-63156ccda534_100x.png"
+
+                      alt="Dr Alex Crow, Veterinarian"
+
+                      class="main-product__vet-img">
+
+                  
+
+                  <div class="main-product__vet-info">
+
+                    <div class="main-product__vet-name">Dr Alex Crow, Veterinarian</div>
+
+                    <div class="main-product__vet-ocuppation">Vet partner to DoggySpout</div>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+            
+
+          
+
+            
+
+              <div class="main-product__vet-card" >
+
+                <div class="main-product__quote-icon">
+
+                  <svg
+
+                    xmlns="http://www.w3.org/2000/svg"
+
+                    width="40"
+
+                    height="40"
+
+                    viewBox="0 0 40 40"
+
+                    fill="none"><circle
+
+                      cx="20"
+
+                      cy="20"
+
+                      r="20"
+
+                      fill="#DD9933" /><path d="M28.6567 27.4626H22.0065C21.3568 25.3183 21.0319 23.0959 21.0319 20.7956C21.0319 18.4562 21.6243 16.6043 22.8091 15.2397C24.0321 13.8361 25.8284 13.1343 28.1981 13.1343V16.4093C26.2871 16.4093 25.3316 17.5985 25.3316 19.9768V21.088H28.6567V27.4626ZM18.9681 27.4626H12.3179C11.6681 25.3183 11.3433 23.0959 11.3433 20.7956C11.3433 18.4562 11.9357 16.6043 13.1205 15.2397C14.3435 13.8361 16.1398 13.1343 18.5094 13.1343V16.4093C16.5984 16.4093 15.643 17.5985 15.643 19.9768V21.088H18.9681V27.4626Z" fill="black" /></svg>
+
+                </div>
+
+                <div class="main-product__vet-text">“Products are well made, well researched and offer a good way to help your pet’s overall health and well-being. I highly recommend their stainless steel water fountain as a veterinarian.”</div>
+
+                <div class="main-product__vet-profile">
+
+                  
+
+                    <img
+
+                      src="/cdn/shop/files/rv-slide-img2_f5f2b914-8991-4902-b08f-979478bd99d9_100x.png"
+
+                      alt="Dr. Anna Maria Wolf"
+
+                      class="main-product__vet-img">
+
+                  
+
+                  <div class="main-product__vet-info">
+
+                    <div class="main-product__vet-name">Dr. Anna Maria Wolf</div>
+
+                    <div class="main-product__vet-ocuppation">MA VetMB and Vet Consultant to DoggySpout</div>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+            
+
+          
+
+        </div>
+
+
+
+        <div class="main-product__trust-indicators">
+
+          
+
+          
+
+            
+
+          
+
+            
+
+          
+
+            
+
+          
+
+            
+
+          
+
+            
+
+          
+
+            
+
+          
+
+            
+
+          
+
+            
+
+          
+
+            
+
+
+
+
+
+              <div class="main-product__trust-indicator is-active" onclick="scrollToVet(0)"></div>
+
+
+
+              
+
+            
+
+          
+
+            
+
+
+
+
+
+              <div class="main-product__trust-indicator " onclick="scrollToVet(1)"></div>
+
+
+
+              
+
+            
+
+          
+
+            
+
+
+
+
+
+              <div class="main-product__trust-indicator " onclick="scrollToVet(2)"></div>
+
+
+
+              
+
+            
+
+          
+
+        </div>
+
+
+
+      </div>
+
+    </div>
+
+
+
+    <div class="main-product__info-column">
+
+
+
+      
+
+        
+
+            <div class="tp-reviews-bar tpb-dynamic-left-24-20-0-4" data-tp-style="dynamic"><div
+        class="trustpilot-widget"
+        data-locale="en-US"
+        data-template-id="5419b6ffb0d04a076446a9af"
+        data-businessunit-id="612696f3a34a67001d2748e7"
+        data-style-height="24px"
+        data-style-width="420px"
+        data-theme="light"
+        data-text-color="#191919"
+      >
+        <a href="https://www.trustpilot.com/review/kittyspout.com?utm_medium=trustbox&utm_source=MicroCombo" target="_blank" rel="noopener noreferrer">Trustpilot</a>
+      </div>
+      <script>
+        /* Load the TrustBox bootstrap once per page, then init any widgets rendered after load */
+        (function () {
+          function initAll() {
+            if (!window.Trustpilot) return;
+            document.querySelectorAll('.tp-reviews-bar .trustpilot-widget').forEach(function (el) {
+              if (!el.dataset.tpLoaded) {
+                el.dataset.tpLoaded = '1';
+                window.Trustpilot.loadFromElement(el, true);
+              }
+            });
+          }
+          if (window.__tpBootstrapRequested) { initAll(); return; }
+          window.__tpBootstrapRequested = true;
+          var s = document.createElement('script');
+          s.src = '/tp/bootstrap.js';
+          s.async = true;
+          s.onload = initAll;
+          document.head.appendChild(s );
+        })();
+      </script></div>
+
+<style>
+  .tp-reviews-bar.tpb-dynamic-left-24-20-0-4 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: flex-start !important;
+    text-align: left !important; margin-left: 0 !important; margin-right: auto !important; width: 100%;
+    margin-top: 0px;
+    margin-bottom: 4px;
+    /* Crop-proofing: never let a parent clip or shrink the widget */
+    overflow: visible !important;
+    flex-shrink: 0;
+  }
+  
+  /* Sections often center everything on mobile (text-align:center or
+     justify-content:center on .review-row / column wrappers ). Force the
+     bar's direct parent back to left so mobile matches desktop. */
+  .review-row:has(.tp-reviews-bar.tpb-dynamic-left-24-20-0-4),
+  div:has(> .tp-reviews-bar.tpb-dynamic-left-24-20-0-4) {
+    text-align: left !important;
+    justify-content: flex-start !important;
+    align-items: flex-start !important;
+    overflow: visible !important;
+  }
+  
+  /* Snug mode: sections wrap this snippet in their own spacer divs
+     (e.g. the hero's .review-row has margin-bottom:15px). Collapse those
+     so the "Space below" slider is the ONLY gap between the bar and the
+     headline — same tight look in every section. */
+  .review-row:has(> .tp-reviews-bar.tpb-dynamic-left-24-20-0-4),
+  .review-row:has(.tp-reviews-bar.tpb-dynamic-left-24-20-0-4) {
+    margin-bottom: 0 !important;
+    margin-top: 0 !important;
+  }
+  .tp-reviews-bar.tpb-dynamic-left-24-20-0-4 .trustpilot-widget {
+    width: 420px;
+    max-width: 100%;
+    height: 24px;
+    flex-shrink: 0;
+  }
+  .tp-reviews-bar.tpb-dynamic-left-24-20-0-4 .trustpilot-widget iframe {
+    /* The TrustBox sets its own inline size; guard against theme CSS
+       that squeezes iframes (e.g. iframe { max-width:100% } on a
+       narrower parent would crop/center the widget content) */
+    min-width: 100%;
+  }
+  .tp-reviews-bar.tpb-dynamic-left-24-20-0-4 .tp-static-link {
+    display: inline-flex;
+    align-items: center;
+  }
+  .tp-reviews-bar.tpb-dynamic-left-24-20-0-4 .tp-static-img {
+    display: block;
+    height: 24px;
+    width: auto;
+    max-width: none;
+    mix-blend-mode: multiply;
+  }
+  .tp-reviews-bar.tpb-dynamic-left-24-20-0-4 .tp-gold-stars { display: flex; }
+  .tp-reviews-bar.tpb-dynamic-left-24-20-0-4 .tp-gold-stars svg {
+    width: 16px;
+    height: 16px;
+    fill: #f5a623;
+  }
+  .tp-reviews-bar.tpb-dynamic-left-24-20-0-4 .tp-gold-text p {
+    margin: 0;
+    font-size: 16px;
+    line-height: normal;
+    font-family: inherit;
+  }
+  @media screen and (max-width: 768px) {
+    .tp-reviews-bar.tpb-dynamic-left-24-20-0-4 .tp-static-img {
+      height: 20px;
+    }
+    /* MOBILE FIX — keep the full desktop widget (stars + "4,562 reviews
+       on Trustpilot") and scale it down proportionally, anchored LEFT.
+       Shrinking the iframe width instead (old behavior) makes the widget
+       drop the review count and center itself. */
+    .tp-reviews-bar.tpb-dynamic-left-24-20-0-4 .trustpilot-widget {
+      width: 420px;
+      max-width: none;
+      height: 24px;
+      transform: scale(calc(20 / 24));
+      transform-origin: left center;
+      /* remove the layout gap left behind by the scale-down */
+      margin-right: calc(-420px * (1 - (20 / 24)));
+      margin-top: calc(-24px * (1 - (20 / 24)) / 2);
+      margin-bottom: calc(-24px * (1 - (20 / 24)) / 2);
+    }
+    
+  }
+</style>
+
+
+
+
+          
+
+      
+
+        
+
+            <h1 class="main-product__title" >
+
+              
+
+            </h1>
+
+
+
+            
+
+              <h2 class="main-product__pre-title">AC Adapter for The DoggySpout™</h2>
+
+            
+
+
+      
+
+        
+
+            <ul class="main-product__benefits" >
+
+              
+
+                <li class="main-product__benefit-item">
+
+                  <span class="main-product__check-icon">
+
+                    <svg
+
+                      xmlns="http://www.w3.org/2000/svg"
+
+                      width="32"
+
+                      height="32"
+
+                      viewBox="0 0 32 32"
+
+                      fill="none">
+
+                      <ellipse
+
+                        cx="16"
+
+                        cy="18.0861"
+
+                        rx="8"
+
+                        ry="7"
+
+                        fill="black" />
+
+                      <path d="M16 3C13.4288 3 10.9154 3.76244 8.77759 5.1909C6.63975 6.61935 4.97351 8.64968 3.98957 11.0251C3.00563 13.4006 2.74819 16.0144 3.2498 18.5362C3.75141 21.0579 4.98953 23.3743 6.80762 25.1924C8.6257 27.0105 10.9421 28.2486 13.4638 28.7502C15.9856 29.2518 18.5995 28.9944 20.9749 28.0104C23.3503 27.0265 25.3807 25.3603 26.8091 23.2224C28.2376 21.0846 29 18.5712 29 16C28.9964 12.5533 27.6256 9.24882 25.1884 6.81163C22.7512 4.37445 19.4467 3.00364 16 3ZM21.7075 13.7075L14.7075 20.7075C14.6146 20.8005 14.5043 20.8742 14.3829 20.9246C14.2615 20.9749 14.1314 21.0008 14 21.0008C13.8686 21.0008 13.7385 20.9749 13.6171 20.9246C13.4957 20.8742 13.3854 20.8005 13.2925 20.7075L10.2925 17.7075C10.1049 17.5199 9.99945 17.2654 9.99945 17C9.99945 16.7346 10.1049 16.4801 10.2925 16.2925C10.4801 16.1049 10.7346 15.9994 11 15.9994C11.2654 15.9994 11.5199 16.1049 11.7075 16.2925L14 18.5863L20.2925 12.2925C20.3854 12.1996 20.4957 12.1259 20.6171 12.0756C20.7385 12.0253 20.8686 11.9994 21 11.9994C21.1314 11.9994 21.2615 12.0253 21.3829 12.0756C21.5043 12.1259 21.6146 12.1996 21.7075 12.2925C21.8004 12.3854 21.8741 12.4957 21.9244 12.6171C21.9747 12.7385 22.0006 12.8686 22.0006 13C22.0006 13.1314 21.9747 13.2615 21.9244 13.3829C21.8741 13.5043 21.8004 13.6146 21.7075 13.7075Z" fill="#DD9933" />
+
+                    </svg>
+
+                  </span>
+
+                  <p><strong>100%</strong> safe</p></li>
+
+              
+
+              
+
+                <li class="main-product__benefit-item">
+
+                  <span class="main-product__check-icon">
+
+                    <svg
+
+                      xmlns="http://www.w3.org/2000/svg"
+
+                      width="32"
+
+                      height="32"
+
+                      viewBox="0 0 32 32"
+
+                      fill="none">
+
+                      <ellipse
+
+                        cx="16"
+
+                        cy="18.0861"
+
+                        rx="8"
+
+                        ry="7"
+
+                        fill="black" />
+
+                      <path d="M16 3C13.4288 3 10.9154 3.76244 8.77759 5.1909C6.63975 6.61935 4.97351 8.64968 3.98957 11.0251C3.00563 13.4006 2.74819 16.0144 3.2498 18.5362C3.75141 21.0579 4.98953 23.3743 6.80762 25.1924C8.6257 27.0105 10.9421 28.2486 13.4638 28.7502C15.9856 29.2518 18.5995 28.9944 20.9749 28.0104C23.3503 27.0265 25.3807 25.3603 26.8091 23.2224C28.2376 21.0846 29 18.5712 29 16C28.9964 12.5533 27.6256 9.24882 25.1884 6.81163C22.7512 4.37445 19.4467 3.00364 16 3ZM21.7075 13.7075L14.7075 20.7075C14.6146 20.8005 14.5043 20.8742 14.3829 20.9246C14.2615 20.9749 14.1314 21.0008 14 21.0008C13.8686 21.0008 13.7385 20.9749 13.6171 20.9246C13.4957 20.8742 13.3854 20.8005 13.2925 20.7075L10.2925 17.7075C10.1049 17.5199 9.99945 17.2654 9.99945 17C9.99945 16.7346 10.1049 16.4801 10.2925 16.2925C10.4801 16.1049 10.7346 15.9994 11 15.9994C11.2654 15.9994 11.5199 16.1049 11.7075 16.2925L14 18.5863L20.2925 12.2925C20.3854 12.1996 20.4957 12.1259 20.6171 12.0756C20.7385 12.0253 20.8686 11.9994 21 11.9994C21.1314 11.9994 21.2615 12.0253 21.3829 12.0756C21.5043 12.1259 21.6146 12.1996 21.7075 12.2925C21.8004 12.3854 21.8741 12.4957 21.9244 12.6171C21.9747 12.7385 22.0006 12.8686 22.0006 13C22.0006 13.1314 21.9747 13.2615 21.9244 13.3829C21.8741 13.5043 21.8004 13.6146 21.7075 13.7075Z" fill="#DD9933" />
+
+                    </svg>
+
+                  </span>
+
+                  <p>Connects <strong>USB chord</strong> to power source</p></li>
+
+              
+
+              
+
+              
+
+              
+
+            </ul>
+
+
+
+          
+
+      
+
+        
+
+            
+
+
+<div
+  class="cw-filters-bundle-picker"
+  data-cw-filters-bundle-picker
+  data-product-id="10178325479707"
+  data-section-id="template--29911323803931__cw_main_product_mD3nX4"
+>
+  <div class="cw-filters-bundle-picker__choose">Adapter Type:</div>
+
+  <h3 class="cw-filters-bundle-picker__title">
+    
+  </h3>
+
+  <div class="cw-filters-bundle-picker__bundles">
+    
+      
+      
+
+      
+
+      
+      
+      
+      
+      
+      
+
+      
+      
+      
+      
+      
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+
+      <button
+        type="button"
+        class="cw-filters-bundle-picker__bundle is-active"
+        data-bundle-card
+        data-bundle="1"
+        data-variant-id="51926347579675"
+        data-selling-plan-id=""
+        data-subscription-price=""
+        data-subscription-compare="1299"
+        data-regular-price="1299"
+        data-regular-compare=""
+        aria-pressed="true"
+      >
+        
+
+        <div class="cw-filters-bundle-picker__bundle-left">
+          <span
+            class="cw-filters-bundle-picker__radio is-active"
+            data-bundle-radio
+          ></span>
+
+          <div class="cw-filters-bundle-picker__bundle-copy">
+            <div class="cw-filters-bundle-picker__bundle-top">
+              <div class="cw-filters-bundle-picker__bundle-title" data-bundle-title="1">US AC Adapter</div>
+              <div class="cw-filters-bundle-picker__save" data-bundle-save="1">SAVE%</div>
+            </div>
+            
+          </div>
+        </div>
+
+        <div class="cw-filters-bundle-picker__bundle-right first_option">
+          <span class="cw-filters-bundle-picker__price" data-bundle-price="1"></span>
+          <span class="cw-filters-bundle-picker__compare" data-bundle-compare="1"></span>
+        </div>
+      </button>
+    
+      
+      
+
+      
+
+      
+      
+      
+      
+      
+      
+
+      
+      
+      
+      
+      
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+
+      <button
+        type="button"
+        class="cw-filters-bundle-picker__bundle"
+        data-bundle-card
+        data-bundle="2"
+        data-variant-id="51926347612443"
+        data-selling-plan-id=""
+        data-subscription-price=""
+        data-subscription-compare="1299"
+        data-regular-price="1299"
+        data-regular-compare=""
+        aria-pressed="false"
+      >
+        
+
+        <div class="cw-filters-bundle-picker__bundle-left">
+          <span
+            class="cw-filters-bundle-picker__radio"
+            data-bundle-radio
+          ></span>
+
+          <div class="cw-filters-bundle-picker__bundle-copy">
+            <div class="cw-filters-bundle-picker__bundle-top">
+              <div class="cw-filters-bundle-picker__bundle-title" data-bundle-title="2">UK AC Adapter</div>
+              <div class="cw-filters-bundle-picker__save" data-bundle-save="2">SAVE%</div>
+            </div>
+            
+          </div>
+        </div>
+
+        <div class="cw-filters-bundle-picker__bundle-right">
+          <span class="cw-filters-bundle-picker__price" data-bundle-price="2"></span>
+          <span class="cw-filters-bundle-picker__compare" data-bundle-compare="2"></span>
+        </div>
+      </button>
+    
+      
+      
+
+      
+
+      
+      
+      
+      
+      
+      
+
+      
+      
+      
+      
+      
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+
+      <button
+        type="button"
+        class="cw-filters-bundle-picker__bundle"
+        data-bundle-card
+        data-bundle="3"
+        data-variant-id="51926347645211"
+        data-selling-plan-id=""
+        data-subscription-price=""
+        data-subscription-compare="1299"
+        data-regular-price="1299"
+        data-regular-compare=""
+        aria-pressed="false"
+      >
+        
+
+        <div class="cw-filters-bundle-picker__bundle-left">
+          <span
+            class="cw-filters-bundle-picker__radio"
+            data-bundle-radio
+          ></span>
+
+          <div class="cw-filters-bundle-picker__bundle-copy">
+            <div class="cw-filters-bundle-picker__bundle-top">
+              <div class="cw-filters-bundle-picker__bundle-title" data-bundle-title="3">AU AC Adapter</div>
+              <div class="cw-filters-bundle-picker__save" data-bundle-save="3">SAVE%</div>
+            </div>
+            
+          </div>
+        </div>
+
+        <div class="cw-filters-bundle-picker__bundle-right">
+          <span class="cw-filters-bundle-picker__price" data-bundle-price="3"></span>
+          <span class="cw-filters-bundle-picker__compare" data-bundle-compare="3"></span>
+        </div>
+      </button>
+    
+      
+      
+
+      
+
+      
+      
+      
+      
+      
+      
+
+      
+      
+      
+      
+      
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+
+      <button
+        type="button"
+        class="cw-filters-bundle-picker__bundle"
+        data-bundle-card
+        data-bundle="4"
+        data-variant-id="51926347677979"
+        data-selling-plan-id=""
+        data-subscription-price=""
+        data-subscription-compare="1299"
+        data-regular-price="1299"
+        data-regular-compare=""
+        aria-pressed="false"
+      >
+        
+
+        <div class="cw-filters-bundle-picker__bundle-left">
+          <span
+            class="cw-filters-bundle-picker__radio"
+            data-bundle-radio
+          ></span>
+
+          <div class="cw-filters-bundle-picker__bundle-copy">
+            <div class="cw-filters-bundle-picker__bundle-top">
+              <div class="cw-filters-bundle-picker__bundle-title" data-bundle-title="4">EU AC Adapter</div>
+              <div class="cw-filters-bundle-picker__save" data-bundle-save="4">SAVE%</div>
+            </div>
+            
+          </div>
+        </div>
+
+        <div class="cw-filters-bundle-picker__bundle-right">
+          <span class="cw-filters-bundle-picker__price" data-bundle-price="4"></span>
+          <span class="cw-filters-bundle-picker__compare" data-bundle-compare="4"></span>
+        </div>
+      </button>
+    
+  </div>
+
+  
+
+  <input type="hidden" data-local-variant-id value="">
+  <input type="hidden" data-local-selling-plan value="">
+</div>
+
+<span
+  data-cw-money-format
+  data-money-format="${{amount}} USD"
+  data-currency-code="USD"
+  aria-hidden="true"
+  style="display:none"
+></span>
+
+<script>
+(function () {
+  'use strict';
+
+  var root = document.querySelector('.cw-filters-bundle-picker[data-section-id="template--29911323803931__cw_main_product_mD3nX4"]');
+  if (!root || root.dataset.initialized === 'true') return;
+  root.dataset.initialized = 'true';
+
+  var PRODUCT_ID = 10178325479707;
+
+  // All variant + plan data is read from data attributes — zero hardcode
+  var PRODUCT_VARIANTS = [{"id":51926347579675,"title":"US AC Adapter","option1":"US AC Adapter","option2":null,"option3":null,"sku":"ACC-ADT-TA-1","requires_shipping":true,"taxable":true,"featured_image":{"id":50709492793627,"product_id":10178325479707,"position":1,"created_at":"2026-03-24T02:12:16-06:00","updated_at":"2026-03-24T02:12:18-06:00","alt":null,"width":671,"height":571,"src":"\/cdn\/shop\/files\/WhatsAppImage2021-07-20at00.01.12.jpg","variant_ids":[51926347579675]},"available":true,"name":"AC Adapter for The DoggySpout™ - US AC Adapter","public_title":"US AC Adapter","options":["US AC Adapter"],"price":1299,"weight":40,"compare_at_price":null,"inventory_management":"shopify","barcode":null,"featured_media":{"alt":null,"id":41996812255515,"position":1,"preview_image":{"aspect_ratio":1.175,"height":571,"width":671,"src":"\/cdn\/shop\/files\/WhatsAppImage2021-07-20at00.01.12.jpg"}},"requires_selling_plan":false,"selling_plan_allocations":[],"quantity_rule":{"min":1,"max":null,"increment":1}},{"id":51926347612443,"title":"UK AC Adapter","option1":"UK AC Adapter","option2":null,"option3":null,"sku":"ACC-ADT-TA-2","requires_shipping":true,"taxable":true,"featured_image":{"id":53465504809243,"product_id":10178325479707,"position":2,"created_at":"2026-10-29T04:15:39-06:00","updated_at":"2026-10-29T04:15:41-06:00","alt":"AC Adapter UK","width":800,"height":800,"src":"\/cdn\/shop\/files\/AC_Adapter_ACC-ADT-TA-2.png","variant_ids":[51926347612443]},"available":true,"name":"AC Adapter for The DoggySpout™ - UK AC Adapter","public_title":"UK AC Adapter","options":["UK AC Adapter"],"price":1299,"weight":50,"compare_at_price":null,"inventory_management":"shopify","barcode":null,"featured_media":{"alt":"AC Adapter UK","id":44455492452635,"position":2,"preview_image":{"aspect_ratio":1.0,"height":800,"width":800,"src":"\/cdn\/shop\/files\/AC_Adapter_ACC-ADT-TA-2.png"}},"requires_selling_plan":false,"selling_plan_allocations":[],"quantity_rule":{"min":1,"max":null,"increment":1}},{"id":51926347645211,"title":"AU AC Adapter","option1":"AU AC Adapter","option2":null,"option3":null,"sku":"ACC-ADT-TA-3","requires_shipping":true,"taxable":true,"featured_image":{"id":53465513034011,"product_id":10178325479707,"position":3,"created_at":"2026-10-29T04:15:57-06:00","updated_at":"2026-10-29T04:15:58-06:00","alt":"AC Adapter AU","width":584,"height":473,"src":"\/cdn\/shop\/files\/AC_Adapter_ACC-ADT-TA-3.png","variant_ids":[51926347645211]},"available":true,"name":"AC Adapter for The DoggySpout™ - AU AC Adapter","public_title":"AU AC Adapter","options":["AU AC Adapter"],"price":1299,"weight":50,"compare_at_price":null,"inventory_management":"shopify","barcode":null,"featured_media":{"alt":"AC Adapter AU","id":44455500316955,"position":3,"preview_image":{"aspect_ratio":1.235,"height":473,"width":584,"src":"\/cdn\/shop\/files\/AC_Adapter_ACC-ADT-TA-3.png"}},"requires_selling_plan":false,"selling_plan_allocations":[],"quantity_rule":{"min":1,"max":null,"increment":1}},{"id":51926347677979,"title":"EU AC Adapter","option1":"EU AC Adapter","option2":null,"option3":null,"sku":"ACC-ADT-TA-4","requires_shipping":true,"taxable":true,"featured_image":{"id":53465520734491,"product_id":10178325479707,"position":4,"created_at":"2026-10-29T04:16:14-06:00","updated_at":"2026-10-29T04:16:16-06:00","alt":"AC Adapter EU","width":800,"height":800,"src":"\/cdn\/shop\/files\/AC_Adapter_ACC-ADT-TA-4.jpg","variant_ids":[51926347677979]},"available":true,"name":"AC Adapter for The DoggySpout™ - EU AC Adapter","public_title":"EU AC Adapter","options":["EU AC Adapter"],"price":1299,"weight":50,"compare_at_price":null,"inventory_management":"shopify","barcode":null,"featured_media":{"alt":"AC Adapter EU","id":44455507788059,"position":4,"preview_image":{"aspect_ratio":1.0,"height":800,"width":800,"src":"\/cdn\/shop\/files\/AC_Adapter_ACC-ADT-TA-4.jpg"}},"requires_selling_plan":false,"selling_plan_allocations":[],"quantity_rule":{"min":1,"max":null,"increment":1}}];
+
+  var bundleCards = Array.prototype.slice.call(root.querySelectorAll('[data-bundle-card]'));
+
+  var localVariantInput   = root.querySelector('[data-local-variant-id]');
+  var localSellingPlanInput = root.querySelector('[data-local-selling-plan]');
+
+  var state = { bundle: null };
+
+  // ── Money ────────────────────────────────────────────────────────────────
+
+  function getMoneyFormat() {
+    var el = document.querySelector('[data-cw-money-format]');
+    return (el && el.getAttribute('data-money-format')) || '$';
+  }
+
+  function getActiveCurrency() {
+    var el = document.querySelector('[data-cw-money-format]');
+    return (
+      (el && el.getAttribute('data-currency-code')) ||
+      (window.Shopify && window.Shopify.currency && window.Shopify.currency.active) ||
+      'USD'
+    );
+  }
+
+  function formatMoney(cents) {
+    cents = Number(cents || 0);
+    // Outside USD use the market's own money format ("€" -> "€22,36"), like Shopify's prices (2026-10-07)
+    var cur = getActiveCurrency();
+    var el = document.querySelector('[data-cw-money-format]');
+    var fmt = cur !== 'USD' && el && (el.getAttribute('data-money-format') || '').replace(/<[^>]*>/g, '').trim();
+    if (fmt && /\{\{\s*\w+\s*\}\}/.test(fmt)) {
+      var amt = cents / 100;
+      var fmtNum = function (d, th, dec) { var p = amt.toFixed(d).split('.'); p[0] = p[0].replace(/\B(?=(\d{3})+(?!\d))/g, th); return p.length > 1 ? p[0] + dec + p[1] : p[0]; };
+      return fmt.replace(/\{\{\s*(\w+)\s*\}\}/, function (_, key) {
+        if (key === 'amount_with_comma_separator') return fmtNum(2, '.', ',');
+        if (key === 'amount_no_decimals_with_comma_separator') return fmtNum(0, '.', ',');
+        if (key === 'amount_no_decimals') return fmtNum(0, ',', '.');
+        if (key === 'amount_with_apostrophe_separator') return fmtNum(2, "'", '.');
+        return fmtNum(2, ',', '.');
+      });
+    }
+    try {
+      return new Intl.NumberFormat(undefined, {
+        style: 'currency',
+        currency: getActiveCurrency(),
+        minimumFractionDigits: 2,
+        maximumFractionDigits: 2
+      }).format(cents / 100);
+    } catch (e) {
+      if (window.Shopify && typeof window.Shopify.formatMoney === 'function') {
+        return window.Shopify.formatMoney(cents, getMoneyFormat());
+      }
+      return '$' + (cents / 100).toFixed(2);
+    }
+  }
+
+  // ── Variant helpers ───────────────────────────────────────────────────────
+
+  function getVariantById(variantId) {
+    var id = String(variantId);
+    for (var i = 0; i < PRODUCT_VARIANTS.length; i++) {
+      if (String(PRODUCT_VARIANTS[i].id) === id) return PRODUCT_VARIANTS[i];
+    }
+    return null;
+  }
+
+  // ── Card data — read entirely from data attributes ────────────────────────
+
+  function getCardData(card) {
+    return {
+      bundle:          card.getAttribute('data-bundle'),
+      variantId:       card.getAttribute('data-variant-id'),
+      sellingPlanId:   card.getAttribute('data-selling-plan-id') || '',
+      subPrice:        Number(card.getAttribute('data-subscription-price') || 0),
+      subCompare:      Number(card.getAttribute('data-subscription-compare') || 0),
+      regularPrice:    Number(card.getAttribute('data-regular-price') || 0),
+      regularCompare:  Number(card.getAttribute('data-regular-compare') || 0)
+    };
+  }
+
+  // ── Save % ────────────────────────────────────────────────────────────────
+
+  function calcSavePct(price, compare) {
+    price   = Number(price   || 0);
+    compare = Number(compare || 0);
+    if (!price || !compare || compare <= price) return 0;
+    return Math.round(((compare - price) / compare) * 100);
+  }
+
+  // ── DOM dispatch ──────────────────────────────────────────────────────────
+
+  function dispatch(el) {
+    if (!el) return;
+    el.dispatchEvent(new Event('input',  { bubbles: true }));
+    el.dispatchEvent(new Event('change', { bubbles: true }));
+  }
+
+  // ── Product form helpers ──────────────────────────────────────────────────
+
+  function getProductForm() {
+    return (
+      (root.closest('product-form') && root.closest('product-form').querySelector('form')) ||
+      root.closest('form[action*="/cart/add"]') ||
+      document.querySelector('product-form form[action*="/cart/add"]') ||
+      document.querySelector('form[action*="/cart/add"]')
+    );
+  }
+
+  function syncVariantInputs(variantId) {
+    var idStr = String(variantId);
+
+    document.querySelectorAll(
+      'form[action*="/cart/add"] input[name="id"], product-form input[name="id"]'
+    ).forEach(function (input) {
+      input.value = idStr;
+      dispatch(input);
+    });
+
+    var form = getProductForm();
+    if (form) {
+      var hidden = form.querySelector('input[name="id"]');
+      if (!hidden) {
+        hidden = document.createElement('input');
+        hidden.type = 'hidden';
+        hidden.name = 'id';
+        form.appendChild(hidden);
+      }
+      hidden.value = idStr;
+      dispatch(hidden);
+    }
+
+    document.querySelectorAll('select[name="id"]').forEach(function (select) {
+      var has = Array.prototype.some.call(select.options, function (o) {
+        return String(o.value) === idStr;
+      });
+      if (has) { select.value = idStr; dispatch(select); }
+    });
+
+    document.dispatchEvent(new CustomEvent('variant:change', {
+      bubbles: true,
+      detail: { productId: PRODUCT_ID, variant: getVariantById(idStr) }
+    }));
+
+    document.dispatchEvent(new CustomEvent('cw:variant:changed', {
+      bubbles: true,
+      detail: { productId: PRODUCT_ID, variantId: idStr }
+    }));
+  }
+
+  function syncOptionSelectors(variant) {
+    if (!variant) return;
+    var vals = [variant.option1, variant.option2, variant.option3].filter(Boolean);
+
+    document.querySelectorAll(
+      'form[action*="/cart/add"] select[name^="options["], product-form select[name^="options["]'
+    ).forEach(function (select, i) {
+      if (vals[i]) { select.value = vals[i]; dispatch(select); }
+    });
+
+    document.querySelectorAll(
+      'form[action*="/cart/add"] input[type="radio"][name^="options["], product-form input[type="radio"][name^="options["]'
+    ).forEach(function (radio) {
+      if (vals.indexOf(radio.value) > -1) { radio.checked = true; dispatch(radio); }
+    });
+
+    document.querySelectorAll('.single-option-selector').forEach(function (select, i) {
+      if (vals[i]) { select.value = vals[i]; dispatch(select); }
+    });
+  }
+
+  function syncSellingPlan(planId) {
+    var form = getProductForm();
+
+    document.querySelectorAll(
+      'form[action*="/cart/add"] input[name="selling_plan"], product-form input[name="selling_plan"],' +
+      'form[action*="/cart/add"] select[name="selling_plan"], product-form select[name="selling_plan"]'
+    ).forEach(function (input) {
+      input.disabled = false;
+      input.value = String(planId);
+      dispatch(input);
+    });
+
+    if (form) {
+      var hidden = form.querySelector('input[name="selling_plan"]');
+      if (!hidden) {
+        hidden = document.createElement('input');
+        hidden.type = 'hidden';
+        hidden.name = 'selling_plan';
+        form.appendChild(hidden);
+      }
+      hidden.disabled = false;
+      hidden.value = String(planId);
+      dispatch(hidden);
+    }
+
+    document.querySelectorAll(
+      'input[type="radio"][name="selling_plan"], input[type="radio"][name*="selling_plan"]'
+    ).forEach(function (radio) {
+      var val = radio.value || radio.getAttribute('value');
+      radio.checked = String(val) === String(planId);
+      if (radio.checked) dispatch(radio);
+    });
+
+    document.querySelectorAll('select[name="selling_plan"]').forEach(function (select) {
+      var has = Array.prototype.some.call(select.options, function (o) {
+        return String(o.value) === String(planId);
+      });
+      if (has) { select.value = String(planId); dispatch(select); }
+    });
+  }
+
+  // ── UI updates ────────────────────────────────────────────────────────────
+
+  function updateCard(card, subscriptionActive) {
+    var data    = getCardData(card);
+    var bundle  = data.bundle;
+    var priceEl   = root.querySelector('[data-bundle-price="'   + bundle + '"]');
+    var compareEl = root.querySelector('[data-bundle-compare="' + bundle + '"]');
+    var saveEl    = root.querySelector('[data-bundle-save="'    + bundle + '"]');
+
+    var price, compare;
+
+    if (subscriptionActive) {
+      price = data.subPrice;
+
+      if (String(bundle) === '1') {
+        compare = data.regularPrice > price ? data.regularPrice : 0;
+      } else {
+        compare = data.regularCompare > price ? data.regularCompare : 0;
+      }
+    } else {
+      price = data.regularPrice;
+
+      if (String(bundle) === '1') {
+        compare = 0;
+      } else {
+        compare = data.regularCompare > price ? data.regularCompare : 0;
+      }
+    }
+
+    if (priceEl)   priceEl.textContent   = price   ? formatMoney(price)   : '';
+    if (compareEl) {
+      compareEl.textContent  = compare ? formatMoney(compare) : '';
+      compareEl.style.display = compare ? 'block' : 'none';
+    }
+
+    if (saveEl) {
+      var pct = calcSavePct(price, compare);
+      saveEl.textContent = "SAVE" + ' ' + pct + '%';
+
+      if (!subscriptionActive && String(bundle) === '1') {
+        saveEl.style.setProperty('display', 'none', 'important');
+      } else if (pct > 0) {
+        saveEl.style.setProperty('display', 'inline-flex', 'important');
+      } else {
+        saveEl.style.setProperty('display', 'none', 'important');
+      }
+    }
+  }
+
+  function updateAllCards(subscriptionActive) {
+    bundleCards.forEach(function (card) { updateCard(card, subscriptionActive); });
+  }
+
+  function isSubscriptionActive() {
+    return !root.classList.contains('cw-subscription-disabled');
+  }
+
+  // ── Active bundle ─────────────────────────────────────────────────────────
+
+  function syncFormState(card) {
+    var data    = getCardData(card);
+    var variant = getVariantById(data.variantId);
+    var planId  = isSubscriptionActive() ? data.sellingPlanId : '';
+
+    syncVariantInputs(data.variantId);
+    syncOptionSelectors(variant);
+    syncSellingPlan(planId);
+
+    if (localVariantInput)     localVariantInput.value     = data.variantId;
+    if (localSellingPlanInput) localSellingPlanInput.value = data.sellingPlanId;
+  }
+
+  function setActiveBundle(bundle) {
+    state.bundle = String(bundle);
+
+    bundleCards.forEach(function (card) {
+      var active = card.getAttribute('data-bundle') === state.bundle;
+      card.classList.toggle('is-active', active);
+      card.setAttribute('aria-pressed', active ? 'true' : 'false');
+
+      var radio = card.querySelector('[data-bundle-radio]');
+      if (radio) radio.classList.toggle('is-active', active);
+
+      if (active) syncFormState(card);
+    });
+
+    updateAllCards(isSubscriptionActive());
+  }
+
+  function getActiveCard() {
+    return root.querySelector('[data-bundle-card].is-active') || bundleCards[0];
+  }
+
+  // ── Events ────────────────────────────────────────────────────────────────
+
+  bundleCards.forEach(function (card) {
+    card.addEventListener('click', function (e) {
+      e.preventDefault();
+      e.stopPropagation();
+      setActiveBundle(card.getAttribute('data-bundle'));
+    });
+  });
+
+  var productForm = getProductForm();
+  if (productForm) {
+    productForm.addEventListener('submit', function () {
+      var active = getActiveCard();
+      if (active) syncFormState(active);
+    }, true);
+  }
+
+  // ── Init ──────────────────────────────────────────────────────────────────
+
+  var defaultActive = root.querySelector('[data-bundle-card].is-active');
+  setActiveBundle(
+    defaultActive
+      ? defaultActive.getAttribute('data-bundle')
+      : (bundleCards[0] ? bundleCards[0].getAttribute('data-bundle') : '1')
+  );
+})();
+</script>
+
+<script>
+(function () {
+  'use strict';
+
+  var root = document.querySelector('[data-cw-filters-bundle-picker]');
+  if (!root || root.dataset.subscriptionToggleFix === 'true') return;
+  root.dataset.subscriptionToggleFix = 'true';
+
+  var subscriptionBox  = root.querySelector('.cw-filters-bundle-picker__purchase');
+  var subscriptionIcon = root.querySelector('.cw-filters-bundle-picker__purchase-icon');
+
+  function dispatch(el) {
+    if (!el) return;
+    el.dispatchEvent(new Event('input',  { bubbles: true }));
+    el.dispatchEvent(new Event('change', { bubbles: true }));
+  }
+
+  function getActiveCurrency() {
+    return (
+      (window.Shopify && window.Shopify.currency && window.Shopify.currency.active) ||
+      'USD'
+    );
+  }
+
+  function formatMoney(cents) {
+    cents = Number(cents || 0);
+    // Outside USD use the market's own money format ("€" -> "€22,36"), like Shopify's prices (2026-10-07)
+    var cur = getActiveCurrency();
+    var el = document.querySelector('[data-cw-money-format]');
+    var fmt = cur !== 'USD' && el && (el.getAttribute('data-money-format') || '').replace(/<[^>]*>/g, '').trim();
+    if (fmt && /\{\{\s*\w+\s*\}\}/.test(fmt)) {
+      var amt = cents / 100;
+      var fmtNum = function (d, th, dec) { var p = amt.toFixed(d).split('.'); p[0] = p[0].replace(/\B(?=(\d{3})+(?!\d))/g, th); return p.length > 1 ? p[0] + dec + p[1] : p[0]; };
+      return fmt.replace(/\{\{\s*(\w+)\s*\}\}/, function (_, key) {
+        if (key === 'amount_with_comma_separator') return fmtNum(2, '.', ',');
+        if (key === 'amount_no_decimals_with_comma_separator') return fmtNum(0, '.', ',');
+        if (key === 'amount_no_decimals') return fmtNum(0, ',', '.');
+        if (key === 'amount_with_apostrophe_separator') return fmtNum(2, "'", '.');
+        return fmtNum(2, ',', '.');
+      });
+    }
+    try {
+      return new Intl.NumberFormat(undefined, {
+        style: 'currency',
+        currency: getActiveCurrency(),
+        minimumFractionDigits: 2,
+        maximumFractionDigits: 2
+      }).format(cents / 100);
+    } catch (e) {
+      if (window.Shopify && typeof window.Shopify.formatMoney === 'function') {
+        return window.Shopify.formatMoney(cents, '$');
+      }
+      return '$' + (cents / 100).toFixed(2);
+    }
+  }
+
+  function calcSavePct(price, compare) {
+    price   = Number(price   || 0);
+    compare = Number(compare || 0);
+    if (!price || !compare || compare <= price) return 0;
+    return Math.round(((compare - price) / compare) * 100);
+  }
+
+  function getActiveCard() {
+    return root.querySelector('[data-bundle-card].is-active') ||
+           root.querySelector('[data-bundle-card]');
+  }
+
+  function getSellingPlanForm() {
+    return (
+      (root.closest('product-form') && root.closest('product-form').querySelector('form')) ||
+      root.closest('form[action*="/cart/add"]') ||
+      document.querySelector('product-form form[action*="/cart/add"]') ||
+      document.querySelector('form[action*="/cart/add"]')
+    );
+  }
+
+  function setSellingPlan(active) {
+  var card   = getActiveCard();
+  var planId = (active && card) ? (card.getAttribute('data-selling-plan-id') || '') : '';
+
+  document.querySelectorAll(
+    'form[action*="/cart/add"] input[name="selling_plan"], product-form input[name="selling_plan"],' +
+    'form[action*="/cart/add"] select[name="selling_plan"], product-form select[name="selling_plan"]'
+  ).forEach(function (input) {
+    input.value    = active ? planId : '';
+    input.disabled = !active;
+    dispatch(input);
+  });
+
+  var form = getSellingPlanForm();
+  if (form) {
+    var hidden = form.querySelector('input[name="selling_plan"]');
+    if (!hidden) {
+      hidden = document.createElement('input');
+      hidden.type = 'hidden';
+      hidden.name = 'selling_plan';
+      form.appendChild(hidden);
+    }
+    hidden.value    = active ? planId : '';
+    hidden.disabled = !active;
+    dispatch(hidden);
+  }
+}
+
+  function updateAllPrices(active) {
+    root.querySelectorAll('[data-bundle-card]').forEach(function (card) {
+      var bundle     = card.getAttribute('data-bundle');
+      var priceEl    = root.querySelector('[data-bundle-price="'   + bundle + '"]');
+      var compareEl  = root.querySelector('[data-bundle-compare="' + bundle + '"]');
+      var saveEl     = root.querySelector('[data-bundle-save="'    + bundle + '"]');
+      var tagEl      = card.querySelector('.cw-filters-bundle-picker__tag');
+
+      var price, compare;
+
+      var regularPrice = Number(card.getAttribute('data-regular-price') || 0);
+      var regularCompare = Number(card.getAttribute('data-regular-compare') || 0);
+
+      if (active) {
+        price = Number(card.getAttribute('data-subscription-price') || 0);
+
+        if (String(bundle) === '1') {
+          compare = regularPrice > price ? regularPrice : 0;
+        } else {
+          compare = regularCompare > price ? regularCompare : 0;
+        }
+      } else {
+        price = regularPrice;
+
+        if (String(bundle) === '1') {
+          compare = 0;
+        } else {
+          compare = regularCompare > price ? regularCompare : 0;
+        }
+      }
+
+      if (priceEl)   priceEl.textContent = price ? formatMoney(price) : '';
+      if (compareEl) {
+        compareEl.textContent  = compare ? formatMoney(compare) : '';
+        compareEl.style.display = compare ? '' : 'none';
+      }
+      if (saveEl) {
+        var pct = calcSavePct(price, compare);
+        saveEl.textContent = "SAVE" + ' ' + pct + '%';
+
+        if (!active && String(bundle) === '1') {
+          saveEl.style.setProperty('display', 'none', 'important');
+        } else if (pct > 0) {
+          saveEl.style.setProperty('display', 'inline-flex', 'important');
+        } else {
+          saveEl.style.setProperty('display', 'none', 'important');
+        }
+      }
+      if (tagEl) tagEl.style.display = '';
+    });
+  }
+
+  function setCheckmark(active) {
+    if (!subscriptionIcon) return;
+    var path = subscriptionIcon.querySelector('svg path');
+    if (path) path.style.display = active ? '' : 'none';
+  }
+
+  function updateSubtitles(active) {
+    root.querySelectorAll('[data-bundle-subtitle]').forEach(function (subtitle) {
+      var text = active
+        ? subtitle.getAttribute('data-subtitle-on')
+        : subtitle.getAttribute('data-subtitle-off');
+
+      subtitle.textContent = text || '';
+    });
+  }
+
+  function setSubscriptionActive(active) {
+    root.classList.toggle('cw-subscription-disabled', !active);
+    setCheckmark(active);
+    setSellingPlan(active);
+    updateAllPrices(active);
+    updateSubtitles(active);
+
+    if (subscriptionBox) {
+      subscriptionBox.classList.toggle('is-active', active);
+      subscriptionBox.setAttribute('aria-pressed', active ? 'true' : 'false');
+    }
+  }
+
+  function toggleSubscription(e) {
+    e.preventDefault();
+    e.stopPropagation();
+    setSubscriptionActive(root.classList.contains('cw-subscription-disabled'));
+  }
+
+  if (subscriptionBox) {
+    subscriptionBox.style.cursor = 'pointer';
+    subscriptionBox.setAttribute('role', 'button');
+    subscriptionBox.setAttribute('aria-pressed', 'true');
+    subscriptionBox.addEventListener('click', toggleSubscription, true);
+  }
+
+  if (subscriptionIcon) {
+    subscriptionIcon.style.cursor = 'pointer';
+    subscriptionIcon.addEventListener('click', toggleSubscription, true);
+  }
+
+  // Re-sync selling plan when bundle card changes
+  document.addEventListener('click', function (e) {
+    var card = e.target.closest('[data-bundle-card]');
+    if (!card || !root.contains(card)) return;
+    var active = !root.classList.contains('cw-subscription-disabled');
+    setSellingPlan(active);
+    requestAnimationFrame(function () { setSellingPlan(active); });
+  }, true);
+
+  document.addEventListener('submit', function (e) {
+  if (!e.target.matches('form[action*="/cart/add"]')) return;
+
+  var active = !root.classList.contains('cw-subscription-disabled');
+
+  if (active) {
+    setSellingPlan(true);
+    return;
+  }
+
+  // Subscription OFF — guarantee no plan leaves with THIS submission.
+
+  // 1) Empty + disable every selling_plan input in the form
+  //    (catches re-rendered or late-injected inputs the toggle never saw).
+  e.target.querySelectorAll('[name="selling_plan"]').forEach(function (input) {
+    input.value = '';
+    input.disabled = true;
+  });
+
+  // 2) Strip the card attribute too, in case add-to-cart reads it directly.
+  //    Transient: restore on the next tick so the toggle still works afterward.
+  var saved = [];
+  root.querySelectorAll('[data-bundle-card]').forEach(function (c) {
+    saved.push([c, c.getAttribute('data-selling-plan-id')]);
+    c.removeAttribute('data-selling-plan-id');
+  });
+  setTimeout(function () {
+    saved.forEach(function (pair) {
+      if (pair[1] != null) pair[0].setAttribute('data-selling-plan-id', pair[1]);
+    });
+  }, 0);
+}, true);
+
+  // Init with subscription active by default
+  var purchaseOptions = root.querySelector('.cw-filters-bundle-picker__purchase-options');
+  setSubscriptionActive(!!purchaseOptions);
+})();
+</script>
+
+<script>
+(function () {
+  'use strict';
+
+  var root = document.querySelector('[data-cw-filters-bundle-picker]');
+  if (!root || root.dataset.galleryBundleSync === 'true') return;
+  root.dataset.galleryBundleSync = 'true';
+
+  // Each pack shows its own variant image. The gallery is product.media, so map variant -> media position.
+  // Falls back to the old "bundle N = gallery image N" when a pack has no variant image. (Rey 2026-10-21)
+  var packMediaIndex = {"51926347579675": 0,"51926347612443": 1,"51926347645211": 2,"51926347677979": 3,};
+
+  function selectImageByBundle(bundle, variantId) {
+    var index = packMediaIndex[String(variantId)];
+    if (typeof index !== 'number') index = Number(bundle); // bundle index maps 1:1 to gallery index
+    if (!index) return;
+
+    if (typeof window.selectGalleryImage === 'function') {
+      window.selectGalleryImage(index);
+      return;
+    }
+
+    var thumbs = document.querySelectorAll('.main-product__gallery-thumb');
+    if (thumbs[index]) thumbs[index].click();
+  }
+
+  document.addEventListener('click', function (e) {
+    var card = e.target.closest('[data-bundle-card]');
+    if (!card || !root.contains(card)) return;
+    setTimeout(function () { selectImageByBundle(card.getAttribute('data-bundle'), card.getAttribute('data-variant-id')); }, 0);
+  }, true);
+
+  var activeCard = root.querySelector('[data-bundle-card].is-active');
+  // On first load the gallery function (defined further down the page) doesn't exist yet; the thumb fallback threw
+  // 'selectGalleryImage is not defined'. Same result as before (gallery stays on its first image), without the error.
+  if (activeCard && typeof window.selectGalleryImage === 'function') selectImageByBundle(activeCard.getAttribute('data-bundle'), activeCard.getAttribute('data-variant-id'));})();
+</script>
+
+<script>
+(function () {
+  'use strict';
+
+  var root = document.querySelector('[data-cw-filters-bundle-picker]');
+  if (!root || root.dataset.subscriptionGapFix === 'true') return;
+  root.dataset.subscriptionGapFix = 'true';
+
+  var subscriptionBox = root.querySelector('.cw-filters-bundle-picker__purchase');
+  if (!subscriptionBox) return;
+
+  subscriptionBox.addEventListener('click', function (e) {
+    e.preventDefault();
+    e.stopPropagation();
+    root.classList.toggle('cw-subscription-gap-active');
+  }, true);
+})();
+</script>
+
+<script>
+(function () {
+  'use strict';
+
+  var root = document.querySelector('[data-cw-filters-bundle-picker]');
+  if (!root || root.dataset.layoutStabilizer === 'true') return;
+  root.dataset.layoutStabilizer = 'true';
+
+  function stabilize() {
+    root.querySelectorAll('[data-bundle-card]').forEach(function (card) {
+      var saveEl = card.querySelector('.cw-filters-bundle-picker__save');
+      if (saveEl) {
+        var saveText = saveEl.textContent.trim();
+        var isEmpty = !saveText
+          || saveText === ("SAVE" + ' 0%')
+          || saveText === ("SAVE" + '%');
+        var shouldHideFirstBadge = root.classList.contains('cw-subscription-disabled')
+          && String(card.getAttribute('data-bundle')) === '1';
+
+        if (isEmpty || shouldHideFirstBadge) {
+          saveEl.style.setProperty('display', 'none', 'important');
+        } else {
+          saveEl.style.setProperty('display', 'inline-flex', 'important');
+          saveEl.style.visibility = 'visible';
+        }
+      }
+
+      var compareEl = card.querySelector('[data-bundle-compare]');
+      if (compareEl) {
+        var hasCompare = compareEl.textContent.trim();
+        if (hasCompare) {
+          compareEl.style.setProperty('display', 'block', 'important');
+          compareEl.style.visibility = 'visible';
+        } else {
+          compareEl.style.setProperty('display', 'none', 'important');
+        }
+      }
+    });
+  }
+
+  var observer = new MutationObserver(function (mutations) {
+    var relevant = mutations.some(function (m) {
+      var t = m.target;
+      return (
+        (t.dataset && ('bundlePrice' in t.dataset || 'bundleCompare' in t.dataset)) ||
+        (t.closest && (t.closest('[data-bundle-compare]') || t.closest('.cw-filters-bundle-picker__save')))
+      );
+    });
+    if (relevant) stabilize();
+  });
+
+  observer.observe(root, {
+    subtree: true,
+    childList: true,
+    characterData: true,
+    attributes: true,
+    attributeFilter: ['style']
+  });
+
+  stabilize();
+})();
+</script>
+
+
+
+          
+
+      
+
+        
+
+            <div class="main-product__buy-button" >
+
+              <div class="main-product__stock">
+
+                <div class="main-product__availability">
+
+                  <span class="main-product__dot main-product__dot--red"></span>
+
+                  Low stock available
+
+                </div>
+
+                <div class="main-product__delivrey-time"><img
+
+                    src="/ext/flagcdn.com/w40/us.png"
+
+                    class="main-product__country-flag-large"
+
+                    alt="United States"
+
+                    onerror="this.style.display='none'">
+
+                  <div><p>Fast Shipping<br>Ships by <strong>Thu, Dec 10</strong></p>
+</div>
+
+                </div>
+
+              </div>
+
+
+
+              
+<div class="product-block">
+<script id="pf-config" type="application/json">
+  {
+    "product": {"id":10178325479707,"title":"AC Adapter for The DoggySpout™","handle":"ac-adapter-for-the-doggyspout™","description":"\u003cp\u003eAdapter for DoggySpout\u003c\/p\u003e","published_at":"2026-03-24T02:12:16-06:00","created_at":"2026-03-24T02:12:16-06:00","vendor":"KittySpout","type":"Replacement Parts","tags":["adapter","block-sticky-atc-bar","filters \u0026 parts"],"price":1299,"price_min":1299,"price_max":1299,"available":true,"price_varies":false,"compare_at_price":null,"compare_at_price_min":0,"compare_at_price_max":0,"compare_at_price_varies":false,"variants":[{"id":51926347579675,"title":"US AC Adapter","option1":"US AC Adapter","option2":null,"option3":null,"sku":"ACC-ADT-TA-1","requires_shipping":true,"taxable":true,"featured_image":{"id":50709492793627,"product_id":10178325479707,"position":1,"created_at":"2026-03-24T02:12:16-06:00","updated_at":"2026-03-24T02:12:18-06:00","alt":null,"width":671,"height":571,"src":"\/cdn\/shop\/files\/WhatsAppImage2021-07-20at00.01.12.jpg","variant_ids":[51926347579675]},"available":true,"name":"AC Adapter for The DoggySpout™ - US AC Adapter","public_title":"US AC Adapter","options":["US AC Adapter"],"price":1299,"weight":40,"compare_at_price":null,"inventory_management":"shopify","barcode":null,"featured_media":{"alt":null,"id":41996812255515,"position":1,"preview_image":{"aspect_ratio":1.175,"height":571,"width":671,"src":"\/cdn\/shop\/files\/WhatsAppImage2021-07-20at00.01.12.jpg"}},"requires_selling_plan":false,"selling_plan_allocations":[],"quantity_rule":{"min":1,"max":null,"increment":1}},{"id":51926347612443,"title":"UK AC Adapter","option1":"UK AC Adapter","option2":null,"option3":null,"sku":"ACC-ADT-TA-2","requires_shipping":true,"taxable":true,"featured_image":{"id":53465504809243,"product_id":10178325479707,"position":2,"created_at":"2026-10-29T04:15:39-06:00","updated_at":"2026-10-29T04:15:41-06:00","alt":"AC Adapter UK","width":800,"height":800,"src":"\/cdn\/shop\/files\/AC_Adapter_ACC-ADT-TA-2.png","variant_ids":[51926347612443]},"available":true,"name":"AC Adapter for The DoggySpout™ - UK AC Adapter","public_title":"UK AC Adapter","options":["UK AC Adapter"],"price":1299,"weight":50,"compare_at_price":null,"inventory_management":"shopify","barcode":null,"featured_media":{"alt":"AC Adapter UK","id":44455492452635,"position":2,"preview_image":{"aspect_ratio":1.0,"height":800,"width":800,"src":"\/cdn\/shop\/files\/AC_Adapter_ACC-ADT-TA-2.png"}},"requires_selling_plan":false,"selling_plan_allocations":[],"quantity_rule":{"min":1,"max":null,"increment":1}},{"id":51926347645211,"title":"AU AC Adapter","option1":"AU AC Adapter","option2":null,"option3":null,"sku":"ACC-ADT-TA-3","requires_shipping":true,"taxable":true,"featured_image":{"id":53465513034011,"product_id":10178325479707,"position":3,"created_at":"2026-10-29T04:15:57-06:00","updated_at":"2026-10-29T04:15:58-06:00","alt":"AC Adapter AU","width":584,"height":473,"src":"\/cdn\/shop\/files\/AC_Adapter_ACC-ADT-TA-3.png","variant_ids":[51926347645211]},"available":true,"name":"AC Adapter for The DoggySpout™ - AU AC Adapter","public_title":"AU AC Adapter","options":["AU AC Adapter"],"price":1299,"weight":50,"compare_at_price":null,"inventory_management":"shopify","barcode":null,"featured_media":{"alt":"AC Adapter AU","id":44455500316955,"position":3,"preview_image":{"aspect_ratio":1.235,"height":473,"width":584,"src":"\/cdn\/shop\/files\/AC_Adapter_ACC-ADT-TA-3.png"}},"requires_selling_plan":false,"selling_plan_allocations":[],"quantity_rule":{"min":1,"max":null,"increment":1}},{"id":51926347677979,"title":"EU AC Adapter","option1":"EU AC Adapter","option2":null,"option3":null,"sku":"ACC-ADT-TA-4","requires_shipping":true,"taxable":true,"featured_image":{"id":53465520734491,"product_id":10178325479707,"position":4,"created_at":"2026-10-29T04:16:14-06:00","updated_at":"2026-10-29T04:16:16-06:00","alt":"AC Adapter EU","width":800,"height":800,"src":"\/cdn\/shop\/files\/AC_Adapter_ACC-ADT-TA-4.jpg","variant_ids":[51926347677979]},"available":true,"name":"AC Adapter for The DoggySpout™ - EU AC Adapter","public_title":"EU AC Adapter","options":["EU AC Adapter"],"price":1299,"weight":50,"compare_at_price":null,"inventory_management":"shopify","barcode":null,"featured_media":{"alt":"AC Adapter EU","id":44455507788059,"position":4,"preview_image":{"aspect_ratio":1.0,"height":800,"width":800,"src":"\/cdn\/shop\/files\/AC_Adapter_ACC-ADT-TA-4.jpg"}},"requires_selling_plan":false,"selling_plan_allocations":[],"quantity_rule":{"min":1,"max":null,"increment":1}}],"images":["\/cdn\/shop\/files\/WhatsAppImage2021-07-20at00.01.12.jpg","\/cdn\/shop\/files\/AC_Adapter_ACC-ADT-TA-2.png","\/cdn\/shop\/files\/AC_Adapter_ACC-ADT-TA-3.png","\/cdn\/shop\/files\/AC_Adapter_ACC-ADT-TA-4.jpg"],"featured_image":"\/cdn\/shop\/files\/WhatsAppImage2021-07-20at00.01.12.jpg","options":["Country"],"media":[{"alt":null,"id":41996812255515,"position":1,"preview_image":{"aspect_ratio":1.175,"height":571,"width":671,"src":"\/cdn\/shop\/files\/WhatsAppImage2021-07-20at00.01.12.jpg"},"aspect_ratio":1.175,"height":571,"media_type":"image","src":"\/cdn\/shop\/files\/WhatsAppImage2021-07-20at00.01.12.jpg","width":671},{"alt":"AC Adapter UK","id":44455492452635,"position":2,"preview_image":{"aspect_ratio":1.0,"height":800,"width":800,"src":"\/cdn\/shop\/files\/AC_Adapter_ACC-ADT-TA-2.png"},"aspect_ratio":1.0,"height":800,"media_type":"image","src":"\/cdn\/shop\/files\/AC_Adapter_ACC-ADT-TA-2.png","width":800},{"alt":"AC Adapter AU","id":44455500316955,"position":3,"preview_image":{"aspect_ratio":1.235,"height":473,"width":584,"src":"\/cdn\/shop\/files\/AC_Adapter_ACC-ADT-TA-3.png"},"aspect_ratio":1.235,"height":473,"media_type":"image","src":"\/cdn\/shop\/files\/AC_Adapter_ACC-ADT-TA-3.png","width":584},{"alt":"AC Adapter EU","id":44455507788059,"position":4,"preview_image":{"aspect_ratio":1.0,"height":800,"width":800,"src":"\/cdn\/shop\/files\/AC_Adapter_ACC-ADT-TA-4.jpg"},"aspect_ratio":1.0,"height":800,"media_type":"image","src":"\/cdn\/shop\/files\/AC_Adapter_ACC-ADT-TA-4.jpg","width":800}],"requires_selling_plan":false,"selling_plan_groups":[],"content":"\u003cp\u003eAdapter for DoggySpout\u003c\/p\u003e"},
+    "moneyFormat": "${{amount}} USD",
+    "giftRule": {
+      "triggerIds": [
+        10178325479707
+,51926347579675
+,51926347612443
+,51926347645211
+,51926347677979
+],
+      "gifts": []
+    },
+    "variantGiftRules": {}
+  }
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <script type="text/javascript">
+    var shipTimerData = null;
+  </script>
+
+  <div class="ship-timer-display-box" style="padding:10px 0px;">
+    <span class='ship-timer-display'></span>
+  </div>
+
+
+
+
+<form method="post" action="/cart/add" id="AddToCartForm-template--29911323803931__cw_main_product_mD3nX4-10178325479707" accept-charset="UTF-8" class="product-single__form" enctype="multipart/form-data" data-productid="10178325479707"><input type="hidden" name="form_type" value="product" /><input type="hidden" name="utf8" value="✓" /><div class="add-ones-product-hidden-inputs-wrapper" ></div><input
+      type="hidden"
+      name="quantity"
+      value="1"
+      id="product-form-quantity-input"
+    ><button
+    type="submit"
+    name="add"
+    data-add-to-cart
+    class="btn btn--full add-to-cart"
+    
+  >
+<span
+  data-add-to-cart-text
+  data-default-text="ADD TO CART"
+>
+  ADD TO CART
+</span>
+  </button><div class="shopify-payment-terms product__policies">
+    
+  </div><select
+    name="id"
+    data-productid="10178325479707"
+    data-product-select
+    class="product-single__variants no-js"
+  ><option
+          selected="selected"
+          value="51926347579675"
+          data-title="US AC Adapter"
+        >
+          US AC Adapter — $12.99 USD
+        </option><option
+          
+          value="51926347612443"
+          data-title="UK AC Adapter"
+        >
+          UK AC Adapter — $12.99 USD
+        </option><option
+          
+          value="51926347645211"
+          data-title="AU AC Adapter"
+        >
+          AU AC Adapter — $12.99 USD
+        </option><option
+          
+          value="51926347677979"
+          data-title="EU AC Adapter"
+        >
+          EU AC Adapter — $12.99 USD
+        </option></select><input type="hidden" name="product-id" value="10178325479707" /><input type="hidden" name="section-id" value="template--29911323803931__cw_main_product_mD3nX4" /></form><script src="/cdn/shop/t/17/assets/product-form-atc.js" defer></script><script>
+(function () {
+  if (window.__pfSellingPlanSync) return; window.__pfSellingPlanSync = true;
+  function fix(form) {
+    if (!form || !form.querySelector) return;
+    var inp = form.querySelector('input[name="selling_plan"][data-sp-map]');
+    var sel = form.querySelector('[name="id"]');
+    if (!inp || !sel || !inp.value) return;
+    var map; try { map = JSON.parse(inp.getAttribute('data-sp-map')); } catch (e) { return; }
+    var plans = (map[String(sel.value)] || []).map(String);
+    if (plans.length && plans.indexOf(String(inp.value)) < 0) inp.value = plans[0];
+  }
+  function all() { document.querySelectorAll('form[action*="/cart/add"]').forEach(fix); }
+  document.addEventListener('variant:change', function () { setTimeout(all, 0); });
+  document.addEventListener('change', function (e) {
+    var f = e.target && e.target.closest && e.target.closest('form[action*="/cart/add"]');
+    setTimeout(function () { f ? fix(f) : all(); }, 0);
+  }, true);
+  document.addEventListener('submit', function (e) { if (e.target && e.target.matches && e.target.matches('form[action*="/cart/add"]')) fix(e.target); }, true);
+  document.addEventListener('click', function (e) {
+    var b = e.target && e.target.closest && e.target.closest('[data-add-to-cart],button[name="add"]');
+    if (b && b.form) fix(b.form);
+  }, true);
+})();
+</script>
+</div></div>
+
+
+
+          
+
+      
+
+        
+
+            <div class="main-product__secure-block" >
+
+
+
+              <div class="main-product__guarantee-grid">
+
+                <div class="main-product__guarantee-item">
+
+                  
+
+                    <svg
+
+                      class="main-product__icon-svg"
+
+                      viewBox="0 0 24 24"
+
+                      fill="currentColor"><path d="M20 8h-3V4H3c-1.1 0-2 .9-2 2v11h2c0 1.66 1.34 3 3 3s3-1.34 3-3h6c0 1.66 1.34 3 3 3s3-1.34 3-3h2v-5l-3-4zM6 18.5c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm13.5-9l1.96 2.5H17V9.5h2.5zm-1.5 9c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z" /></svg>
+
+                  
+
+                  <span>Free Shipping Worldwide</span>
+
+                </div>
+
+
+
+                <div class="main-product__guarantee-item">
+
+                  
+
+                    <svg
+
+                      class="main-product__icon-svg"
+
+                      viewBox="0 0 24 24"
+
+                      fill="currentColor"><path d="M12 2C6.47 2 2 6.47 2 12s4.47 10 10 10 10-4.47 10-10S17.53 2 12 2zm5 13.59L15.59 17 12 13.41 8.41 17 7 15.59 10.59 12 7 8.41 8.41 7 12 10.59 15.59 7 17 8.41 13.41 12 17 15.59z" /></svg>
+
+                  
+
+                  <span>Vet Tested & Recommended</span>
+
+                </div>
+
+
+
+                <div class="main-product__guarantee-item">
+
+                  
+
+                    <svg
+
+                      class="main-product__icon-svg"
+
+                      viewBox="0 0 24 24"
+
+                      fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z" /></svg>
+
+                  
+
+                  <span>365 Days Satisfaction Guarantee</span>
+
+                </div>
+
+              </div>
+
+
+
+              <div class="main-product__secure-header">
+
+                <svg
+
+                  xmlns="http://www.w3.org/2000/svg"
+
+                  width="18"
+
+                  height="18"
+
+                  viewBox="0 0 18 18"
+
+                  fill="none">
+
+                  <path d="M4.5 16.5C4.0875 16.5 3.73438 16.3531 3.44063 16.0594C3.14687 15.7656 3 15.4125 3 15V7.5C3 7.0875 3.14687 6.73438 3.44063 6.44063C3.73438 6.14688 4.0875 6 4.5 6H5.25V4.5C5.25 3.4625 5.61563 2.57813 6.34688 1.84688C7.07812 1.11563 7.9625 0.75 9 0.75C10.0375 0.75 10.9219 1.11563 11.6531 1.84688C12.3844 2.57813 12.75 3.4625 12.75 4.5V6H13.5C13.9125 6 14.2656 6.14688 14.5594 6.44063C14.8531 6.73438 15 7.0875 15 7.5V15C15 15.4125 14.8531 15.7656 14.5594 16.0594C14.2656 16.3531 13.9125 16.5 13.5 16.5H4.5ZM9 12.75C9.4125 12.75 9.76563 12.6031 10.0594 12.3094C10.3531 12.0156 10.5 11.6625 10.5 11.25C10.5 10.8375 10.3531 10.4844 10.0594 10.1906C9.76563 9.89688 9.4125 9.75 9 9.75C8.5875 9.75 8.23438 9.89688 7.94063 10.1906C7.64688 10.4844 7.5 10.8375 7.5 11.25C7.5 11.6625 7.64688 12.0156 7.94063 12.3094C8.23438 12.6031 8.5875 12.75 9 12.75ZM6.75 6H11.25V4.5C11.25 3.875 11.0312 3.34375 10.5938 2.90625C10.1563 2.46875 9.625 2.25 9 2.25C8.375 2.25 7.84375 2.46875 7.40625 2.90625C6.96875 3.34375 6.75 3.875 6.75 4.5V6Z" fill="black" />
+
+                </svg>
+
+                Guaranteed Secure Checkout
+
+              </div>
+
+
+
+              
+<ul class="main-product__flags-container inline-list payment-icons footer__section"><li class="icon--payment">
+
+                        <svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 38 24" width="38" height="24" fill="none" aria-labelledby="pi-american_express"><title id="pi-american_express">American Express</title><rect x=".5" y=".5" width="37" height="23" rx="2.5" stroke="#000" stroke-opacity=".07" fill="none"/><path d="M35 0H3C1.3 0 0 1.3 0 3V21C0 22.7 1.4 24 3 24H35C36.7 24 38 22.7 38 21V3C38 1.3 36.6 0 35 0Z" fill="#0071CE" style="fill:#0071CE;fill:color(display-p3 0.0000 0.4431 0.8078);fill-opacity:1;"/><path d="M3 0.5H35C36.3348 0.5 37.5 1.58692 37.5 3V21C37.5 22.4239 36.4239 23.5 35 23.5H3C1.66524 23.5 0.5 22.4131 0.5 21V3C0.5 1.57614 1.57614 0.5 3 0.5Z" stroke="black" stroke-opacity="0.07" style="stroke:black;stroke-opacity:0.07;"/><path d="M25.8662 6.33203V3H31L31.8662 5.5332L32.7334 3H37V14.2002H36.7998L34.8672 16.2656L36.7998 18.3594H37V21.2666H33.5996L31.9336 19.3994L30.2002 21.2666H19.4668V12.666H16L20.2666 3H24.4004L25.8662 6.33203ZM20.5996 20.2656H27V18.5322H22.666V17.3994H26.8662V15.666H22.666V14.5322H27V12.7988H20.5996V20.2656ZM30.5332 16.5322L27 20.2656H29.5996L31.8662 17.8662L34.0664 20.2656H36.7324L33.1992 16.4658L36.7324 12.7988H34.1328L31.8662 15.1992L29.7324 12.7988H27L30.5332 16.5322ZM17.666 11.7324H19.9326L20.5332 10.1992H23.999L24.666 11.7324H26.999L23.666 4.19922H20.999L17.666 11.7324ZM33.5996 4.19922L31.9326 8.86621L30.1992 4.19922H27V11.666H29.0664V6.39941L31 11.666H32.7998L34.7324 6.39941V11.666H36.7324V4.13281L33.5996 4.19922ZM23.2656 8.46582H21.2656L22.2656 5.99902L23.2656 8.46582Z" fill="white" style="fill:white;fill-opacity:1;"/></svg>
+
+
+                      </li><li class="icon--payment">
+
+                        <svg version="1.1" xmlns="http://www.w3.org/2000/svg" role="img" x="0" y="0" width="38" height="24" viewBox="0 0 165.521 105.965" xml:space="preserve" aria-labelledby="pi-apple_pay"><title id="pi-apple_pay">Apple Pay</title><path fill="#000" d="M150.698 0H14.823c-.566 0-1.133 0-1.698.003-.477.004-.953.009-1.43.022-1.039.028-2.087.09-3.113.274a10.51 10.51 0 0 0-2.958.975 9.932 9.932 0 0 0-4.35 4.35 10.463 10.463 0 0 0-.975 2.96C.113 9.611.052 10.658.024 11.696a70.22 70.22 0 0 0-.022 1.43C0 13.69 0 14.256 0 14.823v76.318c0 .567 0 1.132.002 1.699.003.476.009.953.022 1.43.028 1.036.09 2.084.275 3.11a10.46 10.46 0 0 0 .974 2.96 9.897 9.897 0 0 0 1.83 2.52 9.874 9.874 0 0 0 2.52 1.83c.947.483 1.917.79 2.96.977 1.025.183 2.073.245 3.112.273.477.011.953.017 1.43.02.565.004 1.132.004 1.698.004h135.875c.565 0 1.132 0 1.697-.004.476-.002.952-.009 1.431-.02 1.037-.028 2.085-.09 3.113-.273a10.478 10.478 0 0 0 2.958-.977 9.955 9.955 0 0 0 4.35-4.35c.483-.947.789-1.917.974-2.96.186-1.026.246-2.074.274-3.11.013-.477.02-.954.022-1.43.004-.567.004-1.132.004-1.699V14.824c0-.567 0-1.133-.004-1.699a63.067 63.067 0 0 0-.022-1.429c-.028-1.038-.088-2.085-.274-3.112a10.4 10.4 0 0 0-.974-2.96 9.94 9.94 0 0 0-4.35-4.35A10.52 10.52 0 0 0 156.939.3c-1.028-.185-2.076-.246-3.113-.274a71.417 71.417 0 0 0-1.431-.022C151.83 0 151.263 0 150.698 0z" /><path fill="#FFF" d="M150.698 3.532l1.672.003c.452.003.905.008 1.36.02.793.022 1.719.065 2.583.22.75.135 1.38.34 1.984.648a6.392 6.392 0 0 1 2.804 2.807c.306.6.51 1.226.645 1.983.154.854.197 1.783.218 2.58.013.45.019.9.02 1.36.005.557.005 1.113.005 1.671v76.318c0 .558 0 1.114-.004 1.682-.002.45-.008.9-.02 1.35-.022.796-.065 1.725-.221 2.589a6.855 6.855 0 0 1-.645 1.975 6.397 6.397 0 0 1-2.808 2.807c-.6.306-1.228.511-1.971.645-.881.157-1.847.2-2.574.22-.457.01-.912.017-1.379.019-.555.004-1.113.004-1.669.004H14.801c-.55 0-1.1 0-1.66-.004a74.993 74.993 0 0 1-1.35-.018c-.744-.02-1.71-.064-2.584-.22a6.938 6.938 0 0 1-1.986-.65 6.337 6.337 0 0 1-1.622-1.18 6.355 6.355 0 0 1-1.178-1.623 6.935 6.935 0 0 1-.646-1.985c-.156-.863-.2-1.788-.22-2.578a66.088 66.088 0 0 1-.02-1.355l-.003-1.327V14.474l.002-1.325a66.7 66.7 0 0 1 .02-1.357c.022-.792.065-1.717.222-2.587a6.924 6.924 0 0 1 .646-1.981c.304-.598.7-1.144 1.18-1.623a6.386 6.386 0 0 1 1.624-1.18 6.96 6.96 0 0 1 1.98-.646c.865-.155 1.792-.198 2.586-.22.452-.012.905-.017 1.354-.02l1.677-.003h135.875" /><g><g><path fill="#000" d="M43.508 35.77c1.404-1.755 2.356-4.112 2.105-6.52-2.054.102-4.56 1.355-6.012 3.112-1.303 1.504-2.456 3.959-2.156 6.266 2.306.2 4.61-1.152 6.063-2.858" /><path fill="#000" d="M45.587 39.079c-3.35-.2-6.196 1.9-7.795 1.9-1.6 0-4.049-1.8-6.698-1.751-3.447.05-6.645 2-8.395 5.1-3.598 6.2-.95 15.4 2.55 20.45 1.699 2.5 3.747 5.25 6.445 5.151 2.55-.1 3.549-1.65 6.647-1.65 3.097 0 3.997 1.65 6.696 1.6 2.798-.05 4.548-2.5 6.247-5 1.95-2.85 2.747-5.6 2.797-5.75-.05-.05-5.396-2.101-5.446-8.251-.05-5.15 4.198-7.6 4.398-7.751-2.399-3.548-6.147-3.948-7.447-4.048" /></g><g><path fill="#000" d="M78.973 32.11c7.278 0 12.347 5.017 12.347 12.321 0 7.33-5.173 12.373-12.529 12.373h-8.058V69.62h-5.822V32.11h14.062zm-8.24 19.807h6.68c5.07 0 7.954-2.729 7.954-7.46 0-4.73-2.885-7.434-7.928-7.434h-6.706v14.894z" /><path fill="#000" d="M92.764 61.847c0-4.809 3.665-7.564 10.423-7.98l7.252-.442v-2.08c0-3.04-2.001-4.704-5.562-4.704-2.938 0-5.07 1.507-5.51 3.82h-5.252c.157-4.86 4.731-8.395 10.918-8.395 6.654 0 10.995 3.483 10.995 8.89v18.663h-5.38v-4.497h-.13c-1.534 2.937-4.914 4.782-8.579 4.782-5.406 0-9.175-3.222-9.175-8.057zm17.675-2.417v-2.106l-6.472.416c-3.64.234-5.536 1.585-5.536 3.95 0 2.288 1.975 3.77 5.068 3.77 3.95 0 6.94-2.522 6.94-6.03z" /><path fill="#000" d="M120.975 79.652v-4.496c.364.051 1.247.103 1.715.103 2.573 0 4.029-1.09 4.913-3.899l.52-1.663-9.852-27.293h6.082l6.863 22.146h.13l6.862-22.146h5.927l-10.216 28.67c-2.34 6.577-5.017 8.735-10.683 8.735-.442 0-1.872-.052-2.261-.157z" /></g></g></svg>
+
+
+                      </li><li class="icon--payment">
+
+                        <svg xmlns="http://www.w3.org/2000/svg" aria-labelledby="pi-bancontact" role="img" viewBox="0 0 38 24" width="38" height="24"><title id="pi-bancontact">Bancontact</title><path fill="#000" opacity=".07" d="M35 0H3C1.3 0 0 1.3 0 3v18c0 1.7 1.4 3 3 3h32c1.7 0 3-1.3 3-3V3c0-1.7-1.4-3-3-3z"/><path fill="#fff" d="M35 1c1.1 0 2 .9 2 2v18c0 1.1-.9 2-2 2H3c-1.1 0-2-.9-2-2V3c0-1.1.9-2 2-2h32"/><path d="M4.703 3.077h28.594c.139 0 .276.023.405.068.128.045.244.11.343.194a.9.9 0 0 1 .229.29c.053.107.08.223.08.34V20.03a.829.829 0 0 1-.31.631 1.164 1.164 0 0 1-.747.262H4.703a1.23 1.23 0 0 1-.405-.068 1.09 1.09 0 0 1-.343-.194.9.9 0 0 1-.229-.29.773.773 0 0 1-.08-.34V3.97c0-.118.027-.234.08-.342a.899.899 0 0 1 .23-.29c.098-.082.214-.148.342-.193a1.23 1.23 0 0 1 .405-.068Z" fill="#fff"/><path d="M6.38 18.562v-3.077h1.125c.818 0 1.344.259 1.344.795 0 .304-.167.515-.401.638.338.132.536.387.536.734 0 .62-.536.91-1.37.91H6.38Zm.724-1.798h.537c.328 0 .468-.136.468-.387 0-.268-.255-.356-.599-.356h-.406v.743Zm0 1.262h.448c.438 0 .693-.093.693-.383 0-.286-.219-.404-.63-.404h-.51v.787Zm3.284.589c-.713 0-1.073-.295-1.073-.69 0-.436.422-.69 1.047-.695.156.002.31.014.464.035v-.105c0-.269-.183-.396-.531-.396a2.128 2.128 0 0 0-.688.105l-.13-.474a3.01 3.01 0 0 1 .9-.132c.767 0 1.147.343 1.147.936v1.222c-.214.093-.615.194-1.136.194Zm.438-.497v-.47a2.06 2.06 0 0 0-.37-.036c-.24 0-.427.08-.427.286 0 .185.156.281.432.281a.947.947 0 0 0 .365-.061Zm1.204.444v-2.106a3.699 3.699 0 0 1 1.177-.193c.76 0 1.198.316 1.198.9v1.399h-.719v-1.354c0-.303-.167-.444-.484-.444a1.267 1.267 0 0 0-.459.079v1.719h-.713Zm4.886-2.167-.135.479a1.834 1.834 0 0 0-.588-.11c-.422 0-.652.25-.652.664 0 .453.24.685.688.685.2-.004.397-.043.578-.114l.115.488a2.035 2.035 0 0 1-.75.128c-.865 0-1.365-.453-1.365-1.17 0-.712.495-1.182 1.323-1.182.27-.001.538.043.787.132Zm1.553 2.22c-.802 0-1.302-.47-1.302-1.178 0-.704.5-1.174 1.302-1.174.807 0 1.297.47 1.297 1.173 0 .708-.49 1.179-1.297 1.179Zm0-.502c.37 0 .563-.259.563-.677 0-.413-.193-.672-.563-.672-.364 0-.568.26-.568.672 0 .418.204.677.568.677Zm1.713.449v-2.106a3.699 3.699 0 0 1 1.177-.193c.76 0 1.198.316 1.198.9v1.399h-.719v-1.354c0-.303-.166-.444-.484-.444a1.268 1.268 0 0 0-.459.079v1.719h-.713Zm3.996.053c-.62 0-.938-.286-.938-.866v-.95h-.354v-.484h.355v-.488l.718-.03v.518h.578v.484h-.578v.94c0 .256.125.374.36.374.093 0 .185-.008.276-.026l.036.488c-.149.028-.3.041-.453.04Zm1.814 0c-.713 0-1.073-.295-1.073-.69 0-.436.422-.69 1.047-.695.155.002.31.014.464.035v-.105c0-.269-.183-.396-.532-.396a2.128 2.128 0 0 0-.687.105l-.13-.474a3.01 3.01 0 0 1 .9-.132c.766 0 1.146.343 1.146.936v1.222c-.213.093-.614.194-1.135.194Zm.438-.497v-.47a2.06 2.06 0 0 0-.37-.036c-.24 0-.427.08-.427.286 0 .185.156.281.432.281a.946.946 0 0 0 .365-.061Zm3.157-1.723-.136.479a1.834 1.834 0 0 0-.588-.11c-.422 0-.651.25-.651.664 0 .453.24.685.687.685.2-.004.397-.043.578-.114l.115.488a2.035 2.035 0 0 1-.75.128c-.865 0-1.365-.453-1.365-1.17 0-.712.495-1.182 1.323-1.182.27-.001.538.043.787.132Zm1.58 2.22c-.62 0-.938-.286-.938-.866v-.95h-.354v-.484h.354v-.488l.72-.03v.518h.577v.484h-.578v.94c0 .256.125.374.36.374.092 0 .185-.008.276-.026l.036.488c-.149.028-.3.041-.453.04Z" fill="#1E3764"/><path d="M11.394 13.946c3.803 0 5.705-2.14 7.606-4.28H6.38v4.28h5.014Z" fill="url(#pi-bancontact-a)"/><path d="M26.607 5.385c-3.804 0-5.705 2.14-7.607 4.28h12.62v-4.28h-5.013Z" fill="url(#pi-bancontact-b)"/><defs><linearGradient id="pi-bancontact-a" x1="8.933" y1="12.003" x2="17.734" y2="8.13" gradientUnits="userSpaceOnUse"><stop stop-color="#005AB9"/><stop offset="1" stop-color="#1E3764"/></linearGradient><linearGradient id="pi-bancontact-b" x1="19.764" y1="10.037" x2="29.171" y2="6.235" gradientUnits="userSpaceOnUse"><stop stop-color="#FBA900"/><stop offset="1" stop-color="#FFD800"/></linearGradient></defs></svg>
+
+                      </li><li class="icon--payment">
+
+                        <svg width="38" height="24" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 38 24" aria-labelledby="pi-bizum"><title id="pi-bizum">Bizum</title><path d="M35 0H3C1.3 0 0 1.3 0 3v18a3 3 0 003 3h32c1.7 0 3-1.3 3-3V3a3 3 0 00-3-3z" opacity=".07"/><path fill="#fff" d="M35 1a2 2 0 012 2v18a2 2 0 01-2 2H3a2 2 0 01-2-2V3c0-1.1.9-2 2-2h32"/><path fill="#05c0c7" fill-rule="evenodd" d="M18.81 10.55a.52.52 0 00-.52.51v3.88a.52.52 0 101.05 0v-3.88a.52.52 0 00-.53-.51zm0-1.93a.6.6 0 00-.59.59c0 .32.27.6.6.6a.6.6 0 000-1.2zm5.12 2.44c0-.32-.26-.44-.5-.44h-2.6c-.25 0-.46.2-.46.44 0 .26.2.46.46.46h1.71l-2.21 3.08a.55.55 0 00-.1.31c0 .33.26.5.48.5h2.76c.25 0 .46-.2.46-.45 0-.26-.2-.46-.46-.46H21.6l2.17-3.01a.7.7 0 00.15-.43zm-7.66 2.44c0 .63-.28 1.02-.92 1.02s-.9-.39-.9-1.02v-1.98h.94c.78 0 .88.42.88.9v1.08zm1.05-1.1c0-1.1-.57-1.8-1.9-1.8h-.96V9.14a.52.52 0 00-.52-.52.52.52 0 00-.52.52v4.36c0 1.08.58 1.96 1.95 1.96 1.36 0 1.96-.9 1.96-1.96v-1.11h-.01zm10.7-1.85a.52.52 0 00-.52.52v2.43c0 .63-.28 1.02-.92 1.02-.63 0-.9-.39-.9-1.02v-2.43a.52.52 0 00-.51-.52.52.52 0 00-.53.52v2.43c0 1.08.58 1.96 1.95 1.96s1.96-.9 1.96-1.96v-2.43a.54.54 0 00-.53-.52zM36 12.52c0-1.08-.5-1.96-1.87-1.96-.61 0-1.05.18-1.35.48-.3-.3-.74-.48-1.35-.48-1.36 0-1.87.9-1.87 1.96v2.43c0 .29.24.52.52.52.29 0 .52-.23.52-.52v-2.43c0-.63.2-1.02.83-1.02.63 0 .82.39.82 1.02v2.43c0 .29.24.52.52.52.29 0 .52-.23.52-.52v-2.43c0-.63.2-1.02.83-1.02.64 0 .83.39.83 1.02v2.43c0 .29.23.52.5.52.3 0 .53-.23.53-.52l.02-2.43zM3.87 10.56c.37.27.88.19 1.15-.18l.96-1.33a.82.82 0 10-1.33-.97l-.97 1.33a.83.83 0 00.2 1.15zm4.4-1.88a.82.82 0 00-1.15.18l-3.86 5.32a.82.82 0 101.33.97l3.86-5.32a.81.81 0 00-.18-1.15zM3.5 8.26a.82.82 0 10-1.32-.97.82.82 0 001.32.97zm5.86 7.3a.82.82 0 10-.97 1.33.82.82 0 10.97-1.33zm-1.5-2.1a.82.82 0 00-1.15.17l-.97 1.33a.82.82 0 101.32.97l.98-1.33a.82.82 0 00-.18-1.15z" clip-rule="evenodd"/></svg>
+
+                      </li><li class="icon--payment">
+
+                        <svg viewBox="0 0 38 24" xmlns="http://www.w3.org/2000/svg" role="img" width="38" height="24" aria-labelledby="pi-diners_club"><title id="pi-diners_club">Diners Club</title><path opacity=".07" d="M35 0H3C1.3 0 0 1.3 0 3v18c0 1.7 1.4 3 3 3h32c1.7 0 3-1.3 3-3V3c0-1.7-1.4-3-3-3z"/><path fill="#fff" d="M35 1c1.1 0 2 .9 2 2v18c0 1.1-.9 2-2 2H3c-1.1 0-2-.9-2-2V3c0-1.1.9-2 2-2h32"/><path d="M12 12v3.7c0 .3-.2.3-.5.2-1.9-.8-3-3.3-2.3-5.4.4-1.1 1.2-2 2.3-2.4.4-.2.5-.1.5.2V12zm2 0V8.3c0-.3 0-.3.3-.2 2.1.8 3.2 3.3 2.4 5.4-.4 1.1-1.2 2-2.3 2.4-.4.2-.4.1-.4-.2V12zm7.2-7H13c3.8 0 6.8 3.1 6.8 7s-3 7-6.8 7h8.2c3.8 0 6.8-3.1 6.8-7s-3-7-6.8-7z" fill="#3086C8"/></svg>
+
+                      </li><li class="icon--payment">
+
+                        <svg viewBox="0 0 38 24" width="38" height="24" role="img" aria-labelledby="pi-discover" fill="none" xmlns="http://www.w3.org/2000/svg"><title id="pi-discover">Discover</title><path fill="#000" opacity=".07" d="M35 0H3C1.3 0 0 1.3 0 3v18c0 1.7 1.4 3 3 3h32c1.7 0 3-1.3 3-3V3c0-1.7-1.4-3-3-3z"/><path d="M35 1c1.1 0 2 .9 2 2v18c0 1.1-.9 2-2 2H3c-1.1 0-2-.9-2-2V3c0-1.1.9-2 2-2h32z" fill="#fff"/><path d="M3.57 7.16H2v5.5h1.57c.83 0 1.43-.2 1.96-.63.63-.52 1-1.3 1-2.11-.01-1.63-1.22-2.76-2.96-2.76zm1.26 4.14c-.34.3-.77.44-1.47.44h-.29V8.1h.29c.69 0 1.11.12 1.47.44.37.33.59.84.59 1.37 0 .53-.22 1.06-.59 1.39zm2.19-4.14h1.07v5.5H7.02v-5.5zm3.69 2.11c-.64-.24-.83-.4-.83-.69 0-.35.34-.61.8-.61.32 0 .59.13.86.45l.56-.73c-.46-.4-1.01-.61-1.62-.61-.97 0-1.72.68-1.72 1.58 0 .76.35 1.15 1.35 1.51.42.15.63.25.74.31.21.14.32.34.32.57 0 .45-.35.78-.83.78-.51 0-.92-.26-1.17-.73l-.69.67c.49.73 1.09 1.05 1.9 1.05 1.11 0 1.9-.74 1.9-1.81.02-.89-.35-1.29-1.57-1.74zm1.92.65c0 1.62 1.27 2.87 2.9 2.87.46 0 .86-.09 1.34-.32v-1.26c-.43.43-.81.6-1.29.6-1.08 0-1.85-.78-1.85-1.9 0-1.06.79-1.89 1.8-1.89.51 0 .9.18 1.34.62V7.38c-.47-.24-.86-.34-1.32-.34-1.61 0-2.92 1.28-2.92 2.88zm12.76.94l-1.47-3.7h-1.17l2.33 5.64h.58l2.37-5.64h-1.16l-1.48 3.7zm3.13 1.8h3.04v-.93h-1.97v-1.48h1.9v-.93h-1.9V8.1h1.97v-.94h-3.04v5.5zm7.29-3.87c0-1.03-.71-1.62-1.95-1.62h-1.59v5.5h1.07v-2.21h.14l1.48 2.21h1.32l-1.73-2.32c.81-.17 1.26-.72 1.26-1.56zm-2.16.91h-.31V8.03h.33c.67 0 1.03.28 1.03.82 0 .55-.36.85-1.05.85z" fill="#231F20"/><path d="M20.16 12.86a2.931 2.931 0 100-5.862 2.931 2.931 0 000 5.862z" fill="url(#pi-paint0_linear)"/><path opacity=".65" d="M20.16 12.86a2.931 2.931 0 100-5.862 2.931 2.931 0 000 5.862z" fill="url(#pi-paint1_linear)"/><path d="M36.57 7.506c0-.1-.07-.15-.18-.15h-.16v.48h.12v-.19l.14.19h.14l-.16-.2c.06-.01.1-.06.1-.13zm-.2.07h-.02v-.13h.02c.06 0 .09.02.09.06 0 .05-.03.07-.09.07z" fill="#231F20"/><path d="M36.41 7.176c-.23 0-.42.19-.42.42 0 .23.19.42.42.42.23 0 .42-.19.42-.42 0-.23-.19-.42-.42-.42zm0 .77c-.18 0-.34-.15-.34-.35 0-.19.15-.35.34-.35.18 0 .33.16.33.35 0 .19-.15.35-.33.35z" fill="#231F20"/><path d="M37 12.984S27.09 19.873 8.976 23h26.023a2 2 0 002-1.984l.024-3.02L37 12.985z" fill="#F48120"/><defs><linearGradient id="pi-paint0_linear" x1="21.657" y1="12.275" x2="19.632" y2="9.104" gradientUnits="userSpaceOnUse"><stop stop-color="#F89F20"/><stop offset=".25" stop-color="#F79A20"/><stop offset=".533" stop-color="#F68D20"/><stop offset=".62" stop-color="#F58720"/><stop offset=".723" stop-color="#F48120"/><stop offset="1" stop-color="#F37521"/></linearGradient><linearGradient id="pi-paint1_linear" x1="21.338" y1="12.232" x2="18.378" y2="6.446" gradientUnits="userSpaceOnUse"><stop stop-color="#F58720"/><stop offset=".359" stop-color="#E16F27"/><stop offset=".703" stop-color="#D4602C"/><stop offset=".982" stop-color="#D05B2E"/></linearGradient></defs></svg>
+
+                      </li><li class="icon--payment">
+
+                        <svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 38 24" width="38" height="24" aria-labelledby="pi-google_pay"><title id="pi-google_pay">Google Pay</title><path d="M35 0H3C1.3 0 0 1.3 0 3v18c0 1.7 1.4 3 3 3h32c1.7 0 3-1.3 3-3V3c0-1.7-1.4-3-3-3z" fill="#000" opacity=".07"/><path d="M35 1c1.1 0 2 .9 2 2v18c0 1.1-.9 2-2 2H3c-1.1 0-2-.9-2-2V3c0-1.1.9-2 2-2h32" fill="#FFF"/><path d="M18.093 11.976v3.2h-1.018v-7.9h2.691a2.447 2.447 0 0 1 1.747.692 2.28 2.28 0 0 1 .11 3.224l-.11.116c-.47.447-1.098.69-1.747.674l-1.673-.006zm0-3.732v2.788h1.698c.377.012.741-.135 1.005-.404a1.391 1.391 0 0 0-1.005-2.354l-1.698-.03zm6.484 1.348c.65-.03 1.286.188 1.778.613.445.43.682 1.03.65 1.649v3.334h-.969v-.766h-.049a1.93 1.93 0 0 1-1.673.931 2.17 2.17 0 0 1-1.496-.533 1.667 1.667 0 0 1-.613-1.324 1.606 1.606 0 0 1 .613-1.336 2.746 2.746 0 0 1 1.698-.515c.517-.02 1.03.093 1.49.331v-.208a1.134 1.134 0 0 0-.417-.901 1.416 1.416 0 0 0-.98-.368 1.545 1.545 0 0 0-1.319.717l-.895-.564a2.488 2.488 0 0 1 2.182-1.06zM23.29 13.52a.79.79 0 0 0 .337.662c.223.176.5.269.785.263.429-.001.84-.17 1.146-.472.305-.286.478-.685.478-1.103a2.047 2.047 0 0 0-1.324-.374 1.716 1.716 0 0 0-1.03.294.883.883 0 0 0-.392.73zm9.286-3.75l-3.39 7.79h-1.048l1.281-2.728-2.224-5.062h1.103l1.612 3.885 1.569-3.885h1.097z" fill="#5F6368"/><path d="M13.986 11.284c0-.308-.024-.616-.073-.92h-4.29v1.747h2.451a2.096 2.096 0 0 1-.9 1.373v1.134h1.464a4.433 4.433 0 0 0 1.348-3.334z" fill="#4285F4"/><path d="M9.629 15.721a4.352 4.352 0 0 0 3.01-1.097l-1.466-1.14a2.752 2.752 0 0 1-4.094-1.44H5.577v1.17a4.53 4.53 0 0 0 4.052 2.507z" fill="#34A853"/><path d="M7.079 12.05a2.709 2.709 0 0 1 0-1.735v-1.17H5.577a4.505 4.505 0 0 0 0 4.075l1.502-1.17z" fill="#FBBC04"/><path d="M9.629 8.44a2.452 2.452 0 0 1 1.74.68l1.3-1.293a4.37 4.37 0 0 0-3.065-1.183 4.53 4.53 0 0 0-4.027 2.5l1.502 1.171a2.715 2.715 0 0 1 2.55-1.875z" fill="#EA4335"/></svg>
+
+
+                      </li><li class="icon--payment">
+
+                        <svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 38 24" width="38" height="24" fill="none" aria-labelledby="pi-master"><title id="pi-master">Mastercard</title><rect x=".5" y=".5" width="37" height="23" rx="2.5" stroke="#000" stroke-opacity=".07" fill="none"/><path d="M35 0H3C1.3 0 0 1.3 0 3V21C0 22.7 1.4 24 3 24H35C36.7 24 38 22.7 38 21V3C38 1.3 36.6 0 35 0Z" fill="#1C1C1C" style="fill:#1C1C1C;fill:color(display-p3 0.1098 0.1098 0.1098);fill-opacity:1;"/><path d="M35 1C36.1 1 37 1.9 37 3V21C37 22.1 36.1 23 35 23H3C1.9 23 1 22.1 1 21V3C1 1.9 1.9 1 3 1H35Z" fill="#232323" style="fill:#232323;fill:color(display-p3 0.1373 0.1373 0.1373);fill-opacity:1;"/><path d="M14.6364 19.2727C18.8538 19.2727 22.2727 15.8538 22.2727 11.6364C22.2727 7.41892 18.8538 4 14.6364 4C10.4189 4 7 7.41892 7 11.6364C7 15.8538 10.4189 19.2727 14.6364 19.2727Z" fill="#EB001B" style="fill:#EB001B;fill:color(display-p3 0.9216 0.0000 0.1059);fill-opacity:1;"/><path d="M23.3637 19.2727C27.5811 19.2727 31 15.8538 31 11.6364C31 7.41892 27.5811 4 23.3637 4C19.1462 4 15.7273 7.41892 15.7273 11.6364C15.7273 15.8538 19.1462 19.2727 23.3637 19.2727Z" fill="#F79E1B" style="fill:#F79E1B;fill:color(display-p3 0.9686 0.6196 0.1059);fill-opacity:1;"/><path d="M22.2727 11.6362C22.2727 9.01797 20.9637 6.72706 19 5.41797C17.0364 6.83615 15.7273 9.12706 15.7273 11.6362C15.7273 14.1452 17.0364 16.5452 19 17.8543C20.9637 16.5452 22.2727 14.2543 22.2727 11.6362Z" fill="#FF5F00" style="fill:#FF5F00;fill:color(display-p3 1.0000 0.3725 0.0000);fill-opacity:1;"/></svg>
+
+
+                      </li><li class="icon--payment">
+
+                        <svg viewBox="0 0 38 24" role="img" width="38" height="24" aria-labelledby="pi-mbway" xmlns="http://www.w3.org/2000/svg"><title id="pi-mbway">MB WAY</title><path opacity=".07" d="M35 0H3C1.3 0 0 1.3 0 3v18c0 1.7 1.4 3 3 3h32c1.7 0 3-1.3 3-3V3c0-1.7-1.4-3-3-3z"/><path fill="#fff" d="M35 1c1.1 0 2 .9 2 2v18c0 1.1-.9 2-2 2H3c-1.1 0-2-.9-2-2V3c0-1.1.9-2 2-2h32"/><path d="M2.652 18.267l-.059.459a.38.38 0 00.381.424H17.88c.232 0 .41-.198.383-.424l-.061-.459a.658.658 0 01.579-.72.646.646 0 01.712.579l.057.445c.116.998-.448 1.872-1.456 1.872H2.761c-1.008 0-1.573-.874-1.457-1.872l.058-.445a.646.646 0 01.711-.579.657.657 0 01.579.72" fill="#d81e25"/><path d="M18.225 10.154c0 .608-.215.952-.571 1.374l-.036.043.05.029c.705.43 1.197 1.079 1.234 1.991.055 1.359-1.097 2.482-2.463 2.479h-3.602a.642.642 0 01-.634-.65V8.435c0-.361.283-.652.632-.652l2.974.009c1.297.002 2.416.955 2.416 2.362m-1.793 4.659c.726 0 1.303-.528 1.288-1.223-.016-.712-.663-1.172-1.385-1.174h-1.46a.595.595 0 01-.588-.605c0-.337.264-.606.588-.606h.974c.658-.026 1.165-.424 1.196-1.046.032-.666-.539-1.165-1.238-1.165H13.44l-.008 5.819h3" fill="#100f0d"/><path d="M6.616 13.676l.016.049.018-.049c.168-.46.369-.969.583-1.525.22-.584.439-1.143.658-1.675.221-.541.431-1.024.631-1.444.2-.429.366-.724.493-.886a.97.97 0 01.781-.354h.149c.199 0 .354.053.47.15.107.093.171.2.188.323l.931 7.219a.593.593 0 01-.159.437c-.105.1-.256.149-.453.149-.198 0-.353-.047-.469-.138a.506.506 0 01-.218-.361c-.03-.24-.06-.507-.089-.8-.04-.292-.186-1.552-.226-1.868-.038-.327-.301-2.368-.389-3.109l-.008-.062-.299.625c-.101.215-.21.474-.331.776-.119.3-.241.618-.36.954-.13.325-.707 1.972-.707 1.972-.052.15-.154.451-.245.727a12.48 12.48 0 01-.202.572.82.82 0 01-.744.455.813.813 0 01-.746-.455 10.32 10.32 0 01-.202-.572c-.093-.276-.193-.577-.248-.727 0 0-.577-1.647-.704-1.972a29.247 29.247 0 00-.363-.954c-.12-.302-.229-.561-.328-.776l-.3-.625-.007.062c-.09.741-.35 2.782-.39 3.109-.041.316-.186 1.576-.226 1.868-.03.293-.06.56-.093.8a.502.502 0 01-.215.361c-.116.091-.273.138-.47.138-.197 0-.345-.049-.451-.149-.106-.106-.159-.252-.16-.437l.931-7.219a.529.529 0 01.189-.323.703.703 0 01.467-.15h.151c.325 0 .585.119.781.354.128.162.292.457.492.886.202.42.41.903.632 1.444.219.532.439 1.091.659 1.675.214.556.415 1.065.582 1.525" fill="#100f0d"/><path d="M4.79 3.419h11.322c1.066 0 1.597.8 1.722 1.856l.047.339a.662.662 0 01-.583.725.652.652 0 01-.715-.587l-.046-.323c-.047-.401-.217-.711-.625-.711H4.989c-.407 0-.577.31-.625.711l-.043.323a.653.653 0 11-1.301-.138l.047-.339c.126-1.056.656-1.856 1.723-1.856" fill="#d81e25"/><path d="M25.154 11.027c-.079.302-.159.625-.244.969-.085.343-.17.67-.253.984-.082.313-.161.588-.236.825a3.002 3.002 0 01-.185.486c-.089.154-.243.232-.464.232-.061 0-.141-.013-.241-.039-.098-.025-.18-.096-.248-.21a3.005 3.005 0 01-.185-.511 24.53 24.53 0 01-.235-.873c-.084-.33-.165-.679-.249-1.047a79.928 79.928 0 01-.223-1.026c-.066-.316-.121-.587-.166-.808a13.422 13.422 0 01-.074-.4c-.004-.028-.007-.047-.007-.058v-.033c0-.093.033-.169.106-.228a.42.42 0 01.264-.086c.1 0 .179.022.241.064.06.039.105.113.132.218 0 .01.016.091.045.239.032.148.07.338.116.568.048.232.101.49.158.776.058.285.117.576.182.869.063.293.128.576.191.853.063.275.12.512.176.708a36.527 36.527 0 00.381-1.38c.066-.256.13-.51.19-.767l.17-.712c.053-.221.098-.415.136-.586.039-.171.069-.297.091-.379a.46.46 0 01.157-.248c.079-.06.17-.09.281-.09a.46.46 0 01.299.095.437.437 0 01.148.243c.062.268.127.57.199.903a59.514 59.514 0 00.463 2.011c.084.327.163.617.24.869.055-.197.115-.434.178-.708l.194-.85c.067-.289.129-.578.19-.865l.167-.771a106.486 106.486 0 00.164-.778c.027-.105.072-.179.132-.218a.418.418 0 01.24-.064c.104 0 .193.03.264.086a.28.28 0 01.109.228v.033a6.253 6.253 0 01-.088.458 108.095 108.095 0 01-.392 1.829 49.61 49.61 0 01-.244 1.042c-.08.33-.156.621-.232.872a2.898 2.898 0 01-.185.506.439.439 0 01-.252.218.92.92 0 01-.245.047.663.663 0 01-.099-.01.748.748 0 01-.141-.033.516.516 0 01-.148-.078.362.362 0 01-.117-.144 3.826 3.826 0 01-.178-.52 37.54 37.54 0 01-.458-1.776c-.077-.332-.15-.645-.215-.935" fill="#100f0d"/><path d="M31.315 12.279a40 40 0 00-.33-.984 17.49 17.49 0 00-.411-1.065l-.052-.142a.692.692 0 00-.053.136 16.567 16.567 0 00-.408 1.071c-.1.299-.209.627-.325.984zm-1.835.718a24.52 24.52 0 00-.22.732 5.932 5.932 0 01-.178.553c-.06.16-.181.241-.363.241-.127 0-.219-.032-.278-.096a.347.347 0 01-.086-.243.36.36 0 01.016-.109c.011-.031.045-.144.105-.337.057-.191.132-.431.226-.717.093-.286.197-.599.31-.939a34.26 34.26 0 01.707-1.941c.115-.289.224-.522.322-.696a.382.382 0 01.178-.192.785.785 0 01.303-.049c.123 0 .225.021.309.059a.324.324 0 01.178.198c.078.164.171.386.279.662.106.278.22.578.338.899.118.322.235.651.352.985.115.336.223.648.318.937l.248.738c.068.203.113.335.128.393.01.035.017.071.017.109a.32.32 0 01-.099.243c-.067.064-.163.096-.289.096-.096 0-.164-.022-.213-.064a.404.404 0 01-.11-.177 11.55 11.55 0 01-.196-.553c-.073-.225-.153-.468-.235-.732H29.48" fill="#100f0d"/><path d="M34.12 12.443a.654.654 0 01-.079-.091 5.456 5.456 0 01-.33-.514 9.736 9.736 0 01-.275-.497c-.09-.177-.177-.356-.262-.534a12.458 12.458 0 01-.231-.496c-.071-.155-.13-.289-.178-.4a1.671 1.671 0 01-.112-.298.428.428 0 01-.005-.062c0-.099.034-.182.103-.246a.395.395 0 01.286-.101c.11 0 .187.028.235.083.047.056.082.11.103.165.01.029.038.088.079.181l.152.346c.061.138.13.289.207.453.079.166.156.328.237.488.079.159.158.311.232.458.073.144.145.264.21.359a6.14 6.14 0 00.34-.603c.12-.242.236-.48.347-.716.11-.238.204-.447.286-.627.079-.182.127-.295.144-.339a.666.666 0 01.103-.165c.046-.055.126-.083.235-.083.122 0 .216.034.287.101a.327.327 0 01.101.246c0 .026 0 .048-.002.062-.003.014-.011.035-.02.062l-.096.239a24.658 24.658 0 01-.405.903c-.087.178-.174.355-.265.531-.091.175-.182.344-.274.503-.09.158-.175.295-.252.404a1.237 1.237 0 01-.156.188v1.707c0 .11-.035.199-.105.27a.37.37 0 01-.268.103.37.37 0 01-.268-.103.366.366 0 01-.104-.27v-1.707" fill="#100f0d"/></svg>
+
+
+                      </li><li class="icon--payment">
+
+                        <svg viewBox="0 0 38 24" xmlns="http://www.w3.org/2000/svg" width="38" height="24" role="img" aria-labelledby="pi-paypal"><title id="pi-paypal">PayPal</title><path opacity=".07" d="M35 0H3C1.3 0 0 1.3 0 3v18c0 1.7 1.4 3 3 3h32c1.7 0 3-1.3 3-3V3c0-1.7-1.4-3-3-3z"/><path fill="#fff" d="M35 1c1.1 0 2 .9 2 2v18c0 1.1-.9 2-2 2H3c-1.1 0-2-.9-2-2V3c0-1.1.9-2 2-2h32"/><path fill="#003087" d="M23.9 8.3c.2-1 0-1.7-.6-2.3-.6-.7-1.7-1-3.1-1h-4.1c-.3 0-.5.2-.6.5L14 15.6c0 .2.1.4.3.4H17l.4-3.4 1.8-2.2 4.7-2.1z"/><path fill="#3086C8" d="M23.9 8.3l-.2.2c-.5 2.8-2.2 3.8-4.6 3.8H18c-.3 0-.5.2-.6.5l-.6 3.9-.2 1c0 .2.1.4.3.4H19c.3 0 .5-.2.5-.4v-.1l.4-2.4v-.1c0-.2.3-.4.5-.4h.3c2.1 0 3.7-.8 4.1-3.2.2-1 .1-1.8-.4-2.4-.1-.5-.3-.7-.5-.8z"/><path fill="#012169" d="M23.3 8.1c-.1-.1-.2-.1-.3-.1-.1 0-.2 0-.3-.1-.3-.1-.7-.1-1.1-.1h-3c-.1 0-.2 0-.2.1-.2.1-.3.2-.3.4l-.7 4.4v.1c0-.3.3-.5.6-.5h1.3c2.5 0 4.1-1 4.6-3.8v-.2c-.1-.1-.3-.2-.5-.2h-.1z"/></svg>
+
+                      </li><li class="icon--payment">
+
+                        <svg width="38" height="24" viewBox="0 0 38 24" xmlns="http://www.w3.org/2000/svg" role="img" xml:space="preserve" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2" aria-labelledby="pi-satispay"><title id="pi-satispay">Satispay</title><path d="M35 0H3C1.3 0 0 1.3 0 3v18c0 1.7 1.4 3 3 3h32c1.7 0 3-1.3 3-3V3c0-1.7-1.4-3-3-3Z" style="fill-opacity:.07;fill-rule:nonzero"/><path d="M35 1c1.1 0 2 .9 2 2v18c0 1.1-.9 2-2 2H3c-1.1 0-2-.9-2-2V3c0-1.1.9-2 2-2h32" style="fill:#ef4323;fill-rule:nonzero"/><path d="M673.066 283.461h640.814l1012.66 924.379c50.64 46.22 79.68 112.06 79.68 180.62 0 68.57-29.04 134.4-79.68 180.63l-1012.66 924.37H673.066c-24.632 0-39.66-16.09-45.492-31.15-5.847-15.06-5.605-37.06 12.582-53.68L1724.9 1418.47a40.74 40.74 0 0 0 13.24-30.01c0-11.39-4.83-22.32-13.24-30L640.156 368.289c-18.187-16.609-18.429-38.617-12.582-53.668 5.832-15.062 20.86-31.16 45.492-31.16" style="fill:#fffcf0;fill-rule:nonzero" transform="matrix(.00765 0 0 -.00765 8.716 22.617)"/><path d="m868.125 2030.03-504.973-460.94c-50.636-46.23-79.683-112.06-79.683-180.63 0-68.56 29.047-134.4 79.683-180.62l504.973-460.949L1251.45 1096.8l-286.657 261.66a40.723 40.723 0 0 0-13.242 30 40.723 40.723 0 0 0 13.242 30.01l286.657 261.66-383.325 349.9Zm1148.515 463.43h-515.95l320.89-292.91 227.95 208.08c18.19 16.62 18.44 38.62 12.6 53.68-5.85 15.06-20.86 31.15-45.49 31.15M1821.58 576.379l-320.89-292.918h515.95c24.63 0 39.64 16.098 45.49 31.16 5.84 15.051 5.59 37.059-12.6 53.668l-227.95 208.09Z" style="fill:#fffcf0;fill-rule:nonzero" transform="matrix(.00765 0 0 -.00765 8.716 22.617)"/></svg>
+
+                      </li><li class="icon--payment">
+
+                        <svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 38 24" width="38" height="24" aria-labelledby="pi-shopify_pay"><title id="pi-shopify_pay">Shop Pay</title><path opacity=".07" d="M35 0H3C1.3 0 0 1.3 0 3v18c0 1.7 1.4 3 3 3h32c1.7 0 3-1.3 3-3V3c0-1.7-1.4-3-3-3z" fill="#000"/><path d="M35.889 0C37.05 0 38 .982 38 2.182v19.636c0 1.2-.95 2.182-2.111 2.182H2.11C.95 24 0 23.018 0 21.818V2.182C0 .982.95 0 2.111 0H35.89z" fill="#5A31F4"/><path d="M9.35 11.368c-1.017-.223-1.47-.31-1.47-.705 0-.372.306-.558.92-.558.54 0 .934.238 1.225.704a.079.079 0 00.104.03l1.146-.584a.082.082 0 00.032-.114c-.475-.831-1.353-1.286-2.51-1.286-1.52 0-2.464.755-2.464 1.956 0 1.275 1.15 1.597 2.17 1.82 1.02.222 1.474.31 1.474.705 0 .396-.332.582-.993.582-.612 0-1.065-.282-1.34-.83a.08.08 0 00-.107-.035l-1.143.57a.083.083 0 00-.036.111c.454.92 1.384 1.437 2.627 1.437 1.583 0 2.539-.742 2.539-1.98s-1.155-1.598-2.173-1.82v-.003zM15.49 8.855c-.65 0-1.224.232-1.636.646a.04.04 0 01-.069-.03v-2.64a.08.08 0 00-.08-.081H12.27a.08.08 0 00-.08.082v8.194a.08.08 0 00.08.082h1.433a.08.08 0 00.081-.082v-3.594c0-.695.528-1.227 1.239-1.227.71 0 1.226.521 1.226 1.227v3.594a.08.08 0 00.081.082h1.433a.08.08 0 00.081-.082v-3.594c0-1.51-.981-2.577-2.355-2.577zM20.753 8.62c-.778 0-1.507.24-2.03.588a.082.082 0 00-.027.109l.632 1.088a.08.08 0 00.11.03 2.5 2.5 0 011.318-.366c1.25 0 2.17.891 2.17 2.068 0 1.003-.736 1.745-1.669 1.745-.76 0-1.288-.446-1.288-1.077 0-.361.152-.657.548-.866a.08.08 0 00.032-.113l-.596-1.018a.08.08 0 00-.098-.035c-.799.299-1.359 1.018-1.359 1.984 0 1.46 1.152 2.55 2.76 2.55 1.877 0 3.227-1.313 3.227-3.195 0-2.018-1.57-3.492-3.73-3.492zM28.675 8.843c-.724 0-1.373.27-1.845.746-.026.027-.069.007-.069-.029v-.572a.08.08 0 00-.08-.082h-1.397a.08.08 0 00-.08.082v8.182a.08.08 0 00.08.081h1.433a.08.08 0 00.081-.081v-2.683c0-.036.043-.054.069-.03a2.6 2.6 0 001.808.7c1.682 0 2.993-1.373 2.993-3.157s-1.313-3.157-2.993-3.157zm-.271 4.929c-.956 0-1.681-.768-1.681-1.783s.723-1.783 1.681-1.783c.958 0 1.68.755 1.68 1.783 0 1.027-.713 1.783-1.681 1.783h.001z" fill="#fff"/></svg>
+
+
+                      </li><li class="icon--payment">
+
+                        <svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 38 24" width="38" height="24" fill="none" aria-labelledby="pi-visa"><title id="pi-visa">Visa</title><rect x=".5" y=".5" width="37" height="23" rx="2.5" stroke="#000" stroke-opacity=".07" fill="none"/><path d="M35 0H3C1.3 0 0 1.3 0 3V21C0 22.7 1.4 24 3 24H35C36.7 24 38 22.7 38 21V3C38 1.3 36.6 0 35 0Z" fill="#142FBD" style="fill:#142FBD;fill:color(display-p3 0.0784 0.1843 0.7412);fill-opacity:1;"/><path d="M35 1C36.1 1 37 1.9 37 3V21C37 22.1 36.1 23 35 23H3C1.9 23 1 22.1 1 21V3C1 1.9 1.9 1 3 1H35Z" fill="#1532CB" style="fill:#1532CB;fill:color(display-p3 0.0824 0.1961 0.7961);fill-opacity:1;"/><path d="M29.5944 10.2167H29.2778C28.8556 11.2722 28.5389 11.8 28.2222 13.3833H30.2278C29.9111 11.8 29.9111 11.0611 29.5944 10.2167V10.2167ZM32.6556 16.4444H30.8611C30.7556 16.4444 30.7556 16.4444 30.65 16.3389L30.4389 15.3889L30.3333 15.1778H27.8C27.6944 15.1778 27.5889 15.1778 27.5889 15.3889L27.2722 16.3389C27.2722 16.4444 27.1667 16.4444 27.1667 16.4444H24.95L25.1611 15.9167L28.2222 8.73889C28.2222 8.21111 28.5389 8 29.0667 8H30.65C30.7556 8 30.8611 8 30.8611 8.21111L32.3389 15.0722C32.4444 15.4944 32.55 15.8111 32.55 16.2333C32.6556 16.3389 32.6556 16.3389 32.6556 16.4444V16.4444ZM18.5111 16.1278L18.9333 14.2278C19.0389 14.2278 19.1444 14.3333 19.1444 14.3333C19.8833 14.65 20.6222 14.8611 21.3611 14.7556C21.5722 14.7556 21.8889 14.65 22.1 14.5444C22.6278 14.3333 22.6278 13.8056 22.2056 13.3833C21.9944 13.1722 21.6778 13.0667 21.3611 12.8556C20.9389 12.6444 20.5167 12.4333 20.2 12.1167C18.9333 11.0611 19.3556 9.58333 20.0944 8.84444C20.7278 8.42222 21.0444 8 21.8889 8C23.1556 8 24.5278 8 25.1611 8.21111H25.2667C25.1611 8.84444 25.0556 9.37222 24.8444 10.0056C24.3167 9.79444 23.7889 9.58333 23.2611 9.58333C22.9444 9.58333 22.6278 9.58333 22.3111 9.68889C22.1 9.68889 21.9944 9.79444 21.8889 9.9C21.6778 10.1111 21.6778 10.4278 21.8889 10.6389L22.4167 11.0611C22.8389 11.2722 23.2611 11.4833 23.5778 11.6944C24.1056 12.0111 24.6333 12.5389 24.7389 13.1722C24.95 14.1222 24.6333 14.9667 23.7889 15.6C23.2611 16.0222 23.05 16.2333 22.3111 16.2333C20.8333 16.2333 19.6722 16.3389 18.7222 16.0222C18.6167 16.2333 18.6167 16.2333 18.5111 16.1278V16.1278ZM14.8167 16.4444C14.9222 15.7056 14.9222 15.7056 15.0278 15.3889C15.5556 13.0667 16.0833 10.6389 16.5056 8.31667C16.6111 8.10556 16.6111 8 16.8222 8H18.7222C18.5111 9.26667 18.3 10.2167 17.9833 11.3778C17.6667 12.9611 17.35 14.5444 16.9278 16.1278C16.9278 16.3389 16.8222 16.3389 16.6111 16.3389L14.8167 16.4444ZM5 8.21111C5 8.10556 5.21111 8 5.31667 8H8.90556C9.43333 8 9.85556 8.31667 9.96111 8.84444L10.9111 13.4889C10.9111 13.5944 10.9111 13.5944 11.0167 13.7C11.0167 13.5944 11.1222 13.5944 11.1222 13.5944L13.3389 8.21111C13.2333 8.10556 13.3389 8 13.4444 8H15.6611C15.6611 8.10556 15.6611 8.10556 15.5556 8.21111L12.2833 15.9167C12.1778 16.1278 12.1778 16.2333 12.0722 16.3389C11.9667 16.4444 11.7556 16.3389 11.5444 16.3389H9.96111C9.85556 16.3389 9.75 16.3389 9.75 16.1278L8.06111 9.58333C7.85 9.37222 7.53333 9.05556 7.11111 8.95C6.47778 8.63333 5.31667 8.42222 5.10556 8.42222L5 8.21111Z" fill="white" style="fill:white;fill-opacity:1;"/></svg>
+
+
+                      </li></ul>
+
+
+
+              <style>
+
+  .ks-usp-row {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    gap: 12px;
+
+    margin: 6px 0 14px;
+
+    font-family: Poppins, sans-serif;
+
+  }
+
+
+
+  .ks-usp-item {
+
+    flex: 1;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    text-align: center;
+
+    gap: 6px;
+
+  }
+
+
+
+  .ks-usp-icon {
+
+    width: 22px;
+
+    height: 22px;
+
+  }
+
+
+
+  .ks-usp-label {
+
+    color: #000000;
+
+    font-family: Poppins, sans-serif;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    line-height: 18px;
+
+  }
+
+
+
+  @media (max-width: 768px) {
+
+    .ks-usp-label {
+
+      font-size: 11px;
+
+    }
+
+  }
+
+</style>
+
+<script>
+
+(function () {
+
+  'use strict';
+
+
+
+  var FORM_SELECTOR = 'form.product-single__form';
+
+
+
+  function currentVariantId(detail) {
+
+    var d = detail || {};
+
+    var id = d.variantId || d.id || (d.variant && d.variant.id) || '';
+
+    return String(id
+
+      || new URLSearchParams(location.search).get('variant')
+
+      || (document.querySelector(FORM_SELECTOR + ' [name="id"]') || {}).value
+
+      || '');
+
+  }
+
+
+
+  function applyDisclaimer(detail) {
+
+    var el  = document.querySelector('[data-variant-disclaimer]');
+
+    var src = document.querySelector('[data-variant-disclaimer-map]');
+
+    if (!el || !src) return;
+
+
+
+    var map;
+
+    try { map = JSON.parse(src.textContent); } catch (e) { return; }
+
+
+
+    var id = currentVariantId(detail);
+
+    el.innerHTML = map[id] || map.default || el.innerHTML;
+
+
+
+    // "Refills ship every …" icon label follows the picked plan (2.2L 3-month test tab, Rey 2026-10-22).
+
+    var refill = document.querySelector('[data-usp-refill]');
+
+    if (refill) {
+
+      if (!refill.dataset.defaultText) refill.dataset.defaultText = refill.textContent.trim();
+
+      refill.textContent = map['refill:' + id] || refill.dataset.defaultText;
+
+    }
+
+  }
+
+
+
+  function bind() {
+
+    document.addEventListener('cw:variant:changed', function (e) { applyDisclaimer(e.detail); });
+
+    document.addEventListener('cw:bundle:tab', function (e) { applyDisclaimer(e.detail); });
+
+    document.addEventListener('change', function (e) {
+
+      if (e.target.closest && e.target.closest(FORM_SELECTOR)) applyDisclaimer();
+
+    }, true);
+
+    document.addEventListener('click', function (e) {
+
+      if (e.target.closest && e.target.closest(FORM_SELECTOR)) setTimeout(applyDisclaimer, 80);
+
+    }, true);
+
+    window.addEventListener('popstate', function () { applyDisclaimer(); });
+
+    applyDisclaimer();
+
+  }
+
+
+
+  if (document.readyState === 'loading') {
+
+    document.addEventListener('DOMContentLoaded', bind);
+
+  } else {
+
+    bind();
+
+  }
+
+})();
+
+</script>
+
+            </div>
+
+
+
+          
+
+      
+
+        
+
+            <details class="main-product__accordion" >
+
+              <summary class="main-product__accordion-summary">
+
+                <div class="main-product__accordion-header-group">
+
+                  
+
+                    <div class="main-product__accordion-icon">
+
+                      <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewbox="0 0 26 26" fill="none">
+  <path d="M24.375 10.9688C24.375 11.5312 24.2082 12.081 23.8957 12.5487C23.5833 13.0163 23.1391 13.3808 22.6195 13.596C22.0999 13.8113 21.5281 13.8676 20.9765 13.7579C20.4248 13.6481 19.9181 13.3773 19.5204 12.9796C19.1227 12.5819 18.8519 12.0752 18.7421 11.5235C18.6324 10.9719 18.6887 10.4001 18.904 9.8805C19.1192 9.36087 19.4837 8.91673 19.9513 8.60426C20.419 8.29178 20.9688 8.125 21.5313 8.125C22.2855 8.125 23.0088 8.42461 23.5421 8.95792C24.0754 9.49122 24.375 10.2145 24.375 10.9688ZM7.3125 10.9688C7.3125 10.4063 7.14572 9.8565 6.83324 9.38885C6.52077 8.9212 6.07663 8.5567 5.55701 8.34147C5.03738 8.12623 4.4656 8.06992 3.91396 8.17964C3.36233 8.28937 2.85562 8.56021 2.45792 8.95792C2.06021 9.35562 1.78937 9.86233 1.67964 10.414C1.56992 10.9656 1.62623 11.5374 1.84147 12.057C2.05671 12.5766 2.4212 13.0208 2.88885 13.3332C3.3565 13.6457 3.90631 13.8125 4.46875 13.8125C5.22296 13.8125 5.94628 13.5129 6.47959 12.9796C7.01289 12.4463 7.3125 11.723 7.3125 10.9688ZM9.34375 8.9375C9.90619 8.9375 10.456 8.77072 10.9237 8.45824C11.3913 8.14577 11.7558 7.70163 11.971 7.18201C12.1863 6.66238 12.2426 6.0906 12.1329 5.53896C12.0231 4.98733 11.7523 4.48062 11.3546 4.08292C10.9569 3.68521 10.4502 3.41437 9.89854 3.30464C9.34691 3.19492 8.77512 3.25123 8.2555 3.46647C7.73587 3.68171 7.29173 4.0462 6.97926 4.51385C6.66678 4.9815 6.5 5.53131 6.5 6.09375C6.5 6.84796 6.79961 7.57128 7.33292 8.10459C7.86622 8.63789 8.58954 8.9375 9.34375 8.9375ZM16.6563 8.9375C17.2187 8.9375 17.7685 8.77072 18.2362 8.45824C18.7038 8.14577 19.0683 7.70163 19.2835 7.18201C19.4988 6.66238 19.5551 6.0906 19.4454 5.53896C19.3356 4.98733 19.0648 4.48062 18.6671 4.08292C18.2694 3.68521 17.7627 3.41437 17.211 3.30464C16.6594 3.19492 16.0876 3.25123 15.568 3.46647C15.0484 3.68171 14.6042 4.0462 14.2918 4.51385C13.9793 4.9815 13.8125 5.53131 13.8125 6.09375C13.8125 6.84796 14.1121 7.57128 14.6454 8.10459C15.1787 8.63789 15.902 8.9375 16.6563 8.9375ZM19.0044 15.1186C18.5917 14.8909 18.2279 14.5841 17.9339 14.2157C17.6399 13.8473 17.4215 13.4245 17.291 12.9716C17.0209 12.0425 16.4565 11.2262 15.6827 10.6454C14.9089 10.0646 13.9675 9.75058 13 9.75058C12.0325 9.75058 11.0911 10.0646 10.3173 10.6454C9.54351 11.2262 8.97914 12.0425 8.70899 12.9716C8.44803 13.8829 7.83624 14.6536 7.00781 15.1145C6.21311 15.5445 5.58444 16.2272 5.22126 17.0546C4.85807 17.882 4.78109 18.8069 5.00249 19.6829C5.22389 20.559 5.73103 21.3362 6.44371 21.8917C7.15638 22.4472 8.03391 22.7492 8.9375 22.75C9.47899 22.7516 10.0152 22.6434 10.5138 22.4321C12.1033 21.7766 13.8876 21.7766 15.4771 22.4321C16.4399 22.8508 17.5274 22.8806 18.5116 22.5151C19.4958 22.1496 20.3003 21.4173 20.7564 20.4717C21.2126 19.5261 21.2849 18.4406 20.9583 17.4428C20.6316 16.445 19.9314 15.6124 19.0044 15.1196V15.1186Z" fill="#DD9933"></path>
+</svg>
+
+                    </div>
+
+                  
+
+                  <span>What's in the Box?</span>
+
+                </div>
+
+
+
+                <div class="main-product__arrow">
+
+                  <svg
+
+                    xmlns="http://www.w3.org/2000/svg"
+
+                    width="13"
+
+                    height="12"
+
+                    viewBox="0 0 13 12"
+
+                    fill="none">
+
+                    <path
+
+                      d="M0.857178 3.25281L6.32575 8.72566L11.7986 3.25281"
+
+                      stroke="black"
+
+                      stroke-width="1.71429"
+
+                      stroke-linecap="round"
+
+                      stroke-linejoin="round" />
+
+                  </svg>
+
+                </div>
+
+              </summary>
+
+              <div class="main-product__accordion-content">
+
+                <ul><li><strong>1x The DoggySpout AC Adapter</strong> - AC USB adapter for the DoggySpout USB chord.</li></ul>
+
+              </div>
+
+            </details>
+
+
+
+          
+
+      
+
+        
+
+            <details class="main-product__accordion" >
+
+              <summary class="main-product__accordion-summary">
+
+                <div class="main-product__accordion-header-group">
+
+                  
+
+                    <div class="main-product__accordion-icon">
+
+                      <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewbox="0 0 26 26" fill="none">
+  <path d="M22.7175 6.71835L13.78 1.82811C13.5412 1.69617 13.2728 1.62695 13 1.62695C12.7272 1.62695 12.4588 1.69617 12.22 1.82811L3.2825 6.72038C3.02726 6.86003 2.8142 7.06565 2.66556 7.31576C2.51692 7.56588 2.43816 7.85131 2.4375 8.14225V17.8557C2.43816 18.1466 2.51692 18.4321 2.66556 18.6822C2.8142 18.9323 3.02726 19.1379 3.2825 19.2776L12.22 24.1698C12.4588 24.3018 12.7272 24.371 13 24.371C13.2728 24.371 13.5412 24.3018 13.78 24.1698L22.7175 19.2776C22.9727 19.1379 23.1858 18.9323 23.3344 18.6822C23.4831 18.4321 23.5618 18.1466 23.5625 17.8557V8.14327C23.5624 7.85181 23.4839 7.56574 23.3352 7.31504C23.1865 7.06435 22.9732 6.85825 22.7175 6.71835ZM13 3.24999L21.1605 7.71874L18.136 9.37319L9.97547 4.90444L13 3.24999ZM13 12.1875L4.83945 7.71874L8.28344 5.83272L16.444 10.3015L13 12.1875ZM21.9375 17.8598L13.8125 22.3072V13.5921L17.0625 11.8137V15.4375C17.0625 15.653 17.1481 15.8596 17.3005 16.012C17.4528 16.1644 17.6595 16.25 17.875 16.25C18.0905 16.25 18.2972 16.1644 18.4495 16.012C18.6019 15.8596 18.6875 15.653 18.6875 15.4375V10.9241L21.9375 9.14569V17.8557V17.8598Z" fill="#DD9933"></path>
+</svg>
+
+                    </div>
+
+                  
+
+                  <span>Shipping Information</span>
+
+                </div>
+
+
+
+                <div class="main-product__arrow">
+
+                  <svg
+
+                    xmlns="http://www.w3.org/2000/svg"
+
+                    width="13"
+
+                    height="12"
+
+                    viewBox="0 0 13 12"
+
+                    fill="none">
+
+                    <path
+
+                      d="M0.857178 3.25281L6.32575 8.72566L11.7986 3.25281"
+
+                      stroke="black"
+
+                      stroke-width="1.71429"
+
+                      stroke-linecap="round"
+
+                      stroke-linejoin="round" />
+
+                  </svg>
+
+                </div>
+
+              </summary>
+
+              <div class="main-product__accordion-content">
+
+                <p>Your order ships within <strong>1 business day</strong>, and delivery typically takes <strong>3–5 business days</strong> after it ships. A few items ship from our second warehouse and take <strong>7–11 business days</strong>. You'll get your tracking details as soon as it's on the way.</p>
+
+
+              </div>
+
+            </details>
+
+
+
+          
+
+      
+
+        
+
+      
+
+        
+
+      
+
+        
+
+      
+
+
+
+    </div>
+
+  </div>
+
+      <textarea
+
+        class="hide"
+
+        aria-hidden="true"
+
+        aria-label="Product JSON"
+
+        data-variant-json>
+
+        [{"id":51926347579675,"title":"US AC Adapter","option1":"US AC Adapter","option2":null,"option3":null,"sku":"ACC-ADT-TA-1","requires_shipping":true,"taxable":true,"featured_image":{"id":50709492793627,"product_id":10178325479707,"position":1,"created_at":"2026-03-24T02:12:16-06:00","updated_at":"2026-03-24T02:12:18-06:00","alt":null,"width":671,"height":571,"src":"\/cdn\/shop\/files\/WhatsAppImage2021-07-20at00.01.12.jpg","variant_ids":[51926347579675]},"available":true,"name":"AC Adapter for The DoggySpout™ - US AC Adapter","public_title":"US AC Adapter","options":["US AC Adapter"],"price":1299,"weight":40,"compare_at_price":null,"inventory_management":"shopify","barcode":null,"featured_media":{"alt":null,"id":41996812255515,"position":1,"preview_image":{"aspect_ratio":1.175,"height":571,"width":671,"src":"\/cdn\/shop\/files\/WhatsAppImage2021-07-20at00.01.12.jpg"}},"requires_selling_plan":false,"selling_plan_allocations":[],"quantity_rule":{"min":1,"max":null,"increment":1}},{"id":51926347612443,"title":"UK AC Adapter","option1":"UK AC Adapter","option2":null,"option3":null,"sku":"ACC-ADT-TA-2","requires_shipping":true,"taxable":true,"featured_image":{"id":53465504809243,"product_id":10178325479707,"position":2,"created_at":"2026-10-29T04:15:39-06:00","updated_at":"2026-10-29T04:15:41-06:00","alt":"AC Adapter UK","width":800,"height":800,"src":"\/cdn\/shop\/files\/AC_Adapter_ACC-ADT-TA-2.png","variant_ids":[51926347612443]},"available":true,"name":"AC Adapter for The DoggySpout™ - UK AC Adapter","public_title":"UK AC Adapter","options":["UK AC Adapter"],"price":1299,"weight":50,"compare_at_price":null,"inventory_management":"shopify","barcode":null,"featured_media":{"alt":"AC Adapter UK","id":44455492452635,"position":2,"preview_image":{"aspect_ratio":1.0,"height":800,"width":800,"src":"\/cdn\/shop\/files\/AC_Adapter_ACC-ADT-TA-2.png"}},"requires_selling_plan":false,"selling_plan_allocations":[],"quantity_rule":{"min":1,"max":null,"increment":1}},{"id":51926347645211,"title":"AU AC Adapter","option1":"AU AC Adapter","option2":null,"option3":null,"sku":"ACC-ADT-TA-3","requires_shipping":true,"taxable":true,"featured_image":{"id":53465513034011,"product_id":10178325479707,"position":3,"created_at":"2026-10-29T04:15:57-06:00","updated_at":"2026-10-29T04:15:58-06:00","alt":"AC Adapter AU","width":584,"height":473,"src":"\/cdn\/shop\/files\/AC_Adapter_ACC-ADT-TA-3.png","variant_ids":[51926347645211]},"available":true,"name":"AC Adapter for The DoggySpout™ - AU AC Adapter","public_title":"AU AC Adapter","options":["AU AC Adapter"],"price":1299,"weight":50,"compare_at_price":null,"inventory_management":"shopify","barcode":null,"featured_media":{"alt":"AC Adapter AU","id":44455500316955,"position":3,"preview_image":{"aspect_ratio":1.235,"height":473,"width":584,"src":"\/cdn\/shop\/files\/AC_Adapter_ACC-ADT-TA-3.png"}},"requires_selling_plan":false,"selling_plan_allocations":[],"quantity_rule":{"min":1,"max":null,"increment":1}},{"id":51926347677979,"title":"EU AC Adapter","option1":"EU AC Adapter","option2":null,"option3":null,"sku":"ACC-ADT-TA-4","requires_shipping":true,"taxable":true,"featured_image":{"id":53465520734491,"product_id":10178325479707,"position":4,"created_at":"2026-10-29T04:16:14-06:00","updated_at":"2026-10-29T04:16:16-06:00","alt":"AC Adapter EU","width":800,"height":800,"src":"\/cdn\/shop\/files\/AC_Adapter_ACC-ADT-TA-4.jpg","variant_ids":[51926347677979]},"available":true,"name":"AC Adapter for The DoggySpout™ - EU AC Adapter","public_title":"EU AC Adapter","options":["EU AC Adapter"],"price":1299,"weight":50,"compare_at_price":null,"inventory_management":"shopify","barcode":null,"featured_media":{"alt":"AC Adapter EU","id":44455507788059,"position":4,"preview_image":{"aspect_ratio":1.0,"height":800,"width":800,"src":"\/cdn\/shop\/files\/AC_Adapter_ACC-ADT-TA-4.jpg"}},"requires_selling_plan":false,"selling_plan_allocations":[],"quantity_rule":{"min":1,"max":null,"increment":1}}]
+
+      </textarea>
+</div>
+
+
+
+
+
+
+
+<script>
+
+  document.addEventListener('DOMContentLoaded', function() {
+
+    var formId = 'AddToCartForm-template--29911323803931__cw_main_product_mD3nX4-10178325479707';
+
+    var form = document.getElementById(formId);
+
+    
+
+    if (!form) {
+
+      console.error('❌ Form not found');
+
+      return;
+
+    }
+
+  
+
+    // 1. Build the Variant ID -> Selling Plan ID map
+
+    var sellingPlanMap = {};
+
+    
+
+      
+
+    
+
+      
+
+    
+
+      
+
+    
+
+      
+
+    
+
+  
+
+    // 2. Find or create the hidden selling_plan input
+
+    var sellingPlanInput = form.querySelector('input[name="selling_plan"]');
+
+    if (!sellingPlanInput) {
+
+      sellingPlanInput = document.createElement('input');
+
+      sellingPlanInput.type = 'hidden';
+
+      sellingPlanInput.name = 'selling_plan';
+
+      form.appendChild(sellingPlanInput);
+
+    }
+
+  
+
+    // 3. Function to update the selling plan in real-time
+
+    function updateSellingPlan() {
+
+      // Get the current variant ID that is currently selected in the form
+
+      var formData = new FormData(form);
+
+      var currentVariantId = formData.get('id');
+
+      
+
+      var dynamicSellingPlan = sellingPlanMap[currentVariantId];
+
+  
+
+      if (dynamicSellingPlan) {
+
+        // If a plan exists, set the value and make sure the input is enabled
+
+        sellingPlanInput.value = dynamicSellingPlan;
+
+        sellingPlanInput.disabled = false;
+
+      } else {
+
+        // If no plan exists, disable the input so it doesn't get sent to the cart
+
+        sellingPlanInput.value = '';
+
+        sellingPlanInput.disabled = true;
+
+      }
+
+    }
+
+  
+
+    // 4. Run once on page load to set the initial state
+
+    updateSellingPlan();
+
+  
+
+    // 5. Listen for changes when the user selects different variants/bundles
+
+    form.addEventListener('change', updateSellingPlan);
+
+  
+
+    // Fallback: Apps like Kaching sometimes change values via JS without triggering a "change" event.
+
+    // Listening to clicks inside the form ensures we catch the update.
+
+    form.addEventListener('click', function() {
+
+      setTimeout(updateSellingPlan, 50); // 50ms delay lets Kaching update the variant ID first
+
+    });
+
+  });
+
+</script>
+
+
+
+
+
+<script>
+
+  // --- 1. PRODUCT VARIABLES ---
+
+  var productImages = [
+
+    
+
+      "/cdn/shop/files/WhatsAppImage2021-07-20at00.01.12_800x.jpg", 
+
+    
+
+      "/cdn/shop/files/AC_Adapter_ACC-ADT-TA-2_800x.png", 
+
+    
+
+      "/cdn/shop/files/AC_Adapter_ACC-ADT-TA-3_800x.png", 
+
+    
+
+      "/cdn/shop/files/AC_Adapter_ACC-ADT-TA-4_800x.jpg", 
+
+    
+
+  ];
+
+  
+
+  var currentImageIndex = 0;
+
+  
+
+  // --- 2. NAVIGATION FUNCTIONS ---
+
+  
+
+  function selectGalleryImage(index) {
+
+    currentImageIndex = index;
+
+    updateGalleryDOM();
+
+  }
+
+  
+
+  function changeGallerySlide(direction) {
+
+    var newIndex = currentImageIndex + direction;
+
+  
+
+    // Block if trying to go past the limit (No Loop)
+
+    if (newIndex >= 0 && newIndex < productImages.length) {
+
+      currentImageIndex = newIndex;
+
+      updateGalleryDOM();
+
+    }
+
+  }
+
+  
+
+  function updateGalleryDOM() {
+
+    var mainImage = document.getElementById('mainImage');
+
+    var thumbs = document.querySelectorAll('.main-product__gallery-thumb');
+
+    var dots = document.querySelectorAll('.gallery-dot');
+
+    
+
+    // A. Update Main Image
+
+    if(productImages[currentImageIndex]) {
+
+      mainImage.src = productImages[currentImageIndex];
+
+    }
+
+  
+
+    // B. Update Thumbnails
+
+    thumbs.forEach(function(t) { t.classList.remove('is-active'); });
+
+    if (thumbs[currentImageIndex]) {
+
+      var activeThumb = thumbs[currentImageIndex];
+
+      activeThumb.classList.add('is-active');
+
+      
+
+      
+
+      var thumbContainer = document.querySelector('.main-product__gallery-thumbs');
+
+      if (thumbContainer) {
+
+        var containerRect = thumbContainer.getBoundingClientRect();
+
+        var thumbRect = activeThumb.getBoundingClientRect();
+
+        
+
+        var scrollPos = thumbContainer.scrollLeft + (thumbRect.left - containerRect.left) - (containerRect.width / 2) + (thumbRect.width / 2);
+
+        
+
+        thumbContainer.scrollTo({
+
+          left: scrollPos,
+
+          behavior: 'smooth'
+
+        });
+
+      }
+
+    }
+
+    
+
+    // C. Atualizar Bolinhas
+
+    dots.forEach(function(dot, index) {
+
+      if (index === currentImageIndex) {
+
+        dot.classList.add('is-active');
+
+      } else {
+
+        dot.classList.remove('is-active');
+
+      }
+
+    });
+
+    
+
+    // D. Badge Logic
+
+    var badges = document.querySelectorAll('.js-main-badge');
+
+    badges.forEach(function(badge) {
+
+      badge.style.display = currentImageIndex === 0 ? 'flex' : 'none';
+
+    });
+
+  
+
+    // D. Update arrows state (Gray out if unclickable)
+
+    updateArrowsState();
+
+  }
+
+  
+
+  function updateArrowsState() {
+
+    var prevBtn = document.querySelector('.main-product__arrow-btn--prev');
+
+    var nextBtn = document.querySelector('.main-product__arrow-btn--next');
+
+  
+
+    if (prevBtn) {
+
+      // Dim left arrow if on the first photo
+
+      prevBtn.style.opacity = currentImageIndex === 0 ? '0.3' : '1';
+
+      prevBtn.style.cursor = currentImageIndex === 0 ? 'default' : 'pointer';
+
+    }
+
+    if (nextBtn) {
+
+      // Dim right arrow if on the last photo
+
+      nextBtn.style.opacity = currentImageIndex === productImages.length - 1 ? '0.3' : '1';
+
+      nextBtn.style.cursor = currentImageIndex === productImages.length - 1 ? 'default' : 'pointer';
+
+    }
+
+  }
+
+  
+
+  function scrollToVet(index) {
+
+    const carousel = document.getElementById('vetCarousel');
+
+    const cards = carousel.querySelectorAll('.main-product__vet-card');
+
+    
+
+    if (cards[index]) {
+
+      const position = cards[index].offsetLeft - carousel.offsetLeft; 
+
+      carousel.scrollTo({
+
+        left: position,
+
+        behavior: 'smooth'
+
+      });
+
+    }
+
+  }
+
+  
+
+  // --- 3. INITIALIZATION AND EVENT LISTENERS ---
+
+  document.addEventListener('DOMContentLoaded', function() {
+
+    
+
+    // Update arrows on page load
+
+    updateArrowsState();
+
+  
+
+    // --- Vet Carousel Logic ---
+
+    const carousel = document.getElementById('vetCarousel');
+
+    const indicators = document.querySelectorAll('.main-product__trust-indicator');
+
+    
+
+    if (carousel && indicators.length > 0) {
+
+      const cards = carousel.querySelectorAll('.main-product__vet-card');
+
+      carousel.addEventListener('scroll', function() {
+
+        const scrollPosition = carousel.scrollLeft;
+
+        let activeIndex = 0;
+
+        let minDistance = Number.MAX_VALUE;
+
+  
+
+        cards.forEach((card, index) => {
+
+          const cardLeftPosition = (card.offsetLeft - carousel.offsetLeft);
+
+          const distance = Math.abs(cardLeftPosition - scrollPosition);
+
+          if (distance < minDistance) {
+
+            minDistance = distance;
+
+            activeIndex = index;
+
+          }
+
+        });
+
+  
+
+        indicators.forEach((dot, index) => {
+
+          if (index === activeIndex) {
+
+            dot.classList.add('is-active');
+
+          } else {
+
+            dot.classList.remove('is-active');
+
+          }
+
+        });
+
+      });
+
+    }
+
+  
+
+    // --- Gallery Swipe Logic (Optimized) ---
+
+    var container = document.querySelector('.main-product__gallery-main');
+
+    if (container) {
+
+      var startX = 0;
+
+      var startY = 0;
+
+      
+
+      container.addEventListener('touchstart', function(e) {
+
+        startX = e.changedTouches[0].screenX;
+
+        startY = e.changedTouches[0].screenY;
+
+      }, {passive: true});
+
+  
+
+      container.addEventListener('touchend', function(e) {
+
+        var endX = e.changedTouches[0].screenX;
+
+        var endY = e.changedTouches[0].screenY;
+
+        handleGesture(startX, startY, endX, endY);
+
+      }, {passive: true});
+
+    }
+
+  
+
+    function handleGesture(startX, startY, endX, endY) {
+
+      var diffX = startX - endX;
+
+      var diffY = startY - endY;
+
+      
+
+      // If user scrolled more vertically (page scroll), ignore swipe
+
+      if (Math.abs(diffY) > Math.abs(diffX)) return;
+
+  
+
+      var threshold = 50; 
+
+  
+
+      if (Math.abs(diffX) > threshold) {
+
+        if (diffX > 0) {
+
+          changeGallerySlide(1); // Swipe Left -> Next
+
+        } else {
+
+          changeGallerySlide(-1); // Swipe Right -> Previous
+
+        }
+
+      }
+
+    }
+
+  });
+
+</script>
+
+
+
+<script>
+
+  document.addEventListener('DOMContentLoaded', function() {
+
+    
+
+    // Smart function to replace only the numbers and keep the currency symbols ($, R$, €, etc)
+
+    function updatePriceOnlyNumber(element, cents) {
+
+      if (!element || typeof cents !== 'number') return;
+
+      const currentText = element.textContent;
+
+      const newNumberStr = (cents / 100).toFixed(2);
+
+      
+
+      // Regex to find the number part (including dots and commas)
+
+      const regex = /[\d.,]+/;
+
+      if (regex.test(currentText)) {
+
+        element.textContent = currentText.replace(regex, newNumberStr);
+
+      } else {
+
+        element.textContent = newNumberStr;
+
+      }
+
+    }
+
+
+
+    // Listen for the custom event dispatched by our custom-variant-selector
+
+    document.addEventListener('cw:variant:changed', function(e) {
+
+      const detail = e.detail;
+
+      if (!detail) return;
+
+
+
+      const priceCurrentEl = document.querySelector('.main-product__price-current');
+
+      const priceCompareEl = document.querySelector('.main-product__price-compare');
+
+      const priceBadgeEl = document.querySelector('.main-product__price-badge');
+
+
+
+      // 1. Update Current Price
+
+      if (priceCurrentEl && detail.price) {
+
+        updatePriceOnlyNumber(priceCurrentEl, detail.price);
+
+      }
+
+
+
+      // 2. Update Compare Price (Strikethrough)
+
+      if (priceCompareEl) {
+
+        if (detail.comparePrice > detail.price) {
+
+          updatePriceOnlyNumber(priceCompareEl, detail.comparePrice);
+
+          priceCompareEl.style.display = 'inline-block';
+
+        } else {
+
+          priceCompareEl.style.display = 'none'; // Hide if no discount
+
+        }
+
+      }
+
+
+
+      // 3. Update the "SAVE X%" Badge
+
+      if (priceBadgeEl) {
+
+        if (detail.comparePrice > detail.price) {
+
+          const savingsPct = Math.round(((detail.comparePrice - detail.price) / detail.comparePrice) * 100);
+
+          const saveLabel = (document.querySelector('[data-cw-price-mirror]') || {}).dataset ? document.querySelector('[data-cw-price-mirror]').dataset.saveLabel || 'SAVE' : 'SAVE';
+
+          priceBadgeEl.textContent = `${saveLabel} ${savingsPct}%`;
+
+          priceBadgeEl.style.display = 'inline-block';
+
+        } else {
+
+          priceBadgeEl.style.display = 'none'; // Hide if no discount
+
+        }
+
+      }
+
+    });
+
+  });
+
+</script></div>

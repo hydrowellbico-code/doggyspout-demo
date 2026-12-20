@@ -1,0 +1,492 @@
+<section id="shopify-section-template--30543529574683__main" class="shopify-section section-vet-board-v2"><style>
+
+  #vb2-template--30543529574683__main { --ink:#1f1f1f; --muted:#555; --gold:#d49d47; --eyebrow:#8a5f17; --link:#7a5310; --cream:#f2eee7; --mint:#f4f5f2; --line:#e6e6e2; font-family:'Poppins',system-ui,sans-serif; color:var(--ink); background:#fff; }
+
+  #vb2-template--30543529574683__main *, #vb2-template--30543529574683__main *::before, #vb2-template--30543529574683__main *::after { box-sizing:border-box; }
+
+  #vb2-template--30543529574683__main h1, #vb2-template--30543529574683__main h2, #vb2-template--30543529574683__main h3 { font-family:'Poppins',system-ui,sans-serif; color:var(--ink); text-transform:none; letter-spacing:normal; margin:0; }
+
+  #vb2-template--30543529574683__main p { margin:0; }
+
+  #vb2-template--30543529574683__main a { color:var(--link); }
+
+  #vb2-template--30543529574683__main a:hover { color:#4f360a; }
+
+  #vb2-template--30543529574683__main .vb2-wrap { max-width:1240px; margin:0 auto; }
+
+  #vb2-template--30543529574683__main .vb2-eyebrow { font-size:15px; font-weight:600; color:var(--eyebrow); }
+
+  #vb2-template--30543529574683__main .vb2-h2 { font-size:38px; font-weight:600; line-height:1.2; }
+
+  #vb2-template--30543529574683__main .vb2-btn, #vb2-template--30543529574683__main .vb2-btn-o { display:inline-block; font-family:inherit; font-weight:600; font-size:15px; border-radius:4px; text-decoration:none; text-align:center; line-height:1.5; }
+
+  #vb2-template--30543529574683__main .vb2-btn { background:var(--gold); color:var(--ink); padding:13px 24px; border:0; }
+
+  #vb2-template--30543529574683__main .vb2-btn:hover { filter:brightness(.95); color:var(--ink); }
+
+  #vb2-template--30543529574683__main .vb2-btn-o { border:1.5px solid var(--ink); color:var(--ink); padding:11.5px 22px; background:transparent; }
+
+  #vb2-template--30543529574683__main .vb2-btn-o:hover { background:var(--ink); color:#fff; }
+
+  #vb2-template--30543529574683__main .vb2-card { background:#fff; border:1px solid var(--line); border-radius:16px; padding:18px; display:flex; flex-direction:column; gap:12px; }
+
+  #vb2-template--30543529574683__main .vb2-tag { align-self:flex-start; background:#f1f1ee; border-radius:6px; padding:5px 12px; font-size:14px; }
+
+  #vb2-template--30543529574683__main .vb2-textlink { align-self:flex-start; font-size:14px; font-weight:600; }
+
+  #vb2-template--30543529574683__main .vb2-stars { color:var(--gold); }
+
+
+
+  /* Hero */
+
+  /* 12-02 Elizabeth: hero laid out like the live v1 page - photo across the full width, fade on the left, text in a 1000px column */
+
+  #vb2-template--30543529574683__main .vb2-hero { position:relative; background:var(--cream); min-height:440px; display:flex; align-items:center; overflow:hidden; }
+
+  #vb2-template--30543529574683__main .vb2-hero-img { position:absolute; inset:0; z-index:0; }
+
+  #vb2-template--30543529574683__main .vb2-hero-img img { width:100%; height:100%; object-fit:cover; object-position:70% 50%; display:block; }
+
+  #vb2-template--30543529574683__main .vb2-hero-fade { position:absolute; inset:0; z-index:1; background:linear-gradient(90deg, rgba(252,249,241,.96) 0%, rgba(252,249,241,.9) 30%, rgba(252,249,241,.5) 43%, rgba(252,249,241,.08) 56%, rgba(252,249,241,0) 66%); }
+
+  #vb2-template--30543529574683__main .vb2-hero-copy { position:relative; z-index:2; width:100%; max-width:1000px; margin:0 auto; padding:110px 20px; display:flex; flex-direction:column; align-items:flex-start; gap:0; }
+
+  #vb2-template--30543529574683__main .vb2-hero h1 { font-size:28px; line-height:1.2; font-weight:700; margin-bottom:28px; }
+
+  #vb2-template--30543529574683__main .vb2-hero p { font-size:14px; line-height:1.5; color:var(--muted); max-width:440px; margin-bottom:34px; }
+
+  #vb2-template--30543529574683__main .vb2-btns { display:flex; gap:12px; flex-wrap:wrap; margin-top:6px; }
+
+
+
+  /* Ambassador */
+
+  #vb2-template--30543529574683__main .vb2-amb { padding:96px 5%; }
+
+  #vb2-template--30543529574683__main .vb2-amb .vb2-wrap { display:flex; flex-wrap:wrap; gap:56px; align-items:center; }
+
+  #vb2-template--30543529574683__main .vb2-amb-img { flex:0 1 420px; width:420px; max-width:100%; height:520px; object-fit:cover; border-radius:20px; display:block; }
+
+  #vb2-template--30543529574683__main .vb2-amb-copy { flex:1 1 460px; display:flex; flex-direction:column; gap:18px; }
+
+  #vb2-template--30543529574683__main .vb2-amb-sub { font-size:16px; color:var(--muted); }
+
+  #vb2-template--30543529574683__main .vb2-amb-quote { font-size:22px; line-height:1.55; font-weight:500; }
+
+
+
+  /* Vets */
+
+  #vb2-template--30543529574683__main .vb2-vets { background:var(--mint); padding:96px 5%; scroll-margin-top:80px; }
+
+  #vb2-template--30543529574683__main .vb2-stack { display:flex; flex-direction:column; gap:32px; }
+
+  #vb2-template--30543529574683__main .vb2-head { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-end; gap:20px; }
+
+  #vb2-template--30543529574683__main .vb2-head-t { display:flex; flex-direction:column; gap:10px; }
+
+  #vb2-template--30543529574683__main .vb2-pills { display:flex; gap:10px; flex-wrap:wrap; }
+
+  #vb2-template--30543529574683__main .vb2-pill { font-family:inherit; border:1px solid #cfcfcf; border-radius:999px; padding:8px 20px; font-size:15px; background:#fff; color:var(--ink); cursor:pointer; line-height:1.5; }
+
+  #vb2-template--30543529574683__main .vb2-pill[aria-pressed="true"] { background:var(--ink); border-color:var(--ink); color:#fff; }
+
+  #vb2-template--30543529574683__main .vb2-grid4 { display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:24px; }
+
+  #vb2-template--30543529574683__main .vb2-vet-img { width:100%; height:260px; object-fit:cover; border-radius:10px; display:block; }
+
+  /* 12-02 Katie HQ headshot has a white background: crop in + tint so it sits like Kate's photo */
+
+  #vb2-template--30543529574683__main .vb2-katie-frame { height:260px; border-radius:10px; overflow:hidden; background:#efeae2; }
+
+  #vb2-template--30543529574683__main .vb2-katie-frame .vb2-vet-img--katie { height:100%; border-radius:0; mix-blend-mode:multiply; transform:scale(1.4); transform-origin:58% 30%; }
+
+  #vb2-template--30543529574683__main .vb2-vet-img--olga { object-position:60% 30%; }
+
+  #vb2-template--30543529574683__main .vb2-vet-img--sm { background:var(--cream); display:flex; align-items:center; justify-content:center; }
+
+  #vb2-template--30543529574683__main .vb2-vet-img--sm img { width:96px; height:96px; border-radius:50%; display:block; }
+
+  #vb2-template--30543529574683__main .vb2-vet-name { font-size:18px; font-weight:600; line-height:1.3; }
+
+  #vb2-template--30543529574683__main .vb2-vet-role { font-size:14px; color:var(--muted); }
+
+  #vb2-template--30543529574683__main .vb2-tags { display:flex; gap:8px; flex-wrap:wrap; }
+
+  #vb2-template--30543529574683__main .vb2-vet-quote { font-size:15px; line-height:1.6; }
+
+  #vb2-template--30543529574683__main .vb2-bio-btn { align-self:flex-start; background:none; border:none; padding:0; font-family:inherit; font-size:14px; font-weight:600; color:var(--link); cursor:pointer; }
+
+  #vb2-template--30543529574683__main .vb2-bio { font-size:14px; line-height:1.6; color:#4a4a4a; }
+
+  #vb2-template--30543529574683__main .vb2-empty { font-size:15px; color:var(--muted); }
+
+  #vb2-template--30543529574683__main [hidden] { display:none !important; }
+
+
+
+  /* Reviews */
+
+  #vb2-template--30543529574683__main .vb2-reviews { background:var(--cream); padding:96px 5%; }
+
+  #vb2-template--30543529574683__main .vb2-rating { display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
+
+  #vb2-template--30543529574683__main .vb2-rating .vb2-stars { font-size:22px; letter-spacing:2px; }
+
+  #vb2-template--30543529574683__main .vb2-rating span:last-child { font-size:16px; font-weight:600; }
+
+  #vb2-template--30543529574683__main .vb2-grid3 { display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:24px; }
+
+  #vb2-template--30543529574683__main .vb2-rev-t { font-size:17px; font-weight:600; }
+
+  #vb2-template--30543529574683__main .vb2-rev-q { font-size:15px; line-height:1.6; }
+
+  #vb2-template--30543529574683__main .vb2-rev-by { font-size:14px; font-weight:600; color:var(--muted); }
+
+  #vb2-template--30543529574683__main .vb2-tp-link { align-self:center; font-weight:600; }
+
+
+
+  /* Shop CTA */
+
+  #vb2-template--30543529574683__main .vb2-shop { padding:96px 5%; text-align:center; background:#fff; }
+
+  #vb2-template--30543529574683__main .vb2-shop h2 { font-size:26px; font-weight:600; margin:0 0 12px; }
+
+  #vb2-template--30543529574683__main .vb2-shop p { font-size:16px; color:var(--muted); margin:0 0 30px; }
+
+  #vb2-template--30543529574683__main .vb2-shop-btns { display:flex; flex-wrap:wrap; justify-content:center; gap:12px; }
+
+  #vb2-template--30543529574683__main .vb2-shop .vb2-btn { width:235px; font-size:16px; padding:14px 0; }
+
+
+
+  /* Join strip */
+
+  #vb2-template--30543529574683__main .vb2-strip { background:var(--mint); padding:44px 5%; }
+
+  #vb2-template--30543529574683__main .vb2-strip .vb2-wrap { display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:24px; }
+
+  #vb2-template--30543529574683__main .vb2-strip-t { font-size:18px; font-weight:600; }
+
+
+
+  @media (max-width: 989px) {
+
+    #vb2-template--30543529574683__main .vb2-grid4 { grid-template-columns:repeat(2, minmax(0,1fr)); }
+
+  }
+
+  @media (max-width: 749px) {
+
+    #vb2-template--30543529574683__main .vb2-hero { min-height:660px; align-items:flex-start; }
+
+    #vb2-template--30543529574683__main .vb2-hero-img img { object-position:50% 100%; }
+
+    #vb2-template--30543529574683__main .vb2-hero-fade { background:linear-gradient(180deg, rgba(252,249,241,.9) 0%, rgba(252,249,241,.75) 30%, rgba(252,249,241,0) 52%); }
+
+    #vb2-template--30543529574683__main .vb2-hero-copy { padding:44px 14px 0; }
+
+    #vb2-template--30543529574683__main .vb2-hero h1 { font-size:26px; margin-bottom:18px; }
+
+    #vb2-template--30543529574683__main .vb2-hero p { margin-bottom:24px; }
+
+    #vb2-template--30543529574683__main .vb2-amb, #vb2-template--30543529574683__main .vb2-vets, #vb2-template--30543529574683__main .vb2-reviews, #vb2-template--30543529574683__main .vb2-shop { padding:56px 16px; }
+
+    #vb2-template--30543529574683__main .vb2-strip { padding:36px 16px; }
+
+    #vb2-template--30543529574683__main .vb2-amb .vb2-wrap { gap:28px; }
+
+    #vb2-template--30543529574683__main .vb2-amb-img { flex-basis:100%; width:100%; height:400px; }
+
+    #vb2-template--30543529574683__main .vb2-amb-copy { flex-basis:100%; }
+
+    #vb2-template--30543529574683__main .vb2-amb-quote { font-size:18px; }
+
+    #vb2-template--30543529574683__main .vb2-h2 { font-size:28px; }
+
+    #vb2-template--30543529574683__main .vb2-grid4, #vb2-template--30543529574683__main .vb2-grid3 { grid-template-columns:1fr; }
+
+    #vb2-template--30543529574683__main .vb2-vet-img, #vb2-template--30543529574683__main .vb2-katie-frame { height:320px; }
+
+    #vb2-template--30543529574683__main .vb2-shop .vb2-btn { width:100%; max-width:320px; }
+
+    #vb2-template--30543529574683__main .vb2-strip .vb2-wrap { flex-direction:column; gap:16px; }
+
+  }
+
+</style>
+
+
+
+<div id="vb2-template--30543529574683__main" class="vb2">
+
+  <section class="vb2-hero">
+
+    <div class="vb2-hero-img"><picture>
+
+          <source media="(max-width: 749px)" srcset="/cdn/shop/files/vet-board-hero-ds-mobile.jpg 800w, /cdn/shop/files/vet-board-hero-ds-mobile.jpg 1200w" sizes="100vw">
+
+          <img src="/cdn/shop/files/vet-board-hero-ds-desktop.jpg" alt="Veterinarian holding a corgi" srcset="/cdn/shop/files/vet-board-hero-ds-desktop.jpg 1000w, /cdn/shop/files/vet-board-hero-ds-desktop.jpg 1500w, /cdn/shop/files/vet-board-hero-ds-desktop.jpg 2000w" width="2000" height="750" loading="eager" sizes="100vw" fetchpriority="high">
+
+        </picture></div>
+
+    <div class="vb2-hero-fade"></div>
+
+    <div class="vb2-hero-copy">
+
+      <h1>Meet our Vet Board</h1>
+
+      <p>Meet the licensed veterinarians who tried our fountains with their own pets and shared their honest opinion.</p>
+
+      <div class="vb2-btns">
+
+        <a class="vb2-btn" href="#vets">Meet the vets</a>
+
+        <a class="vb2-btn-o" href="/pages/vet-partner">Join as a vet partner</a>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <section class="vb2-amb">
+
+    <div class="vb2-wrap"><img src="/cdn/shop/files/vet-board-v2-alex-crow.jpg" alt="Dr Alex Crow" srcset="/cdn/shop/files/vet-board-v2-alex-crow.jpg 450w, /cdn/shop/files/vet-board-v2-alex-crow.jpg 900w" width="900" height="1117" loading="lazy" class="vb2-amb-img" sizes="(max-width: 749px) 100vw, 420px">
+<div class="vb2-amb-copy">
+
+        <div class="vb2-eyebrow">Our veterinary ambassador</div>
+
+        <h2 class="vb2-h2">Dr Alex Crow BVetMed MRCVS</h2>
+
+        <p class="vb2-amb-sub">Veterinarian, United Kingdom · Veterinary ambassador to KittySpout and DoggySpout</p>
+
+        <p class="vb2-amb-quote">“In my 7 years of being a vet, I've seen the difference that quality products can make in a cat's long-term health. These stand out not just for their thoughtful design, but for how well they align with what we recommend in clinical care, from hydration to enrichment. It's refreshing to find a brand that truly understands feline needs. I recommend them wholeheartedly to my clients.”</p>
+
+        <a class="vb2-textlink" href="https://www.instagram.com/alex_thevet/" target="_blank" rel="noopener">Visit profile ↗</a>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <section class="vb2-vets" id="vets">
+
+    <div class="vb2-wrap vb2-stack">
+
+      <div class="vb2-head">
+
+        <div class="vb2-head-t"><div class="vb2-eyebrow">The Vet Board</div><h2 class="vb2-h2">What our vets say</h2></div>
+
+        <div class="vb2-pills" role="group" aria-label="Filter vets">
+
+          <button type="button" class="vb2-pill" data-filter="all" aria-pressed="true">All vets</button>
+
+          <button type="button" class="vb2-pill" data-filter="cat" aria-pressed="false">Cat owners</button>
+
+          <button type="button" class="vb2-pill" data-filter="dog" aria-pressed="false">Dog owners</button>
+
+        </div>
+
+      </div>
+
+      <div class="vb2-grid4">
+
+        <article class="vb2-card" data-owner="dog"><img src="/cdn/shop/files/vet-board-v2-kate-bruce.jpg" alt="Dr. Kate Bruce" srcset="/cdn/shop/files/vet-board-v2-kate-bruce.jpg 320w, /cdn/shop/files/vet-board-v2-kate-bruce.jpg 640w" width="640" height="720" loading="lazy" class="vb2-vet-img" sizes="(max-width: 749px) 100vw, (max-width: 989px) 45vw, 300px">
+<h3 class="vb2-vet-name">Dr. Kate Bruce, BVSc (Hons) MANZCVS (SAM)</h3>
+
+          <p class="vb2-vet-role">Veterinary radiation oncology, Brisbane, Australia</p>
+
+          <div class="vb2-tags"><span class="vb2-tag">Dog owner</span><span class="vb2-tag">10+ years in practice</span></div>
+
+          <p class="vb2-vet-quote">“As a vet, I always recommend fountains to help pets drink more. My dog loves her DoggySpout! It's sleek, has no cables and the sensor starts the water as she walks past. It was easy to set up and I'd recommend it to my clients.”</p>
+
+          <a class="vb2-textlink" href="https://www.instagram.com/kate.the.vet/" target="_blank" rel="noopener">Visit profile ↗</a>
+
+        </article><article class="vb2-card" data-owner="cat">
+
+          <div class="vb2-katie-frame"><img src="/cdn/shop/files/vet-board-v2-katie-woodley.png" alt="Dr. Katie Woodley" srcset="/cdn/shop/files/vet-board-v2-katie-woodley.png 320w, /cdn/shop/files/vet-board-v2-katie-woodley.png 640w" width="640" height="640" loading="lazy" class="vb2-vet-img vb2-vet-img--katie" sizes="(max-width: 749px) 100vw, (max-width: 989px) 45vw, 300px">
+</div>
+
+          <h3 class="vb2-vet-name">Dr. Katie Woodley, DVM</h3>
+
+          <p class="vb2-vet-role">The Natural Pet Doctor, Fort Collins, USA</p>
+
+          <div class="vb2-tags"><span class="vb2-tag">Cat owner</span></div>
+
+          <p class="vb2-vet-quote">“I highly recommend the KittySpout water fountain for its ease of use, my cats using it right away, the quietness of the unit and how easy it was to put together and clean compared to other water fountains.”</p>
+
+          <a class="vb2-textlink" href="https://thenaturalpetdoctor.com" target="_blank" rel="noopener">Visit profile ↗</a>
+
+        </article><article class="vb2-card" data-owner="cat"><img class="vb2-vet-img vb2-vet-img--olga" src="/cdn/shop/files/vet-board-v2-olga-lynn.jpg" alt="Dr. Olga Lynn with her cat Dot" loading="lazy"><h3 class="vb2-vet-name">Dr. Olga Lynn, BSc, DVM, CHPV</h3>
+
+          <p class="vb2-vet-role">Emergency &amp; Critical Care Vet, Sunshine Coast, Australia</p>
+
+          <div class="vb2-tags"><span class="vb2-tag">Cat owner</span></div>
+
+          <p class="vb2-vet-quote">“As an emergency vet, I recommend a water fountain to every cat owner. Cats are naturally poor drinkers! With 4 cats at home, I have 3 KittySpouts around the house. They’re so easy to keep clean and my cats much prefer them over a bowl. A must-have!”</p>
+
+          <a class="vb2-textlink" href="https://drolgalynn.com.au/products/first-aid-course" target="_blank" rel="noopener">Visit profile ↗</a>
+
+        </article><article class="vb2-card" data-owner="both">
+
+          <div class="vb2-vet-img vb2-vet-img--sm"><img src="/cdn/shop/files/rv-slide-img2_f5f2b914-8991-4902-b08f-979478bd99d9.png" alt="Dr. Anna Maria Wolf" width="96" height="96" loading="lazy"></div>
+
+          <h3 class="vb2-vet-name">Dr. Anna Maria Wolf, MA VetMB</h3>
+
+          <p class="vb2-vet-role">Vet Consultant to DoggySpout</p>
+
+          <p class="vb2-vet-quote">“Products are well made, well researched and offer a good way to help your pet’s overall health and well-being. I highly recommend their stainless steel water fountain as a veterinarian.”</p>
+
+        </article>
+
+      </div>
+
+      <p class="vb2-empty" hidden>More vets are joining our board soon.</p>
+
+    </div>
+
+  </section>
+
+
+
+  <section class="vb2-reviews">
+
+    <div class="vb2-wrap vb2-stack">
+
+      <div class="vb2-head">
+
+        <div class="vb2-head-t"><div class="vb2-eyebrow">Pet parents agree</div><h2 class="vb2-h2">Loved at home, too</h2></div>
+
+        <div class="vb2-rating"><span class="vb2-stars" aria-hidden="true">★★★★★</span><span>4.2 out of 5 on Trustpilot · 11,698 reviews</span></div>
+
+      </div>
+
+      <div class="vb2-grid3">
+
+        <div class="vb2-card"><div class="vb2-stars" aria-hidden="true">★★★★★</div><h3 class="vb2-rev-t">Fell in love with it instantly</h3><p class="vb2-rev-q">“Both cats came running the moment they heard the water start. They've been sitting next to it staring like it's the greatest thing that's ever happened.”</p><div class="vb2-rev-by">Fiona McDermott, verified buyer</div></div>
+
+        <div class="vb2-card"><div class="vb2-stars" aria-hidden="true">★★★★★</div><h3 class="vb2-rev-t">Wonderful for my two spaniels</h3><p class="vb2-rev-q">“I bought this DoggySpout for my two dogs and it's wonderful. They drink a lot of water and it saves me time having to fill it four times a day. And it doesn't need to be plugged in all the time.”</p><div class="vb2-rev-by">Rosemary Wood, verified buyer</div></div>
+
+        <div class="vb2-card"><div class="vb2-stars" aria-hidden="true">★★★★★</div><h3 class="vb2-rev-t">Purrfect for my picky cats</h3><p class="vb2-rev-q">“Both of my cats took to this fountain within an hour. They ignored the previous plastic one for weeks. The stainless steel bowl is easy to wipe down and there's no biofilm buildup like we had before.”</p><div class="vb2-rev-by">Diana, verified buyer</div></div>
+
+      </div>
+
+      <a class="vb2-tp-link" href="https://www.trustpilot.com/review/doggyspout.com" target="_blank" rel="noopener">Read all reviews on Trustpilot ↗</a>
+
+    </div>
+
+  </section>
+
+
+
+  <section class="vb2-shop">
+
+    <h2>Fresh, moving water for your pet</h2>
+
+    <p>Choose the fountain that fits your home.</p>
+
+    <div class="vb2-shop-btns">
+
+      <a class="vb2-btn" href="https://www.kittyspout.com/collections/fountains">Shop for cats</a>
+
+      <a class="vb2-btn" href="/collections/all">Shop for dogs</a>
+
+    </div>
+
+  </section>
+
+
+
+  <section class="vb2-strip">
+
+    <div class="vb2-wrap">
+
+      <span class="vb2-strip-t">Are you a veterinarian?</span>
+
+      <a class="vb2-btn-o" href="/pages/vet-partner">Join as a vet partner</a>
+
+    </div>
+
+  </section>
+
+</div>
+
+
+
+<script>
+
+  (function () {
+
+    var root = document.getElementById('vb2-template--30543529574683__main');
+
+    if (!root) return;
+
+    var pills = root.querySelectorAll('.vb2-pill');
+
+    var cards = root.querySelectorAll('.vb2-grid4 [data-owner]');
+
+    var empty = root.querySelector('.vb2-empty');
+
+    pills.forEach(function (pill) {
+
+      pill.addEventListener('click', function () {
+
+        var f = pill.getAttribute('data-filter');
+
+        var shown = 0;
+
+        pills.forEach(function (p) { p.setAttribute('aria-pressed', p === pill ? 'true' : 'false'); });
+
+        cards.forEach(function (c) {
+
+          var o = c.getAttribute('data-owner');
+
+          var show = f === 'all' || o === f || o === 'both';
+
+          c.hidden = !show;
+
+          if (show) shown++;
+
+        });
+
+        if (empty) empty.hidden = shown > 0;
+
+      });
+
+    });
+
+    root.querySelectorAll('.vb2-bio-btn').forEach(function (btn) {
+
+      btn.addEventListener('click', function () {
+
+        var bio = document.getElementById(btn.getAttribute('aria-controls'));
+
+        var open = btn.getAttribute('aria-expanded') !== 'true';
+
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+
+        btn.textContent = btn.getAttribute(open ? 'data-open-label' : 'data-closed-label');
+
+        if (bio) bio.hidden = !open;
+
+      });
+
+    });
+
+  })();
+
+</script>
+
+
+
+
+
+</section>

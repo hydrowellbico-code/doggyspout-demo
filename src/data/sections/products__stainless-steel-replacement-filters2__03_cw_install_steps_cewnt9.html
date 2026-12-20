@@ -1,0 +1,313 @@
+<section id="shopify-section-template--28605040328987__cw_install_steps_cEwnt9" class="shopify-section section-filter-installation-steps">
+<style data-shopify>#fis-template--28605040328987__cw_install_steps_cEwnt9 {
+    background-color: #efefef;
+    color: #000000;
+    padding-top: 80px;
+    padding-bottom: 80px;
+    --fis-badge-bg: #dd9933;
+    --fis-text: #000000;
+  }</style><style>
+  .fis-container {
+    max-width: 1500px;
+    margin-inline: auto;
+    padding-inline: 120px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 60px;
+  }
+
+  .fis-header {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .fis-heading {
+    font-family: 'Poppins', sans-serif;
+    font-size: 42px;
+    font-weight: 700;
+    line-height: 54px;
+    text-transform: capitalize;
+    margin: 0;
+    color: var(--fis-text, #000);
+  }
+
+  .fis-subheading {
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 26px;
+    margin: 0;
+    color: var(--fis-text, #000);
+  }
+
+  .fis-badge {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    background-color: var(--fis-badge-bg, #dd9933);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Poppins', sans-serif;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 44.2px;
+    color: var(--fis-text, #000);
+    flex-shrink: 0;
+    position: relative;
+    z-index: 3;
+  }
+
+  .fis-card {
+    width: 379.39px;
+    height: 321.85px;
+    border-radius: 24px;
+    overflow: hidden;
+    position: relative;
+    flex-shrink: 0;
+  }
+
+  .fis-card--plain { background: transparent; }
+  .fis-card--white { background: #ffffff; }
+
+  .fis-card__img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .fis-card__img--placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e5e5e5;
+  }
+
+  .fis-placeholder-svg {
+    width: 60px;
+    height: 60px;
+    opacity: 0.3;
+  }
+
+  .fis-caption {
+    width: 361px;
+    margin: 0;
+    color: var(--fis-text, #000);
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 32px;
+  }
+
+  .fis-mobile-list {
+    display: none;
+  }
+
+  /* Desktop only */
+  .fis-desktop-grid {
+    width: 100%;
+    display: block;
+  }
+
+  .fis-grid-inner {
+    position: relative;
+    width: 1219px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .fis-connector {
+    position: absolute;
+    top: 32.5px;
+    bottom: 471.5px;
+    left: 192.5px;
+    right: 158px;
+    border: 1px dashed rgba(0, 0, 0, 0.42);
+    border-radius: 0;
+    pointer-events: none;
+    z-index: 1;
+  }
+
+  .fis-row {
+    display: grid;
+    grid-template-columns: repeat(3, 379.39px);
+    column-gap: 40px;
+    justify-content: start;
+    position: relative;
+    z-index: 2;
+  }
+
+  .fis-row .fis-cell {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .fis-row .fis-badge {
+    margin-bottom: 32px;
+  }
+
+  .fis-row .fis-card {
+    margin-bottom: 21.15px;
+  }
+
+  .fis-row .fis-caption {
+    min-height: 64px;
+  }
+
+  .fis-row--top .fis-cell {
+    padding-bottom: 32px;
+  }
+
+  .fis-row--bottom .fis-cell {
+    padding-bottom: 0;
+  }
+
+  @media screen and (max-width: 749px) {
+    .fis-desktop-grid { display: none; }
+    .fis-mobile-list  { display: flex; }
+
+    .fis-container {
+      padding-inline: 22px;
+      gap: 28px;
+    }
+
+    .fis-heading {
+      font-size: 32px;
+      line-height: 44.20px;
+    }
+
+    .fis-subheading {
+      font-size: 14px;
+      line-height: 22px;
+    }
+
+    .fis-mobile-list {
+      width: 100%;
+      flex-direction: column;
+      gap: 22px;
+      position: relative;
+    }
+
+    .fis-mobile-line {
+      position: absolute;
+      top: 23.925px;
+      bottom: 23.925px;
+      left: 23.925px;
+      width: 0;
+      border-left: 1px dashed rgba(0, 0, 0, 0.42);
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .fis-mobile-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 8.83px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .fis-mobile-item .fis-badge {
+      width: 47.85px;
+      height: 47.85px;
+      margin-bottom: 0;
+      font-size: 23.56px;
+      line-height: 32.54px;
+    }
+
+    .fis-mobile-content {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .fis-mobile-content .fis-card {
+      width: 279.31px;
+      height: 236.95px;
+      margin-bottom: 0;
+      border-radius: 17.67px;
+    }
+
+    .fis-caption {
+      width: 265.77px;
+      min-height: 0;
+      font-size: 14px;
+      line-height: 22px;
+      text-align: left;
+    }
+  }
+</style>
+
+<section class="fis-section" id="fis-template--28605040328987__cw_install_steps_cEwnt9">
+  <div class="fis-container"><div class="fis-header"><h2 class="fis-heading">Get your Filter installed in minutes</h2><p class="fis-subheading">Hydration has a huge impact on a dog's health.</p></div><div class="fis-desktop-grid" aria-label="Get your Filter installed in minutes">
+        <div class="fis-grid-inner">
+          <div class="fis-connector" aria-hidden="true"></div><div class="fis-row fis-row--top"><div class="fis-cell" >
+                <div class="fis-badge" aria-label="Step 1">1</div>
+                <div class="fis-card fis-card--plain"><img src="/cdn/shop/files/image_25709_1.png" alt="Put the part in a bowl of water for five full mins." srcset="/cdn/shop/files/image_25709_1.png 380w, /cdn/shop/files/image_25709_1.png 500w, /cdn/shop/files/image_25709_1.png 760w" width="760" height="644" loading="lazy" class="fis-card__img" sizes="380px">
+</div><p class="fis-caption">Put the part in a bowl of water for five full mins.</p></div><div class="fis-cell" >
+                <div class="fis-badge" aria-label="Step 2">2</div>
+                <div class="fis-card fis-card--plain"><img src="/cdn/shop/files/image_25710_1.png" alt="Wash the part in a flow of cold tap water just now." srcset="/cdn/shop/files/image_25710_1.png 380w, /cdn/shop/files/image_25710_1.png 500w, /cdn/shop/files/image_25710_1.png 760w" width="760" height="644" loading="lazy" class="fis-card__img" sizes="380px">
+</div><p class="fis-caption">Wash the part in a flow of cold tap water just now.</p></div><div class="fis-cell" >
+                <div class="fis-badge" aria-label="Step 3">3</div>
+                <div class="fis-card fis-card--white"><img src="/cdn/shop/files/listing_Stainless_Steel_Replacement_Filters_5.png" alt="Put the filter in the filter housing and close it." srcset="/cdn/shop/files/listing_Stainless_Steel_Replacement_Filters_5.png 380w, /cdn/shop/files/listing_Stainless_Steel_Replacement_Filters_5.png 500w, /cdn/shop/files/listing_Stainless_Steel_Replacement_Filters_5.png 760w" width="760" height="566" loading="lazy" class="fis-card__img" sizes="380px">
+</div><p class="fis-caption">Put the filter in the filter housing and close it.</p></div></div>
+
+          <div class="fis-row fis-row--bottom"><div class="fis-cell" >
+                <div class="fis-badge" aria-label="Step 6">6</div>
+                <div class="fis-card fis-card--white"><img src="/cdn/shop/files/listing_Stainless_Steel_Replacement_Filters_8.png" alt="Now the job is all done and you can use it now." srcset="/cdn/shop/files/listing_Stainless_Steel_Replacement_Filters_8.png 380w, /cdn/shop/files/listing_Stainless_Steel_Replacement_Filters_8.png 500w, /cdn/shop/files/listing_Stainless_Steel_Replacement_Filters_8.png 760w" width="760" height="566" loading="lazy" class="fis-card__img" sizes="380px">
+</div><p class="fis-caption">Now the job is all done and you can use it now.</p></div><div class="fis-cell" >
+                <div class="fis-badge" aria-label="Step 5">5</div>
+                <div class="fis-card fis-card--white"><img src="/cdn/shop/files/listing_Stainless_Steel_Replacement_Filters_7.png" alt="Install the faucet." srcset="/cdn/shop/files/listing_Stainless_Steel_Replacement_Filters_7.png 380w, /cdn/shop/files/listing_Stainless_Steel_Replacement_Filters_7.png 500w, /cdn/shop/files/listing_Stainless_Steel_Replacement_Filters_7.png 760w" width="760" height="566" loading="lazy" class="fis-card__img" sizes="380px">
+</div><p class="fis-caption">Install the faucet.</p></div><div class="fis-cell" >
+                <div class="fis-badge" aria-label="Step 4">4</div>
+                <div class="fis-card fis-card--white"><img src="/cdn/shop/files/listing_Stainless_Steel_Replacement_Filters_6.png" alt="Install the silent pump and power port." srcset="/cdn/shop/files/listing_Stainless_Steel_Replacement_Filters_6.png 380w, /cdn/shop/files/listing_Stainless_Steel_Replacement_Filters_6.png 500w, /cdn/shop/files/listing_Stainless_Steel_Replacement_Filters_6.png 760w" width="760" height="566" loading="lazy" class="fis-card__img" sizes="380px">
+</div><p class="fis-caption">Install the silent pump and power port.</p></div></div>
+        </div>
+      </div>
+
+      <div class="fis-mobile-list">
+        <div class="fis-mobile-line" aria-hidden="true"></div><div class="fis-mobile-item" >
+            <div class="fis-badge" aria-label="Step 1">1</div>
+            <div class="fis-mobile-content">
+              <div class="fis-card fis-card--plain"><img src="/cdn/shop/files/image_25709_1.png" alt="Put the part in a bowl of water for five full mins." srcset="/cdn/shop/files/image_25709_1.png 280w, /cdn/shop/files/image_25709_1.png 400w, /cdn/shop/files/image_25709_1.png 560w" width="560" height="475" loading="lazy" class="fis-card__img" sizes="280px">
+</div><p class="fis-caption">Put the part in a bowl of water for five full mins.</p></div>
+          </div><div class="fis-mobile-item" >
+            <div class="fis-badge" aria-label="Step 2">2</div>
+            <div class="fis-mobile-content">
+              <div class="fis-card fis-card--plain"><img src="/cdn/shop/files/image_25710_1.png" alt="Wash the part in a flow of cold tap water just now." srcset="/cdn/shop/files/image_25710_1.png 280w, /cdn/shop/files/image_25710_1.png 400w, /cdn/shop/files/image_25710_1.png 560w" width="560" height="475" loading="lazy" class="fis-card__img" sizes="280px">
+</div><p class="fis-caption">Wash the part in a flow of cold tap water just now.</p></div>
+          </div><div class="fis-mobile-item" >
+            <div class="fis-badge" aria-label="Step 3">3</div>
+            <div class="fis-mobile-content">
+              <div class="fis-card fis-card--white"><img src="/cdn/shop/files/listing_Stainless_Steel_Replacement_Filters_5.png" alt="Put the filter in the filter housing and close it." srcset="/cdn/shop/files/listing_Stainless_Steel_Replacement_Filters_5.png 280w, /cdn/shop/files/listing_Stainless_Steel_Replacement_Filters_5.png 400w, /cdn/shop/files/listing_Stainless_Steel_Replacement_Filters_5.png 560w" width="560" height="417" loading="lazy" class="fis-card__img" sizes="280px">
+</div><p class="fis-caption">Put the filter in the filter housing and close it.</p></div>
+          </div><div class="fis-mobile-item" >
+            <div class="fis-badge" aria-label="Step 4">4</div>
+            <div class="fis-mobile-content">
+              <div class="fis-card fis-card--white"><img src="/cdn/shop/files/listing_Stainless_Steel_Replacement_Filters_6.png" alt="Install the silent pump and power port." srcset="/cdn/shop/files/listing_Stainless_Steel_Replacement_Filters_6.png 280w, /cdn/shop/files/listing_Stainless_Steel_Replacement_Filters_6.png 400w, /cdn/shop/files/listing_Stainless_Steel_Replacement_Filters_6.png 560w" width="560" height="417" loading="lazy" class="fis-card__img" sizes="280px">
+</div><p class="fis-caption">Install the silent pump and power port.</p></div>
+          </div><div class="fis-mobile-item" >
+            <div class="fis-badge" aria-label="Step 5">5</div>
+            <div class="fis-mobile-content">
+              <div class="fis-card fis-card--white"><img src="/cdn/shop/files/listing_Stainless_Steel_Replacement_Filters_7.png" alt="Install the faucet." srcset="/cdn/shop/files/listing_Stainless_Steel_Replacement_Filters_7.png 280w, /cdn/shop/files/listing_Stainless_Steel_Replacement_Filters_7.png 400w, /cdn/shop/files/listing_Stainless_Steel_Replacement_Filters_7.png 560w" width="560" height="417" loading="lazy" class="fis-card__img" sizes="280px">
+</div><p class="fis-caption">Install the faucet.</p></div>
+          </div><div class="fis-mobile-item" >
+            <div class="fis-badge" aria-label="Step 6">6</div>
+            <div class="fis-mobile-content">
+              <div class="fis-card fis-card--white"><img src="/cdn/shop/files/listing_Stainless_Steel_Replacement_Filters_8.png" alt="Now the job is all done and you can use it now." srcset="/cdn/shop/files/listing_Stainless_Steel_Replacement_Filters_8.png 280w, /cdn/shop/files/listing_Stainless_Steel_Replacement_Filters_8.png 400w, /cdn/shop/files/listing_Stainless_Steel_Replacement_Filters_8.png 560w" width="560" height="417" loading="lazy" class="fis-card__img" sizes="280px">
+</div><p class="fis-caption">Now the job is all done and you can use it now.</p></div>
+          </div></div></div>
+</section>
+
+</section>

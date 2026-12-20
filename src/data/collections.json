@@ -1,0 +1,90 @@
+[
+ {
+  "handle": "best-sellers",
+  "title": "Best Sellers",
+  "description": "",
+  "image": null,
+  "products": [
+   "doggyspout-v1",
+   "the-puppyspout",
+   "free-pumps-for-life",
+   "doggymat",
+   "stainless-steel-replacement-filters2"
+  ]
+ },
+ {
+  "handle": "bundles",
+  "title": "Bundles",
+  "description": "",
+  "image": null,
+  "products": [
+   "pawfect-doggyspout-kit",
+   "doggyspout-value-bundle",
+   "hydration-playtime-bundle",
+   "big-dog-family-bundle",
+   "vip-bundle",
+   "doggyspout-filter-kit"
+  ]
+ },
+ {
+  "handle": "filters-parts",
+  "title": "Filters & Parts",
+  "description": "",
+  "image": null,
+  "products": [
+   "stainless-steel-replacement-filters2",
+   "kittyspout™-water-pump-2",
+   "doggymat",
+   "ac-adapter-for-the-doggyspout™"
+  ]
+ },
+ {
+  "handle": "mobile-menu-collection",
+  "title": "mobile-menu-collection",
+  "description": "",
+  "image": null,
+  "products": [
+   "doggyspout-v1",
+   "doggymat",
+   "24x-filter-sets-12x-free-4"
+  ]
+ },
+ {
+  "handle": "frontpage",
+  "title": "The DoggySpout™",
+  "description": "",
+  "image": null,
+  "products": [
+   "doggyspout-v1"
+  ]
+ },
+ {
+  "handle": "all",
+  "title": "Products",
+  "description": "",
+  "image": null,
+  "products": [
+   "12-week-filter-pack",
+   "12-week-filter-pack-copy-2",
+   "24x-filter-sets-12x-free-4",
+   "ac-adapter-for-the-doggyspout™",
+   "doggymat",
+   "anti-splash-mat-for-the-doggyspout™-offer",
+   "big-dog-family-bundle",
+   "doggyspout-value-bundle",
+   "kittyspout™-water-pump-2",
+   "7l-filters",
+   "stainless-steel-replacement-filters2",
+   "doggyspout™-fountain-filters-1-month",
+   "free-pumps-for-life",
+   "hydration-playtime-bundle",
+   "pawfect-doggyspout-kit",
+   "doggyspout-filter-kit",
+   "the-doggyspout™",
+   "doggyspout-v1",
+   "the-puppyspout",
+   "puppyspout-wireless-fountain",
+   "vip-bundle"
+  ]
+ }
+]

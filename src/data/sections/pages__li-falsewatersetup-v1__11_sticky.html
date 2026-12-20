@@ -1,0 +1,452 @@
+<div id="shopify-section-template--29119032000795__sticky" class="shopify-section"><link href="/cdn/shop/t/17/assets/doggyspout-listicle.css" rel="stylesheet" type="text/css" media="all" />
+
+<style>
+
+    /* ---------- the bar ---------- */
+
+    #shopify-section-template--29119032000795__sticky .ds-sticky{
+
+      padding: 7px 0;
+
+      background: #fffdf9;
+
+      border-top: 0;
+
+      box-shadow: 0 -7px 24px rgba(0,0,0,.12);
+
+    }
+
+    #shopify-section-template--29119032000795__sticky .ds-sticky__inner{
+
+      display: block;
+
+      width: calc(100% - 36px);
+
+      margin: 0 auto;
+
+    }
+
+
+
+    /* ---------- headline + rating block ---------- */
+
+    #shopify-section-template--29119032000795__sticky .ds-sticky__text{
+
+      display: none;
+
+      
+
+      text-align: center;
+
+    }
+
+    #shopify-section-template--29119032000795__sticky .ds-sticky__sale{
+
+      margin: 0;
+
+      color: #e7a329;
+
+      font-size: 12px;
+
+      font-weight: 700;
+
+      line-height: 1.18;
+
+      letter-spacing: -.025em;
+
+    }
+
+    
+
+
+
+    
+
+    /* ---------- Trustpilot bar ---------- */
+
+    /* Wrapping the snippet in its own element matters: the snippet ships a
+
+       `div:has(> .tp-reviews-bar) { text-align:left !important }` rule, and
+
+       without this wrapper that rule would land on .ds-sticky__text and fight
+
+       the mobile centre alignment of the headline above it. */
+
+    #shopify-section-template--29119032000795__sticky .ds-sticky__tp{
+
+      margin-top: 5px;
+
+      overflow: visible;
+
+    }
+
+    #shopify-section-template--29119032000795__sticky .ds-sticky__tp .tp-reviews-bar{
+
+      /* the snippet sets this !important, so beat it on ID specificity */
+
+      justify-content: flex-start !important;
+
+      margin: 0 !important;
+
+    }
+
+    #shopify-section-template--29119032000795__sticky .ds-sticky__tp .trustpilot-widget{
+
+      transform: scale(calc(20 / 24));
+
+      transform-origin: left center;
+
+      /* collapse the layout gap the scale leaves behind (or reserve the extra
+
+         room when scaling up, since 1 - ratio goes negative) */
+
+      
+
+      margin-right: calc(-420px * (1 - (20 / 24)));
+
+      
+
+      margin-top: calc(-24px * (1 - (20 / 24)) / 2);
+
+      margin-bottom: calc(-24px * (1 - (20 / 24)) / 2);
+
+    }
+
+    
+
+
+
+    /* ---------- reassurance line ---------- */
+
+    #shopify-section-template--29119032000795__sticky .ds-sticky__right{
+
+      display: none;
+
+      margin: 0;
+
+      color: #e7a329;
+
+      font-size: 10px;
+
+      font-weight: 700;
+
+      text-align: center;
+
+    }
+
+
+
+    /* ---------- button ---------- */
+
+    #shopify-section-template--29119032000795__sticky .ds-sticky__button{
+
+      display: flex;
+
+      align-items: center;
+
+      justify-content: center;
+
+      width: 100%;
+
+      min-height: 44px;
+
+      margin: 0;
+
+      padding: 11px 14px;
+
+      background: #e7a329;
+
+      color: #ffffff;
+
+      border: 2px solid #dd9933;
+
+      border-radius: 40px;
+
+      font-size: 15px;
+
+      font-weight: 800;
+
+      letter-spacing: 0.0em;
+
+      text-transform: uppercase;
+
+      text-decoration: none;
+
+    }
+
+    #shopify-section-template--29119032000795__sticky .ds-sticky__button:hover{
+
+      filter: brightness(.96);
+
+      transform: none;
+
+    }
+
+
+
+    /* ================= DESKTOP ================= */
+
+    @media screen and (min-width: 750px){
+
+      #shopify-section-template--29119032000795__sticky .ds-sticky{
+
+        padding: 8px 0;
+
+      }
+
+      #shopify-section-template--29119032000795__sticky .ds-sticky__inner{
+
+        display: grid;
+
+        grid-template-columns: minmax(350px,1fr) minmax(340px,1.35fr);
+
+        align-items: center;
+
+        gap: 46px;
+
+        width: min(1100px, calc(100% - 48px));
+
+      }
+
+      #shopify-section-template--29119032000795__sticky .ds-sticky__text{
+
+        display: block;
+
+        margin-bottom: 0;
+
+        text-align: left;
+
+      }
+
+      #shopify-section-template--29119032000795__sticky .ds-sticky__sale{
+
+        font-size: 18px;
+
+      }
+
+      
+
+      
+
+      /* Trustpilot follows the headline: left-aligned on desktop */
+
+      #shopify-section-template--29119032000795__sticky .ds-sticky__tp .tp-reviews-bar{
+
+        justify-content: flex-start !important;
+
+      }
+
+      #shopify-section-template--29119032000795__sticky .ds-sticky__tp .trustpilot-widget{
+
+        transform: scale(calc(20 / 24));
+
+        transform-origin: left center;
+
+        margin-right: calc(-420px * (1 - (20 / 24)));
+
+        margin-top: calc(-24px * (1 - (20 / 24)) / 2);
+
+        margin-bottom: calc(-24px * (1 - (20 / 24)) / 2);
+
+      }
+
+      
+
+      #shopify-section-template--29119032000795__sticky .ds-sticky__right{
+
+        display: none;
+
+        margin: 0;
+
+        font-size: 11px;
+
+        text-align: right;
+
+      }
+
+      #shopify-section-template--29119032000795__sticky .ds-sticky__button{
+
+        justify-self: center;
+
+        min-height: 44px;
+
+        padding: 10px 22px;
+
+        background: #dd9933;
+
+        color: #ffffff;
+
+        border: 2px solid #dd9933;
+
+        border-radius: 40px;
+
+        font-size: 13px;
+
+      }
+
+    }
+
+  </style>
+
+
+
+  <section class="ds-landing ds-sticky">
+
+    <div class="ds-wrap ds-sticky__inner">
+
+      <div class="ds-sticky__text">
+
+        <p class="ds-sticky__sale">🎄Happy Howlidays Sale — 50% OFF + 5 FREE GIFTS</p>
+
+        
+
+            <div class="ds-sticky__tp">
+
+              <div class="tp-reviews-bar tpb-dynamic-left-24-24-0-0" data-tp-style="dynamic"><div
+        class="trustpilot-widget"
+        data-locale="en-US"
+        data-template-id="5419b6ffb0d04a076446a9af"
+        data-businessunit-id="612696f3a34a67001d2748e7"
+        data-style-height="24px"
+        data-style-width="420px"
+        data-theme="light"
+        data-text-color="#191919"
+      >
+        <a href="https://www.trustpilot.com/review/kittyspout.com?utm_medium=trustbox&utm_source=MicroCombo" target="_blank" rel="noopener noreferrer">Trustpilot</a>
+      </div>
+      <script>
+        /* Load the TrustBox bootstrap once per page, then init any widgets rendered after load */
+        (function () {
+          function initAll() {
+            if (!window.Trustpilot) return;
+            document.querySelectorAll('.tp-reviews-bar .trustpilot-widget').forEach(function (el) {
+              if (!el.dataset.tpLoaded) {
+                el.dataset.tpLoaded = '1';
+                window.Trustpilot.loadFromElement(el, true);
+              }
+            });
+          }
+          if (window.__tpBootstrapRequested) { initAll(); return; }
+          window.__tpBootstrapRequested = true;
+          var s = document.createElement('script');
+          s.src = '/tp/bootstrap.js';
+          s.async = true;
+          s.onload = initAll;
+          document.head.appendChild(s );
+        })();
+      </script></div>
+
+<style>
+  .tp-reviews-bar.tpb-dynamic-left-24-24-0-0 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: flex-start !important;
+    text-align: left !important; margin-left: 0 !important; margin-right: auto !important; width: 100%;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    /* Crop-proofing: never let a parent clip or shrink the widget */
+    overflow: visible !important;
+    flex-shrink: 0;
+  }
+  
+  /* Sections often center everything on mobile (text-align:center or
+     justify-content:center on .review-row / column wrappers ). Force the
+     bar's direct parent back to left so mobile matches desktop. */
+  .review-row:has(.tp-reviews-bar.tpb-dynamic-left-24-24-0-0),
+  div:has(> .tp-reviews-bar.tpb-dynamic-left-24-24-0-0) {
+    text-align: left !important;
+    justify-content: flex-start !important;
+    align-items: flex-start !important;
+    overflow: visible !important;
+  }
+  
+  /* Snug mode: sections wrap this snippet in their own spacer divs
+     (e.g. the hero's .review-row has margin-bottom:15px). Collapse those
+     so the "Space below" slider is the ONLY gap between the bar and the
+     headline — same tight look in every section. */
+  .review-row:has(> .tp-reviews-bar.tpb-dynamic-left-24-24-0-0),
+  .review-row:has(.tp-reviews-bar.tpb-dynamic-left-24-24-0-0) {
+    margin-bottom: 0 !important;
+    margin-top: 0 !important;
+  }
+  .tp-reviews-bar.tpb-dynamic-left-24-24-0-0 .trustpilot-widget {
+    width: 420px;
+    max-width: 100%;
+    height: 24px;
+    flex-shrink: 0;
+  }
+  .tp-reviews-bar.tpb-dynamic-left-24-24-0-0 .trustpilot-widget iframe {
+    /* The TrustBox sets its own inline size; guard against theme CSS
+       that squeezes iframes (e.g. iframe { max-width:100% } on a
+       narrower parent would crop/center the widget content) */
+    min-width: 100%;
+  }
+  .tp-reviews-bar.tpb-dynamic-left-24-24-0-0 .tp-static-link {
+    display: inline-flex;
+    align-items: center;
+  }
+  .tp-reviews-bar.tpb-dynamic-left-24-24-0-0 .tp-static-img {
+    display: block;
+    height: 24px;
+    width: auto;
+    max-width: none;
+    mix-blend-mode: multiply;
+  }
+  .tp-reviews-bar.tpb-dynamic-left-24-24-0-0 .tp-gold-stars { display: flex; }
+  .tp-reviews-bar.tpb-dynamic-left-24-24-0-0 .tp-gold-stars svg {
+    width: 16px;
+    height: 16px;
+    fill: #f5a623;
+  }
+  .tp-reviews-bar.tpb-dynamic-left-24-24-0-0 .tp-gold-text p {
+    margin: 0;
+    font-size: 16px;
+    line-height: normal;
+    font-family: inherit;
+  }
+  @media screen and (max-width: 768px) {
+    .tp-reviews-bar.tpb-dynamic-left-24-24-0-0 .tp-static-img {
+      height: 24px;
+    }
+    /* MOBILE FIX — keep the full desktop widget (stars + "4,562 reviews
+       on Trustpilot") and scale it down proportionally, anchored LEFT.
+       Shrinking the iframe width instead (old behavior) makes the widget
+       drop the review count and center itself. */
+    .tp-reviews-bar.tpb-dynamic-left-24-24-0-0 .trustpilot-widget {
+      width: 420px;
+      max-width: none;
+      height: 24px;
+      transform: scale(calc(24 / 24));
+      transform-origin: left center;
+      /* remove the layout gap left behind by the scale-down */
+      margin-right: calc(-420px * (1 - (24 / 24)));
+      margin-top: calc(-24px * (1 - (24 / 24)) / 2);
+      margin-bottom: calc(-24px * (1 - (24 / 24)) / 2);
+    }
+    
+  }
+</style>
+
+
+            </div>
+
+          
+
+      </div>
+
+      <a class="ds-button ds-sticky__button" href="/products/doggyspout-v1">CLAIM 50% OFF + FREE GIFTS</a>
+
+      
+
+    </div>
+
+  </section>
+
+
+
+
+
+
+
+</div>

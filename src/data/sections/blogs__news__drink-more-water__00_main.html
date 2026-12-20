@@ -1,0 +1,423 @@
+<section id="shopify-section-template--29796995891483__main" class="shopify-section ks-article-section"><style>
+
+  .ks-article{--ks-accent:#dd9933;--ks-ink:#1c1d1d;--ks-muted:#6b6b66;--ks-line:#e8e8e1;--ks-soft:#faf9f6;--ks-max:760px;--ks-side:308px;
+
+    max-width:1140px;margin:0 auto;padding:24px 20px 64px;color:var(--ks-ink);
+
+    font-family:'Poppins',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;}
+
+  .ks-article *{box-sizing:border-box;}
+
+  .ks-a__breadcrumb ol{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0 0 18px;padding:0;font-size:13px;color:var(--ks-muted);}
+
+  .ks-a__breadcrumb li+li::before{content:'›';margin-right:6px;color:var(--ks-line);}
+
+  .ks-a__breadcrumb a{color:var(--ks-muted);text-decoration:none;}
+
+  .ks-a__breadcrumb a:hover{color:var(--ks-accent);}
+
+  .ks-a__breadcrumb [aria-current]{color:var(--ks-ink);}
+
+  .ks-a__header{max-width:var(--ks-max);}
+
+  .ks-a__eyebrow{margin:0 0 10px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ks-accent);}
+
+  .ks-a__title{margin:0 0 22px;font-size:clamp(28px,4.4vw,46px);line-height:1.12;font-weight:700;letter-spacing:-.01em;}
+
+  .ks-a__meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0;padding:14px 0;border-top:1px solid var(--ks-line);border-bottom:1px solid var(--ks-line);font-size:13px;color:var(--ks-muted);}
+
+  .ks-a__meta>span{white-space:nowrap;}
+
+  .ks-a__dot{color:var(--ks-line);margin-right:8px;}
+
+  .ks-a__grid{display:grid;grid-template-columns:minmax(0,1fr) var(--ks-side);gap:56px;margin-top:34px;}
+
+  .ks-a__grid--single{grid-template-columns:minmax(0,1fr);}
+
+  .ks-a__main{min-width:0;max-width:var(--ks-max);}
+
+  .ks-a__hero{margin:0 0 30px;border-radius:16px;overflow:hidden;}
+
+  .ks-a__hero img{width:100%;height:auto;display:block;}
+
+  .ks-a__body{font-size:17px;line-height:1.72;color:#232323;}
+
+  .ks-a__body h2{scroll-margin-top:96px;font-size:26px;line-height:1.2;font-weight:700;margin:2.2em 0 .6em;letter-spacing:-.01em;}
+
+  .ks-a__body h3{scroll-margin-top:96px;font-size:20px;font-weight:600;margin:1.6em 0 .5em;color:var(--ks-accent);}
+
+  .ks-a__body p{margin:0 0 1.15em;}
+
+  .ks-a__body a{color:var(--ks-accent);text-underline-offset:2px;}
+
+  .ks-a__body img{max-width:100%;height:auto;border-radius:12px;margin:1.4em 0;}
+
+  .ks-a__body ul,.ks-a__body ol{margin:0 0 1.2em;padding-left:1.3em;}
+
+  .ks-a__body li{margin:.4em 0;}
+
+  .ks-a__body blockquote{margin:1.6em 0;padding:4px 0 4px 20px;border-left:3px solid var(--ks-accent);font-size:19px;font-style:italic;color:#333;}
+
+  .ks-a__toc-mobile{margin:0 0 26px;border:1px solid var(--ks-line);border-radius:12px;background:var(--ks-soft);}
+
+  .ks-a__toc-mobile summary{cursor:pointer;padding:13px 16px;font-weight:600;font-size:14px;list-style:none;}
+
+  .ks-a__toc-mobile summary::-webkit-details-marker{display:none;}
+
+  .ks-a__toc-mobile summary::after{content:'+';float:right;color:var(--ks-accent);font-weight:700;}
+
+  .ks-a__toc-mobile[open] summary::after{content:'–';}
+
+  .ks-a__toc-mobile ol{margin:0;padding:0 16px 14px 32px;font-size:14px;}
+
+  .ks-a__toc-mobile a{color:var(--ks-muted);text-decoration:none;}
+
+  .ks-a__sidebar-inner{position:sticky;top:96px;display:flex;flex-direction:column;gap:22px;}
+
+  .ks-a__toc{border-left:2px solid var(--ks-line);padding-left:16px;}
+
+  .ks-a__toc-title{margin:0 0 10px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ks-muted);}
+
+  .ks-a__toc ol{list-style:none;margin:0;padding:0;font-size:13.5px;line-height:1.35;}
+
+  .ks-a__toc li{margin:0 0 9px;}
+
+  .ks-a__toc a{color:var(--ks-muted);text-decoration:none;display:block;transition:color .15s;}
+
+  .ks-a__toc a:hover{color:var(--ks-ink);}
+
+  .ks-a__toc a.is-active{color:var(--ks-accent);font-weight:600;}
+
+  .ks-a__cta{border:1px solid var(--ks-line);border-radius:14px;padding:18px 16px;text-align:center;background:var(--ks-soft);}
+
+  .ks-a__cta img{width:104px;height:104px;object-fit:contain;margin:0 auto 8px;display:block;}
+
+  .ks-a__cta-title{margin:0 0 4px;font-weight:700;font-size:15px;}
+
+  .ks-a__cta-text{margin:0 0 12px;font-size:13px;color:var(--ks-muted);line-height:1.4;}
+
+  .ks-a__cta-btn{display:block;background:var(--ks-accent);color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:11px 16px;border-radius:999px;}
+
+  .ks-a__cta-btn:hover{filter:brightness(.95);}
+
+  .ks-a__byline{color:var(--ks-ink);font-weight:600;text-decoration:none;}
+
+  .ks-a__byline:hover{color:var(--ks-accent);}
+
+  .ks-a__authorbox{display:flex;gap:28px;align-items:center;margin:56px 0 0;padding:28px;border:1px solid var(--ks-line);border-radius:18px;background:var(--ks-soft);scroll-margin-top:96px;}
+
+  .ks-a__ab-media{flex:0 0 220px;display:grid;place-items:center;align-self:stretch;padding:24px 20px;background:#fff;border:1px solid var(--ks-line);border-radius:14px;}
+
+  .ks-a__ab-media img{width:100%;max-width:180px;height:auto;display:block;}
+
+  .ks-a__ab-kicker{margin:0 0 6px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ks-accent);}
+
+  .ks-a__ab-name{margin:0 0 10px;font-size:20px;font-weight:700;}
+
+  .ks-a__ab-bio{font-size:14.5px;line-height:1.6;color:#333;}
+
+  .ks-a__ab-bio p{margin:0 0 10px;}
+
+  .ks-a__ab-bio a{color:var(--ks-accent);}
+
+  .ks-a__ab-facts{list-style:none;margin:4px 0 16px;padding:0;display:flex;flex-wrap:wrap;gap:8px;}
+
+  .ks-a__ab-facts li{font-size:12.5px;font-weight:600;color:var(--ks-ink);background:#fff;border:1px solid var(--ks-line);border-radius:999px;padding:5px 12px;}
+
+  .ks-a__ab-facts li::before{content:'';display:inline-block;width:6px;height:6px;margin-right:7px;border-radius:50%;background:var(--ks-accent);vertical-align:middle;}
+
+  .ks-a__ab-link{display:inline-block;margin-top:4px;font-size:13.5px;font-weight:600;color:var(--ks-ink);text-decoration:none;border-bottom:2px solid var(--ks-accent);}
+
+  .ks-a__ab-link:hover{color:var(--ks-accent);}
+
+  @media (max-width:989px){
+
+    .ks-a__grid{grid-template-columns:1fr;gap:0;}
+
+    .ks-a__sidebar{display:none;}
+
+    .ks-a__body{font-size:16px;}
+
+    .ks-a__meta{row-gap:4px;}
+
+    .ks-a__meta>span:first-child{flex-basis:100%;}
+
+    .ks-a__meta>span:nth-child(2) .ks-a__dot{display:none;}
+
+    .ks-a__authorbox{flex-direction:column;align-items:stretch;gap:18px;padding:22px;}
+
+    .ks-a__ab-media{flex:none;}
+
+  }
+
+  @media (min-width:990px){ .ks-a__toc-mobile{display:none;} }
+
+</style>
+
+
+
+<article class="ks-article">
+
+
+
+  <nav class="ks-a__breadcrumb" aria-label="Breadcrumb">
+
+    <ol>
+
+      <li><a href="/">Home</a></li>
+
+      <li><a href="/blogs/news">News</a></li>
+
+      <li aria-current="page">How To Get Your Dog To Drink More Water</li>
+
+    </ol>
+
+  </nav>
+
+
+
+  <header class="ks-a__header"><p class="ks-a__eyebrow">News</p><h1 class="ks-a__title">How To Get Your Dog To Drink More Water</h1>
+
+    <p class="ks-a__meta">
+
+      <span>By <a class="ks-a__byline" href="#ksAuthor">DoggySpout Team</a></span><span><span class="ks-a__dot" aria-hidden="true">·</span>Published <time datetime="2026-10-22">22 Oct 2026</time></span><span><span class="ks-a__dot" aria-hidden="true">·</span>8 min read</span>
+
+    </p>
+
+  </header>
+
+
+
+  <div class="ks-a__grid">
+
+
+
+    <div class="ks-a__main"><figure class="ks-a__hero">
+
+          <img src="/cdn/shop/articles/download.jpg"
+
+               srcset="/cdn/shop/articles/download.jpg 700w, /cdn/shop/articles/download.jpg 1100w, /cdn/shop/articles/download.jpg 1400w"
+
+               sizes="(min-width: 990px) 760px, 100vw"
+
+               alt="How To Get Your Dog To Drink More Water"
+
+               width="1400" height="1535" fetchpriority="high">
+
+        </figure><details class="ks-a__toc-mobile">
+
+          <summary>On this page</summary>
+
+          <nav aria-label="On this page (mobile)"><ol><li><a href="#sec-fix-whatever-is-putting-your-dog-off-drinking-before-anything-else-1">Fix Whatever Is Putting Your Dog Off Drinking Before Anything Else</a></li><li><a href="#sec-a-cordless-fountain-gets-your-dog-drinking-more-often-2">A Cordless Fountain Gets Your Dog Drinking More Often</a></li><li><a href="#sec-put-more-water-into-meals-and-make-the-water-smell-like-dinner-3">Put More Water Into Meals And Make The Water Smell Like Dinner</a></li><li><a href="#sec-how-much-water-a-dog-should-drink-a-day-4">How Much Water A Dog Should Drink A Day</a></li><li><a href="#sec-check-whether-your-dog-is-really-short-of-water-5">Check Whether Your Dog Is Really Short Of Water</a></li></ol></nav>
+
+        </details><div class="ks-a__body rte" id="ksArticleBody">
+
+        <p dir="ltr"><span>Dogs that sniff the water bowl and walk away are usually put off by something about the bowl itself. A slimy coating is one of the most common culprits. Something as small as a collar tag clinking on the rim can be enough to put a nervous dog off.</span></p>
+<p dir="ltr"><span>Once the cause is gone, most dogs drift back to drinking normally within a few days. This guide goes through the usual reasons a dog avoids its bowl and the fix for each one.</span></p>
+<p dir="ltr"><span>For a dog that still won't drink much, water can go in through meals instead. We cover how to do that and how to check whether your dog is really short of water.</span></p>
+<h2 id="sec-fix-whatever-is-putting-your-dog-off-drinking-before-anything-else-1" dir="ltr"><span>Fix Whatever Is Putting Your Dog Off Drinking Before Anything Else</span></h2>
+<p dir="ltr"><span>Work through these in order, easiest first. Once the thing putting them off is gone, most dogs drift back to the bowl within a few days without any coaxing at all.</span></p>
+<ol>
+<li dir="ltr"><span>Scrub the bowl with hot soapy water and refill it every morning.</span></li>
+<li dir="ltr"><span>Put a second bowl where your dog rests and another on the route they walk most.</span></li>
+<li dir="ltr"><span>Quiet anything that clinks or moves while your dog drinks.</span></li>
+<li dir="ltr"><span>Offer water your dog already knows while they settle into a new home.</span></li>
+<li dir="ltr"><span>Raise the bowl for an older or stiff dog.</span></li>
+</ol>
+<h3 dir="ltr"><span>1. Stale Water In A Slimy Bowl Gets Sniffed And Left</span></h3>
+<p><span><img loading="lazy" decoding="async" src="/cdn/shop/files/7L_biofilm.png" alt="" width="533" height="533" style="display: block; margin-left: auto; margin-right: auto;"></span></p>
+<p dir="ltr"><span>Run a fingertip around the inside of your dog's water bowl. If it comes away slick, that film is what your dog is turning down.</span></p>
+<p dir="ltr"><span>A dog's nose picks it up well before the water looks any different to us, and plastic bowls build it up fastest. Most dogs give that bowl one sniff and walk off.</span></p>
+<p dir="ltr"><span>Topping up won't solve it, because fresh water poured over an old coating still tastes of it. Tip the bowl out and scrub it with hot soapy water before you refill.</span></p>
+<p dir="ltr"><span>For a bowl that is already slimy, here is </span><a href="/blogs/news/remove-biofilm-bowl"><span>how to clean biofilm from a dog bowl</span></a><span> properly.</span></p>
+<p dir="ltr"><span>Once a plastic bowl is covered in fine scratches, it's time for a new one, because no amount of scrubbing reaches into them.</span></p>
+<p dir="ltr"><span>Skip the scrub for even a week and bacteria take hold in any bowl, whatever it's made of, which is why we make it a daily job.</span></p>
+<h3 dir="ltr"><span>2. Water Away From Your Dog's Usual Spots Gets Skipped</span></h3>
+<p dir="ltr"><span>A dog who sleeps upstairs all afternoon may not bother walking down to the kitchen for a drink. Water has to be where your dog already spends its time, and one bowl by the food rarely covers a whole house.</span></p>
+<p dir="ltr"><span>Put a bowl in each place your dog settles and one on the route they walk most, such as the hallway or the landing. Within a day or two you'll see which water source your dog picks. Keep those and move the rest.</span></p>
+<p dir="ltr"><span>A second pet changes things too, since a dog or cat guarding the only bowl can keep another animal away from it with nothing more than a stare. Give each pet its own water in a separate spot.</span></p>
+<h3 dir="ltr"><span>3. Clinking Tags And Floating Discs Can Spook A Wary Drinker</span></h3>
+<p dir="ltr"><span>Noise and movement at the bowl put some dogs off on their own. A metal tag clanking on a steel rim, or a slow-drinking disc that bobs on the surface, is enough to make a nervous or older dog back away. One Labrador owner on Reddit described this with a new bowl: "he drank out of it once and skittered away when he saw the piece bobbing in the water" (</span><a href="https://www.reddit.com/r/labrador/comments/1x6xyut/need_help_hes_scared_of_his_new_water_bowl/"><span>u/Hot_Win_5322</span></a><span>).</span></p>
+<p dir="ltr"><span>Start with the simple changes. Clip the tags so they sit flat, or slip the collar off while your dog drinks at home. Swap a bowl with moving parts for a plain, wide one.</span></p>
+<p dir="ltr"><span>Once a dog has learned to fear a particular bowl, that fear takes a little longer to undo.</span></p>
+<p dir="ltr"><span>Put it down empty with a smear of something tasty for a few days, then add a little water each day until it's full again.</span></p>
+<h3 dir="ltr"><span>4. Unfamiliar Water After A Move Can Taste Wrong</span></h3>
+<p dir="ltr"><span>A move changes the water as well as the house. Tap water in a new area can smell of chlorine or minerals your dog isn't used to.</span></p>
+<p dir="ltr"><span>Unfamiliar rooms make some dogs eat and drink less for a while as well. A dog can then refuse the bowl indoors and still drink happily from a puddle outside.</span></p>
+<p dir="ltr"><span>For the first week or two, bring a few jugs of water from the old house if you can. Otherwise mix filtered water with the new tap water and shift the balance over several days. Set the bowl in the same kind of spot it had before, so at least one thing in the new kitchen feels familiar.</span></p>
+<h3 dir="ltr"><span>5. A Stiff Neck Makes A Floor Bowl Hard Work</span></h3>
+<p dir="ltr"><span>A senior dog feels thirst less sharply than a young one, and older kidneys concentrate urine less well. That means an older dog can run short without ever seeming thirsty. Add stiff joints, and bending down to a bowl on the floor becomes something they'd rather put off.</span></p>
+<p dir="ltr"><span>Lift the bowl to roughly the height of your dog's elbow on a sturdy stand or a step, and watch whether they go to it more readily. Writing for vets in </span><a href="https://www.dvm360.com/view/keeping-senior-pets-hydrated-and-comfortable-all-summer-long"><span>dvm360</span></a><span> in July 2026, Dr. Chelsea McGivney noted that for arthritic pets, raised bowls "may encourage more regular use." If it makes a real difference, mention it to your vet. A dog who drinks once the bowl is raised may have neck or joint pain worth treating.</span></p>
+<h2 id="sec-a-cordless-fountain-gets-your-dog-drinking-more-often-2" dir="ltr"><span>A Cordless Fountain Gets Your Dog Drinking More Often</span></h2>
+<p><span><img loading="lazy" decoding="async" src="/cdn/shop/files/puppyspout-2-2l-food-grade-steel.png" alt="PuppySpout 2.2L" width="531" height="531" style="display: block; margin-left: auto; margin-right: auto;"></span></p>
+<p dir="ltr"><span>Of the five fixes above, two keep needing you: keeping the water fresh and getting it to where your dog rests. That's where we'd bring in the DoggySpout™ Wireless Fountain, a cordless </span><a href="/"><span>water fountain for dogs</span></a><span> that sits wherever your dog naps.</span></p>
+<p dir="ltr"><span>Its pump is ultra-quiet, running at under 25 dB, which is quiet enough for a dog who leaves the room when the dishwasher starts. A dog wary of anything that moves may need a slower start: set it down switched off with a smear of something tasty for a day or two, then run it for short spells while they're nearby.</span></p>
+<p dir="ltr"><span>Cordless also means the landing, the crate corner or the space under your desk are all fair game.</span></p>
+<p dir="ltr"><span>Try one next to your dog's usual bowl for a week, and see which one they choose.</span></p>
+<h2 id="sec-put-more-water-into-meals-and-make-the-water-smell-like-dinner-3" dir="ltr"><span>Put More Water Into Meals And Make The Water Smell Like Dinner</span></h2>
+<p dir="ltr"><span>If dinner disappears in seconds and the water bowl barely moves, use dinner. When you can't get your dog to drink more water from a bowl, you can feed some of it instead, and that water counts toward hydration just as much.</span></p>
+<h3 dir="ltr"><span>Wet Food And Soaked Kibble Carry Most Of The Extra Water</span></h3>
+<p dir="ltr"><span>Swap one of your dog's two daily meals for wet or fresh food, and water reaches your dog before the bowl comes into it. We'd start with the evening meal: dogs tend to drink in the hours after eating anyway, and a moist dinner adds to that without any coaxing.</span></p>
+<p dir="ltr"><span>In a </span><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12636039/"><span>November 2025 feeding trial</span></a><span>, dogs on a fresh food that was mostly water reached 141% of their minimum daily requirement, compared with 102% on dry food. A fresh-food company paid for the work, so we'd take the size of the gain with a grain of salt.</span></p>
+<p dir="ltr"><span>If a full switch doesn't suit your dog or your budget, soak the kibble instead. Use tepid water, let it sit for a few minutes and serve it straight away. Damp food spoils far faster than dry, so lift any leftovers within half an hour.</span></p>
+<p dir="ltr"><span>Add enough water to soften the kibble without swamping it, because a bowl of soup can put a dog off the food and fill them up before they've eaten enough.</span></p>
+<p dir="ltr"><span>If your dog has a kidney, heart or urinary condition, check with your vet before a big diet change.</span></p>
+<h3 dir="ltr"><span>A Spoonful Of Food In The Water Bowl Draws A Fussy Dog In</span></h3>
+<p dir="ltr"><span>A water bowl that smells of dinner gets more visits. Stir a tablespoon of your dog's own wet food into a second bowl of water, and leave the plain bowl down beside it so they always have the choice.</span></p>
+<p dir="ltr"><span>Start with the wet food your dog already loves. If that doesn't tempt them, try a couple of other flavors for a few days each, because the smell that works for one dog can leave another cold.</span></p>
+<p dir="ltr"><span>A splash of broth works the same way, as long as it's made for dogs or made at home with no onion, garlic or added salt. Salty broth does make a dog drink, but extra sodium is a poor idea for dogs with heart disease or a history of certain bladder stones.</span></p>
+<p dir="ltr"><span>Flavored water also spoils quickly, so pour it fresh and tip out what's left after a few hours.</span></p>
+<h2 id="sec-how-much-water-a-dog-should-drink-a-day-4" dir="ltr"><span>How Much Water A Dog Should Drink A Day</span></h2>
+<p dir="ltr"><span>For a low drinker, the first goal is the bottom of the </span><a href="https://ovcpetnutrition.uoguelph.ca/2023/07/03/beat-the-heat-your-guide-to-pet-hydration"><span>60 to 80 mL per kilo</span></a><span> range, or 600 mL a day for a 10 kg terrier. </span></p>
+<p dir="ltr"><strong>Read our guide here to evaluate whether your <a href="/blogs/news/drinking-too-much">dog drinking too much water</a>.</strong></p>
+<h2 id="sec-check-whether-your-dog-is-really-short-of-water-5" dir="ltr"><span>Check Whether Your Dog Is Really Short Of Water</span></h2>
+<h3 dir="ltr"><span>A Full Day Count Has To Include The Water In Meals</span></h3>
+<p dir="ltr"><span>Count one day now, even if you've already started on the fixes, and again a week later. Comparing them tells you whether the bowl swaps, the extra bowls and the wetter dinners are doing their job.</span></p>
+<p dir="ltr"><span>Pour every top-up from a measuring jug and note it on the fridge, then measure what's left in every bowl the next morning and subtract it. Add the water in dinner too, counting most of a wet meal's weight as water and whatever you poured onto soaked kibble.</span></p>
+<p dir="ltr"><span>A fuller bowl after switching to wet food isn't a setback. Dinner now carries water the bowl used to carry, and the day's total still goes up.</span></p>
+<p dir="ltr"><span>With both counts in, divide the second total by the first to see how much your dog has picked up.</span></p>
+<p dir="ltr"><span>Hold your first day up against the bottom of the daily range above as well, since a dog well under it really is short. After a week of fixes we'd expect a clear rise, and if the figure hasn't moved at all, book a vet check.</span></p>
+<h3 dir="ltr"><span>Sticky Gums Or Vomiting Mean The Vet Comes Before A New Bowl</span></h3>
+<p dir="ltr"><span>No bowl trick will get your dog to drink more water while a sore tooth or an upset stomach is the reason for the drop in water intake. Call the vet the same day if the low drinking shows up with tacky gums, repeated vomiting or a dog who won't get up.</span></p>
+<p dir="ltr"><span>Persistent vomiting or suspected heatstroke alongside signs of dehydration like these is "a medical emergency," says </span><a href="https://www.akc.org/expert-advice/health/warning-signs-dehydration-dogs/"><span>Dr. Jerry Klein</span></a><span>, chief veterinarian at the American Kennel Club. In that case, skip the bowl fixes and go straight to the vet.</span></p>
+<p> </p>
+
+      </div>
+
+
+
+    </div><aside class="ks-a__sidebar" aria-label="Article resources">
+
+        <div class="ks-a__sidebar-inner"><nav class="ks-a__toc" id="ksTocDesktop" aria-labelledby="ksTocTitle">
+
+              <p class="ks-a__toc-title" id="ksTocTitle">On this page</p>
+
+              <ol><li><a href="#sec-fix-whatever-is-putting-your-dog-off-drinking-before-anything-else-1">Fix Whatever Is Putting Your Dog Off Drinking Before Anything Else</a></li><li><a href="#sec-a-cordless-fountain-gets-your-dog-drinking-more-often-2">A Cordless Fountain Gets Your Dog Drinking More Often</a></li><li><a href="#sec-put-more-water-into-meals-and-make-the-water-smell-like-dinner-3">Put More Water Into Meals And Make The Water Smell Like Dinner</a></li><li><a href="#sec-how-much-water-a-dog-should-drink-a-day-4">How Much Water A Dog Should Drink A Day</a></li><li><a href="#sec-check-whether-your-dog-is-really-short-of-water-5">Check Whether Your Dog Is Really Short Of Water</a></li></ol>
+
+            </nav></div>
+
+      </aside></div>
+
+
+
+  <aside class="ks-a__authorbox" id="ksAuthor" aria-labelledby="ksAuthorName">
+
+    <div class="ks-a__ab-media">
+
+      <img src="/cdn/shop/files/Doggy_Spout_Logo_3_-_SEO.webp" alt="DoggySpout logo" width="240" height="67" loading="lazy" decoding="async">
+
+    </div>
+
+    <div class="ks-a__ab-body">
+
+      <p class="ks-a__ab-kicker">About the author</p>
+
+      <h2 class="ks-a__ab-name" id="ksAuthorName">DoggySpout Team</h2>
+
+      <div class="ks-a__ab-bio"><p>We're a team of dog owners, and we write from first-hand experience of caring for dogs every day. We research every guide using veterinary and scientific sources, and we work with our veterinary partner on the health topics we cover, so our advice is grounded in evidence as well as experience.</p></div><a class="ks-a__ab-link" href="/pages/about">Read our story</a>
+
+    </div>
+
+  </aside>
+
+</article><script type="application/ld+json">
+
+{
+
+  "@context": "https://schema.org",
+
+  "@type": "BlogPosting",
+
+  "headline": "How To Get Your Dog To Drink More Water",
+
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https:\/\/www.doggyspout.com\/blogs\/news\/drink-more-water" },
+
+  "inLanguage": "en",
+
+  "description": "Find out what's putting your dog off the water bowl, from a slimy bowl to a stiff neck, and the fix for each, plus how to tell if they're drinking enough.",
+
+  "image": [ "\/cdn\/shop\/articles\/download.jpg" ],
+
+  "datePublished": "2026-10-22T08:47:41-06:00",
+
+  "dateModified": "2026-10-22T08:47:41-06:00",
+
+  "isPartOf": { "@type": "Blog", "@id": "https:\/\/www.doggyspout.com\/blogs\/news", "name": "News" },
+
+  "author": {
+
+    "@type": "Organization",
+
+    "name": "DoggySpout Team",
+
+    "url": "https:\/\/www.doggyspout.com\/pages\/about",
+
+    "description": "We're a team of dog owners, and we write from first-hand experience of caring for dogs every day. We research every guide using veterinary and scientific sources, and we work with our veterinary partner on the health topics we cover, so our advice is grounded in evidence as well as experience.",
+
+    "logo": "\/cdn\/shop\/files\/Doggy_Spout_Logo_3_-_SEO.webp",
+
+    "knowsAbout": ["Dog hydration","Dog water fountains","Dog care","Dog nutrition","Dog health and wellbeing"],
+
+    "parentOrganization": { "@id": "https:\/\/www.doggyspout.com\/#organization" }
+
+  },
+
+  "publisher": {
+
+  "@type": "Organization",
+
+  "@id": "https:\/\/www.doggyspout.com\/#organization",
+
+  "name": "DoggySpout",
+
+  "url": "https:\/\/www.doggyspout.com",
+
+  "logo": { "@type": "ImageObject", "url": "\/cdn\/shop\/files\/Doggy_Spout_Logo_3_-_SEO.webp" },
+
+  "sameAs": []
+
+}
+
+}
+
+</script><script>
+
+(function(){
+
+  var nav = document.getElementById('ksTocDesktop');
+
+  if(!nav || !('IntersectionObserver' in window)) return;
+
+  var links = nav.querySelectorAll('a'), map = {}, heads = [];
+
+  links.forEach(function(a){
+
+    var id = decodeURIComponent(a.getAttribute('href').slice(1)), h = document.getElementById(id);
+
+    if(h){ map[id] = a; heads.push(h); }
+
+  });
+
+  var io = new IntersectionObserver(function(entries){
+
+    entries.forEach(function(e){
+
+      if(e.isIntersecting && map[e.target.id]){
+
+        links.forEach(function(a){ a.classList.remove('is-active'); });
+
+        map[e.target.id].classList.add('is-active');
+
+      }
+
+    });
+
+  }, {rootMargin:'-88px 0px -70% 0px', threshold:0});
+
+  heads.forEach(function(h){ io.observe(h); });
+
+})();
+
+</script>
+
+</section>

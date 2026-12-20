@@ -1,0 +1,968 @@
+<div id="shopify-section-template--29122393604379__faq_v2_2l" class="shopify-section"><style data-shopify>.faq-v2-template--29122393604379__faq_v2_2l {
+
+    padding-top: 40px;
+
+    padding-bottom: 40px;
+
+    background-color: #ffffff;
+
+    width: 100%;
+
+    box-sizing: border-box;
+
+  }
+
+
+
+  .faq-v2-template--29122393604379__faq_v2_2l * {
+
+    box-sizing: border-box;
+
+  }
+
+
+
+  .faq-v2-template--29122393604379__faq_v2_2l .faq-container {
+
+    width: 100%;
+
+  }
+
+
+
+  /* Header/Heading Styles */
+
+  .faq-v2-template--29122393604379__faq_v2_2l .faq-header {
+
+    text-align: center;
+
+    margin-bottom: 40px;
+
+  }
+
+
+
+  .faq-v2-template--29122393604379__faq_v2_2l .faq-heading {
+
+    color: #000000;
+
+    font-size: 28px;
+
+    font-weight: 700;
+
+    line-height: 1.2;
+
+    margin: 0;
+
+  }
+
+
+
+  .faq-v2-template--29122393604379__faq_v2_2l .faq-heading span {
+
+    color: #d29a46;
+
+    font-style: italic;
+
+  }
+
+
+
+  /* Structural Columns Layout */
+
+  .faq-v2-template--29122393604379__faq_v2_2l .faq-row {
+
+    display: flex;
+
+    flex-direction: column;
+
+    /* gap: 20px; */
+
+  }
+
+
+
+  .faq-v2-template--29122393604379__faq_v2_2l .faq-column {
+
+    display: flex;
+
+    flex-direction: column;
+
+    /* gap: 12px; */
+
+    width: 100%;
+
+  }
+
+
+
+  /* Item Details Accordion Container Box */
+
+  .faq-v2-template--29122393604379__faq_v2_2l .faq-item {
+
+    background-color: #ffffff;
+
+    border: 1px solid #121212;
+
+    width: 100%;
+
+    overflow: hidden;
+
+  }
+
+
+
+  /* Interactive Summary Header Row */
+
+  .faq-v2-template--29122393604379__faq_v2_2l .faq-summary {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 18px 20px;
+
+    cursor: pointer;
+
+    user-select: none;
+
+    list-style: none;
+
+  }
+
+  .faq-v2-template--29122393604379__faq_v2_2l .faq-summary::-webkit-details-marker {
+
+    display: none;
+
+  }
+
+
+
+  .faq-v2-template--29122393604379__faq_v2_2l .faq-question {
+
+    color: #242424;
+
+    font-size: 16px;
+
+    font-weight: 700;
+
+    margin: 0;
+
+    padding-right: 15px;
+
+    line-height: 1.3;
+
+  }
+
+
+
+  /* Icon Control Wrappers */
+
+  .faq-v2-template--29122393604379__faq_v2_2l .faq-icon-wrapper {
+
+    position: relative;
+
+    width: 16px;
+
+    height: 16px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+  }
+
+
+
+  .faq-v2-template--29122393604379__faq_v2_2l .faq-icon-open,
+
+  .faq-v2-template--29122393604379__faq_v2_2l .faq-icon-close {
+
+    position: absolute;
+
+    width: 100%;
+
+    height: 100%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    transition: opacity 0.25s ease, transform 0.25s ease;
+
+  }
+
+
+
+  .faq-v2-template--29122393604379__faq_v2_2l .faq-icon-open svg,
+
+  .faq-v2-template--29122393604379__faq_v2_2l .faq-icon-close svg {
+
+    width: 100%;
+
+    height: 100%;
+
+    display: block;
+
+  }
+
+
+
+  /* Set initial icon visibility visibility rules */
+
+  .faq-v2-template--29122393604379__faq_v2_2l .faq-item .faq-icon-close { opacity: 0; transform: rotate(-90deg); }
+
+  .faq-v2-template--29122393604379__faq_v2_2l .faq-item .faq-icon-open { opacity: 1; transform: rotate(0deg); }
+
+
+
+  .faq-v2-template--29122393604379__faq_v2_2l .faq-item[open] .faq-icon-close { opacity: 1; transform: rotate(0deg); }
+
+  .faq-v2-template--29122393604379__faq_v2_2l .faq-item[open] .faq-icon-open { opacity: 0; transform: rotate(90deg); }
+
+
+
+  /* Slide Wrapper Window Layer */
+
+  .faq-v2-template--29122393604379__faq_v2_2l .faq-content-wrapper {
+
+    transition: height 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+    height: 0;
+
+    overflow: hidden;
+
+  }
+
+
+
+  .faq-v2-template--29122393604379__faq_v2_2l .faq-item[open] .faq-content-wrapper {
+
+    height: auto;
+
+  }
+
+
+
+  .faq-v2-template--29122393604379__faq_v2_2l .faq-body {
+
+    padding: 0 20px 20px 20px;
+
+    color: #4f2e09;
+
+    font-size: 16px;
+
+    line-height: 1.6;
+
+  }
+
+  .faq-v2-template--29122393604379__faq_v2_2l .faq-body p {
+
+    margin: 0 0 12px 0;
+
+  }
+
+  .faq-v2-template--29122393604379__faq_v2_2l .faq-body p:last-child {
+
+    margin-bottom: 0;
+
+  }
+
+
+
+  /* Desktop View Breakdown Rules */
+
+  @media (min-width: 768px) {
+
+    .faq-v2-template--29122393604379__faq_v2_2l {
+
+      padding-top: 60px;
+
+      padding-bottom: 60px;
+
+    }
+
+
+
+    .faq-v2-template--29122393604379__faq_v2_2l .faq-header {
+
+      margin-bottom: 55px;
+
+    }
+
+
+
+    .faq-v2-template--29122393604379__faq_v2_2l .faq-heading {
+
+      font-size: 38px;
+
+    }
+
+
+
+    .faq-v2-template--29122393604379__faq_v2_2l .faq-row {
+
+      flex-direction: row;
+
+      align-items: flex-start;
+
+      gap: 24px;
+
+    }
+
+
+
+    .faq-v2-template--29122393604379__faq_v2_2l .faq-column {
+
+      width: 50%;
+
+      /* gap: 14px; */
+
+    }
+
+
+
+    .faq-v2-template--29122393604379__faq_v2_2l .faq-summary {
+
+      padding: 22px 24px;
+
+    }
+
+
+
+    .faq-v2-template--29122393604379__faq_v2_2l .faq-question {
+
+      font-size: 18px;
+
+    }
+
+
+
+    .faq-v2-template--29122393604379__faq_v2_2l .faq-body {
+
+      padding: 0 24px 24px 24px;
+
+      font-size: 18px;
+
+    }
+
+  }</style><section class="faq-v2-template--29122393604379__faq_v2_2l" data-section-id="template--29122393604379__faq_v2_2l">
+
+  <div class="faq-container page-width"><div class="faq-header">
+
+        <h2 class="faq-heading">
+
+          Any Questions <span>We Haven't Answered?</span>
+
+        </h2>
+
+      </div><div class="faq-row">
+
+      <div class="faq-column faq-column-left"><details class="faq-item" >
+
+              <summary class="faq-summary">
+
+                <h3 class="faq-question">How do I clean it?</h3>
+
+                <div class="faq-icon-wrapper">
+
+                  <div class="faq-icon-open"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></div>
+
+                  <div class="faq-icon-close"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></div>
+
+                </div>
+
+              </summary>
+
+              <div class="faq-content-wrapper">
+
+                <div class="faq-body">
+
+                  <p>Simply unplug the pump, empty the water, and wash the fountain with warm soapy water once a week. No hard to reach corners and since it's stainless steel, it's extremely easy.</p><p><strong>It takes less than 5 minutes to clean by hand or you can simply toss it into the dishwasher.</strong></p>
+
+                </div>
+
+              </div>
+
+            </details><details class="faq-item" >
+
+              <summary class="faq-summary">
+
+                <h3 class="faq-question">What if my dog doesn’t like it?</h3>
+
+                <div class="faq-icon-wrapper">
+
+                  <div class="faq-icon-open"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></div>
+
+                  <div class="faq-icon-close"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></div>
+
+                </div>
+
+              </summary>
+
+              <div class="faq-content-wrapper">
+
+                <div class="faq-body">
+
+                  <p>Don’t worry! Dogs are naturally curious and love flowing water, so chances are they’ll start drinking from it right away.</p><p>From customer surveys, 95% of dog owners notice their dog drinking 3 times more water within the first day of setting up the DoggySpout. </p><p>And if not, <strong>you’re covered with our 1-year satisfaction guarantee. </strong></p>
+
+                </div>
+
+              </div>
+
+            </details><details class="faq-item" >
+
+              <summary class="faq-summary">
+
+                <h3 class="faq-question">Can my dog tip it over and make a mess?</h3>
+
+                <div class="faq-icon-wrapper">
+
+                  <div class="faq-icon-open"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></div>
+
+                  <div class="faq-icon-close"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></div>
+
+                </div>
+
+              </summary>
+
+              <div class="faq-content-wrapper">
+
+                <div class="faq-body">
+
+                  <p>No, <strong>the DoggySpout™ is built with a sturdy, non-slip base and solid stainless steel body. </strong>It stays in place even for big, playful dogs.</p>
+
+                </div>
+
+              </div>
+
+            </details><details class="faq-item" >
+
+              <summary class="faq-summary">
+
+                <h3 class="faq-question">How long does the battery last?</h3>
+
+                <div class="faq-icon-wrapper">
+
+                  <div class="faq-icon-open"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></div>
+
+                  <div class="faq-icon-close"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></div>
+
+                </div>
+
+              </summary>
+
+              <div class="faq-content-wrapper">
+
+                <div class="faq-body">
+
+                  <p>On a full charge, <strong>the battery can last up to 30 days</strong>, depending on the selected mode and how often your pet uses the fountain.<br/></p><p>For extra convenience, the fountain can also be <strong>used while plugged in at all times,</strong> so you never have to worry about running out of power.<br/></p><p>This gives you the flexibility to use it wirelessly for a clean, cord-free setup that you can place anywhere, or keep it connected—whatever works best for your home and your pet’s routine.</p>
+
+                </div>
+
+              </div>
+
+            </details><details class="faq-item" >
+
+              <summary class="faq-summary">
+
+                <h3 class="faq-question">How does the filters work?</h3>
+
+                <div class="faq-icon-wrapper">
+
+                  <div class="faq-icon-open"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></div>
+
+                  <div class="faq-icon-close"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></div>
+
+                </div>
+
+              </summary>
+
+              <div class="faq-content-wrapper">
+
+                <div class="faq-body">
+
+                  <p>The DoggySpout™ uses a <strong>3-layer active carbon filtration system</strong> to keep your dog’s water clean and fresh.</p><p>The filter layers work together to:</p><ul><li>Catch fur and debris so they don’t stay in the water</li><li>Remove odors and impurities for better tasting water</li><li>Reduce heavy metals and contaminants</li><li>Increase oxygen in the water to keep it fresher</li></ul><p>This filtration process helps remove up to 99.9% of impurities, <strong>giving your dog clean, healthy water every time they drink.</strong></p>
+
+                </div>
+
+              </div>
+
+            </details><details class="faq-item" >
+
+              <summary class="faq-summary">
+
+                <h3 class="faq-question">What’s in the box?</h3>
+
+                <div class="faq-icon-wrapper">
+
+                  <div class="faq-icon-open"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></div>
+
+                  <div class="faq-icon-close"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></div>
+
+                </div>
+
+              </summary>
+
+              <div class="faq-content-wrapper">
+
+                <div class="faq-body">
+
+                  <p>Here's everything you'll receive with your order:</p><p>🐶 <strong>DoggySpout™</strong> – our stainless-steel wireless smart water fountain</p><p>⚙️ <strong>Water pump –</strong> ultra-quiet and energy-efficient</p><p>🧽 <strong>2</strong> <strong>Replacement filters –</strong> to keep water fresh and clean</p><p>🦴 <strong>Free Fog Toy - </strong>To keep your pup happy and active</p><p>🎁 <strong>Free Surprise Gift –</strong> A fun surprise gift for your pup</p><p>🧼 <strong>Cleaning Brush - </strong>To help clean the fountain and pump</p><p>📖 <strong>User manual –</strong> quick setup and care instructions</p>
+
+                </div>
+
+              </div>
+
+            </details><details class="faq-item" >
+
+              <summary class="faq-summary">
+
+                <h3 class="faq-question">Lifetime Warranty</h3>
+
+                <div class="faq-icon-wrapper">
+
+                  <div class="faq-icon-open"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></div>
+
+                  <div class="faq-icon-close"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></div>
+
+                </div>
+
+              </summary>
+
+              <div class="faq-content-wrapper">
+
+                <div class="faq-body">
+
+                  <p>We stand behind our fountain, seriously.</p><p>That’s why your fountain comes with a <strong>lifetime warranty</strong>, covering manufacturing defects and material issues under normal use.</p><p>If something isn’t right, you won’t be stuck figuring it out alone. Just reach out to our support team at <strong>support@doggyspout.com </strong>and we’ll take care of it within 24 hours and without hassle.</p><p>Because when it comes to your dog’s water and health, peace of mind matter</p>
+
+                </div>
+
+              </div>
+
+            </details><details class="faq-item" >
+
+              <summary class="faq-summary">
+
+                <h3 class="faq-question">Contact Us</h3>
+
+                <div class="faq-icon-wrapper">
+
+                  <div class="faq-icon-open"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></div>
+
+                  <div class="faq-icon-close"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></div>
+
+                </div>
+
+              </summary>
+
+              <div class="faq-content-wrapper">
+
+                <div class="faq-body">
+
+                  <p>Have a question or need help? We’re here for you.</p><p>Email us at <strong>support@doggyspout.com </strong>to reach our support team.</p><p>We typically respond within 24 hours.</p>
+
+                </div>
+
+              </div>
+
+            </details></div>
+
+
+
+      <div class="faq-column faq-column-right"><details class="faq-item" >
+
+              <summary class="faq-summary">
+
+                <h3 class="faq-question">How often does the filter need replacing?</h3>
+
+                <div class="faq-icon-wrapper">
+
+                  <div class="faq-icon-wrapper">
+
+                    <div class="faq-icon-open"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></div>
+
+                    <div class="faq-icon-close"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></div>
+
+                  </div>
+
+                </div>
+
+              </summary>
+
+              <div class="faq-content-wrapper">
+
+                <div class="faq-body">
+
+                  <p>At least 45% of U.S. tap water is estimated to contain detectable levels of PFAS "forever chemicals, for that reason, we <strong>recommend changing the filter every 2 weeks</strong> to keep your dog’s water clean, fresh, and properly filtered 24/7.</p>
+
+                </div>
+
+              </div>
+
+            </details><details class="faq-item" >
+
+              <summary class="faq-summary">
+
+                <h3 class="faq-question">What if the pump stop working?</h3>
+
+                <div class="faq-icon-wrapper">
+
+                  <div class="faq-icon-wrapper">
+
+                    <div class="faq-icon-open"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></div>
+
+                    <div class="faq-icon-close"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></div>
+
+                  </div>
+
+                </div>
+
+              </summary>
+
+              <div class="faq-content-wrapper">
+
+                <div class="faq-body">
+
+                  <p>You shouldn’t have to worry about your dog’s water suddenly stopping.</p><p> </p><p>That’s why the fountain is built with a <strong>high-quality, long-lasting pump</strong> and premium materials designed for daily use.</p><p> </p><p>And in the unlikely event something does go wrong, you’re fully covered by our <strong>lifetime warranty</strong>. Just reach out to our support team and we’ll take care of it, quickly and hassle-free.</p><p> </p><p>With a strong pump, stainless steel construction, and warranty for life, the last thing you need to worry about is your fountain breaking on you.</p>
+
+                </div>
+
+              </div>
+
+            </details><details class="faq-item" >
+
+              <summary class="faq-summary">
+
+                <h3 class="faq-question">Does it get slimy like plastic fountain and bowl?</h3>
+
+                <div class="faq-icon-wrapper">
+
+                  <div class="faq-icon-wrapper">
+
+                    <div class="faq-icon-open"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></div>
+
+                    <div class="faq-icon-close"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></div>
+
+                  </div>
+
+                </div>
+
+              </summary>
+
+              <div class="faq-content-wrapper">
+
+                <div class="faq-body">
+
+                  <p>No! Unlike plastic, stainless steel resists bacterial buildup and slime. The included carbon filters <strong>keep the water fresh and clean for longer periods.</strong></p>
+
+                </div>
+
+              </div>
+
+            </details><details class="faq-item" >
+
+              <summary class="faq-summary">
+
+                <h3 class="faq-question">Can I use tap water in this fountain?</h3>
+
+                <div class="faq-icon-wrapper">
+
+                  <div class="faq-icon-wrapper">
+
+                    <div class="faq-icon-open"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></div>
+
+                    <div class="faq-icon-close"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></div>
+
+                  </div>
+
+                </div>
+
+              </summary>
+
+              <div class="faq-content-wrapper">
+
+                <div class="faq-body">
+
+                  <p>Yes, tap water is perfectly fine to use in your DoggySpout. However, for optimal performance and to reduce mineral deposits, filtered or purified water is recommended when available.</p><p> </p><p><strong>The fountain's built-in filtration system will help remove impurities from tap water</strong>, but using pre-filtered water can extend the life of your filters and reduce maintenance. Remember to replace the filter cartridges every 2 weeks for best results.</p>
+
+                </div>
+
+              </div>
+
+            </details><details class="faq-item" >
+
+              <summary class="faq-summary">
+
+                <h3 class="faq-question">Is it easy to setup?</h3>
+
+                <div class="faq-icon-wrapper">
+
+                  <div class="faq-icon-wrapper">
+
+                    <div class="faq-icon-open"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></div>
+
+                    <div class="faq-icon-close"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></div>
+
+                  </div>
+
+                </div>
+
+              </summary>
+
+              <div class="faq-content-wrapper">
+
+                <div class="faq-body">
+
+                  <p><strong>Step 1:</strong> Insert the filter into the designated slot. </p><p> </p><p><strong>Step 2:</strong> Fill the stainless steel bowl with fresh, clean water. </p><p> </p><p><strong>Step 3:</strong> Turn it on and that’s it! your dog now has constant access to clean, filtered water! </p><p> </p><p><strong>Total Setup Time: </strong>Under 2 minutes.</p>
+
+                </div>
+
+              </div>
+
+            </details><details class="faq-item" >
+
+              <summary class="faq-summary">
+
+                <h3 class="faq-question">Can I use it with multiple dogs?</h3>
+
+                <div class="faq-icon-wrapper">
+
+                  <div class="faq-icon-wrapper">
+
+                    <div class="faq-icon-open"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></div>
+
+                    <div class="faq-icon-close"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></div>
+
+                  </div>
+
+                </div>
+
+              </summary>
+
+              <div class="faq-content-wrapper">
+
+                <div class="faq-body">
+
+                  <p>Yes! <strong>The DoggySpout™ is perfect for homes with multiple dogs.</strong> Its large capacity provides plenty of fresh, flowing water so several dogs can drink throughout the day without constant refills.</p><p> </p><p>For households with more than one dog, the larger capacity option helps ensure everyone stays hydrated with clean, filtered water. 💧</p>
+
+                </div>
+
+              </div>
+
+            </details><details class="faq-item" >
+
+              <summary class="faq-summary">
+
+                <h3 class="faq-question">1-Year Full Satisfaction Guarantee</h3>
+
+                <div class="faq-icon-wrapper">
+
+                  <div class="faq-icon-wrapper">
+
+                    <div class="faq-icon-open"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></div>
+
+                    <div class="faq-icon-close"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></div>
+
+                  </div>
+
+                </div>
+
+              </summary>
+
+              <div class="faq-content-wrapper">
+
+                <div class="faq-body">
+
+                  <p>30 min or 365 days from now... If you are not satisfied as a customer, <strong>we’ll fix it, swap it, or refund it within 45 days.</strong></p>
+
+                </div>
+
+              </div>
+
+            </details><details class="faq-item" >
+
+              <summary class="faq-summary">
+
+                <h3 class="faq-question">Shipping Information</h3>
+
+                <div class="faq-icon-wrapper">
+
+                  <div class="faq-icon-wrapper">
+
+                    <div class="faq-icon-open"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></div>
+
+                    <div class="faq-icon-close"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></div>
+
+                  </div>
+
+                </div>
+
+              </summary>
+
+              <div class="faq-content-wrapper">
+
+                <div class="faq-body">
+
+                  <p>Your order ships within <strong>1 business day</strong>, and delivery typically takes <strong>3–5 business days</strong> after it ships. A few items ship from our second warehouse and take <strong>7–11 business days</strong>. You'll get your tracking details as soon as it's on the way. <strong>Free expedited tracked shipping is included on this order.</strong></p>
+
+
+                </div>
+
+              </div>
+
+            </details></div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+
+<script>
+
+  document.addEventListener('DOMContentLoaded', function () {
+
+    const initFaqSection = (sectionContainer) => {
+
+      const structuralColumns = sectionContainer.querySelectorAll('.faq-column');
+
+      structuralColumns.forEach((column) => {
+
+        const structuralItems = column.querySelectorAll('.faq-item');
+
+        structuralItems.forEach((item) => {
+
+          const summary = item.querySelector('.faq-summary');
+
+          const wrapper = item.querySelector('.faq-content-wrapper');
+
+
+
+          summary.addEventListener('click', function (e) {
+
+            e.preventDefault();
+
+
+
+            if (item.classList.contains('animating')) return;
+
+
+
+            const isOpen = item.hasAttribute('open');
+
+
+
+            if (!isOpen) {
+
+              structuralItems.forEach((sibling) => {
+
+                if (sibling !== item && sibling.hasAttribute('open')) {
+
+                  const siblingWrapper = sibling.querySelector('.faq-content-wrapper');
+
+                  sibling.classList.add('animating');
+
+                  siblingWrapper.style.height = `${siblingWrapper.offsetHeight}px`;
+
+
+
+                  siblingWrapper.offsetHeight;
+
+                  siblingWrapper.style.height = '0px';
+
+
+
+                  setTimeout(() => {
+
+                    sibling.removeAttribute('open');
+
+                    sibling.classList.remove('animating');
+
+                  }, 300);
+
+                }
+
+              });
+
+
+
+              item.setAttribute('open', '');
+
+              item.classList.add('animating');
+
+              const naturalHeight = wrapper.scrollHeight;
+
+              wrapper.style.height = '0px';
+
+
+
+              wrapper.offsetHeight;
+
+              wrapper.style.height = `${naturalHeight}px`;
+
+
+
+              setTimeout(() => {
+
+                wrapper.style.height = 'auto';
+
+                item.classList.remove('animating');
+
+              }, 300);
+
+            } else {
+
+              item.classList.add('animating');
+
+              wrapper.style.height = `${wrapper.scrollHeight}px`;
+
+
+
+              wrapper.offsetHeight;
+
+              wrapper.style.height = '0px';
+
+
+
+              setTimeout(() => {
+
+                item.removeAttribute('open');
+
+                item.classList.remove('animating');
+
+              }, 300);
+
+            }
+
+          });
+
+        });
+
+      });
+
+    };
+
+
+
+    const targetSection = document.querySelector('.faq-v2-template--29122393604379__faq_v2_2l');
+
+    if (targetSection) initFaqSection(targetSection);
+
+  });
+
+</script>
+
+
+
+</div>
