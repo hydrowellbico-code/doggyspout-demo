@@ -1,0 +1,1 @@
+const s="{{ rating }} out of {{ max_rating }} stars",o="View reviews on the Reviews Site",L="{{ link_text }}, opens in a new tab";function E(t,e,n={}){const r=typeof t=="string"&&t.trim()?t:e;return Object.entries(n).reduce((_,[a,i])=>_.replaceAll(`{{ ${a} }}`,()=>String(i)),r)}function A(t,e,n){return E(t,s,{rating:e,max_rating:n})}export{o as D,L as a,A as g,E as r};

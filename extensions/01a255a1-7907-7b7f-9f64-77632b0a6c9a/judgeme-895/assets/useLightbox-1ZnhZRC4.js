@@ -1,0 +1,1 @@
+import{B as r,q as c,r as e}from"./_plugin-vue_export-helper-BtrH_Qyx.js";const d=()=>{const n=e(!1),a=e(null),o=e(0),t=e([]),s=c(()=>t.value.length>0);return{isLightboxOpen:n,currentReview:a,currentMediaIndex:o,lightboxMedia:t,hasMedia:s,handleOpenLightbox:({review:u,mediaIndex:i,allMedia:l})=>{r(()=>{a.value=u,o.value=i,t.value=l}),n.value=!0}}};export{d as u};
